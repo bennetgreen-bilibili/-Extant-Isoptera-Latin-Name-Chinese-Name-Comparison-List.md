@@ -26,6 +26,7 @@ type_locality: "Argentina: Córdoba: Cosquin [ 31.25S 64.4833W ]"
 distribution_zh: "阿根廷、巴西、智利"
 distribution_en: "Argentina, Brazil, Chile"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

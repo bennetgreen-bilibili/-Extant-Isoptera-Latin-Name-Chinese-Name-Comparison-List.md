@@ -23,6 +23,7 @@ type_locality: "Australia: Queensland: Cairns, Manunda [ 16.9131S 145.752E ]"
 distribution_zh: "澳大利亚"
 distribution_en: "Australia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

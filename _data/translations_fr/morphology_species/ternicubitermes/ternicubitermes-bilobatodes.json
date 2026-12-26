@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Dans le regroupement morphologique des valves entériques de l'ancien genre Cubitermes établi par Josens & Deligne (2019), cette espèce est attribuée au groupe de valve entérique bilobatodes (appartenant aujourd'hui au genre Ternicubitermes). Ce groupe présente une valve entérique basique (sans pelles sclérifiées) ; les ouvriers et les soldats possèdent un indice d'alternance élevé des coussinets principaux et une symétrie triradiale, les coussinets impairs étant fusiformes, regroupant principalement des espèces petites à moyennes. Il convient de noter que la série type originale de Silvestri (1912) était mixte : seul le prétendu soldat majeur (miles major) possède la valve entérique de type bilobatodes de cette espèce, tandis que le prétendu soldat mineur (miles minor) appartient en réalité au groupe oculatus."
+    },
+    {
+      "label": "Soldat",
+      "text": "Caractères de la valve entérique basique du groupe chez le soldat : taille petite à moyenne (longueur céphalique SHdL 1.62–2.66 mm, largeur céphalique SHdW 1.15–1.58 mm), capsule céphalique rectangulaire et légèrement allongée (SHdL/SHdW 1.08–1.46), lobes bifurqués du labre fins et digitiformes ; mandibules falciformes, à peu près aussi longues que la tête (SMlL/SHdL 0.84–1.11) ; tous les coussinets principaux de la valve entérique sont fusiformes (plus larges près du milieu), les coussinets impairs plus longs que les pairs en symétrie triradiale et coussinets secondaires larges."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "La valve entérique de l'ouvrier est de type basique à symétrie triradiale : 6 coussinets principaux fusiformes (plus larges entre le tiers proximal et le milieu), les impairs plus longs que les pairs, constitués d'une zone proximale à fortes épines (27%–51% de la longueur totale), d'une zone médiane à fines épines (24%–47%, avec 13–30 soies de soutien latérales par côté) et d'une zone distale à soies (22%–37%, avec 35–75 soies droites, courbées ou crochues) ; chez les espèces d'Afrique centrale et occidentale, les coussinets secondaires sont légèrement pétiolés à la base, élargis près du tiers antérieur et présentent une répartition inégale des épines tendant vers une forme en fer de lance."
+    }
+  ]
+}

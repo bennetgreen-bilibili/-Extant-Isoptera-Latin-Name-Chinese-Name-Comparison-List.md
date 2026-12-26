@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de EPPO Data Sheets on Forest Pests e Frontiers in Insect Science (2026).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Em comparação com a simpátrica Anacanthotermes ahngerianus, a coloração corporal do imago alado e da cápsula cefálica do soldado é nitidamente mais escura; nidifica ocultamente no subsolo, geralmente sem grandes montículos evidentes na superfície."
+    },
+    {
+      "label": "Soldado",
+      "text": "Polimórfico, comprimento do corpo 7–14 mm, superfície brilhante com pilosidade esparsa. Cabeça grande, amarelo-acastanhada, brilhante, comprimento 3.6–6.7 mm, largura 2.3–3.7 mm; olhos compostos pequenos e pretos; mandíbulas desenvolvidas, castanho-enegrecidas (base castanho-clara), comprimento 2.4–2.6 mm (cerca da metade do comprimento cefálico); antenas amarelo-pálidas a amarelo-acastanhadas, com 23–24 artículos; pronoto branco-leitoso a branco-amarelado, não mais estreito que a cabeça."
+    },
+    {
+      "label": "Alado",
+      "text": "Cabeça castanho-escura, comprimento 3.2–3.4 mm, largura 2.6–2.7 mm; antenas geralmente com 24 artículos (ocasionalmente 23 ou 25); pronoto mais estreito que a cabeça, largura superior a 2 vezes o comprimento, esparsamente coberto de pelos escuros, sulco transversal ligeiramente adiante do meio; comprimento da asa anterior 18–22 mm, largura 4.0–5.0 mm, superfície alar glabra."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "Cupim ceifador; o ninho situa-se principalmente no subsolo e é oculto e inconspícuo na superfície, geralmente não formando montículos aéreos evidentes."
+    }
+  ]
+}

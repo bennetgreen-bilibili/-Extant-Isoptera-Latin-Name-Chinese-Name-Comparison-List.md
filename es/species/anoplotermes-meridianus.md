@@ -26,6 +26,7 @@ type_locality: "Argentina: Buenos Aires: Núñez [ 34.55S 58.45W ]; Buenos Aires
 distribution_zh: "巴西、亚马孙地区、南美东南部、中美洲及加勒比"
 distribution_en: "Brazil, Amazon region, southeastern South America, Central America and Caribbean"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

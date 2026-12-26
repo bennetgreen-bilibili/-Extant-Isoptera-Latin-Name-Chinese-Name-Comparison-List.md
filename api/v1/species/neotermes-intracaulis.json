@@ -27,7 +27,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes intracaulis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "背面观头壳栗褐色，前胸背板、上唇与上颚基部铁锈色至铁锈橙色。"
+    ],
+    "measurements": [
+     "量度（n=3 雄、7 雌，采自 6 群落）：头长连上唇 1.55–1.73 mm（均值 1.67 mm），连眼最大头宽 1.42–1.55 mm（均值 1.46 mm），前胸背板最大长 0.64–0.75 mm（均值 0.67 mm），前胸背板最大宽 0.96–1.13 mm（均值 1.02 mm）。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 13–15 节（常见 13–14 节）。"
+    ],
+    "color": [
+     "背面观头壳与上唇浅橙色，前额、额脊及触角窝缘色较暗呈铁锈橙色；"
+    ],
+    "head": [
+     "头壳近长方形至长形，具明显暗色额脊与粗壮上颚。"
+    ],
+    "mandibles": [
+     "头壳近长方形至长形，具明显暗色额脊与粗壮上颚。"
+    ],
+    "measurements": [
+     "量度（n=10，采自 9 群落）：头长至上颚侧基 1.70–1.95 mm（均值 1.82 mm），最大头宽 1.30–1.45 mm（均值 1.38 mm），前胸背板最大长 0.70–0.82 mm（均值 0.76 mm），前胸背板最大宽 1.35–1.52 mm（均值 1.43 mm）。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "neotermes",
+  "latin": "Neotermes intracaulis",
+  "source": {
+   "citation": "Scheffrahn, R. H., Jones, S. C., Krecek, J., Chase, J. A., Mangold, J. R. & Su, N.-Y. 2003. Taxonomy, distribution, and notes on the termites (Isoptera: Kalotermitidae, Rhinotermitidae, Termitidae) of Puerto Rico and the U.S. Virgin Islands. Annals of the Entomological Society of America 96(3): 181–201.",
+   "id": "S0183",
+   "locator": "Tables 5–6"
+  },
+  "status": "ok",
+  "zh": "茎内新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-intracaulis/",
  "rank": "species",
  "subspecies": [],

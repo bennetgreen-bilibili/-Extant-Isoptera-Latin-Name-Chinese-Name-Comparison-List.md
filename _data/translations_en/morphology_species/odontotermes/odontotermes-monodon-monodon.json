@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Sjöstedt's (1900) redescription of Gerstäcker's type series and notes by Wasmann (1911); alate unknown.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Major soldier: head yellowish-red (sometimes fairly dark), rectangular-oval, scarcely narrowed anteriorly, flatly arched, smooth and shining; frons slightly flattened anteriorly with a raised, rounded longitudinal keel flanked on each side between the keel and antennal fossa by a distinct punctiform impression; mandibles about half as long as the head, robust, incurved at tips and slightly upturned in profile, both right and left mandibles with a distinct small tooth near the middle of the inner margin; labrum tongue-shaped with scattered hairs; antennae 17-segmented, basal segment largest and cylindrical like the much smaller second segment, third segment shorter than adjacent segments, middle segments slightly larger; pronotum fairly large, narrower than head; body yellowish-white with reddish hairs, legs pale yellowish; total length 10–11 mm. Minor soldier resembles that of Odontotermes badius."
+    },
+    {
+      "label": "Worker",
+      "text": "Major worker: white with pale reddish-yellow head; antennae 18-segmented, segment 4 distinctly shorter than adjacent segments; length 4 mm. Minor worker: smaller head, antennae 17-segmented (younger individuals 16-segmented with segments 3 and 4 incompletely separated)."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Major soldier characterized by the distinct longitudinal frontal keel and 17-segmented antennae, with 18-segmented antennae in the major worker (differing from O. monodon lujanus, which has 18-segmented antennae in the major soldier and 19-segmented antennae in the worker)."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Collected at Quilimane, Mozambique beneath rubble in a loose, irregularly large-celled nest structure; also found in earthen galleries under tree bark in Sankuru, Democratic Republic of the Congo."
+    }
+  ]
+}

@@ -23,6 +23,7 @@ type_locality: "Philippines: Negros, above Dumaguete, Horns of Negros"
 distribution_zh: "菲律宾"
 distribution_en: "Philippines"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

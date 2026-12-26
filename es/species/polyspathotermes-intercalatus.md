@@ -28,6 +28,7 @@ distribution_en: "Angola, Congo, Democratic Republic of the Congo"
 synonym_count: 1
 synonyms: "Cubitermes hamatus Sjöstedt, 1926: 235-236"
 synonym_localities: "Congo: Brazzaville"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

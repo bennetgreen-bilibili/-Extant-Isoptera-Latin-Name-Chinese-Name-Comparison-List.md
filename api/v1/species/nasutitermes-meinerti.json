@@ -31,7 +31,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes meinerti",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，第 2 节与第 4 节等长，第 3 节长于第 2 节，第 5 节略长于第 4 节；"
+    ],
+    "color": [
+     "头及腹背板褐色，腹板较淡，其余躯体锈黄色；"
+    ],
+    "measurements": [
+     "量度（11 头标本）：体长 3.5—4 mm，头长（连鼻）1.64—1.83 mm，头宽 1.13—1.365 mm。"
+    ],
+    "pilosity": [
+     "头仅具数根刚毛，腹背板微毛极弱且具后缘刚毛列。"
+    ],
+    "pronotum": [
+     "前胸背板前缘完整或至多极不明显微凹，前叶近直角翘起。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角短、14 节，第 3 节与第 2 节等长或稍长，第 4 节短于第 3 节，第 5 节长于第 4 节；"
+    ],
+    "color": [
+     "头褐色，头缝、横带前缘、唇基、口器、触角与颊锈黄至黄白色，躯体近白色、背板淡锈黄色；"
+    ],
+    "head": [
+     "头宽卵形，矢状缝与横缝等宽；"
+    ],
+    "measurements": [
+     "头宽卵形，矢状缝与横缝等宽；",
+     "量度：头长 1.54 mm，头宽 1.32 mm。"
+    ],
+    "pilosity": [
+     "头具毛，腹背板明显被毛并具后缘刚毛列。"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹、前叶强烈翘起。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头褐色、正圆形甚至宽大于长，象鼻相对短而窄、几呈圆柱形，触角 13 节，腹背板仅具极微弱微毛与后缘一列刚毛；",
+   "头长（连鼻）1.64—1.83 mm，头宽 1.13—1.365 mm。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes meinerti",
+  "source": {
+   "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+   "id": "S0639",
+   "locator": "pp. 252–253, fig. 34 (as Eutermes Meinerti Wasm.)"
+  },
+  "status": "ok",
+  "zh": "迈纳特象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-meinerti/",
  "rank": "species",
  "subspecies": [],

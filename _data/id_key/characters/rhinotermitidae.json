@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "鼻白蚁科（Rhinotermitidae）分属专业性状",
     "en": "Rhinotermitidae — Generic Diagnostic Characters",
-    "es": "Rhinotermitidae — Caracteres diagnósticos de géneros"
+    "es": "Rhinotermitidae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi họ Rhinotermitidae",
+    "fr": "Rhinotermitidae — Caractères diagnostiques génériques",
+    "pt": "Rhinotermitidae — Caracteres diagnósticos por gênero",
+    "de": "Rhinotermitidae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "ミゾガシラシロアリ科（Rhinotermitidae）属分類用専門形質",
+    "ar": "فصيلة Rhinotermitidae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Rhinotermitidae कुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -13,35 +20,70 @@
       "caste": "soldier",
       "zh-CN": "头壳与囟",
       "en": "Head capsule & fontanelle",
-      "es": "Cápsula cefálica y fontanela"
+      "es": "Cápsula cefálica y fontanela",
+      "vi": "Bao đầu và lỗ trán",
+      "fr": "Capsule céphalique et fontanelle",
+      "pt": "Cápsula cefálica e fontanela",
+      "de": "Kopfkapsel und Fontanelle",
+      "ja": "頭殻と泉孔",
+      "ar": "محفظة الرأس واليافوخ",
+      "hi": "सिर आवरण व फॉन्टेनेल"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -54,26 +96,54 @@
       "label": {
         "zh-CN": "兵蚁品级分化（单型 / 二型）",
         "en": "Soldier caste morphism",
-        "es": "Polimorfismo de soldados"
+        "es": "Polimorfismo de soldados",
+        "vi": "Phân hóa đẳng cấp mối lính (đơn hình / nhị hình)",
+        "fr": "Polymorphisme de la caste des soldats (monomorphe / dimorphe)",
+        "pt": "Morfismo da casta de soldados (monomórfica / dimórfica)",
+        "de": "Kastendifferenzierung der Soldaten (monomorph / dimorph)",
+        "ja": "兵蟻の階級分化（単型 / 二型）",
+        "ar": "تمايز طبقة الجنود (أحادي الشكل / ثنائي الشكل)",
+        "hi": "सैनिक जाति विभेदन (एकरूपी / द्विरूपी)"
       },
       "states": [
         {
           "id": "minor_only",
           "zh-CN": "仅有小兵蚁（缺大兵蚁）",
           "en": "Minor soldier only (major absent)",
-          "es": "Solo soldado menor (mayor ausente)"
+          "es": "Solo soldado menor (mayor ausente)",
+          "vi": "Chỉ có mối lính nhỏ (thiếu mối lính lớn)",
+          "fr": "Petit soldat uniquement (grand soldat absent)",
+          "pt": "Apenas soldados menores (soldados maiores ausentes)",
+          "de": "Nur Kleinsoldat vorhanden (Großsoldat fehlend)",
+          "ja": "小兵蟻のみ（大兵蟻を欠く）",
+          "ar": "جنود صغيرة فقط (غياب الجنود الكبيرة)",
+          "hi": "केवल छोटा सैनिक (बड़ा सैनिक अनुपस्थित)"
         },
         {
           "id": "monomorphic_biting",
           "zh-CN": "单型咬切兵蚁",
           "en": "Monomorphic biting soldier",
-          "es": "Soldado mordedor monomórfico"
+          "es": "Soldado mordedor monomórfico",
+          "vi": "Mối lính cắn – cắt đơn hình",
+          "fr": "Soldat broyeur monomorphe",
+          "pt": "Soldados monomórficos mordedores-cortadores",
+          "de": "Monomorpher Beißsoldat",
+          "ja": "単型の咬切型兵蟻",
+          "ar": "جندي قارض أحادي الشكل",
+          "hi": "एकरूपी काटने वाला सैनिक"
         },
         {
           "id": "dimorphic_or_trimorphic",
           "zh-CN": "大、小兵蚁二型（偶见三型）",
           "en": "Dimorphic major & minor (rarely trimorphic)",
-          "es": "Dimórfico mayor/menor (raramente trimórfico)"
+          "es": "Dimórfico mayor/menor (raramente trimórfico)",
+          "vi": "Nhị hình mối lính lớn và nhỏ (hiếm khi tam hình)",
+          "fr": "Dimorphe : grand et petit soldat (rarement trimorphe)",
+          "pt": "Soldados maiores e menores dimórficos (raramente trimórficos)",
+          "de": "Dimorph mit Groß- und Kleinsoldaten (selten trimorph)",
+          "ja": "大・小兵蟻の二型（まれに三型）",
+          "ar": "ثنائي الشكل: جنود كبيرة وصغيرة (ونادراً ثلاثي الشكل)",
+          "hi": "बड़ा व छोटा सैनिक द्विरूपी (कभी-कभी त्रिरूपी)"
         }
       ]
     },
@@ -86,26 +156,54 @@
       "label": {
         "zh-CN": "上颚形态与锯齿",
         "en": "Soldier mandible shape & serration",
-        "es": "Forma y aserrado mandibular"
+        "es": "Forma y aserrado mandibular",
+        "vi": "Hình dạng và răng cưa hàm trên",
+        "fr": "Forme et dentelure des mandibules",
+        "pt": "Forma e serrilha das mandíbulas",
+        "de": "Mandibelform und Sägung",
+        "ja": "大顎の形態と鋸歯",
+        "ar": "شكل الفكوك العلوية وتسنّنها",
+        "hi": "मैन्डिबल का आकार व दांते"
       },
       "states": [
         {
           "id": "dense_18_21_serrations",
           "zh-CN": "军刀状，内缘基部密布 18–21 枚小锯齿",
           "en": "Saber-like, base densely serrate (18–21 denticles)",
-          "es": "En sable, base con 18–21 dientecillos"
+          "es": "En sable, base con 18–21 dientecillos",
+          "vi": "Hình kiếm cong, gốc bờ trong có 18–21 răng cưa nhỏ dày đặc",
+          "fr": "En sabre, bord interne basal densément dentelé (18–21 denticules)",
+          "pt": "Em sabre, margem interna basal densamente serrilhada com 18–21 dentículos",
+          "de": "Säbelförmig, Innenrand basal dicht mit 18–21 feinen Zähnchen gesägt",
+          "ja": "サーベル状、内縁基部に 18–21 枚の小鋸歯が密生する",
+          "ar": "سيفي الشكل، الحافة الداخلية عند القاعدة مزدحمة بـ 18–21 سنينة صغيرة",
+          "hi": "तलवारनुमा, भीतरी किनारे के आधार पर 18–21 छोटे घने दांते"
         },
         {
           "id": "strong_1_2_teeth",
           "zh-CN": "大兵粗壮具 1–2 枚粗齿，无基部密锯齿",
           "en": "Major robust with 1–2 strong teeth, no dense basal serration",
-          "es": "Mayor robusto con 1–2 dientes fuertes"
+          "es": "Mayor robusto con 1–2 dientes fuertes",
+          "vi": "Lính lớn khỏe có 1–2 răng thô, không có răng cưa dày ở gốc",
+          "fr": "Grand soldat robuste à 1–2 fortes dents, sans dentelure basale dense",
+          "pt": "Soldado maior robusto com 1–2 dentes grossos, sem serrilha densa basal",
+          "de": "Großsoldat kräftig mit 1–2 starken Zähnen, ohne dichte basale Sägung",
+          "ja": "大兵は太く 1–2 枚の粗歯をもち、基部の密鋸歯なし",
+          "ar": "الجندي الكبير غليظ بـ 1–2 سن خشنة، وبلا تسنّن قاعدي كثيف",
+          "hi": "बड़ा सैनिक मजबूत व 1–2 मोटे दांत वाला, आधार पर घने दांते नहीं"
         },
         {
           "id": "vestigial_pointed",
           "zh-CN": "小兵上颚退化（仅留尖突或肉质叶）",
           "en": "Minor mandibles vestigial (pointed or fleshy lobes)",
-          "es": "Mandíbulas del menor vestigiales"
+          "es": "Mandíbulas del menor vestigiales",
+          "vi": "Hàm trên lính nhỏ tiêu giảm (chỉ còn mấu nhọn hoặc thùy thịt)",
+          "fr": "Mandibules du petit soldat vestigiales (réduites à des pointes ou lobes charnus)",
+          "pt": "Mandíbulas do soldado menor reduzidas (apenas pontas ou lobos carnosos)",
+          "de": "Mandibeln des Kleinsoldaten rückgebildet (nur spitze Fortsätze oder fleischige Lappen)",
+          "ja": "小兵の大顎は退化（尖突または肉質葉のみを残す）",
+          "ar": "فكوك الجندي الصغير أثرية (مجرد بروز مدبّب أو فص لحمي)",
+          "hi": "छोटे सैनिक के मैन्डिबल ह्रासित (केवल नुकीला उभार या मांसल पाली शेष)"
         }
       ]
     },
@@ -118,38 +216,80 @@
       "label": {
         "zh-CN": "兵蚁上唇形态",
         "en": "Soldier labrum form",
-        "es": "Forma del labro del soldado"
+        "es": "Forma del labro del soldado",
+        "vi": "Hình dạng môi trên mối lính",
+        "fr": "Forme du labre du soldat",
+        "pt": "Forma do labro do soldado",
+        "de": "Form des Labrums des Soldaten",
+        "ja": "兵蟻の上唇形態",
+        "ar": "شكل الشفة العليا للجندي",
+        "hi": "सैनिक के लेब्रम का आकार"
       },
       "states": [
         {
           "id": "club_rod",
           "zh-CN": "延长呈棒状",
           "en": "Elongate club/rod-like",
-          "es": "Alargado en forma de maza"
+          "es": "Alargado en forma de maza",
+          "vi": "Kéo dài dạng chùy / que",
+          "fr": "Allongé en massue / baguette",
+          "pt": "Alongado em bastão/clava",
+          "de": "Keulen- bzw. stabförmig verlängert",
+          "ja": "伸長して棍棒状を呈する",
+          "ar": "متطاولة كالهراوة أو القضيب",
+          "hi": "लंबा होकर मुगदरनुमा"
         },
         {
           "id": "short_hexagonal_brush",
           "zh-CN": "大兵短宽六边形、前缘刷毛；小兵中部收腰、端微凹双叶",
           "en": "Major short hexagonal with brush; minor waisted, slightly bilobed",
-          "es": "Mayor hexagonal con cepillo; menor bilobulado"
+          "es": "Mayor hexagonal con cepillo; menor bilobulado",
+          "vi": "Lính lớn ngắn rộng hình lục giác có lông bàn chải; lính nhỏ thắt eo ở giữa, đỉnh lõm nhẹ 2 thùy",
+          "fr": "Grand soldat : court, large, hexagonal avec brosse de soies antérieure ; petit soldat : rétréci au milieu, apex légèrement concave bilobé",
+          "pt": "Maior curto e hexagonal largo com cerdas em escova no ápice; menor estreitado no meio com ápice bilobado levemente côncavo",
+          "de": "Großsoldat kurz-breit sechseckig mit Bürstenhaaren am Vorderrand; Kleinsoldat in der Mitte eingeschnürt, Spitze leicht konkav zweilappig",
+          "ja": "大兵は短く幅広い六角形で前縁に刷毛状の毛；小兵は中央がくびれ先端は微凹の二葉状",
+          "ar": "الكبير قصير عريض سداسي بفرشاة شعر أمامية؛ الصغير متخصّر الوسط ومقعّر الطرف قليلاً ثنائي الفصوص",
+          "hi": "बड़े सैनिक का छोटा-चौड़ा षट्कोणीय व अग्र किनारा ब्रश जैसा रोमयुक्त; छोटे सैनिक का मध्य में संकरा व सिरा हल्का अवतल द्वि-पालीय"
         },
         {
           "id": "bifurcate_grooved",
           "zh-CN": "前端双叉具沟（大兵较短宽、小兵极长伸出颚外）",
           "en": "Bifurcate & grooved (short in major, elongate in minor)",
-          "es": "Bifurcado con surco"
+          "es": "Bifurcado con surco",
+          "vi": "Đầu trước chẻ đôi có rãnh (lính lớn ngắn rộng hơn, lính nhỏ rất dài vươn ra ngoài hàm)",
+          "fr": "Apex bifurqué et sillonné (court et large chez le grand soldat ; très long dépassant les mandibules chez le petit)",
+          "pt": "Ápice bifurcado com sulco (mais curto e largo no maior, muito longo e saliente além das mandíbulas no menor)",
+          "de": "Spitze gegabelt mit Furche (Großsoldat kürzer und breiter, Kleinsoldat extrem lang über die Mandibeln hinausragend)",
+          "ja": "前端が二叉し溝をもつ（大兵は比較的短く広く、小兵は極めて長く大顎外に伸びる）",
+          "ar": "مقدمتها مشقوقة ثنائية التفرّع وذات أخدود (أقصر وأعرض في الكبير، وطويلة جداً تبرز خارج الفكين في الصغير)",
+          "hi": "अग्र छोर द्विशाखित व खाँचेदार (बड़े में छोटा-चौड़ा, छोटे में अत्यंत लंबा व मैन्डिबल के बाहर निकला)"
         },
         {
           "id": "major_long_rounded_minor_forked",
           "zh-CN": "大兵显著伸长达颚端且端圆；小兵窄长端深叉",
           "en": "Major elongate reaching mandible tips, rounded; minor deeply forked",
-          "es": "Mayor alargado redondeado; menor ahorquillado"
+          "es": "Mayor alargado redondeado; menor ahorquillado",
+          "vi": "Lính lớn kéo dài tới đỉnh hàm và đầu tròn; lính nhỏ hẹp dài đỉnh chẻ sâu",
+          "fr": "Grand soldat : nettement allongé jusqu'à l'apex des mandibules et arrondi ; petit soldat : long et étroit, apex profondément fourchu",
+          "pt": "Maior nitidamente alongado até o ápice das mandíbulas com ponta arredondada; menor estreito e longo com ápice profundamente fendido",
+          "de": "Großsoldat deutlich verlängert bis zur Mandibelspitze mit runder Spitze; Kleinsoldat schmal und lang mit tief gegabelter Spitze",
+          "ja": "大兵は著しく伸びて大顎端に達し先端は丸い；小兵は細長く先端は深く二叉する",
+          "ar": "الكبير متطاول يبلغ طرف الفكين وطرفه مستدير؛ الصغير ضيق طويل وعميق التشعّب بالطرف",
+          "hi": "बड़े सैनिक में मैन्डिबल के सिरे तक फैला व गोल सिरा; छोटे सैनिक में संकरा-लंबा व सिरा गहरा द्विशाखित"
         },
         {
           "id": "hyperelongate_widening_bilobed",
           "zh-CN": "小兵上唇极长、向端加宽、端部双叶",
           "en": "Minor labrum hyperelongate, widening apically, bilobed",
-          "es": "Labro hiperalargado ensanchado al ápice"
+          "es": "Labro hiperalargado ensanchado al ápice",
+          "vi": "Môi trên lính nhỏ rất dài, mở rộng về đỉnh, đỉnh 2 thùy",
+          "fr": "Labre du petit soldat extrêmement long, élargi vers l'apex, bilobé",
+          "pt": "Labro do soldado menor extremamente longo, alargando-se para o ápice bilobado",
+          "de": "Labrum des Kleinsoldaten extrem lang, zur Spitze verbreitert und zweilappig",
+          "ja": "小兵の上唇は極めて長く、先端に向かって広がり二葉状を呈する",
+          "ar": "الشفة العليا للجندي الصغير شديدة الطول تتسع نحو الطرف وثنائية الفصوص",
+          "hi": "छोटे सैनिक का लेब्रम अत्यंत लंबा, सिरे की ओर चौड़ा व द्वि-पालीय"
         }
       ]
     },
@@ -162,20 +302,41 @@
       "label": {
         "zh-CN": "小兵蚁囟孔位置",
         "en": "Minor soldier fontanelle position",
-        "es": "Posición de la fontanela del soldado menor"
+        "es": "Posición de la fontanela del soldado menor",
+        "vi": "Vị trí lỗ trán mối lính nhỏ",
+        "fr": "Position de la fontanelle du petit soldat",
+        "pt": "Posição da fontanela do soldado menor",
+        "de": "Lage der Fontanelle beim Kleinsoldaten",
+        "ja": "小兵蟻の泉孔位置",
+        "ar": "موضع يافوخ الجندي الصغير",
+        "hi": "छोटे सैनिक के फॉन्टेनेल की स्थिति"
       },
       "states": [
         {
           "id": "anterior_to_mandibular_lobes",
           "zh-CN": "位于上颚基突之前（上唇基部 1/5 处）",
           "en": "Anterior to mandibular lobes (at basal 1/5 of labrum)",
-          "es": "Anterior a los lóbulos mandibulares"
+          "es": "Anterior a los lóbulos mandibulares",
+          "vi": "Nằm phía trước mấu gốc hàm trên (ở vị trí 1/5 gốc môi trên)",
+          "fr": "En avant des condyles mandibulaires (au 1/5 basal du labre)",
+          "pt": "Anterior aos processos basais das mandíbulas (a 1/5 da base do labro)",
+          "de": "Vor dem basalen Mandibelfortsatz (im basalen Fünftel des Labrums)",
+          "ja": "大顎基部突起より前方（上唇基部 1/5 付近）に位置する",
+          "ar": "أمام الفصوص القاعدية للفكوك العلوية (عند خُمس قاعدة الشفة العليا)",
+          "hi": "मैन्डिबल आधारी उभार से पहले (लेब्रम आधार के 1/5 स्थान पर)"
         },
         {
           "id": "at_or_behind_lobes",
           "zh-CN": "位于上颚基突处、两触角窝间或其后",
           "en": "At/behind mandibular lobes or between antennal sockets",
-          "es": "En o detrás de los lóbulos mandibulares"
+          "es": "En o detrás de los lóbulos mandibulares",
+          "vi": "Nằm tại mấu gốc hàm trên, giữa hai hốc râu hoặc phía sau",
+          "fr": "Au niveau des condyles mandibulaires, entre les fossettes antennaires ou en arrière",
+          "pt": "Nos processos basais das mandíbulas, entre as fossetas antenais ou posteriormente a elas",
+          "de": "Auf Höhe des basalen Mandibelfortsatzes, zwischen den Fühlergruben oder dahinter",
+          "ja": "大顎基部突起付近、両触角窩の間またはその後方に位置する",
+          "ar": "عند الفصوص القاعدية للفكوك العلوية أو بين مغرزَي قرني الاستشعار أو خلفهما",
+          "hi": "मैन्डिबल आधारी उभार पर, दोनों ऐन्टेना गड्ढों के बीच या पीछे"
         }
       ]
     },
@@ -188,20 +349,41 @@
       "label": {
         "zh-CN": "小兵蚁头背面观侧缘",
         "en": "Minor soldier head lateral margins",
-        "es": "Márgenes laterales de la cabeza (menor)"
+        "es": "Márgenes laterales de la cabeza (menor)",
+        "vi": "Bờ bên đầu mối lính nhỏ (nhìn mặt lưng)",
+        "fr": "Bords latéraux de la tête du petit soldat en vue dorsale",
+        "pt": "Margens laterais da cabeça do soldado menor em vista dorsal",
+        "de": "Seitenränder des Kopfes beim Kleinsoldaten (Dorsalansicht)",
+        "ja": "小兵蟻の頭部背面観における側縁",
+        "ar": "الحافتين الجانبيتين لرأس الجندي الصغير (منظر ظهري)",
+        "hi": "छोटे सैनिक के सिर के पृष्ठ दृश्य में पार्श्व किनारे"
       },
       "states": [
         {
           "id": "concave_constricted",
           "zh-CN": "侧缘凹入、后部缢缩",
           "en": "Concave, posteriorly constricted",
-          "es": "Cóncavos, constreñidos posteriormente"
+          "es": "Cóncavos, constreñidos posteriormente",
+          "vi": "Bờ bên lõm vào, phần sau thắt lại",
+          "fr": "Concaves, partie postérieure étranglée",
+          "pt": "Margens laterais côncavas, constrição posterior",
+          "de": "Seitenränder konkav, hinten eingeschnürt",
+          "ja": "側縁が凹み、後部がくびれる",
+          "ar": "مقعّرتان ومنقبضتان من الخلف",
+          "hi": "पार्श्व किनारे अवतल, पश्च भाग संकुचित"
         },
         {
           "id": "straight_or_convex",
           "zh-CN": "侧缘平直或微凸",
           "en": "Straight or gently convex",
-          "es": "Rectos o convexos"
+          "es": "Rectos o convexos",
+          "vi": "Bờ bên thẳng hoặc hơi lồi",
+          "fr": "Droits ou légèrement convexes",
+          "pt": "Margens laterais retas ou levemente convexas",
+          "de": "Seitenränder gerade oder leicht konvex",
+          "ja": "側縁が平直またはわずかに凸",
+          "ar": "مستقيمتان أو محدّبتان قليلاً",
+          "hi": "पार्श्व किनारे सीधे या हल्के उत्तल"
         }
       ]
     },
@@ -215,7 +397,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -228,7 +417,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -240,20 +436,41 @@
       "label": {
         "zh-CN": "工蚁前胸背板形态",
         "en": "Worker pronotum shape",
-        "es": "Forma del pronoto de la obrera"
+        "es": "Forma del pronoto de la obrera",
+        "vi": "Hình dạng mảnh lưng ngực trước mối thợ",
+        "fr": "Forme du pronotum de l'ouvrier",
+        "pt": "Forma do pronoto do operário",
+        "de": "Form des Pronotums des Arbeiters",
+        "ja": "職蟻の前胸背板形態",
+        "ar": "شكل ظهر الصدر الأمامي للعامل",
+        "hi": "श्रमिक के प्रोनोटम का आकार"
       },
       "states": [
         {
           "id": "saddle",
           "zh-CN": "马鞍形（前叶翘起）",
           "en": "Saddle-shaped",
-          "es": "En silla de montar"
+          "es": "En silla de montar",
+          "vi": "Hình yên ngựa (thùy trước vểnh lên)",
+          "fr": "En selle (lobe antérieur redressé)",
+          "pt": "Em forma de sela (lobo anterior erguido)",
+          "de": "Sattelförmig (Vorderlappen aufgebogen)",
+          "ja": "鞍形（前葉が反り上がる）",
+          "ar": "سرجي الشكل (الفص الأمامي مرفوع)",
+          "hi": "काठी के आकार का (अग्र पाली उठी हुई)"
         },
         {
           "id": "flat",
           "zh-CN": "扁平（前叶不明显翘起）",
           "en": "Flat",
-          "es": "Plano"
+          "es": "Plano",
+          "vi": "Dẹt (thùy trước không vểnh rõ)",
+          "fr": "Plat (lobe antérieur peu ou non redressé)",
+          "pt": "Plano (lobo anterior pouco erguido)",
+          "de": "Flach (Vorderlappen nicht deutlich aufgebogen)",
+          "ja": "扁平（前葉は明瞭には反り上がらない）",
+          "ar": "مسطّح (الفص الأمامي غير مرفوع بوضوح)",
+          "hi": "चपटा (अग्र पाली स्पष्ट रूप से उठी हुई नहीं)"
         }
       ]
     },
@@ -266,20 +483,41 @@
       "label": {
         "zh-CN": "工蚁触角第 3 节",
         "en": "Worker 3rd antennal segment",
-        "es": "3.er segmento antenal de la obrera"
+        "es": "3.er segmento antenal de la obrera",
+        "vi": "Đốt râu thứ 3 mối thợ",
+        "fr": "3e article antennaire de l'ouvrier",
+        "pt": "3º segmento antenal do operário",
+        "de": "3. Fühlerglied des Arbeiters",
+        "ja": "職蟻の触角第 3 節",
+        "ar": "العقلة الثالثة لقرن الاستشعار للعامل",
+        "hi": "श्रमिक के ऐन्टेना का तीसरा खंड"
       },
       "states": [
         {
           "id": "longer_than_2",
           "zh-CN": "长于第 2 节",
           "en": "Longer than 2nd",
-          "es": "Más largo que el 2.º"
+          "es": "Más largo que el 2.º",
+          "vi": "Dài hơn đốt thứ 2",
+          "fr": "Plus long que le 2e article",
+          "pt": "Mais longo que o 2º segmento",
+          "de": "Länger als das 2. Glied",
+          "ja": "第 2 節より長い",
+          "ar": "أطول من العقلة الثانية",
+          "hi": "दूसरे खंड से लंबा"
         },
         {
           "id": "subequal_or_short",
           "zh-CN": "近等于或短于第 2 节",
           "en": "Subequal or shorter than 2nd",
-          "es": "Subigual o más corto"
+          "es": "Subigual o más corto",
+          "vi": "Gần bằng hoặc ngắn hơn đốt thứ 2",
+          "fr": "Subégal ou plus court que le 2e article",
+          "pt": "Subigual ou mais curto que o 2º segmento",
+          "de": "Etwa so lang wie oder kürzer als das 2. Glied",
+          "ja": "第 2 節とほぼ等長または短い",
+          "ar": "مقاربة في الطول أو أقصر من العقلة الثانية",
+          "hi": "दूसरे खंड के लगभग बराबर या छोटा"
         }
       ]
     },
@@ -293,7 +531,14 @@
       "label": {
         "zh-CN": "工蚁触角节数",
         "en": "Worker antennal segments",
-        "es": "Segmentos antenales de la obrera"
+        "es": "Segmentos antenales de la obrera",
+        "vi": "Số đốt râu mối thợ",
+        "fr": "Nombre d'articles antennaires de l'ouvrier",
+        "pt": "Número de segmentos antenais do operário",
+        "de": "Fühlergliederzahl des Arbeiters",
+        "ja": "職蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار العامل",
+        "hi": "श्रमिक के ऐन्टेना खंडों की संख्या"
       }
     }
   ]

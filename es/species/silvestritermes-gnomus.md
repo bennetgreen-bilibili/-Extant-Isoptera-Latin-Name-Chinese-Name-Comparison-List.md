@@ -26,6 +26,7 @@ type_locality: "Brasil: Amazonas: Maraã [1.848S 65.523W]"
 distribution_zh: "巴西、厄瓜多尔"
 distribution_en: "Brazil, Ecuador"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -23,6 +23,7 @@ type_locality: "United States: California: San Bernardino Mountains: Little Bear
 distribution_zh: "北美西部、美国西部、加拿大西南部"
 distribution_en: "western North America, western United States, southwestern Canada"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

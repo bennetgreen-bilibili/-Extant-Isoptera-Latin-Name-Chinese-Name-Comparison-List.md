@@ -1,0 +1,13 @@
+{
+  "note": "Adapted from Scheffrahn et al. (2006) description and diagnostic key.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "A soldierless termite (Apicotermitinae). Distinguished from the sympatric congener A. inopinatus by the weak inflation of the worker postclypeus: in lateral view, the angle between its posterior and anterior vertex is >90°, its height is approximately 0.07 mm (versus ~0.14 mm in A. inopinatus), and its apex is nearly congruent with the plane of the vertex."
+    },
+    {
+      "label": "Worker",
+      "text": "Described from both imago and worker castes (soldiers absent). Worker postclypeus weakly inflated (~0.07 mm high), not bulky or protruding; digestive tract characters including the first proctodeal segment beyond the mixed segment provide additional diagnostic markers."
+    }
+  ]
+}

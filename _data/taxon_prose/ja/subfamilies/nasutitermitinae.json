@@ -1,0 +1,9 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/nasutitermitinae.jpg\" alt=\"Hospitalitermes sp. ギョウレツシロアリの一種\" loading=\"lazy\">\n  <figcaption>Hospitalitermes sp. ギョウレツシロアリの一種</figcaption>\n</figure>",
+  "paragraphs": [
+    "Nasutitermitinae 亜科は Hare により 1937 年に設立され（『Termite phylogeny as evidenced by soldier mandible development』、462 頁）(63)、模式属は Nasutitermes Dudley, 1890、亜科名は模式属から取られた。Nasutitermes はラテン語の nasus（鼻）と termes の合成語で、兵蟻頭部前端が伸びた円錐状の象鼻を指す。本目録には 81 属 606 種を収録する。",
+    "本亜科は象鼻型兵蟻（nasute soldier）を共有派生形質とする：頭殻前端が円錐状の象鼻に伸び、額腺分泌物をここから噴射して外敵を防ぎ、大顎は顕著に退化して咬みつきを行わなくなっており、本科の中で防御様式が高度に特化した一支である。額腺分泌物はモノテルペン類樹脂が主で、象鼻から噴出後空気に触れて粘着物質となり、警報フェロモンも兼ねる。その詳細組成は属種により異なり、Tenuirostritermes 属の T. tenuirostris の分泌物は約 62% のピネン、27% のミルセンおよび 11% のリモネンを含む(64)。職蟻は単型で後唇基は明瞭に膨隆する。腸弁のキチン化構造は属によって分化し、Nasutitermes 属の腸弁は 3 対のパッド状ひだ突起からなり表面は円形鱗片で覆われる。有翅成虫は明瞭な単眼を具え複眼は大きい。食性は木食、落葉落枝食、土壌腐植食および着生藻類などを網羅する。営巣は樹上カルトン巣、地下巣および地表硬塚巣がある。本亜科は汎熱帯分布で、新熱帯区と旧熱帯区で多様性が最も高い。",
+    "Termitidae 科で種数と生態型が最も豊富な亜科として、Nasutitermitinae 亜科は第 II 摂食群（枯死材、イネ科草本、落葉および着生地衣類/藻類食性）から第 III–IV 摂食群（Subulitermes 属群の腐植質・土壌食性など、Donovan et al., 2001）にまたがる。営巣・採餌行動上、本亜科はよく知られた生態景観を多数進化させている：Nasutitermes 属の多くの種は熱帯の樹幹・樹枝上に象徴的な暗色球状または卵形の樹上カルトン巣（carton nest）を構築し、延びる覆道網を介して採餌へ往復する；一方東南アジアの熱帯雨林では、Hospitalitermes 属が夜間または薄明時の露天行軍採餌で知られ——職蟻が象鼻兵蟻の厳重な隊列護衛の下で樹幹を露天歩行し、樹皮上の地衣類、コケ類および微細着生藻類を採取して食球に丸めて巣内へ持ち帰る（Miura & Matsumoto, 1998）。",
+    "経済的には、本亜科は熱帯の木造建築および経済林木の重要加害群である：N. ceylonicus はスリランカでココヤシ幹を加害し(65)、N. matangensis はインドネシアで民家の伝統建築木材を加害する。なかでも Nasutitermes corniger はメキシコ、中米、南米北部および西インド諸島に自然分布し、バハマ、パラオ、パプアニューギニア、米国へ導入記録があり、本種は 2001 年に米国フロリダ州で米国初の非在来 Termitidae 科野外個体群を確立し(4,66)、食性は農作物、果樹園、緑化植物および建築木材に及ぶ。Sinonasutitermes 属と Xiaitermes 属は中国で建築木材を加害し(67)、Trinervitermes 属はアフリカとインドで牧草地およびユーカリ苗を加害し(10,68)、Tumulitermes 属はオーストラリアで牧草地を加害し、Hospitalitermes monoceros はインド・スリランカでサトウキビの主要害虫である(69)。"
+  ]
+}

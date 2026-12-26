@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from the original description by John (1925, originally described as Odontotermes robustus John, 1925; replaced as O. praevalens by John, 1926).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head brownish-yellow, mandibles black, thoracic nota yellow, remainder of body whitish-yellow; head with very few bristles, remainder of body rather densely hairy. Head flat, very broad (about 0.29 times longer than wide), quadrate from antennal fossae to occiput, scarcely narrowed anteriorly; fontanelle indistinct, with a fontanelle plate; postclypeus narrow and very short; labrum fairly long, forming a small pointed triangle just covering the median tooth of the left mandible; mandibles very robust, weakly curved, excluding the basal part only 2.28 times as long as basal width, left mandible with a very short but stout blunt tooth before the middle, right mandible with a barely indicated tooth at the same level; antennae 17-segmented, segment 3 much shorter than 2 and slightly shorter than 4, segment 5 as long as 3. Pronotum narrow relative to head width, anterior and posterior lobes equal in length, anterior margin distinctly incised, posterior margin weakly emarginate. Measurements (mm): total length 9.5, head with mandibles 4.33, head without mandibles 3.0, head width 2.33, pronotum width 1.67."
+    },
+    {
+      "label": "Worker",
+      "text": "Coloration as in soldier; head and body rather densely hairy. Head oval, fontanelle sunken near the middle of the head, eye spots absent; postclypeus slightly shorter than half its width, strongly arched; antennae 19-segmented, segment 3 shorter than 2, segment 4 longer than 3; pronotum incised anteriorly and slightly emarginate posteriorly. Measurements (mm): total length 7.5, head width 2.6, pronotum width 1.13."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Surpasses all other Indo-Malayan Odontotermes species in size and is readily distinguished by its extraordinarily broad, flat head and stout mandibles; compared with the next largest species O. horni and O. feae, those have much narrower heads (strongly narrowed anteriorly in O. feae) and weaker, more curved mandibles. John noted that by size, these soldiers and workers may belong to O. proximus, known only from the imago."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Collected in Segamat, Johore (Malay Peninsula) on the ground under a piece of wood and from a large composite termite mound also inhabited by Macrotermes gilvus, Odontotermes sarawakensis, Microtermes pallidus, and Capritermes brachycephalus."
+    }
+  ]
+}

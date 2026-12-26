@@ -26,6 +26,7 @@ type_locality: "Guyana: East Berbice-Corentyne: Oronoque River [ 2.7N 57.42W ]"
 distribution_zh: "圭亚那地盾、法属圭亚那/圭亚那/苏里南、巴西"
 distribution_en: "Guiana Shield, French Guiana/Guyana/Suriname, Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

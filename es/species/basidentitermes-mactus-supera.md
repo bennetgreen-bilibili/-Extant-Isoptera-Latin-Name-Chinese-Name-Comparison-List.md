@@ -27,6 +27,7 @@ parent_slug: "basidentitermes-mactus"
 author_year: "Silvestri, 1914"
 type_locality: "Nigeria: Olokemeji"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

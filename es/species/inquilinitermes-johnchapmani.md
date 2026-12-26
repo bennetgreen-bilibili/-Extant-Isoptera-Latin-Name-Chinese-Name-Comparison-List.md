@@ -26,6 +26,7 @@ type_locality: "Bolivia: El Beni: Trinidad [14.702S 64.89W]"
 distribution_zh: "玻利维亚"
 distribution_en: "Bolivia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

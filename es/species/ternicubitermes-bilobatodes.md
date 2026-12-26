@@ -26,6 +26,7 @@ type_locality: "Guinea Bissau: Bolama"
 distribution_zh: "冈比亚、几内亚比绍、塞内加尔"
 distribution_en: "Gambia, Guinea-Bissau, Senegal"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

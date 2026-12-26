@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Kalina Point at the Congo Rive
 distribution_zh: "喀麦隆、刚果（金）、刚果民主共和国、加蓬"
 distribution_en: "Cameroon, Congo (Kinshasa), Democratic Republic of the Congo, Gabon"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

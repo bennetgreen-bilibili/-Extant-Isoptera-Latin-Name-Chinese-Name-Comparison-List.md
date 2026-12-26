@@ -1,0 +1,17 @@
+{
+  "note": "Nach Josens & Deligne (2019) zusammengestellt.",
+  "sections": [
+    {
+      "label": "Diagnostische Merkmale",
+      "text": "Kleine Art von Cubitermes, zugehörig zur bilobatus-Darmklappen-Gruppe (gültige Art, Lectotypus ein geflügeltes Männchen aus KwaZulu-Natal). Darmklappe ohne Spatulae, sehr wenige seitliche Stützborsten an den Hauptpolstern (≤ 6 je Seite) und meist ungleichmäßig verstreute Stacheln auf den Nebenpolstern trennen die Art von anderen Darmklappen-Gruppen der Gattung Cubitermes."
+    },
+    {
+      "label": "Arbeiter",
+      "text": "Arbeiter mit Grundtyp-Darmklappe (bilobatus-Gruppe, ohne Spatulae): 6 ähnlich angeordnete Hauptpolster (PC), annähernd dreieckig, am breitesten nahe dem stromaufwärtigen Ende, Seitenränder stromabwärts allmählich verengt und ab dem Borstenbereich fast parallel; Darmklappe hexaradial bis triradial symmetrisch, ungerade Hauptpolster oft etwas länger als gerade (bei manchen Exemplaren PC1 länger als PC3 und PC5, Tendenz zur Bilateralsymmetrie). Ungerade Hauptpolster aus 3 Abschnitten bestehend: langer stromaufwärtiger Stachelbereich (38%–58% der Gesamtlänge) mit kräftigeren Stacheln; kurzer mittlerer Stachelbereich (8%–15% der Gesamtlänge) mit etwas schwächeren Stacheln und beiderseits 3–6 spindelförmigen, an der Trichtermembran anliegenden seitlichen Stützborsten; langer stromabwärtiger Borstenbereich (27%–49% der Gesamtlänge) mit 15–50 geraden oder gebogenen kurzen Borsten und wenigen Hakenborsten. Nebenpolster (SC) stromaufwärts breit und stromabwärts deutlich verschmälert, stromaufwärts mit schwächeren Stacheln (bei den meisten Arten ungleichmäßig verstreut, stellenweise fehlend), stromabwärts mit kurzen Borsten."
+    },
+    {
+      "label": "Soldat",
+      "text": "Die Hauptpolster der Soldaten-Darmklappe sind fast konturlos oder undeutlich, seitliche Stützborsten sehr kurz oder fehlend, am stromabwärtigen Ende nur wenige Borsten; Nebenpolster ähnlich wie beim Arbeiter, Stacheln jedoch schwächer entwickelt."
+    }
+  ]
+}

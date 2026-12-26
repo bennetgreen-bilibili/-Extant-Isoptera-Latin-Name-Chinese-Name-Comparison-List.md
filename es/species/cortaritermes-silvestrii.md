@@ -26,6 +26,7 @@ type_locality: "Argentina: Chaco: Resistencia [27.45S 58.9833W]; Paraguay: Parag
 distribution_zh: "巴西、阿根廷、巴拉圭"
 distribution_en: "Brazil, Argentina, Paraguay"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

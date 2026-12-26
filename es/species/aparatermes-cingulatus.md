@@ -28,6 +28,7 @@ distribution_en: "Brazil, Guiana Shield, French Guiana/Guyana/Suriname, Amazon r
 synonym_count: 1
 synonyms: "Aparatermes silvestrii Emerson, 1925: 421-423"
 synonym_localities: "Guyana: Cuyuni-Mazaruni: Kartabo [6.38N  58.7W]"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

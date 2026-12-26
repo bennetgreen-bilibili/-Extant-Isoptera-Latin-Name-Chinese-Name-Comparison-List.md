@@ -32,36 +32,33 @@
  "isTypeSpecies": false,
  "latin": "Agnathotermes crassinasus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
     "antennae": [
-     "触角 11-12 节；"
+     "头壳背视梨形，两侧凸出，触角后仅具极轻微的收缢；"
+    ],
+    "color": [
+     "头部黄色，鼻黄褐色；"
     ],
     "head": [
-     "头顶仅 2-3 根长刚毛，另有多数微毛。"
-    ],
-    "mandibles": [
-     "上颚无端尖；"
+     "头壳背视梨形，两侧凸出，触角后仅具极轻微的收缢；",
+     "侧视头顶与鼻几乎呈一直线。"
     ],
     "pilosity": [
-     "头顶仅 2-3 根长刚毛，另有多数微毛。"
+     "头表具极短刚毛与少量较长刚毛，鼻端具较长刚毛。"
     ]
-   },
-   "worker": {}
+   }
   },
   "diagnosis": [
-   "兵蚁上颚无端尖，鼻短而呈圆锥形；",
-   "触角 11-12 节；",
-   "头顶仅 2-3 根长刚毛，另有多数微毛，长刚毛数目少于 Coatitermes。",
-   "工蚁左颚第 1+2 缘齿与第 3 缘齿之间的切缘不呈波状。"
+   "与 A. glaber 相比，本种鼻更粗壮，头部收缢较不明显。"
   ],
   "genus": "agnathotermes",
   "latin": "Agnathotermes crassinasus",
   "source": {
-   "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921-1922. Proceedings of the United States National Museum 68.",
-   "id": "S0082",
-   "locator": "pp. 41-42"
+   "citation": "Constantino R. 1990. Agnathotermes crassinasus, new species of termite from Brazil (Isoptera, Termitidae, Nasutitermitinae). Boletim do Museu Paraense Emílio Goeldi, Série Zoologia 6(1): 43-46.",
+   "id": "S2212",
+   "locator": "Soldier description"
   },
   "status": "ok",
   "zh": "粗鼻无颚白蚁"

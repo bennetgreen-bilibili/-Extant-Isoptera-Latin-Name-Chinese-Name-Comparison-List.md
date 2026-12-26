@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "孔白蚁亚科（Foraminitermitinae）分属专业性状",
     "en": "Foraminitermitinae — Generic Diagnostic Characters",
-    "es": "Foraminitermitinae — Caracteres diagnósticos de géneros"
+    "es": "Foraminitermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Foraminitermitinae",
+    "fr": "Foraminitermitinae — Caractères diagnostiques génériques",
+    "pt": "Foraminitermitinae — Caracteres diagnósticos por gênero",
+    "de": "Foraminitermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "Foraminitermitinae 亜科 属分類用専門形質",
+    "ar": "أسرة Foraminitermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Foraminitermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,35 +21,70 @@
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "antennae",
       "caste": "soldier",
       "zh-CN": "触角与足",
       "en": "Antennae & legs",
-      "es": "Antenas y patas"
+      "es": "Antenas y patas",
+      "vi": "Râu và chân",
+      "fr": "Antennes et pattes",
+      "pt": "Antenas e pernas",
+      "de": "Fühler und Beine",
+      "ja": "触角と脚",
+      "ar": "قرون الاستشعار والأرجل",
+      "hi": "ऐन्टेना व पैर"
     },
     {
       "id": "head_a",
       "caste": "alate",
       "zh-CN": "头部、囟与翅",
       "en": "Head, fontanelle & wings",
-      "es": "Cabeza, fontanela y alas"
+      "es": "Cabeza, fontanela y alas",
+      "vi": "Đầu, lỗ trán và cánh",
+      "fr": "Tête, fontanelle et ailes",
+      "pt": "Cabeça, fontanela e asas",
+      "de": "Kopf, Fontanelle und Flügel",
+      "ja": "頭部・泉孔および翅",
+      "ar": "الرأس واليافوخ والأجنحة",
+      "hi": "सिर, फॉन्टेनेल व पंख"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_m",
       "caste": "worker",
       "zh-CN": "工蚁上颚与消化道",
       "en": "Worker mandibles & gut",
-      "es": "Mandíbulas e intestino de obrera"
+      "es": "Mandíbulas e intestino de obrera",
+      "vi": "Hàm trên và ống tiêu hóa mối thợ",
+      "fr": "Mandibules et tube digestif de l'ouvrier",
+      "pt": "Mandíbulas e trato digestivo do operário",
+      "de": "Mandibeln und Verdauungstrakt des Arbeiters",
+      "ja": "職蟻の大顎と消化管",
+      "ar": "الفكوك العلوية والقناة الهضمية للعامل",
+      "hi": "श्रमिक के मैन्डिबल व आहार नाल"
     }
   ],
   "characters": [
@@ -55,20 +97,41 @@
       "label": {
         "zh-CN": "兵蚁上唇形态",
         "en": "Soldier labrum shape",
-        "es": "Forma del labro del soldado"
+        "es": "Forma del labro del soldado",
+        "vi": "Hình dạng môi trên mối lính",
+        "fr": "Forme du labre du soldat",
+        "pt": "Forma do labro do soldado",
+        "de": "Form des Labrums des Soldaten",
+        "ja": "兵蟻の上唇形態",
+        "ar": "شكل الشفة العليا للجندي",
+        "hi": "सैनिक के लेब्रम का आकार"
       },
       "states": [
         {
           "id": "huge_wide_asym",
           "zh-CN": "极大而宽、不对称上翘、宽透明端",
           "en": "Huge, wider than long, asymmetric upturned, broad hyaline tip",
-          "es": "Muy grande y ancho, asimétrico con ápice hialino"
+          "es": "Muy grande y ancho, asimétrico con ápice hialino",
+          "vi": "Rất lớn và rộng, bất đối xứng hếch lên, mút trong suốt rộng",
+          "fr": "Très grand et large, asymétrique et redressé, large apex hyalin",
+          "pt": "Muito grande e largo, assimétrico voltado para cima, ápice hialino amplo",
+          "de": "Sehr groß und breit, asymmetrisch nach oben gebogen, breite hyaline Spitze",
+          "ja": "極めて大きく幅広く、非対称に反り返り、幅広い透明な先端",
+          "ar": "كبيرة جداً وعريضة، غير متناظرة ومرتفعة الطرف، ذات طرف شفاف عريض",
+          "hi": "अत्यंत बड़ा व चौड़ा, असममित रूप से ऊपर मुड़ा हुआ, चौड़ा पारदर्शी सिरा"
         },
         {
           "id": "lanceolate_long",
           "zh-CN": "披针形，长逾宽两倍，小透明端",
           "en": "Lanceolate, >2× longer than wide, small hyaline tip",
-          "es": "Lanceolado, >2× más largo que ancho"
+          "es": "Lanceolado, >2× más largo que ancho",
+          "vi": "Hình mũi mác, dài hơn 2 lần rộng, mút trong suốt nhỏ",
+          "fr": "Lancéolé, plus de 2× plus long que large, petit apex hyalin",
+          "pt": "Lanceolado, mais de duas vezes mais longo que largo, pequeno ápice hialino",
+          "de": "Lanzettlich, mehr als doppelt so lang wie breit, kleine hyaline Spitze",
+          "ja": "披針形、長さは幅の 2 倍を超え、小さな透明な先端",
+          "ar": "رمحية الشكل، طولها يزيد على ضعف عرضها، ذات طرف شفاف صغير",
+          "hi": "भालाकार (lanceolate), लंबाई चौड़ाई की दोगुनी से अधिक, छोटा पारदर्शी सिरा"
         }
       ]
     },
@@ -81,20 +144,41 @@
       "label": {
         "zh-CN": "兵蚁上颚形态",
         "en": "Soldier mandibles",
-        "es": "Mandíbulas del soldado"
+        "es": "Mandíbulas del soldado",
+        "vi": "Hình dạng hàm trên mối lính",
+        "fr": "Forme des mandibules du soldat",
+        "pt": "Forma das mandíbulas do soldado",
+        "de": "Mandibelform des Soldaten",
+        "ja": "兵蟻の大顎形態",
+        "ar": "شكل الفكوك العلوية للجندي",
+        "hi": "सैनिक के मैन्डिबल का आकार"
       },
       "states": [
         {
           "id": "asym_serrate_left",
           "zh-CN": "强弯不对称，左颚锯齿+4渐大齿，右颚具细锯齿窄沟",
           "en": "Strongly curved asymmetric; left serrate + 4 teeth",
-          "es": "Asimétricas curvas; izquierda aserrada + 4 dientes"
+          "es": "Asimétricas curvas; izquierda aserrada + 4 dientes",
+          "vi": "Cong mạnh bất đối xứng, hàm trái răng cưa + 4 răng lớn dần, hàm phải có rãnh hẹp răng cưa nhỏ",
+          "fr": "Fortement courbées et asymétriques : gauche dentelée + 4 dents de taille croissante, droite à étroit sillon finement dentelé",
+          "pt": "Fortemente curvas assimétricas, esquerda serrilhada + 4 dentes crescentes, direita com sulco estreito finamente serrilhado",
+          "de": "Stark gebogen, asymmetrisch; linke Mandibel gesägt + 4 größer werdende Zähne, rechte mit fein gesägter schmaler Furche",
+          "ja": "強く湾曲し非対称、左顎に鋸歯＋次第に大きくなる 4 歯、右顎に細鋸歯のある狭溝",
+          "ar": "شديدة الانحناء وغير متناظرة؛ الفك الأيسر مسنّن + 4 أسنان متزايدة الحجم، والأيمن ذو أخدود ضيق مسنّن بدقة",
+          "hi": "अत्यधिक मुड़े व असममित, बाएं पर दांते + 4 क्रमशः बड़े दांत, दाएं पर बारीक दांतों वाली संकरी खाँच"
         },
         {
           "id": "blade_curved_3_sharp",
           "zh-CN": "刀状弯曲，左颚二叶基齿+中部3锐齿",
           "en": "Blade-like curved, left bilobed basal + 3 sharp medial teeth",
-          "es": "Curvadas en hoja con 3 dientes agudos"
+          "es": "Curvadas en hoja con 3 dientes agudos",
+          "vi": "Cong dạng lưỡi dao, hàm trái có răng gốc 2 thùy + 3 răng sắc ở giữa",
+          "fr": "En lame courbée : gauche à dent basale bilobée + 3 dents médianes aiguës",
+          "pt": "Em lâmina curva, esquerda com dente basal bilobado + 3 dentes agudos medianos",
+          "de": "Klingenförmig gebogen, linke Mandibel mit zweilappigem Basalzahn + 3 spitzen mittleren Zähnen",
+          "ja": "刀状に湾曲、左顎に二葉状の基歯＋中央に 3 鋭歯",
+          "ar": "نصلية مقوّسة، الفك الأيسر ذو سن قاعدية ثنائية الفصوص + 3 أسنان وسطى حادة",
+          "hi": "चाकू जैसा मुड़ा हुआ, बाएं पर द्वि-पालीय आधारी दांत + मध्य में 3 नुकीले दांत"
         }
       ]
     },
@@ -107,20 +191,41 @@
       "label": {
         "zh-CN": "兵蚁尾须长度",
         "en": "Soldier cerci length",
-        "es": "Longitud de los cercos"
+        "es": "Longitud de los cercos",
+        "vi": "Chiều dài lông đuôi mối lính",
+        "fr": "Longueur des cerques du soldat",
+        "pt": "Comprimento dos cercos do soldado",
+        "de": "Länge der Cerci des Soldaten",
+        "ja": "兵蟻の尾須の長さ",
+        "ar": "طول القرون الشرجية للجندي",
+        "hi": "सैनिक के पुच्छलूम की लंबाई"
       },
       "states": [
         {
           "id": "exceptionally_long",
           "zh-CN": "异常长",
           "en": "Exceptionally long",
-          "es": "Excepcionalmente largos"
+          "es": "Excepcionalmente largos",
+          "vi": "Dài bất thường",
+          "fr": "Exceptionnellement longs",
+          "pt": "Excepcionalmente longos",
+          "de": "Außergewöhnlich lang",
+          "ja": "異常に長い",
+          "ar": "طويلة بشكل استثنائي",
+          "hi": "असामान्य रूप से लंबे"
         },
         {
           "id": "normal_short",
           "zh-CN": "正常/短",
           "en": "Normal / short",
-          "es": "Normales / cortos"
+          "es": "Normales / cortos",
+          "vi": "Bình thường / ngắn",
+          "fr": "Normaux / courts",
+          "pt": "Normais / curtos",
+          "de": "Normal / kurz",
+          "ja": "正常 / 短い",
+          "ar": "طبيعية / قصيرة",
+          "hi": "सामान्य / छोटे"
         }
       ]
     },
@@ -134,7 +239,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -146,20 +258,41 @@
       "label": {
         "zh-CN": "有翅成虫囟形态",
         "en": "Alate fontanelle form",
-        "es": "Forma de la fontanela del alado"
+        "es": "Forma de la fontanela del alado",
+        "vi": "Hình dạng lỗ trán mối cánh",
+        "fr": "Forme de la fontanelle de l'ailé",
+        "pt": "Forma da fontanela do alado",
+        "de": "Form der Fontanelle des Geflügelten",
+        "ja": "有翅虫の泉孔形態",
+        "ar": "شكل يافوخ الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के फॉन्टेनेल का आकार"
       },
       "states": [
         {
           "id": "short_conical_projection",
           "zh-CN": "位于短而明显的圆锥突顶端",
           "en": "On top of a short distinct conical projection",
-          "es": "Sobre una corta proyección cónica"
+          "es": "Sobre una corta proyección cónica",
+          "vi": "Nằm ở đỉnh một mấu hình nón ngắn rõ rệt",
+          "fr": "Située au sommet d'une courte saillie conique distincte",
+          "pt": "No ápice de uma projeção cônica curta e distinta",
+          "de": "Auf der Spitze eines kurzen, deutlichen kegelförmigen Fortsatzes gelegen",
+          "ja": "短く明瞭な円錐突起の先端に位置する",
+          "ar": "يقع على قمة بروز مخروطي قصير واضح",
+          "hi": "छोटे किंतु सुस्पष्ट शंक्वाकार उभार के सिरे पर स्थित"
         },
         {
           "id": "minute_flat",
           "zh-CN": "极小平坦或靠后暗点",
           "en": "Minute flat or posterior dark spot",
-          "es": "Diminuta plana o punto posterior"
+          "es": "Diminuta plana o punto posterior",
+          "vi": "Rất nhỏ phẳng hoặc chấm sẫm ở phía sau",
+          "fr": "Très petite et plate, ou tache sombre postérieure",
+          "pt": "Minúscula e plana ou ponto escuro posterior",
+          "de": "Sehr klein und flach oder ein dunkler Fleck weiter hinten",
+          "ja": "極めて小さく平坦または後方に寄った暗点",
+          "ar": "دقيق جداً ومسطّح أو بقعة داكنة خلفية",
+          "hi": "अत्यंत छोटा चपटा या पीछे स्थित गहरा बिंदु"
         }
       ]
     },
@@ -173,7 +306,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -185,20 +325,41 @@
       "label": {
         "zh-CN": "工蚁臼板横脊",
         "en": "Worker molar plate ridges",
-        "es": "Crestas de la placa molar de la obrera"
+        "es": "Crestas de la placa molar de la obrera",
+        "vi": "Gờ ngang bản nhai mối thợ",
+        "fr": "Crêtes transversales de la plaque molaire de l'ouvrier",
+        "pt": "Cristas transversais da placa molar do operário",
+        "de": "Querleisten der Molarplatte des Arbeiters",
+        "ja": "職蟻の臼歯板の横隆線",
+        "ar": "الحواف المستعرضة للصفيحة الطاحنة للعامل",
+        "hi": "श्रमिक की मोलर प्लेट की अनुप्रस्थ धारियाँ"
       },
       "states": [
         {
           "id": "ridged_4_5",
           "zh-CN": "臼板具 4–5 条明显研磨脊，端齿短",
           "en": "Molar plate with 4–5 ridges, short apical tooth",
-          "es": "Placa molar con 4–5 crestas"
+          "es": "Placa molar con 4–5 crestas",
+          "vi": "Bản nhai có 4–5 gờ nghiền rõ, răng đỉnh ngắn",
+          "fr": "Plaque molaire avec 4–5 crêtes broyeuses distinctes, dent apicale courte",
+          "pt": "Placa molar com 4–5 cristas nítidas de trituração, dente apical curto",
+          "de": "Molarplatte mit 4–5 deutlichen Mahlleisten, Apikalzahn kurz",
+          "ja": "臼歯板に 4–5 本の明瞭な研磨隆線があり、端歯は短い",
+          "ar": "الصفيحة الطاحنة ذات 4–5 حواف طاحنة واضحة، والسن الطرفي قصير",
+          "hi": "मोलर प्लेट पर 4–5 स्पष्ट पीसने वाली धारियाँ, शीर्ष दांत छोटा"
         },
         {
           "id": "smooth_soil_feeder",
           "zh-CN": "食土型：端齿延长、臼板横脊消失",
           "en": "Soil-feeding: elongated apical tooth, ridges absent",
-          "es": "Geófago: diente apical alargado sin crestas"
+          "es": "Geófago: diente apical alargado sin crestas",
+          "vi": "Kiểu ăn đất: răng đỉnh kéo dài, gờ ngang bản nhai biến mất",
+          "fr": "Type géophage : dent apicale allongée, crêtes molaires absentes",
+          "pt": "Tipo humívoro: dente apical alongado, cristas transversais ausentes",
+          "de": "Bodenfresser-Typ: Apikalzahn verlängert, Querleisten der Molarplatte fehlend",
+          "ja": "土壌食型：端歯が伸び、臼歯板の横隆線が消失",
+          "ar": "نمط آكل للتربة: السن الطرفي متطاول، والحواف الطاحنة مختفية",
+          "hi": "मृदाभक्षी प्रकार: शीर्ष दांत लंबा, मोलर प्लेट की अनुप्रस्थ धारियाँ अनुपस्थित"
         }
       ]
     }

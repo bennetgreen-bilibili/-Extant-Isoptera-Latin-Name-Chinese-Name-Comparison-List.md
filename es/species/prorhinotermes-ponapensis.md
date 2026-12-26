@@ -23,6 +23,7 @@ type_locality: "Micronesia: Pohnpei Island"
 distribution_zh: "密克罗尼西亚、波纳佩岛"
 distribution_en: "Micronesia, Pohnpei"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

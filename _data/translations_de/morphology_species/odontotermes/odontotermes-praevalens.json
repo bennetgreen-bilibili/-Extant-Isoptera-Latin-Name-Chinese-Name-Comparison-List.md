@@ -1,0 +1,21 @@
+{
+  "note": "Nach der Originalbeschreibung von John (1925) zusammengestellt (ursprünglicher Name Odontotermes robustus John, 1925; wegen Homonymie von John, 1926 in O. praevalens umbenannt).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Kopf bräunlichgelb, Mandibeln schwarz, Thorax-Tergite gelb, übriger Körper weißlichgelb; Kopf nur mit sehr wenigen Borsten, übriger Körper recht dicht behaart. Kopf flach, sehr breit (Länge nur etwa 0.29 mehr als Breite), von den Antennengruben bis zum Hinterhaupt quadratisch, nach vorn nur schwach verengt; Fontanelle undeutlich, Fontanellplatte vorhanden; Postclypeus schmal und sehr kurz; Labrum recht lang, klein spitz dreieckig, den Mittelzahn der linken Mandibel genau verdeckend; Mandibeln sehr kräftig, leicht gebogen, Länge ohne Basis nur etwa das 2.28-Fache der Basalbreite, linke Mandibel vor der Mitte mit 1 sehr kurzen, dick-stumpfen Zahn, rechte Mandibel auf gleicher Höhe nur mit schwachem Zahnrest; Antennen 17-gliedrig, 3. Glied weit kürzer als das 2. und etwas kürzer als das 4., 5. Glied gleich lang wie das 3. Pronotum im Verhältnis zur Kopfbreite ziemlich schmal, Vorder- und Hinterlappen gleich lang, Vorderrand deutlich ausgerandet, Hinterrand leicht eingebuchtet. Maße (mm): Körperlänge 9.5, Kopflänge mit Mandibeln 4.33, Kopflänge ohne Mandibeln 3.0, Kopfbreite 2.33, Pronotumbreite 1.67."
+    },
+    {
+      "label": "Arbeiter",
+      "text": "Färbung wie beim Soldaten, Kopf und Körper recht dicht behaart. Kopf eiförmig, Fontanelle etwa in der Kopfmitte, eingesenkt, keine Augenpunkte; Postclypeus etwas kürzer als die halbe Breite, recht stark gewölbt; Antennen 19-gliedrig, 3. Glied kürzer als das 2., 4. Glied länger als das 3.; Vorderrand des Pronotums ausgerandet, Hinterrand leicht eingebuchtet. Maße (mm): Körperlänge 7.5, Kopfbreite 2.6, Pronotumbreite 1.13."
+    },
+    {
+      "label": "Diagnostische Merkmale",
+      "text": "Übertrifft andere indomalaiische Odontotermes-Arten an Größe und zeichnet sich durch die extrem breite, flache, quadratische Kopfkapsel und die kräftigen Mandibeln aus; im Vergleich zu den nächstgrößten Arten O. horni und O. feae haben diese deutlich schmalere Köpfe (O. feae nach vorn stark verengt) sowie schwächere, stärker gebogene Mandibeln. Der Autor vermutete, dass Soldaten und Arbeiter dieser Art mit dem von Holmgren nur nach dem geflügelten Imago beschriebenen O. proximus konspezifisch sein könnten."
+    },
+    {
+      "label": "Biologie und Nestbau",
+      "text": "Die Typusexemplare wurden in Segamat (Johor, Malaiische Halbinsel) unter Holzstücken am Boden sowie in einem großen zusammengesetzten Hügel gesammelt, der gleichzeitig Macrotermes gilvus, Odontotermes sarawakensis und weitere Arten beherbergte."
+    }
+  ]
+}

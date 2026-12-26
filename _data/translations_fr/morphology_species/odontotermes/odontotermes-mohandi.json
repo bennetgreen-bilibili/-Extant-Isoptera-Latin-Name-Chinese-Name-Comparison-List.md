@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après la clé d'identification des termites et les données écologiques du parc national de Rajaji (Inde) de Verma (1995).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Capsule céphalique rectangulaire à bords latéraux parallèles ; mandibule gauche portant une grande dent, bord interne fortement crochu en avant de la dent. Indice céphalique (largeur maximale de la tête / longueur céphalique jusqu'à la base latérale des mandibules) élevé, atteignant 0.965 ; longueur du postmentum 0.67 mm, indice du postmentum (largeur/longueur) 0.82."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Dans la clé des Odontotermes du parc national de Rajaji, elle s'oppose à Odontotermes brunneus, mais s'en distingue par un indice céphalique nettement plus élevé (0.965 vs. 0.75–0.87) et un postmentum plus court et plus large (longueur 0.67 mm, rapport largeur/longueur 0.82, contre une longueur de postmentum de 0.95–1.2 mm et un rapport largeur/longueur de 0.5–0.58 chez O. brunneus)."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Signalée dans les plantations d'eucalyptus de la forêt de Mohand, district de Saharanpur, en Inde, où elle a été trouvée en sympatrie avec Odontotermes bhagwatii."
+    }
+  ]
+}

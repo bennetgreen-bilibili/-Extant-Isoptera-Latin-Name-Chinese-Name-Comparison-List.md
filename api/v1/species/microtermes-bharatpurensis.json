@@ -31,7 +31,29 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes bharatpurensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，借此可与印度西部具 14 节触角的较大种类（如 M. incertoides、M. obesi、M. unicolor）相区分。"
+    ],
+    "measurements": [
+     "兵蚁体型较小，体长 2.39–2.47 mm；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes bharatpurensis",
+  "source": {
+   "citation": "Rathore, N. S. & Bhattacharyya, A. K. 2004. Termite (Insecta: Isoptera) Fauna of Gujarat and Rajasthan: Present State of Knowledge. Records of the Zoological Survey of India, Occasional Paper No. 223: 1–77.",
+   "id": "S2158",
+   "locator": "pp. 11, 46–47, pl. VIII fig. 65"
+  },
+  "status": "ok",
+  "zh": "珀勒德布尔小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-bharatpurensis/",
  "rank": "species",
  "subspecies": [],

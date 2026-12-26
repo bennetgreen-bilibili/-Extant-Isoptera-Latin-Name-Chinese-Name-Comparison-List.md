@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "古白蚁科（Archotermopsidae）分属专业性状",
     "en": "Archotermopsidae — Generic Diagnostic Characters",
-    "es": "Archotermopsidae — Caracteres diagnósticos de géneros"
+    "es": "Archotermopsidae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi họ Archotermopsidae",
+    "fr": "Archotermopsidae — Caractères diagnostiques génériques",
+    "pt": "Archotermopsidae — Caracteres diagnósticos por gênero",
+    "de": "Archotermopsidae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "オオシロアリ科（Archotermopsidae）属分類用専門形質",
+    "ar": "فصيلة Archotermopsidae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Archotermopsidae कुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -13,49 +20,98 @@
       "caste": "soldier",
       "zh-CN": "头壳与囟",
       "en": "Head capsule & fontanelle",
-      "es": "Cápsula cefálica y fontanela"
+      "es": "Cápsula cefálica y fontanela",
+      "vi": "Bao đầu và lỗ trán",
+      "fr": "Capsule céphalique et fontanelle",
+      "pt": "Cápsula cefálica e fontanela",
+      "de": "Kopfkapsel und Fontanelle",
+      "ja": "頭殻と泉孔",
+      "ar": "محفظة الرأس واليافوخ",
+      "hi": "सिर आवरण व फॉन्टेनेल"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "legs",
       "caste": "soldier",
       "zh-CN": "足与尾须",
       "en": "Legs & cerci",
-      "es": "Patas y cercos"
+      "es": "Patas y cercos",
+      "vi": "Chân và lông đuôi",
+      "fr": "Pattes et cerques",
+      "pt": "Pernas e cercos",
+      "de": "Beine und Cerci",
+      "ja": "脚と尾須",
+      "ar": "الأرجل والقرون الشرجية",
+      "hi": "पैर व पुच्छलूम (cerci)"
     },
     {
       "id": "head_a",
       "caste": "alate",
       "zh-CN": "头部、眼与单眼",
       "en": "Head, eyes & ocelli",
-      "es": "Cabeza, ojos y ocelos"
+      "es": "Cabeza, ojos y ocelos",
+      "vi": "Đầu, mắt và mắt đơn",
+      "fr": "Tête, yeux et ocelles",
+      "pt": "Cabeça, olhos e ocelos",
+      "de": "Kopf, Augen und Ocellen",
+      "ja": "頭部・眼および単眼",
+      "ar": "الرأس والعيون المركبة والبسيطة",
+      "hi": "सिर, नेत्र व नेत्रक"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "拟工蚁特征",
       "en": "Pseudergate characters",
-      "es": "Caracteres del pseudergado"
+      "es": "Caracteres del pseudergado",
+      "vi": "Đặc điểm giả mối thợ",
+      "fr": "Caractères du pseudergate",
+      "pt": "Caracteres do pseudergate",
+      "de": "Merkmale des Pseudergaten",
+      "ja": "擬職蟻の特徴",
+      "ar": "صفات العامل الكاذب",
+      "hi": "छद्मश्रमिक लक्षण"
     }
   ],
   "characters": [
@@ -68,20 +124,41 @@
       "label": {
         "zh-CN": "头壳后缘形态",
         "en": "Posterior margin of head capsule",
-        "es": "Margen posterior de la cabeza"
+        "es": "Margen posterior de la cabeza",
+        "vi": "Hình dạng bờ sau bao đầu",
+        "fr": "Marge postérieure de la capsule céphalique",
+        "pt": "Forma da margem posterior da cápsula cefálica",
+        "de": "Hinterrand der Kopfkapsel",
+        "ja": "頭殻後縁の形態",
+        "ar": "شكل الحافة الخلفية لمحفظة الرأس",
+        "hi": "सिर आवरण के पश्च किनारे का आकार"
       },
       "states": [
         {
           "id": "concave",
           "zh-CN": "明显凹入（头扁平近矩形）",
           "en": "Distinctly concave (head flat, subrectangular)",
-          "es": "Claramente cóncavo (cabeza plana subrectangular)"
+          "es": "Claramente cóncavo (cabeza plana subrectangular)",
+          "vi": "Lõm rõ rệt (đầu dẹt gần chữ nhật)",
+          "fr": "Nettement concave (tête aplatie, subrectangulaire)",
+          "pt": "Nitidamente côncava (cabeça achatada, sub-retangular)",
+          "de": "Deutlich konkav (Kopf abgeflacht, nahezu rechteckig)",
+          "ja": "明瞭に凹入（頭部は扁平でほぼ長方形）",
+          "ar": "مقعّرة بوضوح (الرأس مسطّح وشبه مستطيل)",
+          "hi": "स्पष्ट अवतल (सिर चपटा व लगभग आयताकार)"
         },
         {
           "id": "rounded",
           "zh-CN": "圆弧形",
           "en": "Rounded",
-          "es": "Redondeado"
+          "es": "Redondeado",
+          "vi": "Hình cung tròn",
+          "fr": "Arrondie",
+          "pt": "Arredondada",
+          "de": "Abgerundet",
+          "ja": "円弧状",
+          "ar": "مقوّسة / مستديرة",
+          "hi": "गोल चापाकार"
         }
       ]
     },
@@ -94,14 +171,28 @@
       "label": {
         "zh-CN": "上颚与缘齿",
         "en": "Mandibles & marginal teeth",
-        "es": "Mandíbulas y dientes marginales"
+        "es": "Mandíbulas y dientes marginales",
+        "vi": "Hàm trên và răng biên",
+        "fr": "Mandibules et dents marginales",
+        "pt": "Mandíbulas e dentes marginais",
+        "de": "Mandibeln und Marginalzähne",
+        "ja": "大顎と縁歯",
+        "ar": "الفكوك العلوية والأسنان الهامشية",
+        "hi": "मैन्डिबल व उपांत दांत"
       },
       "states": [
         {
           "id": "strong_irregular",
           "zh-CN": "粗强具不规则强齿",
           "en": "Strong with irregular robust teeth",
-          "es": "Robustas con dientes irregulares fuertes"
+          "es": "Robustas con dientes irregulares fuertes",
+          "vi": "Khỏe, có các răng lớn không đều",
+          "fr": "Robustes avec de fortes dents irrégulières",
+          "pt": "Robustas com dentes fortes e irregulares",
+          "de": "Kräftig, mit unregelmäßigen starken Zähnen",
+          "ja": "太く強壮で不規則な強歯をもつ",
+          "ar": "قوية وغليظة ذات أسنان قوية غير منتظمة",
+          "hi": "मजबूत, अनियमित व शक्तिशाली दांतों सहित"
         }
       ]
     },
@@ -115,7 +206,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -127,14 +225,28 @@
       "label": {
         "zh-CN": "尾须发育程度",
         "en": "Cerci development",
-        "es": "Desarrollo de los cercos"
+        "es": "Desarrollo de los cercos",
+        "vi": "Mức độ phát triển lông đuôi",
+        "fr": "Développement des cerques",
+        "pt": "Desenvolvimento dos cercos",
+        "de": "Ausbildung der Cerci",
+        "ja": "尾須の発達程度",
+        "ar": "درجة تطوّر القرون الشرجية",
+        "hi": "पुच्छलूम (cerci) के विकास का स्तर"
       },
       "states": [
         {
           "id": "long_prominent",
           "zh-CN": "长而显著",
           "en": "Long and prominent",
-          "es": "Largos y prominentes"
+          "es": "Largos y prominentes",
+          "vi": "Dài và nổi bật",
+          "fr": "Longs et proéminents",
+          "pt": "Longos e proeminentes",
+          "de": "Lang und auffällig",
+          "ja": "長く顕著",
+          "ar": "طويلة وبارزة",
+          "hi": "लंबे और सुस्पष्ट"
         }
       ]
     },
@@ -147,14 +259,28 @@
       "label": {
         "zh-CN": "单眼与爪间突（Plantula）",
         "en": "Ocelli & plantula",
-        "es": "Ocelos y plántula"
+        "es": "Ocelos y plántula",
+        "vi": "Mắt đơn và đệm móng (Plantula)",
+        "fr": "Ocelles et plantula",
+        "pt": "Ocelos e plântula (Plantula)",
+        "de": "Ocellen und Plantula",
+        "ja": "単眼と爪間褥（Plantula）",
+        "ar": "العيون البسيطة والزائدة بين المخالب (Plantula)",
+        "hi": "नेत्रक व प्लैंटुला (Plantula)"
       },
       "states": [
         {
           "id": "ocelli_absent_plantula_present",
           "zh-CN": "无单眼、跗爪间具 plantula",
           "en": "Ocelli absent, plantula present",
-          "es": "Sin ocelos, plántula presente"
+          "es": "Sin ocelos, plántula presente",
+          "vi": "Không có mắt đơn, giữa móng có plantula",
+          "fr": "Ocelles absents, plantula présente entre les griffes",
+          "pt": "Sem ocelos, com plântula entre as garras tarsais",
+          "de": "Keine Ocellen, Plantula zwischen den Tarsalklauen vorhanden",
+          "ja": "単眼を欠き、跗爪間に plantula をもつ",
+          "ar": "العيون البسيطة غائبة، ووجود Plantula بين مخالب الرسغ",
+          "hi": "नेत्रक अनुपस्थित, टार्सस के पंजों के बीच plantula उपस्थित"
         }
       ]
     },
@@ -168,7 +294,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -180,20 +313,41 @@
       "label": {
         "zh-CN": "拟工蚁中后胸侧板与尾须",
         "en": "Pseudergate thoracic epimera & cerci",
-        "es": "Epímeros torácicos y cercos"
+        "es": "Epímeros torácicos y cercos",
+        "vi": "Mảnh bên ngực giữa – sau và lông đuôi giả mối thợ",
+        "fr": "Épimères thoraciques et cerques du pseudergate",
+        "pt": "Pleuras meso/metatorácicas e cercos do pseudergate",
+        "de": "Thoraxepimeren und Cerci des Pseudergaten",
+        "ja": "擬職蟻の中後胸側板と尾須",
+        "ar": "الصفائح الجانبية للصدرين المتوسط والخلفي والقرون الشرجية للعامل الكاذب",
+        "hi": "छद्मश्रमिक के मध्य व पश्च वक्ष पार्श्वपट्ट व पुच्छलूम"
       },
       "states": [
         {
           "id": "epimera_triangular_lobes",
           "zh-CN": "中后胸侧板呈三角形叶状游离突起，尾须长 6–7 节",
           "en": "Meso-/metathoracic epimera with free triangular lobes, 6–7-seg. cerci",
-          "es": "Epímeros con lóbulos triangulares libres, cercos 6–7 seg."
+          "es": "Epímeros con lóbulos triangulares libres, cercos 6–7 seg.",
+          "vi": "Mảnh bên ngực giữa – sau có mấu tự do hình thùy tam giác, lông đuôi dài 6–7 đốt",
+          "fr": "Épimères méso- et métathoraciques à lobes triangulaires libres ; cerques de 6–7 articles",
+          "pt": "Epímeros meso e metatorácicos com lobos triangulares livres, cercos com 6–7 segmentos",
+          "de": "Meso- und Metathoraxepimeren mit freien dreieckigen Lappen, Cerci lang mit 6–7 Gliedern",
+          "ja": "中後胸側板が三角形の葉状遊離突起となり、尾須は長く 6–7 節",
+          "ar": "الصفائح الجانبية للصدر المتوسط والخلفي ذات فصوص مثلثية حرة، والقرون الشرجية طويلة من 6–7 عقل",
+          "hi": "मध्य व पश्च वक्ष पार्श्वपट्ट त्रिकोणीय पाली जैसे मुक्त उभार वाले, पुच्छलूम लंबे व 6–7 खंडों के"
         },
         {
           "id": "epimera_normal_4_5_cerci",
           "zh-CN": "中后胸侧板无游离叶状突，尾须 4–5 节",
           "en": "Thoracic epimera without free lobes, 4–5-segmented cerci",
-          "es": "Epímeros sin lóbulos libres, cercos 4–5 seg."
+          "es": "Epímeros sin lóbulos libres, cercos 4–5 seg.",
+          "vi": "Mảnh bên ngực giữa – sau không có thùy tự do, lông đuôi 4–5 đốt",
+          "fr": "Épimères thoraciques sans lobes libres ; cerques de 4–5 articles",
+          "pt": "Epímeros sem lobos livres, cercos com 4–5 segmentos",
+          "de": "Thoraxepimeren ohne freie Lappen, Cerci 4–5-gliedrig",
+          "ja": "中後胸側板に遊離葉状突起がなく、尾須は 4–5 節",
+          "ar": "الصفائح الجانبية الصدرية دون فصوص حرة، والقرون الشرجية من 4–5 عقل",
+          "hi": "मध्य व पश्च वक्ष पार्श्वपट्ट पर मुक्त पाली जैसा उभार नहीं, पुच्छलूम 4–5 खंडों के"
         }
       ]
     }

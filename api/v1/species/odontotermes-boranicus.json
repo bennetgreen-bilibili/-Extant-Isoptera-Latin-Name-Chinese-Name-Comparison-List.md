@@ -31,7 +31,70 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes boranicus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角17节，第2节略长于第3节的两倍，第4节长于第3节，第5节略短于第4节。"
+    ],
+    "color": [
+     "体白赭色，头铁锈色，上颚基部铁锈色、余部黑褐色，足黄褐色。"
+    ],
+    "head": [
+     "头长形，长约较宽多三分之一，后角宽圆，两侧前部微收狭；"
+    ],
+    "labrum": [
+     "上唇略长于宽，近三角形，基部略狭，具长刚毛。"
+    ],
+    "legs": [
+     "足具刚毛，前足胫节端具距；"
+    ],
+    "mandibles": [
+     "上颚略短于头宽，渐细，端尖而内弯，内缘各具一齿（右上颚齿极微小）。"
+    ],
+    "measurements": [
+     "头长形，长约较宽多三分之一，后角宽圆，两侧前部微收狭；",
+     "头连上颚长3.18 mm，头长（不含上颚）1.97 mm。"
+    ],
+    "pilosity": [
+     "上唇略长于宽，近三角形，基部略狭，具长刚毛。",
+     "腹背板与腹板具短毛及较长刚毛，尾须短。"
+    ],
+    "pronotum": [
+     "前胸背板前叶前缘中部微凹；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角17节，第2节为第3节的2倍长，第3节与第5节近等长但短于第4节；",
+     "大工蚁甚似小工蚁，触角亦为17节，第2节几等于第3、4节之和。"
+    ],
+    "color": [
+     "小工蚁体稻草色，头铁锈色，腹部因肠内容物中部呈暗黑色；"
+    ],
+    "pilosity": [
+     "头圆形、疏被刚毛，唇基较膨大，具较长刚毛；",
+     "足具刚毛，腹节被毛略密于兵蚁。"
+    ],
+    "pronotum": [
+     "前胸背板前叶前缘宽圆、中部微凹；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "形态最接近 O. somaliensis。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes boranicus",
+  "source": {
+   "citation": "Ghidini G. M. 1937. Missione del Prof. Edoardo Zavattari nel paese dei Borana. Nuove specie di Termitidi (Diagnosi preventive). Bollettino della Società Entomologica Italiana 69(9–10): 141–143.",
+   "id": "S2111",
+   "locator": "pp. 141–142"
+  },
+  "status": "ok",
+  "zh": "博拉娜土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-boranicus/",
  "rank": "species",
  "subspecies": [],

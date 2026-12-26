@@ -23,6 +23,7 @@ type_locality: "Bahamas: North Andros Island, 3 km SE Coakley Town"
 distribution_zh: "巴哈马、古巴、墨西哥"
 distribution_en: "Bahamas, Cuba, Mexico"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,6 +26,7 @@ type_locality: "Guinea: Camayenne"
 distribution_zh: "加纳、几内亚、尼日利亚、塞内加尔、苏丹、坦桑尼亚"
 distribution_en: "Ghana, Guinea, Nigeria, Senegal, Sudan, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

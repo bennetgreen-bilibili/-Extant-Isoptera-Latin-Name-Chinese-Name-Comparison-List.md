@@ -32,37 +32,48 @@
  "isTypeSpecies": false,
  "latin": "Spinitermes brevicornutus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
+    "antennae": [
+     "触角 14 节，第 3 节短于第 2 节，略长于第 4 节。"
+    ],
+    "color": [
+     "头黄色，后部较浅，两侧近平行，向前微窄；",
+     "上唇黄色，长于宽，两侧透明尖角细长。",
+     "前胸背板淡黄，鞍形，前缘凹入。"
+    ],
     "head": [
-     "头后缘无齿状突起。",
-     "同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。"
+     "头黄色，后部较浅，两侧近平行，向前微窄；"
     ],
     "labrum": [
-     "上唇宽大于长。",
-     "同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。"
+     "上唇黄色，长于宽，两侧透明尖角细长。"
     ],
     "mandibles": [
-     "上颚远短于头，相当粗壮，略呈刀状弯曲（图版 IV 图 7）。"
+     "上颚黑带红，细长微弯，端内曲。"
+    ],
+    "measurements": [
+     "体长（至上颚尖）6.30 mm，头连上颚长 3.10 mm，头长（至中央棘尖）2.35 mm，头长（不连上颚至前缘）2.00 mm，中央棘长 0.45 mm，左上颚长 1.70 mm，头后宽 1.25–1.35 mm，前胸背板长 0.30 mm、宽 0.75 mm，后足胫节长 1.00 mm。"
+    ],
+    "pilosity": [
+     "前缘具 3 枚密生长期刚毛的棘突。"
+    ],
+    "pronotum": [
+     "前胸背板淡黄，鞍形，前缘凹入。"
     ]
    }
   },
   "diagnosis": [
-   "Holmgren 1912 将其作为 Mirotermes 的一个亚属处理（Mirotermes (Spinitermes)），并注明「仅分布于南美」，含 4 种：brevicornutus (Desn.) Silv.（马托格罗索、巴拉圭）、gracilis Holmgr.（秘鲁）、nigrostomus Holmgr.（玻利维亚）、trispinosus (Bates) Wasm.（库亚巴、亚马孙）。",
-   "原文只在一份属下亚属检索表中给出一行特征，未另作独立描述；",
-   "有翅成虫与工蚁在该书中未涉及。",
-   "其兵蚁的识别组合为：额突大、呈突起状，两侧各有一明显的瘤突或突起；",
-   "头后缘无齿状突起；",
-   "上唇宽大于长；",
-   "上颚远短于头，相当粗壮，略呈刀状弯曲。"
+   "头部前缘中央棘突远大于两侧小而粗壮的侧突，与头部呈锐角，具皱纹且尖端微上翘；",
+   "上唇中央不像 S. robustus 那样显著隆凸；",
+   "头长与中央棘突均长于 S. robustus，头宽窄于 S. trispinosus，宽于 S. nigrostomus。"
   ],
   "genus": "spinitermes",
   "latin": "Spinitermes brevicornutus",
   "source": {
-   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
-   "id": "S0033",
-   "locator": "pp. 108—109（archive.org 项 biostor-184513 页面图像）"
+   "citation": "Snyder, T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921–1922. Proceedings of the United States National Museum, 68(14): 1–76.",
+   "id": "S0082",
+   "locator": "pp. 61–62, fig. 2b, Mirotermes (Spinitermes) brevicornutus"
   },
   "status": "ok",
   "zh": "短角针刺白蚁"

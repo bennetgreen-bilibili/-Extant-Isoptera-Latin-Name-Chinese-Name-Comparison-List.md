@@ -27,6 +27,7 @@ parent_slug: "cubitermes-pretorianus"
 author_year: "Fuller, 1925"
 type_locality: "South Africa: Transvaal: Heidelberg"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -23,6 +23,7 @@ type_locality: "Brasil: Paraná: Quatro Barras [ 25.3656S 49.0769W ]"
 distribution_zh: "巴西、阿根廷"
 distribution_en: "Brazil, Argentina"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

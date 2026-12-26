@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Holmgren (1910) (original en allemand, placé à l'origine dans Eutermes).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Très proche de N. chaquimayensis et N. peruanus, se distinguant surtout par la taille plus petite du soldat : mode de la longueur céphalique (avec nasus) à 1.45—1.5 mm ; ailé (reine) et ouvrier sans différence morphologique notable avec N. chaquimayensis."
+    },
+    {
+      "label": "Ailé",
+      "text": "Décrit d'après la reine, sans différence significative avec N. chaquimayensis et N. peruanus ; dans la clé, bord postérieur du pronotum légèrement échancré."
+    },
+    {
+      "label": "Soldat",
+      "text": "Très semblable à N. chaquimayensis, mais nettement plus petit ; pic de fréquence de longueur céphalique (avec nasus) à 1.45—1.5 mm."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Pratiquement indistinct de N. chaquimayensis."
+    }
+  ]
+}

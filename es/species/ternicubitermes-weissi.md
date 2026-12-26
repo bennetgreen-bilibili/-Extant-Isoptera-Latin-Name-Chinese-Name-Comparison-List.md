@@ -26,6 +26,7 @@ type_locality: "Congo: Brazzaville"
 distribution_zh: "刚果（布）、利比里亚"
 distribution_en: "Republic of the Congo (Brazzaville), Liberia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

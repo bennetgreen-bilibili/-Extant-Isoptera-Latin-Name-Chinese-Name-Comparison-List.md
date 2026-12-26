@@ -26,6 +26,7 @@ type_locality: "India: Kerala: Kottayam, CMS College Campus"
 distribution_zh: "斯里兰卡、印度"
 distribution_en: "Sri Lanka, India"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

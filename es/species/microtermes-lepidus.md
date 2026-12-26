@@ -26,6 +26,7 @@ type_locality: "Senegal: Dakar"
 distribution_zh: "西非、塞内加尔、布基纳法索、冈比亚、马里"
 distribution_en: "West Africa, Senegal, Burkina Faso, Gambia, Mali"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

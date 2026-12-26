@@ -32,44 +32,51 @@
  "isTypeSpecies": true,
  "latin": "Megaprotermes giffardii",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "worker": {
+   "soldier": {
     "antennae": [
-     "大型工蚁头壳宽 1.371–1.554 mm，触角 17 节；"
+     "触角 16 节。"
     ],
     "color": [
-     "体淡黄至黄白色，头壳黄色。"
+     "体淡赭黄色，头砖褐至赭黄色。"
     ],
-    "head": [
-     "大型工蚁头壳宽 1.371–1.554 mm，触角 17 节；",
-     "小型工蚁头壳宽 1.102–1.253 mm。"
+    "fontanelle": [
+     "头两侧平行、背微隆，长约为宽的 1.33 倍，囟不明显；"
+    ],
+    "labrum": [
+     "上唇基宽于长、向前略收窄。"
+    ],
+    "mandibles": [
+     "上颚短而粗壮，左上颚具 2 枚靠拢的前中齿及基齿间 2 小圆齿，端部弯曲无齿；",
+     "右上颚具 1 枚大型亚中齿。"
     ],
     "measurements": [
-     "小型工蚁头壳宽 1.102–1.253 mm。"
+     "体长 7 mm，头长 2.0 mm、宽 1.4 mm，上颚长 0.92 mm，触角长 1.70 mm，后胫节长 1.30 mm。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "小工蚁触角 16 节。"
+    ],
+    "color": [
+     "大工蚁头黄至淡黄褐色，两侧平行、后缘圆，后唇基明显膨隆，上唇具明显深色横带，触角 17 节；"
+    ],
+    "legs": [
+     "前足胫节端距 3 枚（第 3 枚发育良好）。"
+    ],
+    "measurements": [
+     "大工蚁体长 5 mm，头长 1.25 mm、宽 1.32 mm，触角长 1.70 mm，后胫节长 1.12 mm。"
     ]
    }
   },
-  "diagnosis": [
-   "大型工蚁头壳两侧平行、后部圆；",
-   "无眼与单眼；",
-   "触角 17 节；",
-   "后唇基后缘弓形，明显膨大；",
-   "上唇具较深的横带；",
-   "前胸背板前缘具狭缺刻；",
-   "前足胫节端距 3 枚，第 3 枚发达；",
-   "中、后足胫节端距各 2 枚；",
-   "第 9 腹板具腹刺，小于尾须。",
-   "尾须 2 节，外尾须不明显长于内尾须。",
-   "左颚端齿明显短于第 1 缘齿，第 1 缘齿前缘较长，第 3 缘齿前缘与第 1 缘齿前缘等长；",
-   "右颚第 2 缘齿完全发育；"
-  ],
+  "diagnosis": [],
   "genus": "megaprotermes",
   "latin": "Megaprotermes giffardii",
   "source": {
-   "citation": "Sands W. A. 1998. The identification of worker castes of termite genera from soils of Africa and the Middle East. Wallingford: CAB International.",
-   "id": "S0847",
-   "locator": "pp. 95–98（Megaprotermes，largest/smallest workers，figs. 218–229）"
+   "citation": "Silvestri F. 1914. Boll. Lab. Zool. Gen. Agr. Portici 9: 1–146.",
+   "id": "S0534",
+   "locator": "pp. 17–18"
   },
   "status": "ok",
   "zh": "吉法德大前白蚁"

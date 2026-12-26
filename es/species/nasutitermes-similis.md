@@ -26,6 +26,7 @@ type_locality: "Guyana: Cuyuni-Mazaruni: Kartabo [6.38N 58.7W]"
 distribution_zh: "巴西、法属圭亚那、哥伦比亚、圭亚那、苏里南、厄瓜多尔、秘鲁、委内瑞拉"
 distribution_en: "Brazil, French Guiana, Colombia, Guyana, Suriname, Ecuador, Peru, Venezuela"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

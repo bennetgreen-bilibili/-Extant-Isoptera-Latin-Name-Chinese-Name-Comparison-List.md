@@ -1,0 +1,21 @@
+{
+  "note": "Zusammengestellt nach Silvestri (1903) und Cristaldo et al. (2014).",
+  "sections": [
+    {
+      "label": "Geflügeltes Geschlechtstier",
+      "text": "Kopf und Pronotum schwarzbraun kastanienfarben, Hinterleibsrücken kastanienbraun, Bauchseite gelbbraun, Flügel rauchbraun. Kopf mit schmalem, langem Stirnfenster; Fühler 15-gliedrig. Länge mit Flügeln 11.7 mm, Körperlänge 6.5 mm, Fühlerlänge 1.6 mm, Kopfbreite 1.2 mm, Vorderflügel 9.5 mm, Hinterflügel 9 mm. Königin 8 mm lang, Hinterleibsbreite 2.2 mm."
+    },
+    {
+      "label": "Soldat",
+      "text": "Kopf blass ockergelb, Fühler 14-gliedrig; 3. Glied etwas kürzer als das 2., 4. etwas kürzer als das 3., 5. fast gleich dem 3. Körperlänge 5 mm, Mandibellänge 2.3 mm."
+    },
+    {
+      "label": "Arbeiter",
+      "text": "Fühler 14-gliedrig; 3. Glied kürzer als die Hälfte des 2., 4. etwa halb so lang wie das 3. Körperlänge 5 mm, Kopfbreite 1.05 mm, Hinterleibsbreite 1.5 mm."
+    },
+    {
+      "label": "Biologie und Nestbau",
+      "text": "Lebensweise ähnlich I. fur: obligater Einmieter in Nestern von Constrictotermes cyphergaster, meist auf eigene Gänge nahe dem Nestkern beschränkt und sich von stark zersetzter organischer Substanz (wie der inneren Wandauskleidung) ernährend. Verhaltensexperimente zeigen, dass die Arbeiter das Spurpheromon des Wirts erkennen und verfolgen, artfremde Spuren jedoch in Tests ohne Wahlmöglichkeit mit Ganzkörperextrakten deutlich meiden, was eine konfliktvermeidende kommensale Strategie widerspiegelt."
+    }
+  ]
+}

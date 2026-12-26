@@ -25,6 +25,7 @@ distribution_en: "Mexico, Guatemala, Panama"
 synonym_count: 3
 synonyms: "Termes mexicanus Walker, 1853: 528; Kalotermes tuberculifrons Snyder, 1922: 6-7; Kalotermes montanus Snyder, 1922: 5-6"
 synonym_localities: "Mexico: ?; Mexico: ?; Mexico: Federal District"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

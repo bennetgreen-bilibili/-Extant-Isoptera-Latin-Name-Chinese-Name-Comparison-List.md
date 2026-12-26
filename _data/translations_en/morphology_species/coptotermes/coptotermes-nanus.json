@@ -1,0 +1,13 @@
+{
+  "note": "Adapted from Lee et al. (2017).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Exceptionally small, with soldier body length excluding mandibles only 2.75–3.01 mm (roughly half the size of typical Australian congeners). Head capsule teardrop-shaped with a distinct anterior fontanelle; ratio of maximum head width to interior fontanelle diameter is 7.8:1, and ratio of head length (including mandibles) to labrum length is 5.8:1. Antennae 13-segmented. Pronotum flat to weakly saddle-shaped, bearing characteristic setae."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Separated from typical Australian Coptotermes by its miniature size (2.75–3.01 mm excluding mandibles) and 13-segmented antennae, and from C. cooloola by its teardrop-shaped head, larger head-width to fontanelle-diameter ratio (7.8:1 vs. 6.7:1), and smaller head-length to labrum-length ratio (5.8:1 vs. 7.0:1)."
+    }
+  ]
+}

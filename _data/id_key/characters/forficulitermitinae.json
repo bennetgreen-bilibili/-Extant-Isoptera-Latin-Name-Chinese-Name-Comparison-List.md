@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "剪白蚁亚科（Forficulitermitinae）属级确认性状",
     "en": "Forficulitermitinae — Diagnostic Characters",
-    "es": "Forficulitermitinae — Caracteres diagnósticos"
+    "es": "Forficulitermitinae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận cấp chi phân họ Forficulitermitinae",
+    "fr": "Forficulitermitinae — Caractères diagnostiques",
+    "pt": "Forficulitermitinae — Caracteres diagnósticos do gênero",
+    "de": "Forficulitermitinae — Bestätigungsmerkmale auf Gattungsebene",
+    "ja": "Forficulitermitinae 亜科 属級確認形質",
+    "ar": "أسرة Forficulitermitinae — الصفات التشخيصية للجنس",
+    "hi": "Forficulitermitinae उपकुल के वंश-पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -14,21 +21,42 @@
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "alate_core",
       "caste": "alate",
       "zh-CN": "有翅成虫特征",
       "en": "Alate characters",
-      "es": "Caracteres del alado"
+      "es": "Caracteres del alado",
+      "vi": "Đặc điểm mối cánh",
+      "fr": "Caractères de l'ailé",
+      "pt": "Caracteres do alado",
+      "de": "Merkmale des Geflügelten",
+      "ja": "有翅虫の特徴",
+      "ar": "صفات الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के लक्षण"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -41,14 +69,28 @@
       "label": {
         "zh-CN": "兵蚁上唇与额纵脊",
         "en": "Soldier labrum & frontal ridges",
-        "es": "Labro y crestas frontales del soldado"
+        "es": "Labro y crestas frontales del soldado",
+        "vi": "Môi trên và gờ dọc trán mối lính",
+        "fr": "Labre et crêtes frontales du soldat",
+        "pt": "Labro e cristas frontais longitudinais do soldado",
+        "de": "Labrum und Stirnlängsleisten des Soldaten",
+        "ja": "兵蟻の上唇と額の縦隆起",
+        "ar": "الشفة العليا والعُرفان الجبهيان الطوليان للجندي",
+        "hi": "सैनिक का लेब्रम व ललाट अनुदैर्ध्य धारें"
       },
       "states": [
         {
           "id": "two_lateral_points_median_lobe",
           "zh-CN": "上唇具两枚侧尖角与明显凸中叶；额腺凹前方两侧各具两扁平纵脊",
           "en": "Labrum with 2 lateral points + convex median lobe; paired frontal ridges",
-          "es": "Labro con 2 puntas laterales y lóbulo medio convexo"
+          "es": "Labro con 2 puntas laterales y lóbulo medio convexo",
+          "vi": "Môi trên có 2 góc bên nhọn và thùy giữa lồi rõ; phía trước hố tuyến trán mỗi bên có 2 gờ dọc phẳng",
+          "fr": "Labre à 2 pointes latérales et lobe médian convexe ; deux crêtes longitudinales aplaties de chaque côté devant la dépression glandulaire frontale",
+          "pt": "Labro com 2 pontas laterais agudas e lobo mediano convexo; duas cristas longitudinais planas de cada lado à frente da depressão glandular frontal",
+          "de": "Labrum mit 2 spitzen Seitenecken und deutlich konvexem Mittellappen; vor der Stirndrüsengrube beiderseits je zwei flache Längsleisten",
+          "ja": "上唇に 2 本の鋭い側角と明瞭に突出した中葉；額腺凹の前方両側に各 2 本の扁平な縦隆起",
+          "ar": "الشفة العليا ذات زاويتين جانبيتين حادتين وفص وسطي محدّب واضح؛ وأمام منخفض الغدة الجبهية زوجان من الأعراف الطولية المسطّحة على كل جانب",
+          "hi": "लेब्रम पर दो पार्श्व नुकीले कोण व स्पष्ट उत्तल मध्य पाली; ललाट ग्रंथि गड्ढे के आगे दोनों ओर दो-दो चपटी अनुदैर्ध्य धारें"
         }
       ]
     },
@@ -61,14 +103,28 @@
       "label": {
         "zh-CN": "兵蚁咬切上颚",
         "en": "Soldier biting mandibles",
-        "es": "Mandíbulas mordedoras"
+        "es": "Mandíbulas mordedoras",
+        "vi": "Hàm trên cắn – cắt mối lính",
+        "fr": "Mandibules broyeuses du soldat",
+        "pt": "Mandíbulas mordedoras do soldado",
+        "de": "Beißmandibeln des Soldaten",
+        "ja": "兵蟻の咬切大顎",
+        "ar": "الفكوك العلوية القارضة للجندي",
+        "hi": "सैनिक के काटने वाले मैन्डिबल"
       },
       "states": [
         {
           "id": "straight_slender_left_spine",
           "zh-CN": "较直细长不成钩，左颚基部具小锐齿及棘状突",
           "en": "Straight slender, not hooked, left basal tooth + spine",
-          "es": "Rectas finas sin gancho, diente y espina basal izquierda"
+          "es": "Rectas finas sin gancho, diente y espina basal izquierda",
+          "vi": "Khá thẳng mảnh dài không thành móc, gốc hàm trái có răng nhỏ sắc và mấu dạng gai",
+          "fr": "Assez droites et fines, non en crochet ; mandibule gauche avec petite dent aiguë et saillie spiniforme basales",
+          "pt": "Retas e delgadas sem gancho, esquerda com pequeno dente basal agudo e processo espiniforme",
+          "de": "Relativ gerade und schlank, nicht hakenförmig; linke Mandibel basal mit kleinem spitzem Zahn und dornartigem Fortsatz",
+          "ja": "比較的真っ直ぐで細長く鉤状にならず、左顎基部に小鋭歯と棘状突起をもつ",
+          "ar": "مستقيمة نسبياً ونحيلة وغير معقوفة، والفك الأيسر ذو سن قاعدية صغيرة حادة وبروز شوكي",
+          "hi": "अपेक्षाकृत सीधे व पतले-लंबे (हुक जैसे नहीं), बाएं मैन्डिबल के आधार पर छोटा नुकीला दांत व काँटेनुमा उभार"
         }
       ]
     },
@@ -81,14 +137,28 @@
       "label": {
         "zh-CN": "有翅成虫一般特征",
         "en": "Alate general characters",
-        "es": "Caracteres generales del alado"
+        "es": "Caracteres generales del alado",
+        "vi": "Đặc điểm chung mối cánh",
+        "fr": "Caractères généraux de l'ailé",
+        "pt": "Caracteres gerais do alado",
+        "de": "Allgemeine Merkmale des Geflügelten",
+        "ja": "有翅虫の一般特徴",
+        "ar": "الصفات العامة للفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के सामान्य लक्षण"
       },
       "states": [
         {
           "id": "soil_feeding_apical",
           "zh-CN": "上颚端齿较第一缘齿大，右上颚具明显第二缘齿",
           "en": "Apical tooth larger than M1+2, right mandible with distinct M2",
-          "es": "Diente apical mayor que M1+2, M2 derecha distinta"
+          "es": "Diente apical mayor que M1+2, M2 derecha distinta",
+          "vi": "Răng đỉnh hàm trên lớn hơn răng biên thứ 1, hàm trên phải có răng biên thứ 2 rõ",
+          "fr": "Dent apicale plus grande que la 1re dent marginale ; mandibule droite à 2e dent marginale distincte",
+          "pt": "Dente apical maior que o 1º dente marginal, mandíbula direita com 2º dente marginal distinto",
+          "de": "Apikalzahn der Mandibel größer als der erste Marginalzahn, rechte Mandibel mit deutlichem zweitem Marginalzahn",
+          "ja": "大顎の端歯は第 1 縁歯より大きく、右上顎に明瞭な第 2 縁歯をもつ",
+          "ar": "السن الطرفي للفك العلوي أكبر من السن الهامشي الأول، والفك الأيمن ذو سن هامشية ثانية واضحة",
+          "hi": "मैन्डिबल का शीर्ष दांत पहले उपांत दांत से बड़ा, दाएं मैन्डिबल पर स्पष्ट दूसरा उपांत दांत"
         }
       ]
     },
@@ -101,14 +171,28 @@
       "label": {
         "zh-CN": "工蚁上颚齿式",
         "en": "Worker mandibular dentition",
-        "es": "Dentición mandibular de la obrera"
+        "es": "Dentición mandibular de la obrera",
+        "vi": "Công thức răng hàm trên mối thợ",
+        "fr": "Dentition mandibulaire de l'ouvrier",
+        "pt": "Dentição mandibular do operário",
+        "de": "Mandibelbezahnung des Arbeiters",
+        "ja": "職蟻の大顎歯式",
+        "ar": "تسّنن الفكوك العلوية للعامل",
+        "hi": "श्रमिक के मैन्डिबल का दंत सूत्र"
       },
       "states": [
         {
           "id": "apical_gt_m1_r_m2_distinct",
           "zh-CN": "端齿大于第一缘齿，右上颚具明显第二缘齿",
           "en": "Apical tooth larger than M1+2, right M2 distinct",
-          "es": "Diente apical mayor que M1+2, M2 derecha distinta"
+          "es": "Diente apical mayor que M1+2, M2 derecha distinta",
+          "vi": "Răng đỉnh lớn hơn răng biên thứ 1, hàm trên phải có răng biên thứ 2 rõ",
+          "fr": "Dent apicale plus grande que la 1re dent marginale ; mandibule droite à 2e dent marginale distincte",
+          "pt": "Dente apical maior que o 1º dente marginal, mandíbula direita com 2º dente marginal distinto",
+          "de": "Apikalzahn größer als der erste Marginalzahn, rechte Mandibel mit deutlichem zweitem Marginalzahn",
+          "ja": "端歯が第 1 縁歯より大きく、右上顎に明瞭な第 2 縁歯をもつ",
+          "ar": "السن الطرفي أكبر من السن الهامشي الأول، والفك الأيمن ذو سن هامشية ثانية واضحة",
+          "hi": "शीर्ष दांत पहले उपांत दांत से बड़ा, दाएं मैन्डिबल पर स्पष्ट दूसरा उपांत दांत"
         }
       ]
     }

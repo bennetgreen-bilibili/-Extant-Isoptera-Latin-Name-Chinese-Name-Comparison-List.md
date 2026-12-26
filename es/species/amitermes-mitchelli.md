@@ -26,6 +26,7 @@ type_locality: "Zimbabwe: Chiredzi: Nyazugwi"
 distribution_zh: "津巴布韦"
 distribution_en: "Zimbabwe"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

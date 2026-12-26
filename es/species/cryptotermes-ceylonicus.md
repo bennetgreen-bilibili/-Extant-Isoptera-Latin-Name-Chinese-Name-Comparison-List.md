@@ -23,6 +23,7 @@ type_locality: "Sri Lanka: Hewaheta"
 distribution_zh: "斯里兰卡"
 distribution_en: "Sri Lanka"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

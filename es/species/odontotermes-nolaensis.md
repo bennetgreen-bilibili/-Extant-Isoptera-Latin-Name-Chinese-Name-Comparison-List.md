@@ -26,6 +26,7 @@ type_locality: "Central African Republic: Nola"
 distribution_zh: "东非肯尼亚、安哥拉、喀麦隆、中非共和国、乍得、刚果民主共和国、塞内加尔、乌干达"
 distribution_en: "East Africa, Kenya, Angola, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, Senegal, Uganda"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

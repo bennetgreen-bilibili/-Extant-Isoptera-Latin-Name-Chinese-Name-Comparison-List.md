@@ -53,43 +53,34 @@
  "isTypeSpecies": false,
  "latin": "Silvestritermes lanei",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
     "head": [
-     "头背视圆，或侧缘圆而后侧角成角；"
+     "头长至上颚外侧基部 0.66 / 0.64–0.72 / 0.68；",
+     "头宽 0.68 / 0.68–0.72 / 0.69；",
+     "头高 0.70 / 0.68–0.72 / 0.71。"
     ],
-    "labrum": [
-     "额管圆锥形，背视伸出上唇之外。"
-    ]
-   },
-   "worker": {
-    "antennae": [
-     "触角 13 或 14 节。"
+    "mandibles": [
+     "头长至上颚外侧基部 0.66 / 0.64–0.72 / 0.68；"
     ],
-    "fontanelle": [
-     "囟椭圆但极不显（S. lanei 除外）；"
-    ],
-    "head": [
-     "头圆，额缝不显；"
-    ],
-    "labrum": [
-     "后唇基与上唇同有翅成虫；"
-    ],
-    "wings": [
-     "后唇基与上唇同有翅成虫；"
+    "measurements": [
+     "Canter (1968) 测量（mm，正模 / 范围 / 均值）：头长至鼻端 1.36 / 1.36–1.44 / 1.39；",
+     "头宽 0.68 / 0.68–0.72 / 0.69；"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁与 Armitermes 的区别在于：前、中、后胸背板边缘无一行短粗刺。"
+   "Silvestritermes 中 lanei 种群的代表种，兵蚁触角 13 节，左上颚缘齿钝圆；",
+   "背面观头侧缘较直并略向前收敛，静止时上颚末端约达额管远端三分之一处；",
+   "体型较小且上颚相对头壳较短。"
   ],
   "genus": "silvestritermes",
   "latin": "Silvestritermes lanei",
   "source": {
-   "citation": "Rocha, M. M.; Cancello, E. M.; Carrijo, T. F. 2012. Neotropical termites: revision of Armitermes Wasmann (Isoptera, Termitidae, Syntermitinae) and phylogeny of the Syntermitinae. Systematic Entomology 37(4): 793–827. DOI: 10.1111/j.1365-3113.2012.00645.x",
-   "id": "S0072",
-   "locator": "p. 811–812，「Soldier」段；p. 812，「Comparisons」段；p. 812，「Worker」段"
+   "citation": "Canter, H.M. 1968. Uma nova espécie de Armitermes Wasmann, 1897 (Isoptera, Termitidae, Nasutitermitinae). Papéis Avulsos de Zoologia 21(24): 243–245.",
+   "id": "S1759",
+   "locator": "p. 244"
   },
   "status": "ok",
   "zh": "莱恩西尔韦斯特里白蚁"

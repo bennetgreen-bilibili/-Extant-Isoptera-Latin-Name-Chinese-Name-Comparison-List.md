@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après Light (1932) et Scheffrahn et al. (2015).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Tête et base des mandibules jaunes, reste des mandibules rouge pâle à rouge enfumé. Tête large, presque rectangulaire (indice céphalique normalement ≥0.90), bords latéraux légèrement convexes à presque droits, angles postérolatéraux arrondis ; front bas, fontanelle située à l'avant de la tête ; labre triangulaire à pointe aiguë ; antennes de 15 articles. Mandibules égales ou légèrement plus longues que la tête, presque droites hormis une légère courbure interne apicale, dents nettes situées presque au même niveau. Mensurations (mm, Light 1932) : longueur céphalique 1.26–1.38, largeur céphalique 1.14–1.26, hauteur céphalique 0.69–0.84, longueur de la mandibule droite 1.26–1.35, gauche 1.25–1.36, indice tête–mandibule 0.96–1.02."
+    },
+    {
+      "label": "Ailé",
+      "text": "Coloration générale brune, tête brun rougeâtre brillant, pronotum plus clair brun rouille ; bords latéraux céphaliques droits et parallèles ; postclypéus étroit et long, largeur inférieure au double de la longueur."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Répartie dans des déserts arides extrêmement chauds (par exemple à Lake Havasu City, Arizona, la température maximale atteint 52°C), descendant dans des couches de sol plus profondes et plus fraîches durant les périodes de chaleur extrême."
+    }
+  ]
+}

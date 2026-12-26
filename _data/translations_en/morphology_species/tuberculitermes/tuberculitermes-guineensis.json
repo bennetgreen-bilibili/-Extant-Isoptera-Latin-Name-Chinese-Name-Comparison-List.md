@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Silvestri (1914), originally described as Tuberculitermes bycanistes var. guineensis.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Slightly larger than typical T. bycanistes and distinguished by having 14-segmented soldier antennae (versus typically 13-segmented in T. bycanistes)."
+    },
+    {
+      "label": "Soldier",
+      "text": "Antennae 14-segmented, segment 2 slightly longer than 3, segment 3 slightly longer than 4, segment 5 slightly longer than 4. Body length 6 mm; head length 1.56 mm; head width 1.10 mm; mandible length 1.62 mm; antennal length 2.08 mm; hind tibia length 0.85 mm."
+    },
+    {
+      "label": "Worker",
+      "text": "Antennae 14-segmented. Body length 5 mm; head length 0.86 mm; head width 0.94 mm; antennal length 1.34 mm; hind tibia length 0.78 mm."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Twice collected at the base of Cubitermes mounds, nesting in small interconnected chambers and galleries. Soldiers accounted for roughly one per hundred workers."
+    }
+  ]
+}

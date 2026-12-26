@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Silvestri (1903) and Cristaldo et al. (2014).",
+  "sections": [
+    {
+      "label": "Alate",
+      "text": "Head and pronotum blackish-castaneous, abdomen castaneous dorsally and fulvescent ventrally, wings fuliginous. Head with a long, very narrow fenestra; antennae 15-segmented. Total length with wings 11.7 mm, body 6.5 mm, antennae 1.6 mm, head width 1.2 mm, forewing 9.5 mm, hindwing 9 mm. Queen length 8 mm, abdomen width 2.2 mm."
+    },
+    {
+      "label": "Soldier",
+      "text": "Head pale ochroleucous; antennae 14-segmented, 3rd article slightly shorter than 2nd, 4th slightly shorter than 3rd, 5th subequal to 3rd. Body length 5 mm, mandibles 2.3 mm."
+    },
+    {
+      "label": "Worker",
+      "text": "Antennae 14-segmented, 3rd article slightly more than half as long as 2nd, 4th half as long as 3rd. Body length 5 mm, head width 1.05 mm, abdomen width 1.5 mm."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Habits similar to I. fur; obligate inquiline living exclusively in nests of Constrictotermes cyphergaster within galleries separated from the host, typically restricted near the nest core and feeding on highly decomposed organic matter such as nest-wall linings. Behavioural assays show workers follow host trail pheromones yet avoid heterospecific whole-body extracts, consistent with conflict-avoiding cohabitation."
+    }
+  ]
+}

@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: 10 km S of Kinshasa (Leopoldvi
 distribution_zh: "非洲、刚果民主共和国"
 distribution_en: "Africa, Democratic Republic of the Congo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

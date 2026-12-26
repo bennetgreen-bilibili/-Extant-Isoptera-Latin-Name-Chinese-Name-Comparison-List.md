@@ -26,6 +26,7 @@ type_locality: "Peru: Puno: Chaquimayo [13.45S 70.4W]; Puno: Llinquipata [13.816
 distribution_zh: "秘鲁、新热带界、厄瓜多尔"
 distribution_en: "Peru, Neotropics, Ecuador"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

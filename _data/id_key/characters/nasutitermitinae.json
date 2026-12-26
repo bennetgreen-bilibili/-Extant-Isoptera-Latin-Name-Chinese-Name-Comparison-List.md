@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "象白蚁亚科（Nasutitermitinae）分属专业性状",
     "en": "Nasutitermitinae — Generic Diagnostic Characters",
-    "es": "Nasutitermitinae — Caracteres diagnósticos de géneros"
+    "es": "Nasutitermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Nasutitermitinae",
+    "fr": "Nasutitermitinae — Caractères diagnostiques génériques",
+    "pt": "Nasutitermitinae — Caracteres diagnósticos por gênero",
+    "de": "Nasutitermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "テングシロアリ亜科（Nasutitermitinae）属分類用専門形質",
+    "ar": "أسرة Nasutitermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Nasutitermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,56 +21,112 @@
       "caste": "soldier",
       "zh-CN": "兵蚁头壳与鼻",
       "en": "Soldier head & nasus",
-      "es": "Cabeza y nasus"
+      "es": "Cabeza y nasus",
+      "vi": "Bao đầu và vòi mũi mối lính",
+      "fr": "Tête et nasus du soldat",
+      "pt": "Cápsula cefálica e naso do soldado",
+      "de": "Kopfkapsel und Nasus des Soldaten",
+      "ja": "兵蟻の頭殻と鼻",
+      "ar": "محفظة رأس الجندي والخطم",
+      "hi": "सैनिक का सिर आवरण व सूँड"
     },
     {
       "id": "s_mandibles",
       "caste": "soldier",
       "zh-CN": "兵蚁退化上颚",
       "en": "Soldier vestigial mandibles",
-      "es": "Mandíbulas vestigiales"
+      "es": "Mandíbulas vestigiales",
+      "vi": "Hàm trên tiêu giảm mối lính",
+      "fr": "Mandibules vestigiales du soldat",
+      "pt": "Mandíbulas vestigiais do soldado",
+      "de": "Rückgebildete Mandibeln des Soldaten",
+      "ja": "兵蟻の退化大顎",
+      "ar": "الفكوك العلوية الأثرية للجندي",
+      "hi": "सैनिक के ह्रासित मैन्डिबल"
     },
     {
       "id": "s_setae",
       "caste": "soldier",
       "zh-CN": "兵蚁头毛被",
       "en": "Soldier head setae",
-      "es": "Setas de la cabeza"
+      "es": "Setas de la cabeza",
+      "vi": "Lông đầu mối lính",
+      "fr": "Pilosité céphalique du soldat",
+      "pt": "Pilosidade cefálica do soldado",
+      "de": "Kopfbehaarung des Soldaten",
+      "ja": "兵蟻の頭毛被",
+      "ar": "كساء شعر رأس الجندي",
+      "hi": "सैनिक के सिर का रोम-आवरण"
     },
     {
       "id": "s_castemorph",
       "caste": "soldier",
       "zh-CN": "兵蚁品级分化",
       "en": "Soldier caste morphism",
-      "es": "Morfismo de castas"
+      "es": "Morfismo de castas",
+      "vi": "Phân hóa đẳng cấp mối lính",
+      "fr": "Polymorphisme de la caste des soldats",
+      "pt": "Polimorfismo dos soldados",
+      "de": "Kastendifferenzierung der Soldaten",
+      "ja": "兵蟻の階級分化",
+      "ar": "تمايز طبقة الجنود",
+      "hi": "सैनिक जाति विभेदन"
     },
     {
       "id": "s_antennae",
       "caste": "soldier",
       "zh-CN": "兵蚁触角",
       "en": "Soldier antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Râu mối lính",
+      "fr": "Antennes du soldat",
+      "pt": "Antenas do soldado",
+      "de": "Fühler des Soldaten",
+      "ja": "兵蟻の触角",
+      "ar": "قرون استشعار الجندي",
+      "hi": "सैनिक के ऐन्टेना"
     },
     {
       "id": "w_head",
       "caste": "worker",
       "zh-CN": "工蚁触角",
       "en": "Worker antennae",
-      "es": "Antenas de la obrera"
+      "es": "Antenas de la obrera",
+      "vi": "Râu mối thợ",
+      "fr": "Antennes de l'ouvrier",
+      "pt": "Antenas do operário",
+      "de": "Fühler des Arbeiters",
+      "ja": "職蟻の触角",
+      "ar": "قرون استشعار العامل",
+      "hi": "श्रमिक के ऐन्टेना"
     },
     {
       "id": "w_legs",
       "caste": "worker",
       "zh-CN": "胫节端距式",
       "en": "Tibial spur formula",
-      "es": "Espolones tibiales"
+      "es": "Espolones tibiales",
+      "vi": "Công thức cựa đỉnh ống chân",
+      "fr": "Formule des éperons tibiaux",
+      "pt": "Fórmula de esporões tibiais",
+      "de": "Tibienspornformel",
+      "ja": "脛節端距式",
+      "ar": "صيغة الأشواك الطرفية للساق",
+      "hi": "टिबिया शीर्ष काँटा सूत्र"
     },
     {
       "id": "a_head",
       "caste": "alate",
       "zh-CN": "有翅成虫触角",
       "en": "Alate antennae",
-      "es": "Antenas del alado"
+      "es": "Antenas del alado",
+      "vi": "Râu mối cánh",
+      "fr": "Antennes de l'ailé",
+      "pt": "Antenas do alado",
+      "de": "Fühler des Geflügelten",
+      "ja": "有翅虫の触角",
+      "ar": "قرون استشعار الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के ऐन्टेना"
     }
   ],
   "characters": [
@@ -76,44 +139,93 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head shape",
-        "es": "Contorno de la cabeza"
+        "es": "Contorno de la cabeza",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "round",
           "zh-CN": "近圆形",
           "en": "Nearly round",
-          "es": "Casi redonda"
+          "es": "Casi redonda",
+          "vi": "Gần tròn",
+          "fr": "Presque ronde",
+          "pt": "Quase circular",
+          "de": "Nahezu rund",
+          "ja": "ほぼ円形",
+          "ar": "شبه دائري",
+          "hi": "लगभग गोलाकार"
         },
         {
           "id": "pear_shaped",
           "zh-CN": "梨形",
           "en": "Pyriform",
-          "es": "Piriforme"
+          "es": "Piriforme",
+          "vi": "Hình quả lê",
+          "fr": "Piriforme",
+          "pt": "Piriforme",
+          "de": "Birnenförmig (pyriform)",
+          "ja": "梨形",
+          "ar": "كمثري",
+          "hi": "नाशपाती जैसा"
         },
         {
           "id": "constricted_spherical",
           "zh-CN": "触角后缢缩，后部球状",
           "en": "Constricted behind antennae, posteriorly globose",
-          "es": "Constreñida tras las antenas"
+          "es": "Constreñida tras las antenas",
+          "vi": "Thắt lại sau râu, phần sau hình cầu",
+          "fr": "Étranglée derrière les antennes, partie postérieure globuleuse",
+          "pt": "Com constrição pós-antenal e região posterior globosa",
+          "de": "Hinter den Fühlern eingeschnürt, hinten kugelig",
+          "ja": "触角後方でくびれ、後部は球状",
+          "ar": "منقبض خلف قرون الاستشعار، والجزء الخلفي كروي",
+          "hi": "ऐन्टेना के पीछे संकुचित, पश्च भाग गोलाकार"
         },
         {
           "id": "elongate",
           "zh-CN": "长形",
           "en": "Elongate",
-          "es": "Alargada"
+          "es": "Alargada",
+          "vi": "Dài",
+          "fr": "Allongée",
+          "pt": "Alongada",
+          "de": "Länglich",
+          "ja": "長形",
+          "ar": "متطاول",
+          "hi": "लंबा"
         },
         {
           "id": "rectangular",
           "zh-CN": "长方形",
           "en": "Rectangular",
-          "es": "Rectangular"
+          "es": "Rectangular",
+          "vi": "Hình chữ nhật",
+          "fr": "Rectangulaire",
+          "pt": "Retangular",
+          "de": "Rechteckig",
+          "ja": "長方形",
+          "ar": "مستطيل",
+          "hi": "आयताकार"
         },
         {
           "id": "oval",
           "zh-CN": "卵形",
           "en": "Oval",
-          "es": "Ovalada"
+          "es": "Ovalada",
+          "vi": "Hình bầu dục",
+          "fr": "Ovoïde",
+          "pt": "Oval",
+          "de": "Eiförmig (oval)",
+          "ja": "卵形",
+          "ar": "بيضاوي",
+          "hi": "अंडाकार"
         }
       ]
     },
@@ -126,50 +238,106 @@
       "label": {
         "zh-CN": "鼻（额管）形态",
         "en": "Nasus form",
-        "es": "Forma del nasus"
+        "es": "Forma del nasus",
+        "vi": "Hình dạng vòi mũi (ống trán)",
+        "fr": "Forme du nasus (tube frontal)",
+        "pt": "Forma do naso (tubo frontal)",
+        "de": "Form des Nasus (Stirnrohr)",
+        "ja": "鼻（額管）の形態",
+        "ar": "شكل الخطم (الأنبوب الجبهي)",
+        "hi": "सूँड (ललाट नलिका) का आकार"
       },
       "states": [
         {
           "id": "long_cylindrical",
           "zh-CN": "长圆柱形",
           "en": "Long cylindrical",
-          "es": "Largo y cilíndrico"
+          "es": "Largo y cilíndrico",
+          "vi": "Hình trụ dài",
+          "fr": "Long cylindrique",
+          "pt": "Cilíndrico longo",
+          "de": "Lang zylindrisch",
+          "ja": "長い円筒形",
+          "ar": "أسطواني طويل",
+          "hi": "लंबी बेलनाकार"
         },
         {
           "id": "conical",
           "zh-CN": "锥形",
           "en": "Conical",
-          "es": "Cónico"
+          "es": "Cónico",
+          "vi": "Hình nón",
+          "fr": "Conique",
+          "pt": "Cônico",
+          "de": "Kegelförmig",
+          "ja": "円錐形",
+          "ar": "مخروطي",
+          "hi": "शंक्वाकार"
         },
         {
           "id": "broad_conical",
           "zh-CN": "宽锥形",
           "en": "Broad cone",
-          "es": "Cono ancho"
+          "es": "Cono ancho",
+          "vi": "Hình nón rộng",
+          "fr": "Large cône",
+          "pt": "Cônico largo",
+          "de": "Breit kegelförmig",
+          "ja": "広い円錐形",
+          "ar": "مخروطي عريض",
+          "hi": "चौड़ी शंक्वाकार"
         },
         {
           "id": "short_conical",
           "zh-CN": "短锥形",
           "en": "Short cone",
-          "es": "Cono corto"
+          "es": "Cono corto",
+          "vi": "Hình nón ngắn",
+          "fr": "Cône court",
+          "pt": "Cônico curto",
+          "de": "Kurz kegelförmig",
+          "ja": "短い円錐形",
+          "ar": "مخروطي قصير",
+          "hi": "छोटी शंक्वाकार"
         },
         {
           "id": "very_large",
           "zh-CN": "极粗大而长",
           "en": "Very large",
-          "es": "Muy grande"
+          "es": "Muy grande",
+          "vi": "Rất to khỏe và dài",
+          "fr": "Très épais et long",
+          "pt": "Extremamente espesso e longo",
+          "de": "Sehr kräftig und lang",
+          "ja": "極めて太く長い",
+          "ar": "ضخم جداً وطويل",
+          "hi": "अत्यंत मोटी व लंबी"
         },
         {
           "id": "absent",
           "zh-CN": "无鼻（头宽梨状）",
           "en": "Absent (head broadly pyriform)",
-          "es": "Ausente"
+          "es": "Ausente",
+          "vi": "Không có vòi mũi (đầu hình quả lê rộng)",
+          "fr": "Sans nasus (tête largement piriforme)",
+          "pt": "Sem naso (cabeça largo-piriforme)",
+          "de": "Kein Nasus (Kopf breit birnenförmig)",
+          "ja": "鼻なし（頭部は幅広い梨状）",
+          "ar": "بلا خطم (الرأس عريض كمثري)",
+          "hi": "सूँड अनुपस्थित (सिर चौड़ा नाशपाती जैसा)"
         },
         {
           "id": "long_conical",
           "zh-CN": "细长锥状",
           "en": "Long conical",
-          "es": "Cónico largo"
+          "es": "Cónico largo",
+          "vi": "Hình nón mảnh dài",
+          "fr": "Cône fin et allongé",
+          "pt": "Cônico delgado e alongado",
+          "de": "Lang und schlank kegelförmig",
+          "ja": "細長い円錐状",
+          "ar": "مخروطي نحيل طويل",
+          "hi": "पतली-लंबी शंक्वाकार"
         }
       ]
     },
@@ -182,32 +350,67 @@
       "label": {
         "zh-CN": "退化上颚端部",
         "en": "Vestigial mandible apex",
-        "es": "Ápice mandibular"
+        "es": "Ápice mandibular",
+        "vi": "Đỉnh hàm trên tiêu giảm",
+        "fr": "Apex des mandibules vestigiales",
+        "pt": "Ápice das mandíbulas vestigiais",
+        "de": "Spitze der rückgebildeten Mandibeln",
+        "ja": "退化大顎の先端",
+        "ar": "طرف الفكوك العلوية الأثرية",
+        "hi": "ह्रासित मैन्डिबल का सिरा"
       },
       "states": [
         {
           "id": "no_apex",
           "zh-CN": "无端尖",
           "en": "Without apical point",
-          "es": "Sin punta apical"
+          "es": "Sin punta apical",
+          "vi": "Không có mút nhọn",
+          "fr": "Sans pointe apicale",
+          "pt": "Sem ponta apical",
+          "de": "Ohne Apikalspitze",
+          "ja": "先端の尖りなし",
+          "ar": "بلا سن طرفية",
+          "hi": "शीर्ष नोक अनुपस्थित"
         },
         {
           "id": "pointed_tip",
           "zh-CN": "具明显端尖",
           "en": "With distinct apical point",
-          "es": "Con punta apical"
+          "es": "Con punta apical",
+          "vi": "Có mút nhọn rõ rệt",
+          "fr": "Avec pointe apicale distincte",
+          "pt": "Com ponta apical distinta",
+          "de": "Mit deutlicher Apikalspitze",
+          "ja": "明瞭な先端の尖りをもつ",
+          "ar": "بسن طرفية واضحة",
+          "hi": "स्पष्ट शीर्ष नोक युक्त"
         },
         {
           "id": "short_blunt",
           "zh-CN": "短小而钝，无尖刺",
           "en": "Short and blunt, without spine",
-          "es": "Corta y roma"
+          "es": "Corta y roma",
+          "vi": "Ngắn nhỏ và tù, không có gai nhọn",
+          "fr": "Court et obtus, sans pointe aiguë",
+          "pt": "Curtas e rombudas, sem espinho apical",
+          "de": "Kurz und stumpf, ohne spitzen Fortsatz",
+          "ja": "短小で鈍く、尖刺を欠く",
+          "ar": "قصير وكليل بلا شوكة",
+          "hi": "छोटा व भोथरा, नुकीली नोक नहीं"
         },
         {
           "id": "reduced_blunt",
           "zh-CN": "退化，侧向钝尖",
           "en": "Reduced, laterally blunt",
-          "es": "Reducida, roma lateral"
+          "es": "Reducida, roma lateral",
+          "vi": "Tiêu giảm, đầu bên tù",
+          "fr": "Réduit, à pointe obtuse latérale",
+          "pt": "Reduzidas, ponta lateral rombuda",
+          "de": "Rückgebildet, seitlich stumpf zugespitzt",
+          "ja": "退化し、側方に鈍く尖る",
+          "ar": "مختزل، ذو طرف جانبي كليل",
+          "hi": "ह्रासित, पार्श्व में भोथरी नोक"
         }
       ]
     },
@@ -220,38 +423,80 @@
       "label": {
         "zh-CN": "兵蚁头顶长刚毛",
         "en": "Soldier vertex setae",
-        "es": "Setas del vértice"
+        "es": "Setas del vértice",
+        "vi": "Lông cứng dài đỉnh đầu mối lính",
+        "fr": "Longues soies du vertex du soldat",
+        "pt": "Cerdas longas no vértice do soldado",
+        "de": "Lange Borsten auf dem Vertex des Soldaten",
+        "ja": "兵蟻頭頂の長剛毛",
+        "ar": "الشُعيرات الطويلة على قمة رأس الجندي",
+        "hi": "सैनिक के सिर शीर्ष पर लंबे शूक"
       },
       "states": [
         {
           "id": "many_long",
           "zh-CN": "多数长短不一的长刚毛",
           "en": "Many long setae of varied length",
-          "es": "Muchas setas largas"
+          "es": "Muchas setas largas",
+          "vi": "Nhiều lông cứng dài không đều nhau",
+          "fr": "Nombreuses longues soies de longueurs variées",
+          "pt": "Numerosas cerdas longas de comprimentos variados",
+          "de": "Viele lange Borsten unterschiedlicher Länge",
+          "ja": "長短さまざまな多数の長剛毛",
+          "ar": "العديد من الشُعيرات الطويلة المتفاوتة الطول",
+          "hi": "विभिन्न लंबाई के अनेक लंबे शूक"
         },
         {
           "id": "few_long",
           "zh-CN": "少数长刚毛",
           "en": "Few long setae",
-          "es": "Pocas setas largas"
+          "es": "Pocas setas largas",
+          "vi": "Ít lông cứng dài",
+          "fr": "Peu de longues soies",
+          "pt": "Poucas cerdas longas",
+          "de": "Wenige lange Borsten",
+          "ja": "少数の長剛毛",
+          "ar": "شُعيرات طويلة قليلة",
+          "hi": "कम संख्या में लंबे शूक"
         },
         {
           "id": "micro_only",
           "zh-CN": "仅微毛",
           "en": "Microtrichia only",
-          "es": "Solo microtriquias"
+          "es": "Solo microtriquias",
+          "vi": "Chỉ có lông mịn rất nhỏ",
+          "fr": "Uniquement des microtriches",
+          "pt": "Apenas microtriquias",
+          "de": "Nur Mikrohaare (Mikrotrichien)",
+          "ja": "微毛のみ",
+          "ar": "شُعيرات دقيقة فقط",
+          "hi": "केवल सूक्ष्म रोम"
         },
         {
           "id": "glabrous",
           "zh-CN": "几乎光裸",
           "en": "Nearly glabrous",
-          "es": "Casi glabra"
+          "es": "Casi glabra",
+          "vi": "Gần như nhẵn không lông",
+          "fr": "Presque glabre",
+          "pt": "Quase glabra",
+          "de": "Nahezu kahl",
+          "ja": "ほぼ無毛",
+          "ar": "يكاد يكون أملس عارياً من الشعر",
+          "hi": "लगभग रोम-रहित"
         },
         {
           "id": "glandular",
           "zh-CN": "中空腺刚毛",
           "en": "Hollow glandular setae",
-          "es": "Setas glandulares huecas"
+          "es": "Setas glandulares huecas",
+          "vi": "Lông cứng tuyến rỗng",
+          "fr": "Soies glandulaires creuses",
+          "pt": "Cerdas glandulares ocas",
+          "de": "Hohle Drüsenborsten",
+          "ja": "中空の腺剛毛",
+          "ar": "شُعيرات غدية جوفاء",
+          "hi": "खोखले ग्रंथिल शूक"
         }
       ]
     },
@@ -264,32 +509,67 @@
       "label": {
         "zh-CN": "兵蚁品级",
         "en": "Soldier caste morphism",
-        "es": "Morfismo de las castas"
+        "es": "Morfismo de las castas",
+        "vi": "Đẳng cấp mối lính",
+        "fr": "Polymorphisme des soldats",
+        "pt": "Morfismo da casta de soldados",
+        "de": "Soldatenkasten",
+        "ja": "兵蟻の階級",
+        "ar": "تعدّد أشكال الجنود",
+        "hi": "सैनिक जाति"
       },
       "states": [
         {
           "id": "monomorphic",
           "zh-CN": "单型",
           "en": "Monomorphic",
-          "es": "Monomórfico"
+          "es": "Monomórfico",
+          "vi": "Đơn hình",
+          "fr": "Monomorphe",
+          "pt": "Monomórfica",
+          "de": "Monomorph",
+          "ja": "単型",
+          "ar": "أحادي الشكل",
+          "hi": "एकरूपी"
         },
         {
           "id": "dimorphic",
           "zh-CN": "二型",
           "en": "Dimorphic",
-          "es": "Dimórfico"
+          "es": "Dimórfico",
+          "vi": "Nhị hình",
+          "fr": "Dimorphe",
+          "pt": "Dimórfica",
+          "de": "Dimorph",
+          "ja": "二型",
+          "ar": "ثنائي الشكل",
+          "hi": "द्विरूपी"
         },
         {
           "id": "mono_or_dimorphic",
           "zh-CN": "单型或二型",
           "en": "Monomorphic or dimorphic",
-          "es": "Monomórfico o dimórfico"
+          "es": "Monomórfico o dimórfico",
+          "vi": "Đơn hình hoặc nhị hình",
+          "fr": "Monomorphe ou dimorphe",
+          "pt": "Monomórfica ou dimórfica",
+          "de": "Monomorph oder dimorph",
+          "ja": "単型または二型",
+          "ar": "أحادي أو ثنائي الشكل",
+          "hi": "एकरूपी या द्विरूपी"
         },
         {
           "id": "trimorphic",
           "zh-CN": "三型",
           "en": "Trimorphic",
-          "es": "Trimórfico"
+          "es": "Trimórfico",
+          "vi": "Tam hình",
+          "fr": "Trimorphe",
+          "pt": "Trimórfica",
+          "de": "Trimorph",
+          "ja": "三型",
+          "ar": "ثلاثي الشكل",
+          "hi": "त्रिरूपी"
         }
       ]
     },
@@ -302,7 +582,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -315,7 +602,14 @@
       "label": {
         "zh-CN": "工蚁触角节数",
         "en": "Worker antennal segments",
-        "es": "Segmentos antenales de la obrera"
+        "es": "Segmentos antenales de la obrera",
+        "vi": "Số đốt râu mối thợ",
+        "fr": "Nombre d'articles antennaires de l'ouvrier",
+        "pt": "Número de segmentos antenais do operário",
+        "de": "Fühlergliederzahl des Arbeiters",
+        "ja": "職蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار العامل",
+        "hi": "श्रमिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -328,20 +622,41 @@
       "label": {
         "zh-CN": "胫节端距式",
         "en": "Tibial spur formula",
-        "es": "Fórmula de espolones"
+        "es": "Fórmula de espolones",
+        "vi": "Công thức cựa đỉnh ống chân",
+        "fr": "Formule des éperons tibiaux",
+        "pt": "Fórmula de esporões tibiais",
+        "de": "Tibienspornformel",
+        "ja": "脛節端距式",
+        "ar": "صيغة الأشواك الطرفية للساق",
+        "hi": "टिबिया शीर्ष काँटा सूत्र"
       },
       "states": [
         {
           "id": "2_2_2",
           "zh-CN": "2:2:2",
           "en": "2:2:2",
-          "es": "2:2:2"
+          "es": "2:2:2",
+          "vi": "2:2:2",
+          "fr": "2:2:2",
+          "pt": "2:2:2",
+          "de": "2:2:2",
+          "ja": "2:2:2",
+          "ar": "2:2:2",
+          "hi": "2:2:2"
         },
         {
           "id": "3_2_2",
           "zh-CN": "3:2:2",
           "en": "3:2:2",
-          "es": "3:2:2"
+          "es": "3:2:2",
+          "vi": "3:2:2",
+          "fr": "3:2:2",
+          "pt": "3:2:2",
+          "de": "3:2:2",
+          "ja": "3:2:2",
+          "ar": "3:2:2",
+          "hi": "3:2:2"
         }
       ]
     },
@@ -354,7 +669,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     }

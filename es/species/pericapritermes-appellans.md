@@ -26,6 +26,7 @@ type_locality: "Guinea: Mamou"
 distribution_zh: "西非科特迪瓦、加纳、几内亚、尼日利亚、塞拉利昂"
 distribution_en: "West Africa, Côte d'Ivoire, Ghana, Guinea, Nigeria, Sierra Leone"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

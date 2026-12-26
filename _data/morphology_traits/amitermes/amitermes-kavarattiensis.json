@@ -1,24 +1,54 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
-   "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+   "color": [
+    "头壳淡黄至褐色，近长方形，后部较宽；",
+    "触角淡黄色、14 节；"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "上颚强烈内弯、内缘凹入，各具 1 枚略向后指的缘齿；"
+   ],
+   "measurements": [
+    "全长 5.9–6.2 mm。",
+    "量度（mm，括号内为正模）：头长 1.20–1.50（1.45），最大头宽 1.02–1.15（1.10），最小头宽 0.80–0.89（0.85），上颚长 0.67–0.85（0.75）。"
+   ],
+   "postmentum": [
+    "后颏棍棒状；"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，后叶大于前叶。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "头壳背面观圆形、淡色；",
+    "触角淡黄色、14 节；"
+   ],
+   "head": [
+    "头壳背面观圆形、淡色；"
+   ],
+   "mandibles": [
+    "左上颚第 1 缘齿大于第 2 缘齿，末缘齿近端隐于磨板之后，右上颚具 2 齿；"
+   ],
+   "measurements": [
+    "全长 4.8–5.8 mm（正模工蚁 5.5 mm）。",
+    "量度（mm）：头长 0.91–1.15（1.15），最大头宽 1.02–1.14（1.10），上颚长 0.37–0.43（0.40）。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形。"
    ]
   }
  },
- "diagnosis": [],
+ "diagnosis": [
+  "近缘于俾路支弓白蚁（Amitermes baluchistanicus）与贝氏弓白蚁（A. belli），但本种兵蚁体型相对较大，且上颚弯曲度、内缘齿位及齿下呈凹弧状轮廓具稳定差异。"
+ ],
  "genus": "amitermes",
  "latin": "Amitermes kavarattiensis",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Sengupta R., Rajmohana K. & Amina P. 2022. A new species of Amitermes Silvestri (Blattodea: Isoptera: Termitidae: Amitermitinae) from Lakshadweep Islands, India, with a key to the Oriental species. Oriental Insects. https://doi.org/10.1080/00305316.2022.2076262",
+  "id": "S2190",
+  "locator": "original description"
  },
  "status": "ok",
  "zh": "卡瓦拉蒂弓白蚁"

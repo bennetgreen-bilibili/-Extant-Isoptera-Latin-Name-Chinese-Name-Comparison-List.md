@@ -1,0 +1,17 @@
+{
+  "note": "Compilado a partir de Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Pequeña especie perteneciente al grupo de válvula entérica bilobatus (especie válida; lectotipo: macho alado de KwaZulu-Natal). La válvula entérica carece de espátulas, los cojines principales presentan muy pocas setas de soporte laterales (≤ 6 por lado) y las espinas de los cojines secundarios suelen estar dispersas irregularmente, lo que permite distinguirla de otros grupos de válvula entérica del género."
+    },
+    {
+      "label": "Obrero",
+      "text": "La obrera presenta una válvula entérica de tipo básico (grupo bilobatus, sin espátulas): 6 cojines principales (PC) dispuestos de forma similar, aproximadamente triangulares, más anchos cerca del extremo aguas arriba, con bordes laterales estrechándose gradualmente hacia aguas abajo hasta volverse casi paralelos en la zona setosa; válvula entérica de simetría hexarradial a trirradial, siendo los cojines principales impares a menudo ligeramente más largos que los pares (en algunos especímenes PC1 es más largo que PC3 y PC5, tendiendo a la simetría bilateral). Los cojines principales impares constan de 3 segmentos: zona espinosa larga aguas arriba (38%–58% de la longitud total), con espinas relativamente robustas; zona espinosa corta media (8%–15% de la longitud total), con espinas algo más débiles y 3–6 setas de soporte laterales fusiformes por lado apoyadas contra la membrana en embudo; zona setosa larga aguas abajo (27%–49% de la longitud total), con 15–50 setas cortas rectas o curvadas y unas pocas setas ganchudas. Cojines secundarios (SC) anchos aguas arriba y claramente estrechados aguas abajo, con espinas más débiles aguas arriba (en la mayoría de las especies dispersas irregularmente y parcialmente ausentes) y setas cortas aguas abajo."
+    },
+    {
+      "label": "Soldado",
+      "text": "Los cojines principales de la válvula entérica del soldado casi carecen de contorno o son inconspicuos, con setas de soporte laterales muy cortas o ausentes y solo unas pocas setas en el extremo aguas abajo; los cojines secundarios son similares a los de la obrera pero con espinas más débilmente desarrolladas."
+    }
+  ]
+}

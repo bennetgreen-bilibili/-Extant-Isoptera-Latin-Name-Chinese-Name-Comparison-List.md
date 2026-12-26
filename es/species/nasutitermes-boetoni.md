@@ -26,6 +26,7 @@ type_locality: "Indonesia: Sulawesi: Boeton"
 distribution_zh: "印度尼西亚"
 distribution_en: "Indonesia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "microtermes",
  "latin": "Microtermes grassei",
- "source": {},
+ "source": {
+  "citation": "Ndiaye, A. B., Ndiaye, A. & Roy, V. 2019. Diversity of Termites in Three Protected Areas of The Gambia (West Africa). Insects 10(5): 122.",
+  "id": "S0346",
+  "locator": "Tables 2–5"
+ },
  "status": "no_source",
  "zh": "格拉塞小白蚁"
 }

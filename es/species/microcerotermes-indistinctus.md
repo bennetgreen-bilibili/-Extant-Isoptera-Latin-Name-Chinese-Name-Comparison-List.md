@@ -26,6 +26,7 @@ type_locality: "Brasil: Mato Grosso: Ribeirão Cascalheira, Base Camp, Xavantina
 distribution_zh: "新热带界、巴西、法属圭亚那、特立尼达和多巴哥、委内瑞拉"
 distribution_en: "Neotropics, Brazil, French Guiana, Trinidad and Tobago, Venezuela"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

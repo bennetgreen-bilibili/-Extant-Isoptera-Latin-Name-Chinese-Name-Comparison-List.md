@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "澳白蚁科（Mastotermitidae）科属确认性状",
     "en": "Mastotermitidae — Diagnostic Characters",
-    "es": "Mastotermitidae — Caracteres diagnósticos"
+    "es": "Mastotermitidae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận họ/chi họ Mastotermitidae",
+    "fr": "Mastotermitidae — Caractères diagnostiques",
+    "pt": "Mastotermitidae — Caracteres diagnósticos da família/gênero",
+    "de": "Mastotermitidae — Bestätigungsmerkmale auf Familien- und Gattungsebene",
+    "ja": "ムカシシロアリ科（Mastotermitidae）科属確認形質",
+    "ar": "فصيلة Mastotermitidae — الصفات التشخيصية للفصيلة والجنس",
+    "hi": "Mastotermitidae कुल के कुल-वंश पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -13,21 +20,42 @@
       "caste": "alate",
       "zh-CN": "翅脉与翅膜",
       "en": "Wings & venation",
-      "es": "Alas y venación"
+      "es": "Alas y venación",
+      "vi": "Gân cánh và màng cánh",
+      "fr": "Nervation et membrane alaires",
+      "pt": "Venação e membrana alar",
+      "de": "Flügeläderung und Flügelmembran",
+      "ja": "翅脈と翅膜",
+      "ar": "الأجنحة وتعريقها",
+      "hi": "पंख शिराविन्यास व पंख झिल्ली"
     },
     {
       "id": "soldier_core",
       "caste": "soldier",
       "zh-CN": "兵蚁特征",
       "en": "Soldier characters",
-      "es": "Caracteres del soldado"
+      "es": "Caracteres del soldado",
+      "vi": "Đặc điểm mối lính",
+      "fr": "Caractères du soldat",
+      "pt": "Caracteres do soldado",
+      "de": "Merkmale des Soldaten",
+      "ja": "兵蟻の特徴",
+      "ar": "صفات الجندي",
+      "hi": "सैनिक के लक्षण"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -40,14 +68,28 @@
       "label": {
         "zh-CN": "后翅臀叶（Anal lobe）",
         "en": "Hindwing anal lobe",
-        "es": "Lóbulo anal del ala posterior"
+        "es": "Lóbulo anal del ala posterior",
+        "vi": "Thùy hậu môn cánh sau (Anal lobe)",
+        "fr": "Lobe anal de l'aile postérieure",
+        "pt": "Lobo anal da asa posterior (Anal lobe)",
+        "de": "Anallappen des Hinterflügels",
+        "ja": "後翅の臀葉（Anal lobe）",
+        "ar": "الفص الشرجي للجناح الخلفي (Anal lobe)",
+        "hi": "पश्चपंख की गुदा पाली (Anal lobe)"
       },
       "states": [
         {
           "id": "developed",
           "zh-CN": "发达（现存白蚁中独有）",
           "en": "Well-developed (unique among extant termites)",
-          "es": "Bien desarrollado (único entre termitas actuales)"
+          "es": "Bien desarrollado (único entre termitas actuales)",
+          "vi": "Phát triển (độc nhất ở mối hiện sinh)",
+          "fr": "Bien développé (unique parmi les termites actuels)",
+          "pt": "Bem desenvolvido (exclusivo entre as térmitas viventes)",
+          "de": "Gut entwickelt (einzigartig unter den rezenten Termiten)",
+          "ja": "発達する（現生シロアリ中で唯一）",
+          "ar": "متطوّر (فريد بين النمل الأبيض الحي)",
+          "hi": "सुविकसित (जीवित दीमकों में अद्वितीय)"
         }
       ]
     },
@@ -60,14 +102,28 @@
       "label": {
         "zh-CN": "前翅肩缝弧度",
         "en": "Forewing humeral suture curvature",
-        "es": "Curvatura de la sutura humeral anterior"
+        "es": "Curvatura de la sutura humeral anterior",
+        "vi": "Độ cong đường khâu vai cánh trước",
+        "fr": "Courbure de la suture humérale de l'aile antérieure",
+        "pt": "Curvatura da sutura humeral da asa anterior",
+        "de": "Krümmung der Humeralsutur des Vorderflügels",
+        "ja": "前翅の翅縫の弧度",
+        "ar": "تقوّس الدرز الكتفي للجناح الأمامي",
+        "hi": "अग्रपंख की स्कंध सीवन की वक्रता"
       },
       "states": [
         {
           "id": "strongly_convex",
           "zh-CN": "明显弧状凸出",
           "en": "Strongly arched / convex",
-          "es": "Fuertemente arqueada / convexa"
+          "es": "Fuertemente arqueada / convexa",
+          "vi": "Lồi cong hình cung rõ rệt",
+          "fr": "Nettement arquée / convexe",
+          "pt": "Fortemente arqueada e convexa",
+          "de": "Deutlich bogenförmig konvex",
+          "ja": "明瞭に弧状に突出",
+          "ar": "بارز ومقوّس بوضوح",
+          "hi": "स्पष्ट चापाकार उभरी हुई"
         }
       ]
     },
@@ -80,14 +136,28 @@
       "label": {
         "zh-CN": "前翅中脉位置",
         "en": "Forewing media (M) position",
-        "es": "Posición de la vena media (M)"
+        "es": "Posición de la vena media (M)",
+        "vi": "Vị trí gân giữa (M) cánh trước",
+        "fr": "Position de la nervure médiane (M) de l'aile antérieure",
+        "pt": "Posição da veia média na asa anterior",
+        "de": "Lage der Media (M) im Vorderflügel",
+        "ja": "前翅中脈の位置",
+        "ar": "موضع العرق المتوسط في الجناح الأمامي",
+        "hi": "अग्रपंख की मध्य शिरा की स्थिति"
       },
       "states": [
         {
           "id": "near_rs",
           "zh-CN": "靠近径分脉（Rs）、远离前肘脉",
           "en": "Close to Rs, far from CuA",
-          "es": "Cercana a Rs, alejada de CuA"
+          "es": "Cercana a Rs, alejada de CuA",
+          "vi": "Gần gân nhánh quay (Rs), xa gân khuỷu trước",
+          "fr": "Proche du secteur radial (Rs), éloignée du cubitus antérieur",
+          "pt": "Próxima do setor radial (Rs), afastada da cubital anterior",
+          "de": "Nahe am Radialsektor (Rs), weit vom Cubitus anterior entfernt",
+          "ja": "径分脈（Rs）に近く、前肘脈から離れる",
+          "ar": "قريب من القطاع الكعبري (Rs) وبعيد عن العرق الزندي الأمامي",
+          "hi": "रेडियल सेक्टर (Rs) के निकट व क्युबिटल शिरा से दूर"
         }
       ]
     },
@@ -100,14 +170,28 @@
       "label": {
         "zh-CN": "兵蚁跗节与上颚",
         "en": "Soldier tarsi & mandibles",
-        "es": "Tarsos y mandíbulas"
+        "es": "Tarsos y mandíbulas",
+        "vi": "Bàn chân và hàm trên mối lính",
+        "fr": "Tarses et mandibules du soldat",
+        "pt": "Tarsos e mandíbulas do soldado",
+        "de": "Tarsen und Mandibeln des Soldaten",
+        "ja": "兵蟻の跗節と大顎",
+        "ar": "رسغ الجندي وفكوكه العلوية",
+        "hi": "सैनिक का टार्सस व मैन्डिबल"
       },
       "states": [
         {
           "id": "5_seg_robust",
           "zh-CN": "跗节 5 节，头宽大无囟，上颚短粗具强缘齿",
           "en": "5-segmented tarsi, no fontanelle, robust toothed mandibles",
-          "es": "Tarsos de 5 segmentos, sin fontanela, mandíbulas robustas"
+          "es": "Tarsos de 5 segmentos, sin fontanela, mandíbulas robustas",
+          "vi": "Bàn chân 5 đốt, đầu rộng lớn không có lỗ trán, hàm trên ngắn khỏe có răng biên lớn",
+          "fr": "Tarses de 5 articles, tête large sans fontanelle, mandibules courtes et robustes à fortes dents marginales",
+          "pt": "Tarsos com 5 segmentos, cabeça larga sem fontanela, mandíbulas curtas e robustas com fortes dentes marginais",
+          "de": "Tarsen 5-gliedrig, Kopf breit ohne Fontanelle, Mandibeln kurz und kräftig mit starken Marginalzähnen",
+          "ja": "跗節 5 節、頭部は幅広く泉孔なし、大顎は短太で強い縁歯をもつ",
+          "ar": "الرسغ من 5 عقل، الرأس عريض كبير بلا يافوخ، والفكوك قصيرة غليظة ذات أسنان هامشية قوية",
+          "hi": "टार्सस 5-खंडीय, सिर चौड़ा-बड़ा व फॉन्टेनेल-रहित, मैन्डिबल छोटे-मजबूत व शक्तिशाली उपांत दांतों युक्त"
         }
       ]
     },
@@ -120,14 +204,28 @@
       "label": {
         "zh-CN": "工蚁跗节与品级",
         "en": "Worker tarsi & caste",
-        "es": "Tarsos y casta de la obrera"
+        "es": "Tarsos y casta de la obrera",
+        "vi": "Bàn chân và đẳng cấp mối thợ",
+        "fr": "Tarses et caste de l'ouvrier",
+        "pt": "Tarsos e casta do operário",
+        "de": "Tarsen und Kaste des Arbeiters",
+        "ja": "職蟻の跗節と階級",
+        "ar": "رسغ العامل وطبقته",
+        "hi": "श्रमिक का टार्सस व जाति"
       },
       "states": [
         {
           "id": "true_worker_5_tarsi",
           "zh-CN": "真工蚁，跗节 5 节，无囟，具发达咀嚼上颚",
           "en": "True worker, 5-segmented tarsi, no fontanelle",
-          "es": "Obrera verdadera, tarsos de 5 segmentos"
+          "es": "Obrera verdadera, tarsos de 5 segmentos",
+          "vi": "Mối thợ thực sự, bàn chân 5 đốt, không có lỗ trán, hàm trên nhai phát triển",
+          "fr": "Vrai ouvrier, tarses de 5 articles, sans fontanelle, mandibules broyeuses développées",
+          "pt": "Operário verdadeiro, tarsos com 5 segmentos, sem fontanela, mandíbulas mastigadoras desenvolvidas",
+          "de": "Echter Arbeiter, Tarsen 5-gliedrig, ohne Fontanelle, mit gut entwickelten Kaumandibeln",
+          "ja": "真の職蟻、跗節 5 節、泉孔なし、発達した咀嚼型大顎をもつ",
+          "ar": "عامل حقيقي، الرسغ من 5 عقل، بلا يافوخ، ذو فكوك علوية مضغية متطوّرة",
+          "hi": "वास्तविक श्रमिक, टार्सस 5-खंडीय, फॉन्टेनेल-रहित, विकसित चबाने वाले मैन्डिबल युक्त"
         }
       ]
     }

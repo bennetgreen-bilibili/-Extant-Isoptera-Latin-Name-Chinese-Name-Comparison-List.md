@@ -26,6 +26,7 @@ type_locality: "South Africa: Zululand: Somkele"
 distribution_zh: "非洲南部、南非、刚果民主共和国"
 distribution_en: "southern Africa, South Africa, Democratic Republic of the Congo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

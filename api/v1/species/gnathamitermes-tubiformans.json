@@ -32,18 +32,14 @@
  "isTypeSpecies": false,
  "latin": "Gnathamitermes tubiformans",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
-    "head": [
-     "上颚基部起于头部前侧角附近、内缘光滑。"
-    ],
     "mandibles": [
-     "上颚直、仅端部弯曲，与头等长或更长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "头卵形，上颚近与头等长（头—上颚指数 0.85–0.87），内缘中部附近具 1 枚小齿（右齿指数 0.47，明显较北美其他同属种靠前）。"
     ],
     "measurements": [
-     "头宽小于 1.4 mm，上颚较窄、通常长于头宽；"
+     "量度（mm，n=3，Light 1930）：头长 1.33–1.43（均 1.38），头最大宽 1.18–1.24（均 1.21），头最小宽 0.98–1.10（均 1.04），上颚长 1.16–1.24（均 1.21），前胸背板宽 0.76–0.81（均 0.78），头指数 0.87–0.88。"
     ]
    }
   },
@@ -51,9 +47,9 @@
   "genus": "gnathamitermes",
   "latin": "Gnathamitermes tubiformans",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 24 & 25, pp. 10–11"
+   "citation": "Light S. F. 1932. Contribution toward a revision of the American species of Amitermes Silvestri. Univ. Calif. Publ. Entomol. 5(17): 355–414.",
+   "id": "S2221",
+   "locator": "p. 195 (1930) & p. 391 (1932)"
   },
   "status": "ok",
   "zh": "管形颚钩白蚁"

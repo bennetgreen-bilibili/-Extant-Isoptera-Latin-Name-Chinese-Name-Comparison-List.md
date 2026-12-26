@@ -1,10 +1,54 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "头与触角被毛不如 Odontotermes aurora 致密。"
+   ],
+   "color": [
+    "背面连头部深褐色（非黄红色）；"
+   ],
+   "eyes": [
+    "单眼小、宽卵形，距复眼恰等于其长径；"
+   ],
+   "measurements": [
+    "量度（mm）：翅展 46–50，连翅长 26–28，前翅长 21.5–23、宽 5.5–6，体连头长 11。"
+   ],
+   "pilosity": [
+    "头与触角被毛不如 Odontotermes aurora 致密。"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央具极明显凹刻；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角第 3 节与第 4 节等大（不像后者第 4 节略小于第 3 节）。"
+   ],
+   "measurements": [
+    "量度（mm）：体长 4.5，头连上颚长 2.5，头宽 1。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 17 节，第 3 节最小，第 4 节与第 5 节等长；"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央深凹刻。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫极近桑给巴尔的 Odontotermes aurora，但背面与头深褐色、头略小且眼间更窄（65:70）、前胸背板前缘中凹更深、头部被毛更疏；",
+  "兵蚁极近食粪土白蚁（O. stercorivorus），但体型更小且触角第 3、4 节等大。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes scrutor",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1907. Über eine Termitensammlung aus Kongo. Entomologisk Tidskrift 28(4): 233–250.",
+  "id": "S2120",
+  "locator": "p. 240"
+ },
+ "status": "ok",
  "zh": "探索土白蚁"
 }

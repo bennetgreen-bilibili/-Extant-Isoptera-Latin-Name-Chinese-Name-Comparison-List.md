@@ -23,6 +23,7 @@ type_locality: "Democratic Republic of the Congo: Uele Forest: Tora, Yebo"
 distribution_zh: "刚果民主共和国、肯尼亚、乌干达"
 distribution_en: "Democratic Republic of the Congo, Kenya, Uganda"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

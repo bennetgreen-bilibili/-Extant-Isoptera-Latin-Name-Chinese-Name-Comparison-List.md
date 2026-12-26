@@ -1,10 +1,17 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "澳大利亚昆士兰凯恩斯发现的隐存种，与虹翅树白蚁（Glyptotermes iridipennis）构成物种复合群。",
+  "兵蚁外部形态及量度与 G. iridipennis 难以区分，需依据原始繁殖蚁（有翅成虫/蚁王蚁后）的形态特征及线粒体细胞色素 c 氧化酶亚基 II（COII）基因序列与澳大利亚其他树白蚁属物种稳定鉴别。"
+ ],
  "genus": "glyptotermes",
  "latin": "Glyptotermes matsuurai",
- "source": {},
+ "source": {
+  "citation": "Yashiro, T. & Lo, N. 2024. A new cryptic species of Australian Glyptotermes (Isoptera: Kalotermitidae) discovered by effective use of morphological characteristics of primary reproductives. Austral Entomology 63(1): 4–11.",
+  "id": "S2152",
+  "locator": "pp. 4–11"
+ },
  "status": "no_source",
  "zh": "松浦树白蚁"
 }

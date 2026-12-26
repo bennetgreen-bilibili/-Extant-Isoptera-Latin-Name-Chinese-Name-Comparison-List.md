@@ -26,6 +26,7 @@ type_locality: "Bahamas: Eleuthera Island: North Bluff"
 distribution_zh: "巴哈马"
 distribution_en: "Bahamas"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

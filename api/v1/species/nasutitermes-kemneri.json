@@ -31,7 +31,63 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes kemneri",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2—4 节长度几相等，第 5 节略短于第 4 节；"
+    ],
+    "color": [
+     "头栗褐色，余部背面砖红色、腹面黄锈褐色；"
+    ],
+    "head": [
+     "头近圆形，象鼻颇长、向端部渐细；"
+    ],
+    "legs": [
+     "胫节腹面具多枚小刺、背面具 4—5 根长刚毛及 2 枚端距。"
+    ],
+    "measurements": [
+     "量度：体长 4.5 mm，头长 1.6 mm，头宽 1.1 mm，鼻长 0.6 mm，触角长 1.5 mm，后足胫节长 1.6 mm。"
+    ],
+    "pilosity": [
+     "各节背面具后缘刚毛列，腹面具颇长毛及后缘刚毛列。",
+     "胫节腹面具多枚小刺、背面具 4—5 根长刚毛及 2 枚端距。"
+    ],
+    "pronotum": [
+     "前胸背板上翘前叶小而宽、侧角圆；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节，第 3 节较细且略短于第 2 节，第 4 节稍长于第 3 节，第 5 节略短于第 4 节；"
+    ],
+    "color": [
+     "头栗砖褐色、头缝污乳白色，躯体背面淡黄褐色、腹面污乳白色，腹部常因食物而呈暗斑。"
+    ],
+    "measurements": [
+     "量度：体长 5 mm，头宽 1.15 mm，腹宽 1.6 mm，后足胫节长 1 mm。"
+    ],
+    "pronotum": [
+     "前胸背板上翘前叶颇大、中央具凹刻、两侧微圆。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头栗褐色、近圆形，象鼻颇长且向端渐细，触角 14 节、第 2—4 节近等长；",
+   "体长 4.5 mm，头长（连鼻）1.6 mm，头宽 1.1 mm，鼻长 0.6 mm，后足胫节长 1.6 mm；",
+   "工蚁触角 15 节，头宽 1.15 mm。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes kemneri",
+  "source": {
+   "citation": "Silvestri, F. 1903. Contribuzione alla conoscenza dei termitidi e termitofili dell' America meridionale. Redia 1: 1–234.",
+   "id": "S0895",
+   "locator": "pp. 83–84 (pl. 4 figs. 159–161), 135 (as Eutermes arenarius)"
+  },
+  "status": "ok",
+  "zh": "凯姆勒象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-kemneri/",
  "rank": "species",
  "subspecies": [],

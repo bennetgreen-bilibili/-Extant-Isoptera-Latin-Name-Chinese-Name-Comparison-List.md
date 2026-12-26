@@ -27,7 +27,26 @@
  },
  "isTypeSpecies": false,
  "latin": "Kalotermes aemulus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "mandibles": [
+     "兵蚁右上颚长（上颚尖至下关节突末端）与其端齿长（上颚尖至第一边齿尖）之比为 2.55–3.13，此比值为区分该种与同域分布的希尔木白蚁（K. hilli，2.10–2.60）最可靠的形态特征。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "kalotermes",
+  "latin": "Kalotermes aemulus",
+  "source": {
+   "citation": "Perry D.H., Watson J.A.L., Bunn S.E., Black R. 1985. Guide to the termites (Isoptera) from the extreme south-west of Western Australia. Journal of the Royal Society of Western Australia 67(2): 66–78.",
+   "id": "S2172",
+   "locator": "p. 72 (citing Sewell & Gay 1978)"
+  },
+  "status": "ok",
+  "zh": "竞争木白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-aemulus/",
  "rank": "species",
  "subspecies": [],

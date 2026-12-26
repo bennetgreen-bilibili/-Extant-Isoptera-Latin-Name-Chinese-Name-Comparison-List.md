@@ -1,0 +1,9 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/termitinae.jpg\" alt=\"Termes hispaniolae ヒスパニオラシロアリ\" loading=\"lazy\">\n  <figcaption><i>Termes hispaniolae</i> ヒスパニオラシロアリ · 撮影 <a href=\"https://www.inaturalist.org/observations/104975694\">tobiasrunge</a> · <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.zh\">CC BY-NC 4.0</a>（iNaturalist、リサイズ済み）</figcaption>\n</figure>",
+  "paragraphs": [
+    "Termitinae 亜科は Termitidae 科と同時に Latreille により 1802 年に設立され、模式属は Termes Linnaeus, 1758。本目録には 23 属 107 種を収録する。",
+    "本亜科の大多数の種の兵蟻は咀嚼型である：兵蟻の大顎は伸長し歯は少なく大きいが、咬みつきや切断によって外敵を防ぐ。なかでも Capritermes 属などは大顎が左右非対称で「弾き顎」方式により高速で侵入者を傷つける。Termes marjoriae のような対称弾き顎のタイプもある。分布は 4 大区系に要約される：オーストラリア区が 1 大分布区系で 10 余属が主にオーストラリアに産し（一部はパプアニューギニア、ソロモン諸島に及ぶ）；新熱帯区がもう 1 つの大分布区系でメキシコ〜南米に広く分布する；旧熱帯区にも代表を持つ；東洋区は Termes 属の少数種のみ（マレーシア、インドネシア、タイ、ベトナム、シンガポールおよび中国広東・雲南景洪）。食性は木食と土壌腐植食が主。Inquilinitermes 属は寄居性（inquiline）群で、他の Termes 属の巣内に生息する。職蟻の左大顎端歯は第 1・2 縁歯の和より長いかわずかに短く、右大顎第 2 縁歯は退化または欠如し後縁は平坦直線的。2 対のマルピーギ管は 1 個の共用結節に合一して混合部に連なり、腸弁（P2）は腹部左側に位置する（Cornicapritermes 属のみ例外で、回腸が腹面でループを作り腸弁が右側に位置する）。兵蟻の頭部はほぼ長方形で、額突起の大きさは属により異なる。(3)",
+    "摂食機能群上、本亜科は第 II 摂食群（腐朽木食性）と第 III 摂食群（土—木界面および腐植質食性、Donovan et al., 2001）を網羅し、そのうち多くの Termes 属種およびすべての Inquilinitermes 属種は専性的または兼性的寄居生活を送り、他のシロアリの蟻塚内に生息して宿主巣壁の有機物を摂食する。防御生物力学上、高速度撮影研究によればパナマシロアリ Termes panamaensis の兵蟻は細長い対称大顎を互いに押し当てて弾性位置エネルギーを蓄え、解放弾き撃ち速度は最高 67 m/s（約 240 km/h）に達し、発見当時に動物界最速の生物運動記録を樹立し、狭い巣道内で一撃で敵を倒すことができる（Seid et al., 2008）。分類学史上、従来の Termitinae 亜科は長らく数百属を収容する巨大な多系統の「寄せ集め」群であったが、2024 年の系統発生ゲノミクス改訂により単系統の中核系統（Termes 属群および近縁属）に厳密に限定され、残りの 9 系統はそれぞれ独立または復活して別亜科とされた（Hellemans et al., 2024）。",
+    "経済的には、パラグアイの牧草地調査において Termes sp. の土塚が牧草地の有効利用面積を減少させていた(77)。Termes hispaniolae はバハマへの導入記録がある。"
+  ]
+}

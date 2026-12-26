@@ -1,0 +1,8 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/promirotermitinae.jpg\" alt=\"Angulitermes fletcheri フレッチャーツノシロアリ\" loading=\"lazy\">\n  <figcaption><i>Angulitermes fletcheri</i> フレッチャーツノシロアリ · 撮影 <a href=\"https://www.inaturalist.org/observations/154536789\">Paul Antony Mangaly</a> · <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.zh\">CC BY-NC 4.0</a>（iNaturalist、リサイズ済み）</figcaption>\n</figure>",
+  "paragraphs": [
+    "Promirotermitinae 亜科は Hellemans、Engel および Bourguignon により 2024 年に設立され(21)、模式属は Promirotermes Silvestri, 1914、亜科名は模式属名に由来する。本目録には 2 属 39 種を収録する。",
+    "食性は腐植質（土壌）食性で、南アフリカ・クルーガー国立公園の環境傾度調査では Promirotermes 属を土壌—腐植質摂食群に位置づけている(72)。本亜科は旧熱帯区および東洋区に広く分布し、Angulitermes 属が西へ中東まで伸び、亜科内の多様化の主体となっている。兵蟻の頭部は長方形〜卵形で大顎は対称弾き顎、額部に明瞭な突起——Angulitermes 属は尖突、Promirotermes 属は鈍丘——を具えかつ分岐状の上唇を伴う点は、近似する Amitermitinae 亜科と区別する重要形質である。後腸回腸（P1）はしばしば袋状に膨大する。職蟻—有翅成虫型の右大顎第 2 縁歯は発達しており、退化または欠如する近縁群と区別できる。後腸マルピーギ管は 2 対が基部を共有して癒合し、その職蟻後腸の安定した識別形質である。",
+    "摂食機能群区分によれば、本亜科は第 III–IV 摂食群の腐植質・土壌食性群に属する（Donovan et al., 2001）。Promirotermes 属と Angulitermes 属はいずれも隠蔽的な地下生活を送り、大型の独立蟻塚を自作することは少なく、腐植質および鉱質土層中で広く採餌するとともに、Macrotermes、Odontotermes または Cubitermes など他のシロアリの蟻塚壁体内に寄居客（inquiline）として頻繁に生息し、分布はアフリカサバンナ、疎林ならびに東洋区・中東の乾燥〜湿潤生息地にまたがる。本亜科は長らく多系統の Termitinae 亜科に帰属されていたが、2024 年の系統発生ゲノミクス改訂により独立亜科とされた（Hellemans et al., 2024）。その兵蟻は顕著な額突起と細長い対称弾き撃ち大顎を組み合わせており、高等シロアリにおいて独立進化した対称弾き顎防御系統を代表している。"
+  ]
+}

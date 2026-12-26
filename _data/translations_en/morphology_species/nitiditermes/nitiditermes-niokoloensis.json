@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "In the enteric-valve grouping of Josens & Deligne (2019) for the former genus Cubitermes, this species belongs to the oculatus valve pattern group (now placed in Nitiditermes). It is diagnosed by a basic enteric valve (lacking spatulae) with a markedly elongated PC1 yielding high bilateral symmetry and PC1 pre-eminence indices in both soldiers and workers, highly elongated worker secondary cushions, and small size in West African savannahs."
+    },
+    {
+      "label": "Alate",
+      "text": "Alate group characters: small species (IHdL 0.97–1.05 mm, IHdW 1.30–1.48 mm), compound eyes bulging strongly (IEyW 0.14–0.23 mm, IEyW/IHdW 0.095–0.13), low eye-to-ocellus minimal distance index (IEyOcD/IOcD 0.24–0.35), and small left apico-marginal index (IMlAmD/IMlmmD 0.91–1.01)."
+    },
+    {
+      "label": "Soldier",
+      "text": "Soldier group characters: small species with short head (SHdL 1.57–2.05 mm, SHdL/SHdW 1.09–1.28); basic enteric valve without spatulae, primary cushions well outlined except upstream, PC1 much longer than other PCs (SVP1-Pre > 1.25, SVP1-Bil 1.33–1.88) and often substantially widened between the first quarter and middle; secondary cushions not wider than primary cushions."
+    },
+    {
+      "label": "Worker",
+      "text": "Worker group characters: small species (WHdW 0.93–1.17 mm, WT3L 0.93–1.16 mm); basic enteric valve with bilateral symmetry, primary cushions roughly triangular (widest near upstream end, converging downstream), PC1 much longer and often wider than other PCs (WVP1-Pre > 1.30), consisting of an upstream spiny part (40–66%), middle spiny part (10–27%, 5–8 lateral supporting bristles per side), and bristly part (22–38%, 30–50 bristles); secondary cushions never wider than PCs upstream (high elongation index), with SC12 and SC61 flanking PC1 often faint or totally absent."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/mirocapritermitinae.jpg\" alt=\"Pericapritermes nitobei ニトベシロアリ\" loading=\"lazy\">\n  <figcaption><i>Pericapritermes nitobei</i> ニトベシロアリ · 撮影 <a href=\"https://www.inaturalist.org/observations/319111630\">Melvyn Yeo</a> · <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.zh\">CC BY-NC 4.0</a>（iNaturalist、リサイズ済み）</figcaption>\n</figure>",
+  "paragraphs": [
+    "Mirocapritermitinae 亜科は Kemner により 1934 年に設立され（Mirocapritermitinae Kemner, 1934）、模式属は Mirocapritermes Holmgren, 1914。本目録には 14 属 135 種を収録する。",
+    "本亜科は東洋区を多様性の中心とし、大部分の属が東洋区に限られる。Pericapritermes 属が最も広く分布し、東洋区のほかアフリカ熱帯、オーストラリア区および旧北区南縁（日本、韓国）にも見られる。",
+    "食性は土壌（腐植質）食性または土壌—木材界面摂食であり、高等シロアリにおける典型的な土生有機物分解群に属する。防御上は典型的な捻じれ顎群であり、兵蟻の頭部は長方形、大顎は一般に左右非対称（左大顎中央部が捻じれ、右大顎が剣状）、大顎変形時に蓄えた弾性位置エネルギーにより高速で弾き撃って外敵を防ぐ。P. nitobei(61) の高速度撮影研究によれば、その非対称捻じれ顎の撃発速度と力はいずれも対称弾き顎類を上回る。Procapritermes 属の一部種は大顎がほぼ対称。兵蟻の頭背面には一般に額突起がなく囟は小さく目立たないが、模式属 Mirocapritermes のみが例外で額部に突起を具える。職蟻—有翅成虫型の右大顎第 2 縁歯の後縁は凹み、臼歯域は平滑か弱い紋飾のみを具える。後腸マルピーギ管は 2 対が近位端で癒合して組となり結節を欠き、腸弁は 6 列のひだ状突起で構成される点が、本亜科職蟻後腸の共通識別形質である。経済的には加害記録は散発的であり、インド・カルナータカ州のアブラヤシ苗圃(62)で Pericapritermes sp. が袋植え苗の根部を加害し苗の生育阻害を引き起こしている。",
+    "摂食機能群区分によれば、本亜科は主に第 III 摂食群（腐植質および土—木界面食性）および第 IV 摂食群（真の食土群、Donovan et al., 2001）を網羅し、多くは弥散的な地下坑道を営み腐朽木の下に生息するか他種シロアリの蟻塚に寄居し、東洋区および旧熱帯区の森林土壌有機物分解の重要な群である。その非対称捻じれ顎の高速弾き撃ちは動物界の速度限界と言える：Pericapritermes nitobei の超高速度撮影測定によれば、捻じれた左大顎の弾き撃ち解放後のピーク線速度は 89.7–132.4 m/s（約 323–476 km/h）に達し、撃発全体はわずか 8.68 マイクロ秒しかかからず、衝撃力は 105.8–156.2 ミリニュートンに達し、一撃で広食性アリ捕食者の 90–100% を致死させ、かつ打撃方向が前方を向くため狭い地下通路内での防御に極めて適している（Kuan et al., 2020）。2024 年の系統発生ゲノミクス研究は本亜科の独立した地位を回復させた（Hellemans et al., 2024）。"
+  ]
+}

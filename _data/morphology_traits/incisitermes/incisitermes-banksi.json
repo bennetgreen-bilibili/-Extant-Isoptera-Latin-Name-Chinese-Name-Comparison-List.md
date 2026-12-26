@@ -1,10 +1,40 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角第 3 节明显膨大或特化。"
+   ],
+   "color": [
+    "头壳近方形，深褐至近黑色，宽大且强烈骨化，头长至上颚基约 1.8 mm；",
+    "上颚深色粗壮具齿。"
+   ],
+   "head": [
+    "头壳近方形，深褐至近黑色，宽大且强烈骨化，头长至上颚基约 1.8 mm；",
+    "前胸背板宽阔，与头近等宽或略宽，前缘略呈均匀凹入。"
+   ],
+   "legs": [
+    "足短，腿节显著膨大加粗。"
+   ],
+   "mandibles": [
+    "上颚深色粗壮具齿。"
+   ],
+   "measurements": [
+    "体长约 8.5 mm，体及足疏被极短细白毛；"
+   ],
+   "pronotum": [
+    "前胸背板宽阔，与头近等宽或略宽，前缘略呈均匀凹入。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "incisitermes",
  "latin": "Incisitermes banksi",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Banks N., Snyder T.E. 1920. A revision of the Nearctic termites. Bulletin of the United States National Museum 108: 1–228.",
+  "id": "S2179",
+  "locator": "Banks & Snyder (1920) (as Kalotermes texanus / K. banksi)"
+ },
+ "status": "ok",
  "zh": "班克斯楹白蚁"
 }

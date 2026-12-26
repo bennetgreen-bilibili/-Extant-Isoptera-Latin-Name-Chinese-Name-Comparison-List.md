@@ -1,10 +1,67 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 16 节，第 2 节约与第 3、4 节之和等长，第 4 节略小于第 3 节，端部各节渐大而近球形，末节卵形略大于倒数第 2 节；"
+   ],
+   "color": [
+    "头几光滑、仅具零星刚毛，黄红色或红黄色，长矩形，后缘微弧、后角圆润、两侧平直，背面极平隆，额部扁平，两侧约在触角高度各具 1 点状凹陷；",
+    "胸腹部及足白色，被毛颇密而长。"
+   ],
+   "head": [
+    "后颏前后等宽，略宽于相邻头侧部，前缘平截；"
+   ],
+   "labrum": [
+    "上唇舌形，具少数刚毛；"
+   ],
+   "mandibles": [
+    "上颚短而粗壮，较直、先端内弯，黑色、基部带红，左右上颚内缘各具 1 明显齿，左上颚齿位置更靠前；"
+   ],
+   "measurements": [
+    "量度（mm）：体长 5–6，头连上颚长 2.7–3，头宽 1.2–1.3。"
+   ],
+   "pilosity": [
+    "上唇舌形，具少数刚毛；",
+    "胸腹部及足白色，被毛颇密而长。"
+   ],
+   "postmentum": [
+    "后颏前后等宽，略宽于相邻头侧部，前缘平截；"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形，前缘深凹刻，后缘凹入；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 17 节，第 3 节极小，基节约与后 3 节之和等长，第 2 节与第 3、4 节之和等长，第 4、5 节等长；"
+   ],
+   "color": [
+    "头近圆形、两侧略侧扁，淡褐黄色、光亮、疏生短毛；",
+    "额部具白色半透明三角斑，其后具 1 明显点状凹陷及向后延伸的细浅线；",
+    "后唇基卵形、与头同色，两侧各具 1 褐斑；"
+   ],
+   "measurements": [
+    "量度（mm）：体长 4，头宽 1–1.3。"
+   ],
+   "pilosity": [
+    "体及足被毛颇密。"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形，前叶远窄于后叶、呈三角形、中央深凹刻；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与 Odontotermes transvaalensis 最为近缘，但体型远小且头更呈矩形，为当时已知非洲 badius 类群中体型最小的种类。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes stercorivorus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1907. Wissenschaftliche Ergebnisse der Schwedischen Zoologischen Expedition nach dem Kilimandjaro, dem Meru und den umgebenden Massaisteppen Deutsch-Ostafrikas 1905–1906. 15. Corrodentia. 1. Termitidae. Stockholm: P. Palmquists Aktiebolag, pp. 1–28.",
+  "id": "S0921",
+  "locator": "pp. 15–16, Taf. 4 Fig. D"
+ },
+ "status": "ok",
  "zh": "食粪土白蚁"
 }

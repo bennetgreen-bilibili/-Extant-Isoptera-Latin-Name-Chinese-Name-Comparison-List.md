@@ -32,16 +32,23 @@
  "isTypeSpecies": false,
  "latin": "Amitermes desertorum",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
+   "alate": {
+    "measurements": [
+     "连复眼头宽 0.97–1.07 mm。"
+    ]
+   },
    "soldier": {
+    "fontanelle": [
+     "头壳膨圆，额部具圆形囟孔以分泌防御性萜类物质。"
+    ],
     "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "头壳膨圆，额部具圆形囟孔以分泌防御性萜类物质。"
     ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚镰刀状、强烈内弯、端部尖锐，每侧内缘具 1 枚明显缘齿，缘齿以远的内缘呈波状或凹入。",
+     "上颚长与上颚着生处头宽之比为 0.78–1.09。"
     ]
    }
   },
@@ -49,9 +56,9 @@
   "genus": "amitermes",
   "latin": "Amitermes desertorum",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Sands W. A. 1992. The termite genus Amitermes in Africa and the Middle East. Natural Resources Institute Bulletin 51.",
+   "id": "S2189",
+   "locator": "pp. 75–76"
   },
   "status": "ok",
   "zh": "遗弃弓白蚁"

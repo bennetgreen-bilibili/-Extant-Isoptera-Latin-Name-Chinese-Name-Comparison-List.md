@@ -86,7 +86,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Kalotermes phoeniciae",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体深褐色，前胸背板黄色，翅膜烟褐色。"
+    ],
+    "eyes": [
+     "复眼由 169–252 个小眼组成（均值 204.33 ± 19.75）。"
+    ],
+    "measurements": [
+     "量度：头长 1.18–1.46 mm（均值 1.33 ± 0.06 mm，正模 1.36 mm），头宽 1.08–1.30 mm（均值 1.21 ± 0.06 mm，正模 1.23 mm）；",
+     "前胸背板长 0.73–0.92 mm（均值 0.80 ± 0.05 mm，正模 0.92 mm），宽均值约 1.35–1.39 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "退化眼点最大直径 160–210 μm，约为触角窝最大外径的一半。",
+     "触角 13–16 节（塞浦路斯标本 13–16 节，黎凡特大陆标本 13–15 节），第 3 节呈截顶圆锥形，长度与第 2 节近相等。"
+    ],
+    "color": [
+     "头壳浅褐色，向前近上颚处色泽加深。"
+    ],
+    "mandibles": [
+     "上颚宽壮，外侧具大型基结节。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "kalotermes",
+  "latin": "Kalotermes phoeniciae",
+  "source": {
+   "citation": "Ghesini S., Marini M. 2015. Molecular characterization and phylogeny of Kalotermes populations from the Levant, and description of Kalotermes phoeniciae sp. nov. Bulletin of Entomological Research 105(3): 285–293.",
+   "id": "S2165",
+   "locator": "pp. 285–293"
+  },
+  "status": "ok",
+  "zh": "腓尼基木白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-phoeniciae/",
  "rank": "species",
  "subspecies": [],

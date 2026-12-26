@@ -23,6 +23,7 @@ type_locality: "Indonesia: Java: near Samarang, Kedoeng-Djati"
 distribution_zh: "印尼、马来西亚"
 distribution_en: "Indonesia, Malaysia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

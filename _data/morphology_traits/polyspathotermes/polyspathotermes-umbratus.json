@@ -1,22 +1,22 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "worker": {
-   "color": [
-    "硬化铲状片或仅见于 PC3、PC4、PC5 末端，或六片主垫末端均具，铲状片黄色至褐色。"
+   "pilosity": [
+    "肠瓣具六辐射对称，6 个主垫等大且均延伸出对称骨化匙状突（占总长 13–27%，每侧具 10–15 枚极短齿状刚毛）；",
+    "主垫中段每侧 14–23 根支持刚毛，刷毛区 45–65 根软刚毛。"
    ]
   }
  },
  "diagnosis": [
-  "本属工蚁肠瓣有两种型式：或仅三片主垫（PC3、PC4、PC5）末端具黄色至褐色的硬化铲状片，或六片主垫全部末端硬化成铲状片。",
-  "原文将本属对应 clade IV 及 Josens & Deligne (2019) 的 oblectatus 与 sulcifrons 两型，并纳入原 Megagnathotermes katangensis。"
+  "隶属 Josens & Deligne (2019) 定义的 sulcifrons 肠瓣型种团，工蚁、兵蚁与有翅成虫肠瓣 6 个主垫均具骨化匙状突（该文图 20C 即以本种有翅成虫肠瓣为示例）。"
  ],
  "genus": "polyspathotermes",
  "latin": "Polyspathotermes umbratus",
  "source": {
-  "citation": "Hellemans, S.; Deligne, J.; Roisin, Y.; Josens, G. 2021. Phylogeny and revision of the “Cubitermes complex” termites (Termitidae: Cubitermitinae). Systematic Entomology 46(1): 224–238. DOI: 10.1111/syen.12458",
-  "id": "S0073",
-  "locator": "接受稿 p. 15–16，行 350–353，「Diagnosis」（正式版页码不同）；接受稿 p. 16，行 357–358，「Etymology」（正式版页码不同）；接受稿 p. 16，行 360–362，「Comments」（正式版页码不同）"
+  "citation": "Josens G. & Deligne J. 2019. Species groups in the genus Cubitermes (Isoptera: Termitidae) defined on the basis of enteric valve morphology. European Journal of Taxonomy 515: 1–72. https://doi.org/10.5852/ejt.2019.515",
+  "id": "S0024",
+  "locator": "pp. 54–55"
  },
  "status": "ok",
  "zh": "荫生多铲白蚁"

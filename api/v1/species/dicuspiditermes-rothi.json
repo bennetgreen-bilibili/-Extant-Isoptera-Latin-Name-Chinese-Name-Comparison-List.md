@@ -31,7 +31,41 @@
  },
  "isTypeSpecies": false,
  "latin": "Dicuspiditermes rothi",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "color": [
+     "头黄褐色，触角褐色并具浅色环纹，矢状缝呈褐色明显标出；",
+     "体略呈锈黄色。"
+    ],
+    "measurements": [
+     "主要量度：体长约 4 mm，头连上颚长 3.12 mm，头不连上颚长 1.71 mm，头宽 1.03–1.06 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前缘中央无缺刻。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "与 C. nemorosus 工蚁差异甚微，体色更偏锈黄色或黄白色；"
+    ],
+    "measurements": [
+     "体长 3.3–3.35 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "dicuspiditermes",
+  "latin": "Dicuspiditermes rothi",
+  "source": {
+   "citation": "Holmgren, N. 1913. Termitenstudien. 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2): 1–276.",
+   "id": "S0089",
+   "locator": "pp. 251–252"
+  },
+  "status": "ok",
+  "zh": "罗思突扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/dicuspiditermes-rothi/",
  "rank": "species",
  "subspecies": [],

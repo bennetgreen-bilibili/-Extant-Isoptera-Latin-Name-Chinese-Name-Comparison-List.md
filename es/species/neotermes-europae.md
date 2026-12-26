@@ -25,6 +25,7 @@ distribution_en: "Europa Island, Madagascar, Réunion"
 synonym_count: 1
 synonyms: "Neotermes concavifrons Cachan, 1949: 201-203"
 synonym_localities: "Madagascar: Station Forestière de l’Ankarafantsika"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

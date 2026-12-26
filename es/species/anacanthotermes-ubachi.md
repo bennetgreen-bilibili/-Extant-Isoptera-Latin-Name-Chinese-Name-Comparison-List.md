@@ -23,6 +23,7 @@ type_locality: "Israel: near Dead Sea (Cercanias del Mar Muerto)"
 distribution_zh: "中东、以色列、约旦、巴勒斯坦、伊拉克、沙特阿拉伯、土耳其"
 distribution_en: "Middle East, Israel, Jordan, Palestine, Iraq, Saudi Arabia, Turkey"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

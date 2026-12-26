@@ -28,6 +28,7 @@ distribution_en: "southern Africa, South Africa (Zululand)"
 synonym_count: 1
 synonyms: "Mirotermes ( Cubitermes ) pseudoduplex Fuller, 1925: 196-197"
 synonym_localities: "South Africa: Natal: Somkele"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

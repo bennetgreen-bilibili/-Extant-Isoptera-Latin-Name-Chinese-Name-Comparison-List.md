@@ -26,6 +26,7 @@ type_locality: "India: Manipur: Tamenglong, Zeilad Wildlife Sanctuary [24.9109N 
 distribution_zh: "印度"
 distribution_en: "India"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

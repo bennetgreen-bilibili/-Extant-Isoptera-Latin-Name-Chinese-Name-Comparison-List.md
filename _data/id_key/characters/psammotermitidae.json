@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "沙白蚁科（Psammotermitidae）分属专业性状",
     "en": "Psammotermitidae — Generic Diagnostic Characters",
-    "es": "Psammotermitidae — Caracteres diagnósticos de géneros"
+    "es": "Psammotermitidae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi họ Psammotermitidae",
+    "fr": "Psammotermitidae — Caractères diagnostiques génériques",
+    "pt": "Psammotermitidae — Caracteres diagnósticos por gênero",
+    "de": "Psammotermitidae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "スナシロアリ科（Psammotermitidae）属分類用専門形質",
+    "ar": "فصيلة Psammotermitidae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Psammotermitidae कुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -13,35 +20,70 @@
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "head",
       "caste": "soldier",
       "zh-CN": "头壳与囟",
       "en": "Head capsule & fontanelle",
-      "es": "Cápsula cefálica y fontanela"
+      "es": "Cápsula cefálica y fontanela",
+      "vi": "Bao đầu và lỗ trán",
+      "fr": "Capsule céphalique et fontanelle",
+      "pt": "Cápsula cefálica e fontanela",
+      "de": "Kopfkapsel und Fontanelle",
+      "ja": "頭殻と泉孔",
+      "ar": "محفظة الرأس واليافوخ",
+      "hi": "सिर आवरण व फॉन्टेनेल"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -54,20 +96,41 @@
       "label": {
         "zh-CN": "兵蚁上颚内缘锯齿",
         "en": "Soldier mandible inner margin",
-        "es": "Margen interno de las mandíbulas"
+        "es": "Margen interno de las mandíbulas",
+        "vi": "Răng cưa bờ trong hàm trên mối lính",
+        "fr": "Dentelure interne des mandibules du soldat",
+        "pt": "Serrilha na margem interna das mandíbulas do soldado",
+        "de": "Innenrandsägung der Soldatenmandibeln",
+        "ja": "兵蟻の大顎内縁鋸歯",
+        "ar": "تسنّن الحافة الداخلية للفكوك العلوية للجندي",
+        "hi": "सैनिक के मैन्डिबल के भीतरी किनारे के दांते"
       },
       "states": [
         {
           "id": "saber_smooth",
           "zh-CN": "军刀状，内缘光滑或仅基部有细齿痕",
           "en": "Saber-like, smooth or faint basal teeth only",
-          "es": "En sable, liso o solo con finos dientes basales"
+          "es": "En sable, liso o solo con finos dientes basales",
+          "vi": "Hình kiếm cong, bờ trong nhẵn hoặc chỉ có vết răng nhỏ ở gốc",
+          "fr": "En sabre, bord interne lisse ou avec seulement de fines traces dentaires basales",
+          "pt": "Em sabre, margem interna lisa ou apenas vestígios de dentículos na base",
+          "de": "Säbelförmig, Innenrand glatt oder nur basal mit feinen Zahnkerben",
+          "ja": "サーベル状、内縁は平滑または基部に細かな歯痕のみ",
+          "ar": "سيفي الشكل، حافته الداخلية ملساء أو ذات أثر أسنان دقيقة عند القاعدة فقط",
+          "hi": "तलवारनुमा, भीतरी किनारा चिकना या केवल आधार पर बारीक दंत-चिह्न"
         },
         {
           "id": "curved_coarsely_serrate",
           "zh-CN": "较弯曲，两颚中部均具粗锯齿",
           "en": "More curved, both mandibles coarsely serrate medially",
-          "es": "Curvadas, ambas gruesamente aserradas en el medio"
+          "es": "Curvadas, ambas gruesamente aserradas en el medio",
+          "vi": "Cong hơn, đoạn giữa hai hàm đều có răng cưa thô",
+          "fr": "Plus courbées, les deux mandibules grossièrement dentelées au milieu",
+          "pt": "Mais curvas, ambas as mandíbulas com serrilha grosseira mediana",
+          "de": "Stärker gebogen, beide Mandibeln in der Mitte grob gesägt",
+          "ja": "やや湾曲し、両顎の中央に粗い鋸歯をもつ",
+          "ar": "أكثر تقوّساً، كلا الفكين ذو تسنّن خشن في المنتصف",
+          "hi": "अपेक्षाकृत मुड़े हुए, दोनों मैन्डिबल के मध्य में मोटे दांते"
         }
       ]
     },
@@ -80,20 +143,41 @@
       "label": {
         "zh-CN": "额腺孔前浅沟",
         "en": "Anterior groove from fontanelle",
-        "es": "Surco anterior desde la fontanela"
+        "es": "Surco anterior desde la fontanela",
+        "vi": "Rãnh nông phía trước lỗ tuyến trán",
+        "fr": "Sillon antérieur devant la fontanelle",
+        "pt": "Sulco raso anterior à abertura da glândula frontal",
+        "de": "Flache Furche vor der Stirndrüsenöffnung",
+        "ja": "泉孔前方の浅溝",
+        "ar": "الأخدود الضحل أمام فتحة الغدة الجبهية",
+        "hi": "ललाट ग्रंथि छिद्र के आगे उथला खाँचा"
       },
       "states": [
         {
           "id": "distinct_groove",
           "zh-CN": "额腺孔明显，前方具约头长 1/3 的浅沟",
           "en": "Distinct fontanelle with anterior groove (~1/3 head length)",
-          "es": "Fontanela clara con surco anterior (~1/3 de la cabeza)"
+          "es": "Fontanela clara con surco anterior (~1/3 de la cabeza)",
+          "vi": "Lỗ tuyến trán rõ, phía trước có rãnh nông dài khoảng 1/3 chiều dài đầu",
+          "fr": "Fontanelle distincte avec un sillon peu profond d'environ 1/3 de la longueur de la tête vers l'avant",
+          "pt": "Poro frontal distinto com sulco raso anterior de cerca de 1/3 do comprimento da cabeça",
+          "de": "Fontanelle deutlich, davor eine flache Furche von etwa 1/3 der Kopflänge",
+          "ja": "泉孔が明瞭で、前方に頭長の約 1/3 の浅溝をもつ",
+          "ar": "فتحة الغدة الجبهية واضحة، وأمامها أخدود ضحل بطول نحو 1/3 طول الرأس",
+          "hi": "ललाट ग्रंथि छिद्र स्पष्ट, आगे सिर की लंबाई का लगभग 1/3 उथला खाँचा"
         },
         {
           "id": "absent",
           "zh-CN": "无明显额腺前长沟",
           "en": "No distinct long anterior groove",
-          "es": "Sin surco anterior largo"
+          "es": "Sin surco anterior largo",
+          "vi": "Không có rãnh dài rõ phía trước tuyến trán",
+          "fr": "Pas de long sillon antérieur distinct devant la fontanelle",
+          "pt": "Sem sulco longitudinal anterior distinto",
+          "de": "Keine deutliche lange Furche vor der Stirndrüsenöffnung",
+          "ja": "明瞭な泉孔前方の長溝がない",
+          "ar": "بلا أخدود طويل واضح أمام الغدة الجبهية",
+          "hi": "ललाट ग्रंथि छिद्र के आगे स्पष्ट लंबा खाँचा नहीं"
         }
       ]
     },
@@ -106,20 +190,41 @@
       "label": {
         "zh-CN": "头与体毛被",
         "en": "Head and body pilosity",
-        "es": "Pilosidad de cabeza y cuerpo"
+        "es": "Pilosidad de cabeza y cuerpo",
+        "vi": "Lông phủ đầu và cơ thể",
+        "fr": "Pilosité de la tête et du corps",
+        "pt": "Pilosidade da cabeça e do corpo",
+        "de": "Behaarung von Kopf und Körper",
+        "ja": "頭部と体毛被",
+        "ar": "كساء شعر الرأس والجسم",
+        "hi": "सिर व शरीर का रोम-आवरण"
       },
       "states": [
         {
           "id": "many_long_setae",
           "zh-CN": "全体具多数长毛",
           "en": "Numerous long setae over head and body",
-          "es": "Numerosas setas largas"
+          "es": "Numerosas setas largas",
+          "vi": "Toàn thân có nhiều lông dài",
+          "fr": "Nombreuses longues soies sur l'ensemble du corps",
+          "pt": "Corpo inteiro com numerosos pelos longos",
+          "de": "Gesamter Körper mit zahlreichen langen Haaren",
+          "ja": "全体に多数の長毛をもつ",
+          "ar": "الجسم كله يحمل العديد من الشُعيرات الطويلة",
+          "hi": "पूरे शरीर पर अनेक लंबे रोम"
         },
         {
           "id": "sparse",
           "zh-CN": "毛较稀疏",
           "en": "Sparse setae",
-          "es": "Setas escasas"
+          "es": "Setas escasas",
+          "vi": "Lông khá thưa",
+          "fr": "Pilosité plus éparse",
+          "pt": "Pelos relativamente esparsos",
+          "de": "Behaarung vergleichsweise spärlich",
+          "ja": "毛は比較的疎",
+          "ar": "الشعر متفرّق نسبياً",
+          "hi": "रोम अपेक्षाकृत विरल"
         }
       ]
     },
@@ -132,20 +237,41 @@
       "label": {
         "zh-CN": "上唇形态",
         "en": "Labrum shape",
-        "es": "Forma del labro"
+        "es": "Forma del labro",
+        "vi": "Hình dạng môi trên",
+        "fr": "Forme du labre",
+        "pt": "Forma do labro",
+        "de": "Form des Labrums",
+        "ja": "上唇の形態",
+        "ar": "شكل الشفة العليا",
+        "hi": "लेब्रम का आकार"
       },
       "states": [
         {
           "id": "large_wide_pointed",
           "zh-CN": "大而宽、端部较尖、无透明唇缘",
           "en": "Large, broad, pointed apex, no hyaline margin",
-          "es": "Grande, ancho, ápice agudo sin borde hialino"
+          "es": "Grande, ancho, ápice agudo sin borde hialino",
+          "vi": "Lớn và rộng, đỉnh khá nhọn, không có viền môi trong suốt",
+          "fr": "Grand et large, apex assez pointu, sans bordure hyaline",
+          "pt": "Grande e largo, ápice relativamente agudo, sem margem hialina",
+          "de": "Groß und breit, Spitze relativ spitz, ohne hyalinen Rand",
+          "ja": "大きく幅広く先端はやや尖り、透明な唇縁を欠く",
+          "ar": "كبيرة وعريضة، طرفها مدبّب نسبياً وبلا حافة شفافة",
+          "hi": "बड़ा व चौड़ा, सिरा अपेक्षाकृत नुकीला, पारदर्शी किनारा नहीं"
         },
         {
           "id": "moderate",
           "zh-CN": "常规舌形",
           "en": "Standard tongue-shaped",
-          "es": "Linguiforme estándar"
+          "es": "Linguiforme estándar",
+          "vi": "Hình lưỡi thông thường",
+          "fr": "Linguiforme standard",
+          "pt": "Linguliforme convencional",
+          "de": "Üblich zungenförmig",
+          "ja": "通常の舌形",
+          "ar": "لسانية اعتيادية",
+          "hi": "सामान्य जीभ जैसा"
         }
       ]
     },
@@ -159,7 +285,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -172,7 +305,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -184,20 +324,41 @@
       "label": {
         "zh-CN": "工蚁前胸背板与胫节距式",
         "en": "Worker pronotum & tibial spurs",
-        "es": "Pronoto y espolones de la obrera"
+        "es": "Pronoto y espolones de la obrera",
+        "vi": "Mảnh lưng ngực trước và công thức cựa đỉnh ống chân mối thợ",
+        "fr": "Pronotum et formule des éperons tibiaux de l'ouvrier",
+        "pt": "Pronoto e fórmula de esporões tibiais do operário",
+        "de": "Pronotum und Tibienspornformel des Arbeiters",
+        "ja": "職蟻の前胸背板と脛節端距式",
+        "ar": "ظهر الصدر الأمامي وصيغة الأشواك الطرفية للعامل",
+        "hi": "श्रमिक का प्रोनोटम व टिबिया काँटा सूत्र"
       },
       "states": [
         {
           "id": "flat_3_2_2_glabrous",
           "zh-CN": "前胸背板扁平，端距式 3:2:2，跗节 4 节，体毛稀少",
           "en": "Flat pronotum, 3:2:2 spurs, 4-seg. tarsi, sparse hairs",
-          "es": "Pronoto plano, 3:2:2, escasos pelos"
+          "es": "Pronoto plano, 3:2:2, escasos pelos",
+          "vi": "Mảnh lưng ngực trước dẹt, cựa đỉnh 3:2:2, bàn chân 4 đốt, lông cơ thể thưa",
+          "fr": "Pronotum plat, formule des éperons 3:2:2, tarses de 4 articles, pilosité éparse",
+          "pt": "Pronoto plano, fórmula 3:2:2, tarsos com 4 segmentos, pilosidade escassa",
+          "de": "Pronotum flach, Tibienspornformel 3:2:2, Tarsen 4-gliedrig, Körperbehaarung spärlich",
+          "ja": "前胸背板は扁平、端距式 3:2:2、跗節 4 節、体毛は疎",
+          "ar": "ظهر الصدر الأمامي مسطّح، صيغة الأشواك الطرفية 3:2:2، الرسغ 4 عقل، وشعر الجسم قليل",
+          "hi": "प्रोनोटम चपटा, शीर्ष काँटा सूत्र 3:2:2, टार्सस 4-खंडीय, शरीर पर कम रोम"
         },
         {
           "id": "flat_3_2_2_hairy",
           "zh-CN": "前胸背板扁平，端距式 3:2:2，体具多数长毛（沙生型）",
           "en": "Flat pronotum, 3:2:2 spurs, abundant long setae (psammophilic)",
-          "es": "Pronoto plano, 3:2:2, abundantes setas largas"
+          "es": "Pronoto plano, 3:2:2, abundantes setas largas",
+          "vi": "Mảnh lưng ngực trước dẹt, cựa đỉnh 3:2:2, cơ thể có nhiều lông dài (kiểu sống cát)",
+          "fr": "Pronotum plat, formule des éperons 3:2:2, nombreuses longues soies (type psammophile)",
+          "pt": "Pronoto plano, fórmula 3:2:2, numerosos pelos longos (tipo psamófilo)",
+          "de": "Pronotum flach, Tibienspornformel 3:2:2, Körper mit zahlreichen langen Haaren (sandbewohnender Typ)",
+          "ja": "前胸背板は扁平、端距式 3:2:2、体に多数の長毛をもつ（砂生型）",
+          "ar": "ظهر الصدر الأمامي مسطّح، صيغة الأشواك الطرفية 3:2:2، والجسم كثير الشُعيرات الطويلة (نمط محب للرمل)",
+          "hi": "प्रोनोटम चपटा, शीर्ष काँटा सूत्र 3:2:2, शरीर पर अनेक लंबे रोम (रेतीले आवास प्रकार)"
         }
       ]
     }

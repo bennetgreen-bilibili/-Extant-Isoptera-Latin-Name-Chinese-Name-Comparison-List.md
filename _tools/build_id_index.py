@@ -222,6 +222,7 @@ def load_species_snippets(genus_id: str, slug: str) -> dict[str, str]:
             "若虫": "worker",
             "鉴别要点": "diagnosis",
             "其他": "diagnosis",
+            "生物学与巢穴": "biology",
         }
         for sec in d.get("sections", []):
             ck = label_map.get(sec.get("label", ""))
@@ -293,6 +294,44 @@ def load_species_snippets_es(genus_id: str, slug: str) -> dict[str, str]:
         if parts:
             out["soldier"] = " ".join(parts)
     return out
+
+
+def compute_species_desc_tier(
+    genus_id: str,
+    slug: str,
+    meas: dict[str, dict[str, list[float]]],
+    snippets: dict[str, str],
+) -> tuple[str, int]:
+    """Classify species-level description completeness: 'full' | 'partial' | 'none'."""
+    total_chars = 0
+    morph_sections = 0
+    morph_labels = {"兵蚁", "大兵蚁", "小兵蚁", "中兵蚁", "大型兵蚁", "小型兵蚁", "中型兵蚁", "有翅成虫", "成虫", "工蚁", "拟工蚁", "假工蚁", "若虫", "鉴别要点"}
+    fs = ROOT / "_data" / "fauna_species" / genus_id / f"{slug}.json"
+    if fs.exists():
+        d = load_json(fs)
+        for k in ("soldier", "alate", "worker", "soldier_major", "soldier_minor"):
+            txt = str(d.get(k) or "").strip()
+            if txt:
+                total_chars += len(txt)
+                morph_sections += 1
+    ms = ROOT / "_data" / "morphology_species" / genus_id / f"{slug}.json"
+    if ms.exists():
+        d = load_json(ms)
+        for sec in d.get("sections", []):
+            txt = str(sec.get("text") or "").strip()
+            if not txt:
+                continue
+            total_chars += len(txt)
+            if sec.get("label", "") in morph_labels:
+                morph_sections += 1
+    if total_chars == 0:
+        return ("none", 0)
+    has_meas = any(bool(v) for v in meas.values())
+    if morph_sections >= 2 and total_chars >= 120:
+        return ("full", total_chars)
+    if morph_sections >= 1 and (total_chars >= 180 or (has_meas and total_chars >= 100)):
+        return ("full", total_chars)
+    return ("partial", total_chars)
 
 
 def load_genus_photos(genus_id: str) -> dict[str, str]:
@@ -444,6 +483,7 @@ def build_all() -> dict[Path, str]:
                 meas = load_species_measurements(gid, slug, sup_meas_all.get(slug))
                 snippets = load_species_snippets(gid, slug)
                 snippets_es = load_species_snippets_es(gid, slug)
+                desc_tier, desc_chars = compute_species_desc_tier(gid, slug, meas, snippets)
                 photo = photos_map.get(latin)
 
                 sp_entry = {
@@ -458,7 +498,10 @@ def build_all() -> dict[Path, str]:
                     "provinces": provinces,
                     "measurements": meas,
                     "snippets": snippets,
+                    "desc_tier": desc_tier,
                 }
+                if desc_chars > 0:
+                    sp_entry["desc_chars"] = desc_chars
                 if snippets_es:
                     sp_entry["snippets_es"] = snippets_es
                 sp_traits = sp_traits_all.get(slug)

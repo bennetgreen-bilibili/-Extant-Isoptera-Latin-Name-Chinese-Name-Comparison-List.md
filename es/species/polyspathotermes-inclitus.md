@@ -28,6 +28,7 @@ distribution_en: "Congo, Democratic Republic of the Congo, Kenya, Malawi, Rwanda
 synonym_count: 1
 synonyms: "Eutermes ( Cubitermes ) domifaber Sjöstedt, 1913: 370-371"
 synonym_localities: "Democratic Republic of the Congo: Katanga: Lubumbashi"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -28,6 +28,7 @@ distribution_en: "Brazil, Venezuela, Bolivia, Guyana, Peru, Suriname"
 synonym_count: 1
 synonyms: "Spinitermes gracilis Holmgren, 1906: 565-567"
 synonym_localities: "Peru: Puno: Chaquimayo [13.45S 70.4W]"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

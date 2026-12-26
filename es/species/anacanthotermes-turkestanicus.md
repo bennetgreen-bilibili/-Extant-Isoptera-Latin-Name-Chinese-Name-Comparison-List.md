@@ -23,6 +23,7 @@ type_locality: "Kazakhstan: Hungersteppe: station Golodnaja Stepj"
 distribution_zh: "中东、乌兹别克斯坦、哈萨克斯坦、伊朗、塔吉克斯坦、土库曼斯坦"
 distribution_en: "Middle East, Uzbekistan, Kazakhstan, Iran, Tajikistan, Turkmenistan"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Katanga: Lubumbashi"
 distribution_zh: "刚果民主共和国、马拉维、坦桑尼亚、赞比亚、津巴布韦"
 distribution_en: "Democratic Republic of the Congo, Malawi, Tanzania, Zambia, Zimbabwe"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

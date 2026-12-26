@@ -86,6 +86,11 @@
       speciesTraitsClear: "清空性状",
       speciesGeoFilter: "仅显示所选地区记录种",
       speciesMatched: "命中",
+      descPartial: "局部简述",
+      descNone: "无种级记述",
+      unrecordedKept: "缺项保留",
+      unmeasuredKept: "缺量度保留",
+      bioLabel: "生物学与巢穴",
       loadErr: "数据加载失败，请刷新重试。"
     },
     en: {
@@ -165,6 +170,11 @@
       speciesTraitsClear: "Clear traits",
       speciesGeoFilter: "Selected region only",
       speciesMatched: "matched",
+      descPartial: "Partial excerpt",
+      descNone: "No species desc.",
+      unrecordedKept: "missing trait kept",
+      unmeasuredKept: "unmeasured kept",
+      bioLabel: "Biology & nesting",
       loadErr: "Failed to load identification data."
     },
     es: {
@@ -244,6 +254,11 @@
       speciesTraitsClear: "Limpiar caracteres",
       speciesGeoFilter: "Solo región seleccionada",
       speciesMatched: "coinciden",
+      descPartial: "Extracto parcial",
+      descNone: "Sin desc. específica",
+      unrecordedKept: "sin datos (conservada)",
+      unmeasuredKept: "sin medidas (conservada)",
+      bioLabel: "Biología y nido",
       loadErr: "No se pudieron cargar los datos."
     }
   };
@@ -962,12 +977,14 @@
       if (q) {
         const hs = spSnippets(sp);
         const hay = [sp.latin, sp.zh, sp.dist_zh, sp.dist_en, sp.type_locality,
-          hs.soldier, hs.alate, hs.worker, hs.diagnosis
+          hs.soldier, hs.alate, hs.worker, hs.diagnosis, hs.biology
         ].join(" ").toLowerCase();
         if (!hay.includes(q)) continue;
       }
 
       let measOk = true;
+      let measMatched = 0;
+      let measMissing = 0;
       for (const [mKey, rawVal] of Object.entries(state.speciesMeas)) {
         if (rawVal === "" || rawVal === undefined) continue;
         const v = Number(rawVal);
@@ -987,39 +1004,51 @@
             .filter(Boolean);
           if (state.soldierMorph !== "all") {
             const specific = (spM[`soldier_${state.soldierMorph}`] || {})[mk] || (spM.soldier || {})[mk];
-            if (specific && !inRange(specific)) { measOk = false; break; }
+            if (!specific) { measMissing += 1; }
+            else if (!inRange(specific)) { measOk = false; break; }
+            else { measMatched += 1; }
           } else if (subBuckets.length >= 2) {
             if (!subBuckets.some(inRange)) { measOk = false; break; }
+            measMatched += 1;
           } else {
             const rng = (spM.soldier || {})[mk];
-            if (rng && !inRange(rng)) { measOk = false; break; }
+            if (!rng) { measMissing += 1; }
+            else if (!inRange(rng)) { measOk = false; break; }
+            else { measMatched += 1; }
           }
         } else {
           const rng = (spM[mCaste] || {})[mk];
-          if (rng && !inRange(rng)) { measOk = false; break; }
+          if (!rng) { measMissing += 1; }
+          else if (!inRange(rng)) { measOk = false; break; }
+          else { measMatched += 1; }
         }
       }
       if (!measOk) continue;
 
       let matchedTraits = 0;
+      let missingTraits = 0;
       const conflicts = [];
       for (const [tid, chosenState] of selectedSpTraitEntries) {
         const tCaste = tid.startsWith("sp_a_") ? "alate" : (tid.startsWith("sp_w_") ? "worker" : "soldier");
         const rec = getSpeciesTraitVals(sp, tCaste, tid);
-        if (!rec || !rec.length) continue;
+        if (!rec || !rec.length) { missingTraits += 1; continue; }
         const chosen = selList(chosenState);
         if (chosen.some(s => rec.includes(s))) matchedTraits += 1;
         else conflicts.push({ charDef: spCharById[tid], selected: chosenState, recorded: rec });
       }
       if (conflicts.length > state.tolerance) continue;
 
-      scored.push({ sp, inGeo, matchedTraits, conflicts });
+      scored.push({ sp, inGeo, matchedTraits, missingTraits, measMatched, measMissing, conflicts });
     }
 
+    const tierRank = (sp) => sp.desc_tier === "full" ? 2 : (sp.desc_tier === "partial" ? 1 : 0);
     scored.sort((a, b) => {
       if (a.conflicts.length !== b.conflicts.length) return a.conflicts.length - b.conflicts.length;
       if (b.matchedTraits !== a.matchedTraits) return b.matchedTraits - a.matchedTraits;
+      if (b.measMatched !== a.measMatched) return b.measMatched - a.measMatched;
       if (hasGeoSel && a.inGeo !== b.inGeo) return a.inGeo ? -1 : 1;
+      const ta = tierRank(a.sp), tb = tierRank(b.sp);
+      if (tb !== ta) return tb - ta;
       return a.sp.latin.localeCompare(b.sp.latin);
     });
 
@@ -1315,7 +1344,7 @@
         ${spDiffHtml}
 
         <div class="id-sp-rows">
-          ${scored.slice(0, 120).map(({ sp, inGeo, matchedTraits, conflicts }) => {
+          ${scored.slice(0, 120).map(({ sp, inGeo, matchedTraits, missingTraits, measMatched, measMissing, conflicts }) => {
             const spM = sp.measurements || {};
             const fmtMeas = (obj) => allMeasKeys.filter(k => obj && obj[k]).slice(0, 5).map(k => {
               const tm = termMap[k] || {};
@@ -1345,13 +1374,18 @@
 
             const snips = spSnippets(sp);
             const snip = (activeCaste === "soldier" && state.soldierMorph !== "all" && snips[`soldier_${state.soldierMorph}`])
-              || snips[activeCaste] || snips.diagnosis || snips.soldier || snips.alate || snips.worker || "";
+              || snips[activeCaste] || snips.diagnosis || snips.soldier || snips.alate || snips.worker || snips.biology || "";
             const dist = LANG === "zh-CN" ? (sp.dist_zh || sp.dist_en) : (sp.dist_en || sp.dist_zh);
             const checked = state.speciesCompareIds.includes(sp.slug);
             const spDots = [];
             if ((sp.soldier_morphs || []).length >= 3) spDots.push(`<span class="id-dot id-dot-warn">${esc(T.morphBadge3)}</span>`);
             else if ((sp.soldier_morphs || []).length === 2) spDots.push(`<span class="id-dot id-dot-warn">${esc(T.morphBadge2)}</span>`);
+            if (sp.desc_tier === "partial") spDots.push(`<span class="id-dot id-dot-warn">${esc(T.descPartial)}</span>`);
+            else if (sp.desc_tier === "none") spDots.push(`<span class="id-dot">${esc(T.descNone)}</span>`);
             if (matchedTraits > 0) spDots.push(`<span class="id-dot id-dot-ok">${matchedTraits} ${esc(T.speciesMatched)}</span>`);
+            if (missingTraits > 0) spDots.push(`<span class="id-dot">${missingTraits} ${esc(T.unrecordedKept)}</span>`);
+            if (measMatched > 0) spDots.push(`<span class="id-dot id-dot-ok">${measMatched} ${esc(T.diagMatch)}</span>`);
+            if (measMissing > 0) spDots.push(`<span class="id-dot">${measMissing} ${esc(T.unmeasuredKept)}</span>`);
             if (conflicts && conflicts.length > 0) spDots.push(`<span class="id-dot id-dot-danger">${conflicts.length} ${esc(T.diagConflict)}</span>`);
             if (hasGeoSel && inGeo) spDots.push(`<span class="id-dot id-dot-ok">${esc(T.geoIn)}</span>`);
             const traitTags = [];
@@ -1366,6 +1400,7 @@
               traitTags.push(`<span class="id-dot">${esc(tr(item.charDef.label))}：${esc(vStr)}</span>`);
             }
             const diagText = snips.diagnosis && snips.diagnosis !== snip ? truncateClean(snips.diagnosis, 260) : "";
+            const bioText = snips.biology && snips.biology !== snip ? truncateClean(snips.biology, 220) : "";
             const conflictHtml = conflicts && conflicts.length ? `
               <ul class="id-conflict-note">
                 ${conflicts.map(cf => `<li>${esc(tr(cf.charDef.label))}：${esc(formatTraitValue(cf.charDef, cf.recorded))}</li>`).join("")}
@@ -1386,6 +1421,7 @@
                 ${mStr ? `<div class="id-sp-meas-line">${esc(mStr)}</div>` : ""}
                 ${snip ? `<p class="id-entry-note">${esc(truncateClean(snip, 260))}</p>` : ""}
                 ${diagText ? `<div class="id-diag-block"><span class="id-diag-tag">${esc(T.diagTitle)}</span>${esc(diagText)}</div>` : ""}
+                ${bioText ? `<div class="id-diag-block"><span class="id-diag-tag">${esc(T.bioLabel)}</span>${esc(bioText)}</div>` : ""}
                 ${conflictHtml}
               </article>`;
           }).join("")}

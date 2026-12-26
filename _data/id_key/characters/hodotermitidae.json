@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "草白蚁科（Hodotermitidae）分属专业性状",
     "en": "Hodotermitidae — Generic Diagnostic Characters",
-    "es": "Hodotermitidae — Caracteres diagnósticos de géneros"
+    "es": "Hodotermitidae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi họ Hodotermitidae",
+    "fr": "Hodotermitidae — Caractères diagnostiques génériques",
+    "pt": "Hodotermitidae — Caracteres diagnósticos por gênero",
+    "de": "Hodotermitidae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "シュウカクシロアリ科（Hodotermitidae）属分類用専門形質",
+    "ar": "فصيلة Hodotermitidae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Hodotermitidae कुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -13,42 +20,84 @@
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "pronotum",
       "caste": "soldier",
       "zh-CN": "前胸背板",
       "en": "Pronotum",
-      "es": "Pronoto"
+      "es": "Pronoto",
+      "vi": "Mảnh lưng ngực trước",
+      "fr": "Pronotum",
+      "pt": "Pronoto",
+      "de": "Pronotum",
+      "ja": "前胸背板",
+      "ar": "ظهر الصدر الأمامي",
+      "hi": "प्रोनोटम"
     },
     {
       "id": "head",
       "caste": "soldier",
       "zh-CN": "头壳与囟",
       "en": "Head capsule & fontanelle",
-      "es": "Cápsula cefálica y fontanela"
+      "es": "Cápsula cefálica y fontanela",
+      "vi": "Bao đầu và lỗ trán",
+      "fr": "Capsule céphalique et fontanelle",
+      "pt": "Cápsula cefálica e fontanela",
+      "de": "Kopfkapsel und Fontanelle",
+      "ja": "頭殻と泉孔",
+      "ar": "محفظة الرأس واليافوخ",
+      "hi": "सिर आवरण व फॉन्टेनेल"
     },
     {
       "id": "pronotum_a",
       "caste": "alate",
       "zh-CN": "前胸背板与足",
       "en": "Pronotum & legs",
-      "es": "Pronoto y patas"
+      "es": "Pronoto y patas",
+      "vi": "Mảnh lưng ngực trước và chân",
+      "fr": "Pronotum et pattes",
+      "pt": "Pronoto e pernas",
+      "de": "Pronotum und Beine",
+      "ja": "前胸背板と脚",
+      "ar": "ظهر الصدر الأمامي والأرجل",
+      "hi": "प्रोनोटम व पैर"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -61,20 +110,41 @@
       "label": {
         "zh-CN": "兵蚁与工蚁黑色复眼",
         "en": "Pigmented black compound eyes (soldier/worker)",
-        "es": "Ojos compuestos negros (soldado/obrera)"
+        "es": "Ojos compuestos negros (soldado/obrera)",
+        "vi": "Mắt kép đen ở mối lính và mối thợ",
+        "fr": "Yeux composés noirs chez le soldat et l'ouvrier",
+        "pt": "Olhos compostos negros no soldado e operário",
+        "de": "Schwarze Komplexaugen bei Soldaten und Arbeitern",
+        "ja": "兵蟻および職蟻の黒色複眼",
+        "ar": "العيون المركبة السوداء في الجندي والعامل",
+        "hi": "सैनिक व श्रमिक के काले संयुक्त नेत्र"
       },
       "states": [
         {
           "id": "prominent_black",
           "zh-CN": "恒具明显黑色复眼",
           "en": "Always prominent black compound eyes",
-          "es": "Siempre ojos compuestos negros prominentes"
+          "es": "Siempre ojos compuestos negros prominentes",
+          "vi": "Luôn có mắt kép đen rõ rệt",
+          "fr": "Toujours pourvus de yeux composés noirs bien visibles",
+          "pt": "Sempre com olhos compostos negros distintos",
+          "de": "Stets mit deutlichen schwarzen Komplexaugen",
+          "ja": "常に明瞭な黒色複眼をもつ",
+          "ar": "توجد دائماً عيون مركبة سوداء واضحة",
+          "hi": "सदैव स्पष्ट काले संयुक्त नेत्र उपस्थित"
         },
         {
           "id": "absent_or_pale",
           "zh-CN": "无明显黑色复眼",
           "en": "Absent or unpigmented",
-          "es": "Ausentes o despigmentados"
+          "es": "Ausentes o despigmentados",
+          "vi": "Không có mắt kép đen rõ rệt",
+          "fr": "Sans yeux composés noirs distincts",
+          "pt": "Sem olhos compostos negros distintos",
+          "de": "Ohne deutliche schwarze Komplexaugen",
+          "ja": "明瞭な黒色複眼がない",
+          "ar": "غائبة أو غير واضحة الصبغة",
+          "hi": "स्पष्ट काले संयुक्त नेत्र अनुपस्थित"
         }
       ]
     },
@@ -87,20 +157,41 @@
       "label": {
         "zh-CN": "兵蚁前胸背板轮廓",
         "en": "Soldier pronotum shape",
-        "es": "Forma del pronoto del soldado"
+        "es": "Forma del pronoto del soldado",
+        "vi": "Hình dạng mảnh lưng ngực trước mối lính",
+        "fr": "Contour du pronotum du soldat",
+        "pt": "Contorno do pronoto do soldado",
+        "de": "Umriss des Pronotums des Soldaten",
+        "ja": "兵蟻の前胸背板の輪郭",
+        "ar": "شكل ظهر الصدر الأمامي للجندي",
+        "hi": "सैनिक के प्रोनोटम की रूपरेखा"
       },
       "states": [
         {
           "id": "cordate_saddle",
           "zh-CN": "略近心形、鞍状，前角下弯突",
           "en": "Subcordate, saddle-shaped, anterior corners bent down",
-          "es": "Subcordiforme en silla de montar"
+          "es": "Subcordiforme en silla de montar",
+          "vi": "Hơi hình tim, dạng yên ngựa, góc trước cong xuống",
+          "fr": "Subcordiforme, en selle, angles antérieurs infléchis vers le bas",
+          "pt": "Subcordiforme, em sela, ângulos anteriores defletidos",
+          "de": "Schwach herzförmig, sattelförmig, Vorderecken abwärts gebogen",
+          "ja": "やや心臓形・鞍状、前角は下方に湾曲して突出",
+          "ar": "شبه قلبي وسرجي الشكل، زواياه الأمامية منحنية لأسفل",
+          "hi": "लगभग हृदयाकार व काठी जैसा, अग्र कोण नीचे मुड़े व उभरे"
         },
         {
           "id": "anteriorly_raised_transverse",
           "zh-CN": "横形前部弱隆起，后缘平至深凹",
           "en": "Transverse, anteriorly slightly raised, hind margin flat to deeply concave",
-          "es": "Transverso, elevado anteriormente"
+          "es": "Transverso, elevado anteriormente",
+          "vi": "Ngang rộng, phía trước nhô nhẹ, bờ sau phẳng đến lõm sâu",
+          "fr": "Transverse, légèrement relevé antérieurement, marge postérieure plate à profondément concave",
+          "pt": "Transverso, levemente elevado anteriormente, margem posterior plana a profundamente côncava",
+          "de": "Quer, vorn leicht erhaben, Hinterrand gerade bis tief konkav",
+          "ja": "横長で前部が弱く隆起し、後縁は平坦から深凹",
+          "ar": "مستعرض ومرتفع قليلاً من الأمام، حافته الخلفية مسطّحة إلى عميقة التقعّر",
+          "hi": "अनुप्रस्थ, अग्र भाग हल्का उभरा, पश्च किनारा सीधा से गहरा अवतल"
         }
       ]
     },
@@ -113,20 +204,41 @@
       "label": {
         "zh-CN": "兵蚁多态性",
         "en": "Soldier polymorphism",
-        "es": "Polimorfismo de soldados"
+        "es": "Polimorfismo de soldados",
+        "vi": "Tính đa hình mối lính",
+        "fr": "Polymorphisme du soldat",
+        "pt": "Polimorfismo dos soldados",
+        "de": "Polymorphismus der Soldaten",
+        "ja": "兵蟻の多型性",
+        "ar": "تعدّد أشكال الجنود",
+        "hi": "सैनिक की बहुरूपता"
       },
       "states": [
         {
           "id": "dimorphic",
           "zh-CN": "二型（大兵、小兵）",
           "en": "Dimorphic (major & minor)",
-          "es": "Dimórfico (mayor y menor)"
+          "es": "Dimórfico (mayor y menor)",
+          "vi": "Nhị hình (lính lớn, lính nhỏ)",
+          "fr": "Dimorphe (grand soldat et petit soldat)",
+          "pt": "Dimórficos (soldado maior e menor)",
+          "de": "Dimorph (Groß- und Kleinsoldaten)",
+          "ja": "二型（大兵・小兵）",
+          "ar": "ثنائي الشكل (جندي كبير وصغير)",
+          "hi": "द्विरूपी (बड़ा सैनिक, छोटा सैनिक)"
         },
         {
           "id": "monomorphic",
           "zh-CN": "单型",
           "en": "Monomorphic",
-          "es": "Monomórfico"
+          "es": "Monomórfico",
+          "vi": "Đơn hình",
+          "fr": "Monomorphe",
+          "pt": "Monomórficos",
+          "de": "Monomorph",
+          "ja": "単型",
+          "ar": "أحادي الشكل",
+          "hi": "एकरूपी"
         }
       ]
     },
@@ -140,7 +252,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -152,20 +271,41 @@
       "label": {
         "zh-CN": "有翅成虫前胸背板与单眼",
         "en": "Alate pronotum & ocelli",
-        "es": "Pronoto y ocelos del alado"
+        "es": "Pronoto y ocelos del alado",
+        "vi": "Mảnh lưng ngực trước và mắt đơn mối cánh",
+        "fr": "Pronotum et ocelles de l'ailé",
+        "pt": "Pronoto e ocelos do alado",
+        "de": "Pronotum und Ocellen des Geflügelten",
+        "ja": "有翅虫の前胸背板と単眼",
+        "ar": "ظهر الصدر الأمامي والعيون البسيطة في المجنّح",
+        "hi": "पंखयुक्त वयस्क का प्रोनोटम व नेत्रक"
       },
       "states": [
         {
           "id": "cordate_ocelli_spots",
           "zh-CN": "近心形鞍状，单眼退化为眼旁黄斑",
           "en": "Subcordate saddle-shaped, ocelli reduced to yellow spots",
-          "es": "Subcordiforme, ocelos reducidos a manchas amarillas"
+          "es": "Subcordiforme, ocelos reducidos a manchas amarillas",
+          "vi": "Hình yên ngựa gần tim, mắt đơn tiêu giảm thành đốm vàng cạnh mắt kép",
+          "fr": "Subcordiforme en selle, ocelles réduits à des taches jaunes près des yeux",
+          "pt": "Subcordiforme em sela, ocelos reduzidos a manchas amarelas junto aos olhos",
+          "de": "Nahezu herzförmig sattelförmig, Ocellen zu gelblichen Flecken neben den Augen reduziert",
+          "ja": "ほぼ心臓形の鞍状、単眼は眼脇の黄斑に退化",
+          "ar": "شبه قلبي سرجي الشكل، والعيون البسيطة مختزلة إلى بقعة صفراء قرب العين",
+          "hi": "लगभग हृदयाकार काठी जैसा, नेत्रक नेत्र के पास पीले धब्बे में ह्रासित"
         },
         {
           "id": "standard",
           "zh-CN": "常规草白蚁型",
           "en": "Standard harvester type",
-          "es": "Tipo recolector estándar"
+          "es": "Tipo recolector estándar",
+          "vi": "Kiểu mối cỏ thông thường",
+          "fr": "Type moissonneur standard",
+          "pt": "Tipo ceifeiro padrão",
+          "de": "Üblicher Erntetermiten-Typ",
+          "ja": "通常のシュウカクシロアリ型",
+          "ar": "نمط الحصّاد الاعتيادي",
+          "hi": "सामान्य Hodotermitidae प्रकार"
         }
       ]
     },
@@ -179,7 +319,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -191,14 +338,28 @@
       "label": {
         "zh-CN": "工蚁复眼与体色",
         "en": "Worker compound eyes",
-        "es": "Ojos compuestos de la obrera"
+        "es": "Ojos compuestos de la obrera",
+        "vi": "Mắt kép và màu cơ thể mối thợ",
+        "fr": "Yeux composés et coloration de l'ouvrier",
+        "pt": "Olhos compostos e coloração do operário",
+        "de": "Komplexaugen und Körperfärbung des Arbeiters",
+        "ja": "職蟻の複眼と体色",
+        "ar": "العيون المركبة ولون الجسم للعامل",
+        "hi": "श्रमिक के संयुक्त नेत्र व शरीर का रंग"
       },
       "states": [
         {
           "id": "black_eyes_present",
           "zh-CN": "具明显黑色复眼（地面采食型，真工蚁）",
           "en": "Distinct pigmented black compound eyes (foraging true worker)",
-          "es": "Ojos compuestos negros evidentes"
+          "es": "Ojos compuestos negros evidentes",
+          "vi": "Có mắt kép đen rõ (kiểu kiếm ăn trên mặt đất, mối thợ thực sự)",
+          "fr": "Yeux composés noirs bien visibles (fourrageur épigé, vrai ouvrier)",
+          "pt": "Olhos compostos negros distintos (forrageador de superfície, operário verdadeiro)",
+          "de": "Mit deutlichen schwarzen Komplexaugen (oberirdisch furagierender echter Arbeiter)",
+          "ja": "明瞭な黒色複眼をもつ（地上採餌型、真の職蟻）",
+          "ar": "ذو عيون مركبة سوداء واضحة (باحث عن الغذاء فوق الأرض، عامل حقيقي)",
+          "hi": "स्पष्ट काले संयुक्त नेत्र (सतह पर भोजन खोजने वाले, वास्तविक श्रमिक)"
         }
       ]
     },
@@ -211,20 +372,41 @@
       "label": {
         "zh-CN": "工蚁上颚缘齿间距",
         "en": "Worker mandibular tooth spacing",
-        "es": "Espaciado dental mandibular"
+        "es": "Espaciado dental mandibular",
+        "vi": "Khoảng cách răng biên hàm trên mối thợ",
+        "fr": "Espacement des dents marginales mandibulaires de l'ouvrier",
+        "pt": "Distância entre dentes marginais do operário",
+        "de": "Abstand der Marginalzähne der Arbeitermandibel",
+        "ja": "職蟻の大顎縁歯間隔",
+        "ar": "تباعد الأسنان الهامشية للفكوك العلوية للعامل",
+        "hi": "श्रमिक के मैन्डिबल के उपांत दांतों की दूरी"
       },
       "states": [
         {
           "id": "left_wide_right_close",
           "zh-CN": "左上颚两缘齿相距远，右上颚两缘齿靠近",
           "en": "Left M1–M2 widely spaced, right M1–M2 close",
-          "es": "Izquierda muy separados, derecha cercanos"
+          "es": "Izquierda muy separados, derecha cercanos",
+          "vi": "Hai răng biên hàm trên trái cách xa nhau, hai răng biên hàm trên phải gần nhau",
+          "fr": "Mandibule gauche : 2 dents marginales très espacées ; droite : 2 dents rapprochées",
+          "pt": "Mandíbula esquerda com dois dentes marginais afastados, direita com dois próximos",
+          "de": "Linke Mandibel mit weit auseinanderstehenden Marginalzähnen, rechte mit nahe beieinanderliegenden Marginalzähnen",
+          "ja": "左上顎の両縁歯は離れ、右上顎の両縁歯は近い",
+          "ar": "السنّان الهامشيان في الفك الأيسر متباعدتان، وفي الأيمن متقاربتان",
+          "hi": "बाएं मैन्डिबल के दोनों उपांत दांत दूर, दाएं के पास-पास"
         },
         {
           "id": "small_subequal_apical",
           "zh-CN": "上颚前两齿小而近等大，触角 24–32 节",
           "en": "First two teeth small and subequal, 24–32 antennal segments",
-          "es": "Primeros dos dientes pequeños subiguales"
+          "es": "Primeros dos dientes pequeños subiguales",
+          "vi": "Hai răng đầu nhỏ gần bằng nhau, râu 24–32 đốt",
+          "fr": "Deux premières dents petites et subégales, antennes de 24–32 articles",
+          "pt": "Dois primeiros dentes pequenos e subiguais, antenas com 24–32 segmentos",
+          "de": "Erste zwei Zähne klein und nahezu gleich groß, Fühler 24–32-gliedrig",
+          "ja": "大顎の前 2 歯は小さくほぼ等大、触角 24–32 節",
+          "ar": "أول سنّين صغيرتان وشبه متساويتين، قرون الاستشعار 24–32 عقلة",
+          "hi": "मैन्डिबल के पहले दोनों दांत छोटे व लगभग बराबर, ऐन्टेना 24–32 खंड"
         }
       ]
     }

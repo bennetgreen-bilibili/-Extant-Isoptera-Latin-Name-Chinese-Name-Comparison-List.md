@@ -26,6 +26,7 @@ type_locality: "Guinea: Kakoulima"
 distribution_zh: "加纳、几内亚、科特迪瓦、尼日利亚"
 distribution_en: "Ghana, Guinea, Côte d'Ivoire, Nigeria"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

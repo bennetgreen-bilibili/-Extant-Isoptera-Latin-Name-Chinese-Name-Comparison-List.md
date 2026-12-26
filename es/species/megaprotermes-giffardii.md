@@ -26,6 +26,7 @@ type_locality: "Nigeria: Ibadan"
 distribution_zh: "科特迪瓦、中非共和国、刚果民主共和国、冈比亚、加纳、尼日利亚、塞内加尔"
 distribution_en: "Côte d'Ivoire, Central African Republic, Democratic Republic of the Congo, Gambia, Ghana, Nigeria, Senegal"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

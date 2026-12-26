@@ -32,48 +32,56 @@
  "isTypeSpecies": false,
  "latin": "Subulitermes constricticeps",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {
-    "antennae": [
-     "触角节相对较长。"
-    ],
-    "color": [
-     "唇基约与半宽等长，或较短而强烈隆起，卵形，淡黄色；"
-    ],
-    "fontanelle": [
-     "囟约在头中部；"
-    ],
-    "mandibles": [
-     "左上颚第 1 齿明显大于第 2 齿；"
-    ]
-   },
    "soldier": {
     "antennae": [
-     "属小型种，触角 11–12 节，通常 12 节；",
-     "头壳在触角窝后不缢缩。"
+     "头壳细长，触角后方轻微缢缩。",
+     "触角 11 节（1>3>5>4>2，第 2 节最小）。"
+    ],
+    "color": [
+     "头壳黄色至橙黄色，象鼻橙色至铁锈橙色，胸部、足及骨片淡黄透明。"
     ],
     "head": [
-     "头壳在触角窝后不缢缩。"
+     "头壳细长，触角后方轻微缢缩。",
+     "头最大宽 0.49–0.59，头高（不含后颏）0.33–0.35；"
+    ],
+    "legs": [
+     "后足胫节长 0.49–0.56。"
     ],
     "mandibles": [
-     "上颚无端突；"
+     "退化上颚无尖突。"
+    ],
+    "measurements": [
+     "5 头模式群体兵蚁测量（mm）：连鼻头长 1.11–1.13，象鼻长 0.47–0.49；"
+    ],
+    "postmentum": [
+     "头、象鼻、后颏及前胸背板密被众多微毛。",
+     "头最大宽 0.49–0.59，头高（不含后颏）0.33–0.35；"
+    ],
+    "pronotum": [
+     "头、象鼻、后颏及前胸背板密被众多微毛。",
+     "前胸背板最大宽 0.30–0.32；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 12 节。"
+    ],
+    "mandibles": [
+     "左上颚指数 1.26。"
     ]
    }
   },
   "diagnosis": [
-   "有翅成虫头卵形、囟近头中部、脑部甚发达（Taf. III, Fig. 9），左上颚第 1 齿明显大于第 2 齿；",
-   "兵蚁上颚完全无端突、鼻窄圆柱形、触角多为 12 节、额面轮廓几乎平直、头壳在触角窝后不缢缩。",
-   "Holmgren 明确指出：正因本属鼻呈圆柱形且极窄，不能把 Subulitermes 视为该支的原始类型；",
-   "它与 Convexitermes 都因体形细长、脑发达而偏离，只是后者仍保留粗鼻。",
-   "系统学讨论还称整个 Subulitermes 支具大唇基，并把本属置于该支末端。"
+   "以兵蚁头部触角后方具轻微缢缩及头面密被众多微毛，区别于同属其他种类（S. angusticeps 与 S. microsoma 兵蚁触角为 12 节，本种为 11 节，且其他已知种头顶具 4 根刚毛而微毛较少）。"
   ],
   "genus": "subulitermes",
   "latin": "Subulitermes constricticeps",
   "source": {
-   "citation": "Holmgren, N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Termitidae, Isoptera. Kungliga Svenska Vetenskapsakademiens Handlingar, 48(4): 59–62, 68–72.",
-   "id": "S0033",
-   "locator": "p. 59（有翅成虫检索表 B/a/b），p. 61（兵蚁检索表 cc），p. 68（系统学讨论）"
+   "citation": "Constantino, R. 1991. Termites (Isoptera) from the lower Japurá River, Amazonas State, Brazil. Boletim do Museu Paraense Emílio Goeldi, Série Zoologia 7(2): 189–224.",
+   "id": "S2203",
+   "locator": "pp. 219–220"
   },
   "status": "ok",
   "zh": "缩头锥白蚁"

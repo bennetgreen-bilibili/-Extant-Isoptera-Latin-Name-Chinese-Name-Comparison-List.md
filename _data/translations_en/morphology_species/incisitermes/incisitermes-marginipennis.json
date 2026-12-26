@@ -1,0 +1,13 @@
+{
+  "note": "Adapted from PaDIL and regional Mexican taxonomic keys.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Exhibits major and minor soldier morphs, with major soldiers having a head width exceeding 2 mm. Head large, elongated to subrectangular, orange-brown to dark reddish-brown, heavily sclerotized, with the frons sloping gradually toward the clypeus. Mandibles robust, black, incurved with prominent inner marginal teeth. Third antennal article greatly enlarged, heavily chitinized, club-shaped, and more than twice as long as the fourth article. Pronotum wide, subequal to or wider than the head, with a concave anterior margin."
+    },
+    {
+      "label": "Alate",
+      "text": "Broad brownish head and pronotum, well-developed compound eyes with closely adjacent ocelli, and pigmented smoky translucent wings."
+    }
+  ]
+}

@@ -26,6 +26,7 @@ type_locality: "Brasil: Mato Grosso: Cuiabá, Coxipó (district) [15.627S 56.058
 distribution_zh: "法属圭亚那、哥伦比亚、阿根廷、玻利维亚、巴西、巴拉圭"
 distribution_en: "French Guiana, Colombia, Argentina, Bolivia, Brazil, Paraguay"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

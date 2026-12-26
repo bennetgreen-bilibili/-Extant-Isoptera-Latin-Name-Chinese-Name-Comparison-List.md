@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir da descrição original de Sjöstedt (1913).",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeça castanho-avermelhada, longo-retangular, ângulos posteriores arredondados, sem estreitamento anterior, largura cerca de 2/3 do comprimento, dorso levemente convexo e relativamente plano; fronte levemente achatada com finas rugas transversais, ponto da fontanela elevado quase imperceptível, com 1 fosseta de cada lado, partindo da base interna das mandíbulas em direção a essa fosseta uma crista que se atenua para cima; antenas com 17 artículos, 3.º o menor, 2.º cerca da soma dos 3.º e 4.º, 5.º ligeiramente menor que os adjacentes, artículos medianos em forma de barril com comprimento inferior a 2 vezes a largura, apical oval levemente estreitado; labro curto e linguiforme, com poucas cerdas; mandíbulas pretas com base avermelhada, ligeiramente mais curtas que a largura cefálica, cada uma com 1 dente cerca do meio da margem interna, margem interna abaixo do dente esquerda irregular e direita quase lisa; pós-mento muito largo e de largura uniforme anterior e posteriormente; pronoto cerca de 1/3 mais estreito que a cabeça, lobo anterior profundamente entalhado, lobo posterior plano e semicircular com margem posterior côncava; cabeça quase lisa, pernas e abdômen com pilosidade bastante densa. Medidas (mm): comprimento do corpo 7–8, comprimento da cabeça com mandíbulas 4–4.40, comprimento da cabeça (sem mandíbulas) 2.50–3.10, largura da cabeça 2–2.35, comprimento da mandíbula 1.50–1.60."
+    },
+    {
+      "label": "Operário",
+      "text": "Operário maior: cabeça castanho-avermelhada, curto-oval, estreitada para a frente, pilosidade bastante densa, fronte atrás do pós-clípeo mais clara e achatada, centro da cabeça com fosseta puntiforme rasa; pós-clípeo mais amarelado que a cabeça, oval, margem anterior levemente côncava, uma mancha castanha de cada lado; os 2 primeiros dentes mandibulares iguais; antenas com 17 artículos, ápice levemente escurecido, 3.º menor que os adjacentes e igual ao 5.º, 4.º ligeiramente maior que os adjacentes; lobo anterior do pronoto levemente triangular e comprimido lateralmente, profundamente entalhado no meio. Comprimento do corpo 5 mm, largura da cabeça 1.60 mm. Operário menor: porte menor e cabeça nitidamente menor, antenas com 17 artículos (3.º minúsculo anelar, 4.º e 5.º iguais e ligeiramente mais largos que longos), pronoto alto e levemente triangular, profundamente entalhado no meio. Comprimento do corpo 4.5 mm, largura da cabeça 1.10 mm."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Pela cabeça longo-retangular de ângulos posteriores arredondados, o soldado aproxima-se mais de Odontotermes terricola, porém é nitidamente menor (comprimento da cabeça com mandíbulas 4–4.40 mm e largura da cabeça 2–2.35 mm, contra 5–5.20 mm e 2.50 mm em O. terricola)."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "Os espécimes-tipo foram coletados por Bequaert em colunas de madeira (In Holzsäulen) na província de Katanga (República Democrática do Congo)."
+    }
+  ]
+}

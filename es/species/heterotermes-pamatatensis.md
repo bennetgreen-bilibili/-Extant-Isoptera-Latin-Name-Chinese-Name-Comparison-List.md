@@ -23,6 +23,7 @@ type_locality: "Indonesia: Saleier Islands: Pamatata"
 distribution_zh: "印尼、印度尼西亚"
 distribution_en: "Indonesia, Indonesia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

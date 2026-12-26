@@ -1,0 +1,25 @@
+{
+  "note": "Adapted from Constantino (1991), originally described as Armitermes gnomus.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Close to S. minutus, whose soldier has a proportionally wider head and shorter nasus, and whose alate is larger with a proportionally wider head and larger triangular fontanelle."
+    },
+    {
+      "label": "Soldier",
+      "text": "Head capsule rounded with convex dorsal profile. Nasus conical, long, and straight with a wide opening. Labrum short, not visible from dorsal view. Mandibles long and slender, strongly curved, shorter than nasus, each with one marginal tooth near the base (left larger than right) and minute serrations between apex and tooth. Antennae 13-segmented. Forecoxae without projection. Tibial spurs 2:2:2. Head ferruginous, nasus ferruginous orange, pronotum orange, legs yellow. Measurements (mm, 5 soldiers): head length with nasus 1.36–1.41; nasus length 0.61–0.64; maximum head width 0.75–0.77; head height excluding postmentum 0.59–0.64; cross length of mandible 0.52–0.55; maximum pronotum width 0.45–0.50; hind tibia length 0.73–0.75."
+    },
+    {
+      "label": "Alate",
+      "text": "Head capsule rounded, sepia brown; eyes large and rounded, eye-ocellus distance less than ocellus width; fontanelle oval, medium-sized, hyaline; antennae 14-segmented; pronotum trapezoidal and short, brown. Measurements (mm, 5 alates): head length to lateral mandible base 0.61–0.64; maximum head width with eyes 0.86–0.89; head height excluding postmentum 0.41–0.43; maximum eye diameter 0.30; maximum pronotum length 0.36–0.37, width 0.64–0.68; hind tibia length 0.89–0.98."
+    },
+    {
+      "label": "Worker",
+      "text": "Enteric valve armature well sclerotized, with 3 first-order swellings alternating with 3 second-order swellings, all bearing numerous large spines."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Collected in rotten wood exclusively in terra firme forest (lower Japurá River, Amazonas, Brazil)."
+    }
+  ]
+}

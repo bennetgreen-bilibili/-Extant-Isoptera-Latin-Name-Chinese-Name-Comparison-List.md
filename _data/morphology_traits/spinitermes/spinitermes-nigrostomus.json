@@ -1,35 +1,52 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
-   "head": [
-    "头后缘无齿状突起。",
-    "同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。"
+   "antennae": [
+    "触角 14 节，第 2、3、4 节等长，第 5 节明显长于第 4 节。",
+    "触角基后两侧各有一小型棕色素斑。"
+   ],
+   "color": [
+    "头锈黄色，口器区域黑色，头部腹面喉区具一黑斑。",
+    "触角基后两侧各有一小型棕色素斑。"
    ],
    "labrum": [
-    "上唇宽大于长。",
-    "同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。"
+    "额部具一大而宽的三角形突起，背观越过上唇中部，两侧各有一较小的毛生瘤突。",
+    "上唇较宽，侧缘伸出 2 枚外展尖角。"
    ],
    "mandibles": [
-    "上颚远短于头，相当粗壮，略呈刀状弯曲（图版 IV 图 7）。"
+    "上颚长而强健，镰刀形，右上颚基部具一弱钝齿。"
+   ],
+   "measurements": [
+    "体长 6.1 mm，头长 2.1 mm，头宽 1.12 mm，上颚长 1.5 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前部上翘，全缘。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 2 节长于第 3 节，第 3、4 节等长，第 5 节长于第 4 节。"
+   ],
+   "color": [
+    "头淡稻草黄色，具稀毛；",
+    "腹部因肠内容物呈灰褐斑驳透明。"
+   ],
+   "head": [
+    "头圆形，唇基基部中央具纵沟。"
+   ],
+   "measurements": [
+    "体长 5–5.8 mm，头长 1.17 mm，头宽 0.9 mm。"
    ]
   }
  },
- "diagnosis": [
-  "Holmgren 1912 将其作为 Mirotermes 的一个亚属处理（Mirotermes (Spinitermes)），并注明「仅分布于南美」，含 4 种：brevicornutus (Desn.) Silv.（马托格罗索、巴拉圭）、gracilis Holmgr.（秘鲁）、nigrostomus Holmgr.（玻利维亚）、trispinosus (Bates) Wasm.（库亚巴、亚马孙）。",
-  "原文只在一份属下亚属检索表中给出一行特征，未另作独立描述；",
-  "有翅成虫与工蚁在该书中未涉及。",
-  "其兵蚁的识别组合为：额突大、呈突起状，两侧各有一明显的瘤突或突起；",
-  "头后缘无齿状突起；",
-  "上唇宽大于长；",
-  "上颚远短于头，相当粗壮，略呈刀状弯曲。"
- ],
+ "diagnosis": [],
  "genus": "spinitermes",
  "latin": "Spinitermes nigrostomus",
  "source": {
-  "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
-  "id": "S0033",
-  "locator": "pp. 108—109（archive.org 项 biostor-184513 页面图像）"
+  "citation": "Holmgren, N. 1906. Studien über südamerikanische Termiten. Zoologische Jahrbücher, Abteilung für Systematik, 23(5): 521–676.",
+  "id": "S0525",
+  "locator": "pp. 564–565, fig. V, Spinitermes nigrostomus"
  },
  "status": "ok",
  "zh": "黑嘴针刺白蚁"

@@ -1,0 +1,13 @@
+{
+  "note": "Adapted from Ghesini, Luchetti & Marini (2024).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Soldier head length (from the distal margin of the clypeus to the posterior margin of the head) ranges from 1.55 to 1.85 mm (mean ~1.72 mm), significantly shorter than in R. lucifugus lucifugus (mean 1.85 mm) and R. lucifugus corsicus (mean 1.86 mm); head width and hind tibia length also differ significantly."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Endemic Sicilian subspecies differentiated morphometrically from R. l. lucifugus and R. l. corsicus in soldier head length, head width, and tibia length, and in alate pronotum width, tibia length, eye diameter, and antennal segment count, while forming a distinct mitochondrial clade (COII and 16S)."
+    }
+  ]
+}

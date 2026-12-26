@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from EPPO Data Sheets on Forest Pests and Frontiers in Insect Science (2026).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Compared with the sympatric Anacanthotermes ahngerianus, alates and soldier head capsules are distinctly darker, and colonies construct largely subterranean nests lacking prominent above-ground mounds."
+    },
+    {
+      "label": "Soldier",
+      "text": "Polymorphic; body length 7–14 mm, shiny and sparsely hairy. Head large, yellow-brown, shiny, 3.6–6.7 mm long and 2.3–3.7 mm wide; eyes small and black; mandibles well developed, brown-black with light-brown bases, 2.4–2.6 mm long (roughly half the head length); antennae pale yellow to brownish-yellow, 23–24 segments; pronotum milk-white to yellowish-white, not narrower than the head."
+    },
+    {
+      "label": "Alate",
+      "text": "Head dark brown, 3.2–3.4 mm long and 2.6–2.7 mm wide; antennae typically 24-segmented (occasionally 23 or 25); pronotum narrower than the head, more than twice as wide as long, sparsely covered with dark hairs and bearing a transverse fissure slightly anterior to the middle; forewings 18–22 mm long by 4.0–5.0 mm wide, glabrous."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Harvester termite constructing subterranean nests that remain largely inconspicuous at the surface, without well-defined epigeal mounds."
+    }
+  ]
+}

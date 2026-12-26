@@ -53,20 +53,52 @@
  "isTypeSpecies": false,
  "latin": "Ternicubitermes pallidiceps",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "worker": {}
+   "soldier": {
+    "antennae": [
+     "触角 15 节，浅黄色，第 3 节最小，第 2 节近等于或略短于第 3、4 节之和；"
+    ],
+    "color": [
+     "头浅黄色、光滑发亮，短长方形，向前微收窄，两侧直，后缘平缓弯曲、后角圆钝；",
+     "额腺孔具黄色刚毛环，其上方额中央略隆凸并覆盖额腺窝，下方以弧形沟为界；",
+     "上颚黑红色、基部浅黄，纤细内弯，内缘红黄交界处具一微齿，更基部具一较大突起，侧视微向上扬；",
+     "触角 15 节，浅黄色，第 3 节最小，第 2 节近等于或略短于第 3、4 节之和；",
+     "胸、腹与足黄白色；"
+    ],
+    "labrum": [
+     "上唇深叉状分裂；"
+    ],
+    "mandibles": [
+     "上颚黑红色、基部浅黄，纤细内弯，内缘红黄交界处具一微齿，更基部具一较大突起，侧视微向上扬；"
+    ],
+    "measurements": [
+     "体长 8 mm，头连上颚长 4.35 mm，上颚长 2.2 mm，头宽 1.9 mm。"
+    ],
+    "pilosity": [
+     "额腺孔具黄色刚毛环，其上方额中央略隆凸并覆盖额腺窝，下方以弧形沟为界；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前叶小于后叶、中央微至明显凹缺，后叶中央具细沟。"
+    ]
+   },
+   "worker": {
+    "pilosity": [
+     "工蚁肠瓣为基本型、三辐射对称，奇数主垫明显长于偶数主垫且呈细长近长方形（侧缘近平行直至刚毛区才收窄），由较长的上游粗刺区（占总长 42%–56%）、较短的中段细刺区（占 17%–31%，每侧具 11–18 根侧支撑刚毛）及下游刚毛区（占 22%–30%，具 50–65 根直、弯至钩状刚毛）组成；"
+    ]
+   }
   },
   "diagnosis": [
-   "本属工蚁肠瓣为基本型（basic EVA），一级垫呈纺锤形或大致长方形。",
-   "原文将本属对应 clade V 及 Josens & Deligne (2019) 的 muneris 与 bilobatodes 两型。"
+   "兵蚁头浅黄色、几乎完全光滑具光泽、短长方形（仅略长于宽，向前微收窄），上颚长等于枕缘至触角窝前缘的头长，触角 15 节。",
+   "在 Josens & Deligne (2019) 对原 Cubitermes 属的肠瓣形态分组中，本种归入 muneris 肠瓣型组（现隶属于三方白蚁属 Ternicubitermes）。",
+   "该组为基本型肠瓣（无硬化铲状突），工蚁与兵蚁均具较高的主垫交替指数与三辐射对称，奇数主垫细长而近长方形，多为中小型种类。"
   ],
   "genus": "ternicubitermes",
   "latin": "Ternicubitermes pallidiceps",
   "source": {
-   "citation": "Hellemans, S.; Deligne, J.; Roisin, Y.; Josens, G. 2021. Phylogeny and revision of the “Cubitermes complex” termites (Termitidae: Cubitermitinae). Systematic Entomology 46(1): 224–238. DOI: 10.1111/syen.12458",
-   "id": "S0073",
-   "locator": "接受稿 p. 16–17，行 367–368，「Diagnosis」（正式版页码不同）；接受稿 p. 17，行 373–374，「Etymology」（正式版页码不同）；接受稿 p. 17，行 375–376，「Comments」（正式版页码不同）"
+   "citation": "Sjöstedt, Y. 1913. Über Termiten aus dem inneren Kongo, Rhodesia und Deutsch-Ostafrika. Revue Zoologique Africaine 2(3): 354–391.",
+   "id": "S0543",
+   "locator": "pp. 371–372, 377"
   },
   "status": "ok",
   "zh": "灰头三方白蚁"

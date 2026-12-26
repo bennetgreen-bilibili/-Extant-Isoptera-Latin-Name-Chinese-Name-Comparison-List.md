@@ -28,6 +28,7 @@ distribution_en: "Argentina, Uruguay, Brazil, Paraguay"
 synonym_count: 3
 synonyms: "Eutermes burmeisteri Czerwinski, 1901: 8; Eutermes (Eutermes) brasiliensis Holmgren, 1910: 273-274; Eutermes ellenriederi Rosen, 1912: 224"
 synonym_localities: "Brasil: Rio Grande do Sul: Lagoa dos Patos, mouth of Camaquã River [31.285S 51.752W]; Brasil: Rio Grande do Sul; Brasil: Rio Grande do Sul: São José do Norte [32.0156S 52.0335W]"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -31,7 +31,36 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes microthorax",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "eyes": [
+     "单眼几乎紧贴复眼；"
+    ],
+    "measurements": [
+     "翅透明无色，前翅长 8–13 mm；",
+     "前胸背板浅黄色或至多微褐、前缘略具缺刻，且明显窄于头宽（头宽 1.42 mm）。"
+    ],
+    "wings": [
+     "翅透明无色，前翅长 8–13 mm；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes microthorax",
+  "source": {
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Gesammelt von Dr. Ivar Trägårdh. Entomologisk Tidskrift 34: 321–366.",
+   "id": "S2157",
+   "locator": "pp. 332–333"
+  },
+  "status": "ok",
+  "zh": "小胸小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-microthorax/",
  "rank": "species",
  "subspecies": [],

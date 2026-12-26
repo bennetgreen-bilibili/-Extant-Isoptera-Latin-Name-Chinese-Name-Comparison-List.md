@@ -26,6 +26,7 @@ type_locality: "Sudan: Wad Medani"
 distribution_zh: "旧热带界西非、东非、加纳、几内亚、科特迪瓦、尼日利亚、塞内加尔、苏丹"
 distribution_en: "Old World tropics, West Africa, East Africa, Ghana, Guinea, Côte d'Ivoire, Nigeria, Senegal, Sudan"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

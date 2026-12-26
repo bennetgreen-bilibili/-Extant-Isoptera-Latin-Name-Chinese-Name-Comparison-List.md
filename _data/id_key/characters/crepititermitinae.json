@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "响白蚁亚科（Crepititermitinae）属级确认性状",
     "en": "Crepititermitinae — Diagnostic Characters",
-    "es": "Crepititermitinae — Caracteres diagnósticos"
+    "es": "Crepititermitinae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận cấp chi phân họ Crepititermitinae",
+    "fr": "Crepititermitinae — Caractères diagnostiques",
+    "pt": "Crepititermitinae — Caracteres diagnósticos do gênero",
+    "de": "Crepititermitinae — Bestätigungsmerkmale auf Gattungsebene",
+    "ja": "Crepititermitinae 亜科 属級確認形質",
+    "ar": "أسرة Crepititermitinae — الصفات التشخيصية للجنس",
+    "hi": "Crepititermitinae उपकुल के वंश-पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -14,28 +21,56 @@
       "caste": "soldier",
       "zh-CN": "头壳与额部",
       "en": "Head & frons",
-      "es": "Cabeza y frente"
+      "es": "Cabeza y frente",
+      "vi": "Bao đầu và vùng trán",
+      "fr": "Capsule céphalique et front",
+      "pt": "Cápsula cefálica e fronte",
+      "de": "Kopfkapsel und Stirn",
+      "ja": "頭殻と額部",
+      "ar": "محفظة الرأس والجبهة",
+      "hi": "सिर आवरण व ललाट"
     },
     {
       "id": "antennae",
       "caste": "soldier",
       "zh-CN": "触角与足",
       "en": "Antennae & legs",
-      "es": "Antenas y patas"
+      "es": "Antenas y patas",
+      "vi": "Râu và chân",
+      "fr": "Antennes et pattes",
+      "pt": "Antenas e pernas",
+      "de": "Fühler und Beine",
+      "ja": "触角と脚",
+      "ar": "قرون الاستشعار والأرجل",
+      "hi": "ऐन्टेना व पैर"
     },
     {
       "id": "alate_core",
       "caste": "alate",
       "zh-CN": "有翅成虫特征",
       "en": "Alate characters",
-      "es": "Caracteres del alado"
+      "es": "Caracteres del alado",
+      "vi": "Đặc điểm mối cánh",
+      "fr": "Caractères de l'ailé",
+      "pt": "Caracteres do alado",
+      "de": "Merkmale des Geflügelten",
+      "ja": "有翅虫の特徴",
+      "ar": "صفات الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के लक्षण"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -48,14 +83,28 @@
       "label": {
         "zh-CN": "额部与弹击上颚",
         "en": "Flat frons & snapping mandibles",
-        "es": "Frente plana y mandíbulas chasqueadoras"
+        "es": "Frente plana y mandíbulas chasqueadoras",
+        "vi": "Vùng trán và hàm trên bật",
+        "fr": "Front plat et mandibules à percussion",
+        "pt": "Fronte e mandíbulas de disparo",
+        "de": "Stirn und Schnappmandibeln",
+        "ja": "額部と弾顎",
+        "ar": "الجبهة المسطّحة والفكوك العلوية المطقطقة",
+        "hi": "ललाट व स्नैपिंग मैन्डिबल"
       },
       "states": [
         {
           "id": "flat_frons_snapping",
           "zh-CN": "额部平坦（无额突），上颚细长弹射式、端急弯",
           "en": "Flat frons (no projection), slender snapping mandibles",
-          "es": "Frente plana sin proyección, mandíbulas chasqueadoras"
+          "es": "Frente plana sin proyección, mandíbulas chasqueadoras",
+          "vi": "Trán phẳng (không có mấu trán), hàm trên mảnh dài kiểu hàm bật, đầu cong gấp",
+          "fr": "Front plat (sans saillie), mandibules fines et allongées à percussion, brusquement courbées à l'apex",
+          "pt": "Fronte plana (sem projeção), mandíbulas delgadas de disparo, ápice fortemente curvo",
+          "de": "Stirn flach (ohne Stirnfortsatz), Mandibeln schlank, schnappend, Spitze stark gebogen",
+          "ja": "額部は平坦（額突起なし）、大顎は細長い弾顎式で先端が急激に曲がる",
+          "ar": "الجبهة مسطّحة (دون بروز جبهي)، الفكوك نحيلة مطقطقة وذات طرف شديد الانحناء",
+          "hi": "ललाट सपाट (ललाट उभार अनुपस्थित), मैन्डिबल पतले-लंबे स्नैपिंग प्रकार के व सिरे पर तेजी से मुड़े"
         }
       ]
     },
@@ -69,7 +118,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -81,14 +137,28 @@
       "label": {
         "zh-CN": "有翅成虫上颚与触角第 3 节",
         "en": "Alate mandibles & 3rd antennal seg.",
-        "es": "Mandíbulas y 3.er seg. antenal"
+        "es": "Mandíbulas y 3.er seg. antenal",
+        "vi": "Hàm trên và đốt râu thứ 3 mối cánh",
+        "fr": "Mandibules et 3e article antennaire de l'ailé",
+        "pt": "Mandíbulas e 3º segmento antenal do alado",
+        "de": "Mandibeln und 3. Fühlerglied des Geflügelten",
+        "ja": "有翅虫の大顎と触角第 3 節",
+        "ar": "الفكوك العلوية والعقلة الثالثة لقرن الاستشعار في المجنّح",
+        "hi": "पंखयुक्त वयस्क के मैन्डिबल व ऐन्टेना का तीसरा खंड"
       },
       "states": [
         {
           "id": "seg3_tiny_l2_r1",
           "zh-CN": "触角第 3 节极短，左上颚 2 大齿、右上颚 1 尖齿，头宽卵形密毛",
           "en": "3rd antennal seg. very short, left mandible 2 teeth, right 1 tooth",
-          "es": "3.er seg. muy corto, mand. izq. 2 dientes, der. 1"
+          "es": "3.er seg. muy corto, mand. izq. 2 dientes, der. 1",
+          "vi": "Đốt râu thứ 3 rất ngắn, hàm trên trái 2 răng lớn, hàm trên phải 1 răng nhọn, đầu bầu dục rộng nhiều lông",
+          "fr": "3e article antennaire très court ; mandibule gauche à 2 grandes dents, droite à 1 dent aiguë ; tête largement ovoïde à pilosité dense",
+          "pt": "3º segmento antenal muito curto, mandíbula esquerda com 2 grandes dentes e direita com 1 dente agudo, cabeça largo-oval densamente pilosa",
+          "de": "3. Fühlerglied sehr kurz, linke Mandibel mit 2 großen Zähnen, rechte mit 1 spitzen Zahn, Kopf breit eiförmig und dicht behaart",
+          "ja": "触角第 3 節は極めて短く、左上顎に 2 大歯・右上顎に 1 尖歯、頭部は幅広い卵形で密毛",
+          "ar": "العقلة الثالثة لقرن الاستشعار قصيرة جداً، الفك الأيسر بسنّين كبيرتين والأيمن بسن واحدة حادة، والرأس عريض بيضاوي كثيف الشعر",
+          "hi": "ऐन्टेना का तीसरा खंड अत्यंत छोटा, बाएं मैन्डिबल पर 2 बड़े दांत व दाएं पर 1 नुकीला दांत, सिर चौड़ा-अंडाकार व घने रोमयुक्त"
         }
       ]
     },
@@ -101,14 +171,28 @@
       "label": {
         "zh-CN": "工蚁食性与前胸背板",
         "en": "Worker feeding & pronotum",
-        "es": "Pronoto y dieta de la obrera"
+        "es": "Pronoto y dieta de la obrera",
+        "vi": "Tập tính ăn và mảnh lưng ngực trước mối thợ",
+        "fr": "Régime alimentaire et pronotum de l'ouvrier",
+        "pt": "Dieta e pronoto do operário",
+        "de": "Ernährungsweise und Pronotum des Arbeiters",
+        "ja": "職蟻の食性と前胸背板",
+        "ar": "نمط التغذية وظهر الصدر الأمامي للعامل",
+        "hi": "श्रमिक का आहार व प्रोनोटम"
       },
       "states": [
         {
           "id": "saddle_soil",
           "zh-CN": "前胸背板马鞍形，端距式 2:2:2，食土型工蚁",
           "en": "Saddle-shaped pronotum, 2:2:2 spurs, soil-feeding worker",
-          "es": "Pronoto en silla de montar, 2:2:2, humívora"
+          "es": "Pronoto en silla de montar, 2:2:2, humívora",
+          "vi": "Mảnh lưng ngực trước hình yên ngựa, công thức cựa đỉnh 2:2:2, mối thợ ăn đất",
+          "fr": "Pronotum en selle, formule des éperons 2:2:2, ouvrier humivore/géophage",
+          "pt": "Pronoto em sela, fórmula de esporões tibiais 2:2:2, operário humívoro",
+          "de": "Pronotum sattelförmig, Tibienspornformel 2:2:2, bodenfressender Arbeiter",
+          "ja": "前胸背板は鞍形、端距式 2:2:2、土壌食型職蟻",
+          "ar": "ظهر الصدر الأمامي سرجي الشكل، صيغة الأشواك الطرفية 2:2:2، عامل آكل للتربة",
+          "hi": "प्रोनोटम काठी के आकार का, शीर्ष काँटा सूत्र 2:2:2, मृदाभक्षी श्रमिक"
         }
       ]
     }

@@ -31,7 +31,32 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes gabrielis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "head": [
+     "上颚头长比（M/L）1.27，L/M = 0.78，头长宽比（L/W）1.11。"
+    ],
+    "measurements": [
+     "据 Ghayourfar (1998) 引述 Weidner (1955) 的对比量度：左上颚长（M）1.18 mm，头至上颚基长（L）0.93 mm，头最大宽（W）0.84 mm；",
+     "上颚头长比（M/L）1.27，L/M = 0.78，头长宽比（L/W）1.11。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "在伊朗及中东锯白蚁属种类中，本种兵蚁上颚相对于头壳显著较长（左上颚长超过头至上颚基长，M/L = 1.27，L/M = 0.78），头壳相对较短宽（L/W = 1.11），据此可与 M. diversus（M/L = 0.71）、M. buettikeri（M/L = 0.95）、M. chhotanii（M/L = 0.65）及 M. varaminicus（L = 1.37 mm、M = 1.25 mm）明显区分。"
+  ],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes gabrielis",
+  "source": {
+   "citation": "Ghayourfar, R. 1998. Two new termite species from Iran, Anacanthotermes esmailii sp. nov. and Microcerotermes chhotanii sp. nov. (Isoptera: Hodotermitidae & Termitidae). Journal of Entomological Society of Iran 16–17: 15–21.",
+   "id": "S2129",
+   "locator": "p. 17 Table 5"
+  },
+  "status": "ok",
+  "zh": "加布里埃利斯锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-gabrielis/",
  "rank": "species",
  "subspecies": [],

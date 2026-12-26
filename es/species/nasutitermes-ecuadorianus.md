@@ -26,6 +26,7 @@ type_locality: "Ecuador: Los Rios: Babahoyo [1.81667S 79.5167W]"
 distribution_zh: "厄瓜多尔、巴西"
 distribution_en: "Ecuador, Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

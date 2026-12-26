@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après la description originale de Holmgren (1913).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Décrit à l'origine comme forme de Microcerotermes zuluensis (f. laticeps) ; se distingue de la forme typique (M. zuluensis) par une tête de soldat plus épaisse et relativement plus large."
+    },
+    {
+      "label": "Soldat",
+      "text": "Tête plus épaisse et relativement plus large que chez la forme typique de M. zuluensis ; longueur de la tête avec mandibules 2.05 mm."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Grand ouvrier identique à la forme typique de M. zuluensis, largeur céphalique 0.87 mm ; petit ouvrier largeur céphalique 0.72 mm, largeur du pronotum 0.46 mm."
+    }
+  ]
+}

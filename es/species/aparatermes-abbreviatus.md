@@ -26,6 +26,7 @@ type_locality: "Argentina: Santa Fé: Sunchales [ 30.9333S 61.5667W ]"
 distribution_zh: "亚马孙地区、南美西北部、南美东南部、阿根廷/巴拉圭/乌拉圭、玻利维亚"
 distribution_en: "Amazon region, northwestern South America, southeastern South America, Argentina/Paraguay/Uruguay, Bolivia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

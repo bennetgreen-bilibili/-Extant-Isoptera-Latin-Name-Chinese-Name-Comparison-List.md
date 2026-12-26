@@ -1,0 +1,25 @@
+{
+  "note": "Adapted from the original description by Silvestri (1914).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Distinguished from Pericapritermes urgens at least by the smaller size of the imago/queen (head length 0.92 mm, width 0.84 mm vs. 1.04 mm and 0.91 mm in P. urgens). Soldiers occur in major and minor forms, both with 14-segmented antennae."
+    },
+    {
+      "label": "Alate",
+      "text": "Queen reddish chestnut, head pale chestnut, clypeus fulvous-ferruginous, sternites rufescent with a broad median ochroleucous area on sternites 1–5. Head with a large pale subelliptical fontanelle window, clypeus slightly inflated, eyes large and prominent, ocelli separated from eyes by less than their longitudinal diameter; antennal segment 2 nearly twice as long as 3, 4 slightly longer than 3. Pronotum with posterior margin slightly sinuate; meso- and metanotum slightly narrowed posteriorly with shallow, narrow angular posterior emargination and short acuto-rounded posterior angles. Measurements (mm, queen): body length 27, abdomen width 5, head length 0.92, head width 0.84, eye longitudinal diameter 0.33, hind tibia length 1.15."
+    },
+    {
+      "label": "Soldier",
+      "text": "Major soldier: body ochroleucous, head ochraceous, mandibles black. Head nearly twice as long as wide, sides parallel, posterior angles rounded, dorsum weakly convex, fontanelle punctiform; antennae 14-segmented, segment 2 longer than 3, 3 longer than 4, 5 subequal to 3; anterior pronotal lobe broadly rounded with 6 long setae; middle tibia with robust external distal spines. Measurements (mm, major): body length 5.2, head length without mandibles 2.44, head width 1.17, left mandible length 1.54, antennal length 2.10. Minor soldier: smaller, antennae 14-segmented, segment 2 slightly longer than 3, 3 and 5 twice as long as 4; body length 4.6, head length 1.88, head width 0.97, left mandible length 1.35, antennal length 1.82, hind tibia length 0.84."
+    },
+    {
+      "label": "Worker",
+      "text": "Body cream, head ochroleucous-ochraceous, abdomen grey from gut contents; clypeus somewhat inflated, antennae 14-segmented (2 > 3 > 4, 5 subequal to 3); anterior pronotal lobe not sinuate medially. Measurements (mm): body length 4.0, head length 0.78, head width 0.85, antennal length 1.30, hind tibia length 0.70."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "At Mamou, Guinea, a nest built of humus-rich soil about 22 cm high was found resting against a tree trunk cut at about 1 m height."
+    }
+  ]
+}

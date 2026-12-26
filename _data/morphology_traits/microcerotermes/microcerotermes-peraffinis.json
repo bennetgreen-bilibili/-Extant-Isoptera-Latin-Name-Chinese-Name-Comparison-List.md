@@ -1,10 +1,16 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "与新不列颠产的 M. umbritarsus 极近缘，区别在于本种复眼与单眼较小，头部较小、色较浅、毛较稀疏且更光滑，前胸背板形状亦不同。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes peraffinis",
- "source": {},
+ "source": {
+  "citation": "Hill, G. F. 1927. Isoptera: Family Termitidae. Insects of Samoa, Part VII, Fasc. 1: 1–18.",
+  "id": "S0830",
+  "locator": "pp. 16–17"
+ },
  "status": "no_source",
  "zh": "近缘锯白蚁"
 }

@@ -26,6 +26,7 @@ type_locality: "Iraq: Tauq am Tschai"
 distribution_zh: "南亚、中东、阿富汗、伊朗"
 distribution_en: "South Asia, Middle East, Afghanistan, Iran"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

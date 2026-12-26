@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir da redescrição dos espécimes-tipo de Gerstäcker por Sjöstedt (1900) e das notas suplementares de Wasmann (1911); imago alado desconhecido.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Soldado maior: cabeça amarelo-avermelhada (às vezes mais escura), retangular-oval, quase sem estreitamento anterior, dorso suavemente convexo, liso e brilhante; porção anterior da fronte levemente achatada, com 1 crista longitudinal elevada e romba, e 1 depressão puntiforme evidente de cada lado entre a crista e a fosseta antenal; mandíbulas com cerca da metade do comprimento da cabeça, robustas, ápices curvados para dentro, em vista lateral levemente voltadas para cima, margem interna de ambas com 1 pequeno dente evidente próximo ao meio; labro linguiforme, com poucas cerdas; antenas com 17 artículos, artículo basal o maior e cilíndrico como o 2.º (menor), 3.º mais curto que os adjacentes, artículos medianos ligeiramente maiores; pronoto bastante grande, ligeiramente mais estreito que a cabeça; corpo branco-amarelado com pelos avermelhados, pernas amarelo-pálidas; comprimento do corpo 10–11 mm. Soldado menor semelhante ao soldado menor de Odontotermes badius."
+    },
+    {
+      "label": "Operário",
+      "text": "Operário maior: corpo branco, cabeça amarelo-avermelhada pálida; antenas com 18 artículos, 4.º nitidamente mais curto que os adjacentes; comprimento do corpo 4 mm. Operário menor: cabeça menor, antenas com 17 artículos (indivíduos jovens com 16 artículos, ainda sem separação completa entre o 3.º e o 4.º)."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Soldado maior com crista longitudinal frontal proeminente e antenas de 17 artículos, operário maior com antenas de 18 artículos (distinguindo-se de O. monodon lujanus, cujo soldado maior tem antenas de 18 artículos e o operário tem 19)."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "Em Quilimane (Moçambique), encontrado em ninhos frouxos e irregulares com grandes câmaras sob montões de entulho; em Sankuru (República Democrática do Congo), também observado em galerias de terra sob casca de árvore."
+    }
+  ]
+}

@@ -26,6 +26,7 @@ type_locality: "Angola: Dundo: Parc Carrisso"
 distribution_zh: "旧热带界"
 distribution_en: "Old World tropics"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,6 +26,7 @@ type_locality: "Liberia: Cape Mesurado"
 distribution_zh: "科特迪瓦、利比里亚"
 distribution_en: "Côte d'Ivoire, Liberia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

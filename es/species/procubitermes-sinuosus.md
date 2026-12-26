@@ -26,6 +26,7 @@ type_locality: "Guinea: Kakoulima; Mamou"
 distribution_zh: "西非、尼日利亚、几内亚"
 distribution_en: "West Africa, Nigeria, Guinea"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

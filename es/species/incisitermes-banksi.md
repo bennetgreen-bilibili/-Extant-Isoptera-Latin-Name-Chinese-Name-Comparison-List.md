@@ -25,6 +25,7 @@ distribution_en: "United States, Mexico"
 synonym_count: 2
 synonyms: "Kalotermes texanus Banks, 1920: 29-31; Kalotermes lighti Snyder, 1926: 395-396"
 synonym_localities: "United States: Texas: Chalk Bluff; United States: Arizona: Ray: Copper Butte Canyon"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

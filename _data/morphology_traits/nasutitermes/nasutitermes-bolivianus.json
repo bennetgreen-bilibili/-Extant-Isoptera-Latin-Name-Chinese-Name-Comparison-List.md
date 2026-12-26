@@ -1,10 +1,29 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "pronotum": [
+    "检索表中前胸背板后缘略凹入。"
+   ]
+  },
+  "soldier": {
+   "measurements": [
+    "与 N. chaquimayensis 极相似，但体型明显较小，头长（连鼻）频数峰值为 1.45—1.5 mm。"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "与 N. chaquimayensis 及 N. peruanus 极近缘，主要以兵蚁体型更小区分：兵蚁头长（连鼻）众数位于 1.45—1.5 mm；",
+  "有翅成虫（蚁后）与工蚁与 N. chaquimayensis 几无明显形态差异。"
+ ],
  "genus": "nasutitermes",
  "latin": "Nasutitermes bolivianus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren, N. 1910. Versuch einer Monographie der amerikanischen Eutermes-Arten. Mitteilungen aus dem Naturhistorischen Museum in Hamburg 27: 171–325.",
+  "id": "S0639",
+  "locator": "pp. 207, 211 (key), 232 (as Eutermes bolivianus)"
+ },
+ "status": "ok",
  "zh": "玻利维亚象白蚁"
 }

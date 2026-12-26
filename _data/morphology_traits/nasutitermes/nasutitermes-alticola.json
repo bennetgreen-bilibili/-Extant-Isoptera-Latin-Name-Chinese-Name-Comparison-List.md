@@ -1,10 +1,52 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角第 3 节与第 2 节近等长；"
+   ],
+   "color": [
+    "翅灰色，无亚前缘纹。"
+   ],
+   "fontanelle": [
+    "囟长卵形至三角形、非裂缝状，大至相当大；"
+   ],
+   "measurements": [
+    "量度：连翅体长 16 mm，头宽 1.52 mm，前胸背板宽 1.25 mm。"
+   ],
+   "pilosity": [
+    "头仅具数根刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板后缘不凹或仅微凹；"
+   ],
+   "wings": [
+    "翅灰色，无亚前缘纹。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节但常为 14 节，第 3 节长于第 2 节，第 4 节与第 2 节等长。"
+   ],
+   "head": [
+    "头褐色，触角后方不缢缩，头卵圆形、向前明显收窄，额部侧缘轮廓微凹；"
+   ],
+   "measurements": [
+    "量度：头长（连鼻）1.6 mm，头宽 1.03 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原检索表中与 sarawakensis 及 germanus 同组，但体型更大：有翅成虫头宽 1.52 mm、前胸背板宽 1.25 mm、连翅体长 16 mm，翅灰色且无亚前缘纹；",
+  "兵蚁头褐色、卵圆形、前部明显收窄，头长 1.6 mm、头宽 1.03 mm，触角常 14 节。"
+ ],
  "genus": "nasutitermes",
  "latin": "Nasutitermes alticola",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren, N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskaps-Akademiens Handlingar 50(2): 1–276.",
+  "id": "S0089",
+  "locator": "pp. 159 (Imago key), 163 (Soldier key)"
+ },
+ "status": "ok",
  "zh": "高地象白蚁"
 }

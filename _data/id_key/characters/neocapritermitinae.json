@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "新扭白蚁亚科（Neocapritermitinae）分属专业性状",
     "en": "Neocapritermitinae — Generic Diagnostic Characters",
-    "es": "Neocapritermitinae — Caracteres diagnósticos de géneros"
+    "es": "Neocapritermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Neocapritermitinae",
+    "fr": "Neocapritermitinae — Caractères diagnostiques génériques",
+    "pt": "Neocapritermitinae — Caracteres diagnósticos por gênero",
+    "de": "Neocapritermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "Neocapritermitinae 亜科 属分類用専門形質",
+    "ar": "أسرة Neocapritermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Neocapritermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,35 +21,70 @@
       "caste": "soldier",
       "zh-CN": "头壳与额部",
       "en": "Head & frons",
-      "es": "Cabeza y frente"
+      "es": "Cabeza y frente",
+      "vi": "Bao đầu và vùng trán",
+      "fr": "Capsule céphalique et front",
+      "pt": "Cápsula cefálica e fronte",
+      "de": "Kopfkapsel und Stirn",
+      "ja": "頭殻と額部",
+      "ar": "محفظة الرأس والجبهة",
+      "hi": "सिर आवरण व ललाट"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "antennae",
       "caste": "soldier",
       "zh-CN": "触角与足",
       "en": "Antennae & legs",
-      "es": "Antenas y patas"
+      "es": "Antenas y patas",
+      "vi": "Râu và chân",
+      "fr": "Antennes et pattes",
+      "pt": "Antenas e pernas",
+      "de": "Fühler und Beine",
+      "ja": "触角と脚",
+      "ar": "قرون الاستشعار والأرجل",
+      "hi": "ऐन्टेना व पैर"
     },
     {
       "id": "alate_core",
       "caste": "alate",
       "zh-CN": "有翅成虫特征",
       "en": "Alate characters",
-      "es": "Caracteres del alado"
+      "es": "Caracteres del alado",
+      "vi": "Đặc điểm mối cánh",
+      "fr": "Caractères de l'ailé",
+      "pt": "Caracteres do alado",
+      "de": "Merkmale des Geflügelten",
+      "ja": "有翅虫の特徴",
+      "ar": "صفات الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के लक्षण"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -55,26 +97,54 @@
       "label": {
         "zh-CN": "兵蚁头扁平度与后缘",
         "en": "Soldier head flatness & hind margin",
-        "es": "Aplanamiento cefálico y margen posterior"
+        "es": "Aplanamiento cefálico y margen posterior",
+        "vi": "Độ dẹt đầu và bờ sau đầu mối lính",
+        "fr": "Aplatissement et marge postérieure de la tête du soldat",
+        "pt": "Achatamento e margem posterior da cabeça do soldado",
+        "de": "Abflachung und Hinterrand des Soldatenkopfes",
+        "ja": "兵蟻の頭部の扁平度と後縁",
+        "ar": "تفلطح رأس الجندي وحافته الخلفية",
+        "hi": "सैनिक के सिर का चपटापन व पश्च किनारा"
       },
       "states": [
         {
           "id": "thick_rounded",
           "zh-CN": "头不扁，后缘均匀圆（头宽常 >1 mm）",
           "en": "Head not flattened, hind margin evenly rounded",
-          "es": "Cabeza no aplanada, margen posterior redondeado"
+          "es": "Cabeza no aplanada, margen posterior redondeado",
+          "vi": "Đầu không dẹt, bờ sau tròn đều (rộng đầu thường >1 mm)",
+          "fr": "Tête non aplatie, marge postérieure uniformément arrondie (largeur souvent >1 mm)",
+          "pt": "Cabeça não achatada, margem posterior uniformemente arredondada (largura geralmente >1 mm)",
+          "de": "Kopf nicht abgeflacht, Hinterrand gleichmäßig gerundet (Kopfbreite meist >1 mm)",
+          "ja": "頭部は扁平でなく、後縁は一様に丸い（頭幅はしばしば >1 mm）",
+          "ar": "الرأس غير مسطّح، حافته الخلفية مستديرة بانتظام (عرض الرأس غالباً >1 mm)",
+          "hi": "सिर चपटा नहीं, पश्च किनारा समान रूप से गोल (सिर की चौड़ाई प्रायः >1 mm)"
         },
         {
           "id": "extremely_flat_trilobed",
           "zh-CN": "头极扁、向前收拢，后缘三叶",
           "en": "Head extremely flat, narrowing anteriorly, hind margin trilobed",
-          "es": "Cabeza muy aplanada, margen posterior trilobulado"
+          "es": "Cabeza muy aplanada, margen posterior trilobulado",
+          "vi": "Đầu rất dẹt, thuôn về trước, bờ sau 3 thùy",
+          "fr": "Tête extrêmement aplatie, rétrécie vers l'avant, marge postérieure trilobée",
+          "pt": "Cabeça extremamente achatada, afilando-se para a frente, margem posterior trilobada",
+          "de": "Kopf extrem abgeflacht, nach vorn verjüngt, Hinterrand dreilappig",
+          "ja": "頭部は極めて扁平で前方へ狭まり、後縁は三葉状",
+          "ar": "الرأس مسطّح جداً ومستدق نحو الأمام، حافته الخلفية ثلاثية الفصوص",
+          "hi": "सिर अत्यंत चपटा, आगे संकरा होता हुआ, पश्च किनारा त्रि-पालीय"
         },
         {
           "id": "subquadrate_small",
           "zh-CN": "头亚方形圆角、长约宽 2 倍（体型较小）",
           "en": "Subquadrate rounded corners, ~2× longer than wide, smaller",
-          "es": "Subcuadrada con ángulos redondeados, menor tamaño"
+          "es": "Subcuadrada con ángulos redondeados, menor tamaño",
+          "vi": "Đầu gần vuông góc tròn, dài khoảng 2 lần rộng (cơ thể nhỏ hơn)",
+          "fr": "Subcarrée à angles arrondis, environ 2× plus longue que large (plus petite taille)",
+          "pt": "Subquadrada de cantos arredondados, comprimento cerca de 2 vezes a largura (porte menor)",
+          "de": "Kopf nahezu quadratisch mit abgerundeten Ecken, etwa doppelt so lang wie breit (kleinere Körperform)",
+          "ja": "頭部は亜方形で角が丸く、長さは幅の約 2 倍（比較的小型）",
+          "ar": "الرأس شبه مربع مستدير الزوايا، طوله قرابة ضعف عرضه (أصغر حجماً)",
+          "hi": "सिर उप-चौकोर व गोल कोण वाला, लंबाई चौड़ाई की लगभग 2 गुनी (छोटा शरीर)"
         }
       ]
     },
@@ -87,20 +157,41 @@
       "label": {
         "zh-CN": "兵蚁弹击上颚不对称程度",
         "en": "Soldier snapping mandible asymmetry",
-        "es": "Asimetría mandibular"
+        "es": "Asimetría mandibular",
+        "vi": "Mức độ bất đối xứng của hàm trên bật mối lính",
+        "fr": "Degré d'asymétrie des mandibules à percussion du soldat",
+        "pt": "Grau de assimetria das mandíbulas de disparo do soldado",
+        "de": "Asymmetriegrad der Schnappmandibeln des Soldaten",
+        "ja": "兵蟻の弾顎の非対称程度",
+        "ar": "درجة لا تناظر الفكوك المطقطقة للجندي",
+        "hi": "सैनिक के स्नैपिंग मैन्डिबल की असममितता"
       },
       "states": [
         {
           "id": "strongly_asymmetric_twisted",
           "zh-CN": "强不对称：左颚中部强弯扭曲、端膨大或匙形，右颚直",
           "en": "Strongly asymmetric: left strongly twisted, right straight",
-          "es": "Muy asimétricas: izquierda muy torcida, derecha recta"
+          "es": "Muy asimétricas: izquierda muy torcida, derecha recta",
+          "vi": "Bất đối xứng mạnh: hàm trái cong xoắn mạnh ở giữa, đỉnh phình hoặc hình thìa, hàm phải thẳng",
+          "fr": "Forte asymétrie : mandibule gauche fortement courbée et tordue au milieu, apex renflé ou spatulé ; droite droite",
+          "pt": "Fortemente assimétricas: esquerda fortemente curva e torcida no meio com ápice dilatado ou espatulado, direita reta",
+          "de": "Stark asymmetrisch: linke Mandibel in der Mitte stark gebogen und verdreht, Spitze verbreitert oder löffelförmig; rechte gerade",
+          "ja": "強非対称：左顎中央が強く曲がりねじれ、先端が膨大またはスプーン状、右顎は直",
+          "ar": "لا تناظر قوي: الفك الأيسر شديد الانحناء والالتواء في المنتصف وطرفه متضخّم أو ملعقي، والأيمن مستقيم",
+          "hi": "प्रबल असममित: बायाँ मैन्डिबल मध्य में अत्यधिक मुड़ा व सिरा फूला या चम्मच जैसा, दायाँ सीधा"
         },
         {
           "id": "weakly_asymmetric_hooked",
           "zh-CN": "轻微但明显不对称，两颚较粗、端部内钩约 60°",
           "en": "Weakly but distinctly asymmetric, both tips hooked ~60°",
-          "es": "Ligeramente asimétricas, ambos ápices ganchudos ~60°"
+          "es": "Ligeramente asimétricas, ambos ápices ganchudos ~60°",
+          "vi": "Bất đối xứng nhẹ nhưng rõ rệt, hai hàm khá khỏe, đỉnh móc vào trong khoảng 60°",
+          "fr": "Asymétrie légère mais distincte, les deux mandibules assez robustes à apex courbé vers l'intérieur d'environ 60°",
+          "pt": "Leve mas nitidamente assimétricas, ambas mais robustas com ápices em gancho a cerca de 60°",
+          "de": "Schwach, aber deutlich asymmetrisch; beide Mandibeln kräftiger, Spitzen um ca. 60° einwärts gehakt",
+          "ja": "軽度だが明瞭な非対称、両顎はやや太く先端が約 60° 内側に鉤状に曲がる",
+          "ar": "لا تناظر طفيف لكنه واضح، كلا الفكين غليظ نسبياً وطرفاهما معقوفان للداخل بنحو 60°",
+          "hi": "हल्की किंतु स्पष्ट असममितता, दोनों मैन्डिबल मोटे व सिरे पर लगभग 60° अंदर हुकनुमा"
         }
       ]
     },
@@ -113,26 +204,54 @@
       "label": {
         "zh-CN": "兵蚁触角第 3 节与端距式",
         "en": "Soldier 3rd antennal segment & tibial spurs",
-        "es": "3.er segmento antenal y espolones"
+        "es": "3.er segmento antenal y espolones",
+        "vi": "Đốt râu thứ 3 và công thức cựa đỉnh mối lính",
+        "fr": "3e article antennaire et formule des éperons du soldat",
+        "pt": "3º segmento antenal e fórmula de esporões tibiais do soldado",
+        "de": "3. Fühlerglied und Tibienspornformel des Soldaten",
+        "ja": "兵蟻の触角第 3 節と端距式",
+        "ar": "العقلة الثالثة لقرن الاستشعار وصيغة الأشواك الطرفية للجندي",
+        "hi": "सैनिक के ऐन्टेना का तीसरा खंड व शीर्ष काँटा सूत्र"
       },
       "states": [
         {
           "id": "globular_seg3_13seg",
           "zh-CN": "触角 13 节，第 3 节明显球状（宽于其余各节）",
           "en": "13 segments, 3rd segment distinctly globular",
-          "es": "13 segmentos, 3.º claramente globoso"
+          "es": "13 segmentos, 3.º claramente globoso",
+          "vi": "Râu 13 đốt, đốt thứ 3 hình cầu rõ (rộng hơn các đốt còn lại)",
+          "fr": "Antennes de 13 articles, 3e article nettement globuleux (plus large que les autres)",
+          "pt": "Antenas com 13 segmentos, 3º segmento nitidamente globoso (mais largo que os demais)",
+          "de": "Fühler 13-gliedrig, 3. Glied deutlich kugelig (breiter als die übrigen Glieder)",
+          "ja": "触角 13 節、第 3 節が明瞭な球状（他の各節より広い）",
+          "ar": "قرن الاستشعار 13 عقلة، العقلة الثالثة كروية بوضوح (أعرض من بقية العقل)",
+          "hi": "ऐन्टेना 13 खंड, तीसरा खंड स्पष्ट गोलाकार (शेष सभी खंडों से चौड़ा)"
         },
         {
           "id": "spurs_2_2_2_14seg",
           "zh-CN": "触角 14 节，端距 2:2:2，中足胫节无棘",
           "en": "14 segments, spurs 2:2:2, mid tibia without spines",
-          "es": "14 segmentos, espolones 2:2:2"
+          "es": "14 segmentos, espolones 2:2:2",
+          "vi": "Râu 14 đốt, cựa đỉnh 2:2:2, ống chân giữa không gai",
+          "fr": "Antennes de 14 articles, éperons 2:2:2, tibia médian sans épines",
+          "pt": "Antenas com 14 segmentos, fórmula 2:2:2, tíbia média sem espinhos",
+          "de": "Fühler 14-gliedrig, Tibienspornformel 2:2:2, Mitteltibie ohne Dornen",
+          "ja": "触角 14 節、端距式 2:2:2、中脚脛節に棘なし",
+          "ar": "قرن الاستشعار 14 عقلة، الأشواك الطرفية 2:2:2، الساق الوسطى بلا أشواك",
+          "hi": "ऐन्टेना 14 खंड, शीर्ष काँटा 2:2:2, मध्य टिबिया काँटा-रहित"
         },
         {
           "id": "spurs_3_2_2_15_16seg",
           "zh-CN": "触角 15–16 节，端距多为 3:2:2（偶 2:2:2），前足基节具骨化棘脊",
           "en": "15–16 segments, spurs mostly 3:2:2, fore coxa with spined ridge",
-          "es": "15–16 segmentos, espolones 3:2:2"
+          "es": "15–16 segmentos, espolones 3:2:2",
+          "vi": "Râu 15–16 đốt, cựa đỉnh thường 3:2:2 (ít khi 2:2:2), đốt háng chân trước có gờ gai kitin hóa",
+          "fr": "Antennes de 15–16 articles, éperons généralement 3:2:2 (rarement 2:2:2), coxa antérieure à crête épineuse sclérifiée",
+          "pt": "Antenas com 15–16 segmentos, fórmula geralmente 3:2:2 (raro 2:2:2), coxa anterior com crista espinhosa esclerotinizada",
+          "de": "Fühler 15–16-gliedrig, Spornformel meist 3:2:2 (selten 2:2:2), Vordercoxa mit sklerotisierter Dornenleiste",
+          "ja": "触角 15–16 節、端距式は多くが 3:2:2（まれに 2:2:2）、前脚基節に硬化棘隆起をもつ",
+          "ar": "قرن الاستشعار 15–16 عقلة، الأشواك الطرفية غالباً 3:2:2 (ونادراً 2:2:2)، حرقفة الرجل الأمامية ذات حافة متصلّبة شائكة",
+          "hi": "ऐन्टेना 15–16 खंड, शीर्ष काँटा अधिकतर 3:2:2 (कभी-कभी 2:2:2), अग्र कक्षा पर दृढ़ीकृत काँटेदार धार"
         }
       ]
     },
@@ -146,7 +265,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -158,14 +284,28 @@
       "label": {
         "zh-CN": "有翅成虫触角与胫节距式",
         "en": "Alate antennae & tibial spurs",
-        "es": "Antenas y espolones del alado"
+        "es": "Antenas y espolones del alado",
+        "vi": "Râu và công thức cựa đỉnh ống chân mối cánh",
+        "fr": "Antennes et éperons tibiaux de l'ailé",
+        "pt": "Antenas e fórmula de esporões tibiais do alado",
+        "de": "Fühler und Tibienspornformel des Geflügelten",
+        "ja": "有翅虫の触角と脛節端距式",
+        "ar": "قرون الاستشعار وصيغة أشواك الساق للفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना व टिबिया काँटा सूत्र"
       },
       "states": [
         {
           "id": "ant16_17_spurs_322",
           "zh-CN": "触角 16–17 节，胫节距式 3:2:2（偶 2:2:2），单眼大不触复眼",
           "en": "16–17 antennal segs., 3:2:2 spurs (rarely 2:2:2), large ocelli separated from eyes",
-          "es": "16–17 seg. antenales, 3:2:2, ocelos separados"
+          "es": "16–17 seg. antenales, 3:2:2, ocelos separados",
+          "vi": "Râu 16–17 đốt, cựa đỉnh 3:2:2 (ít khi 2:2:2), mắt đơn lớn không chạm mắt kép",
+          "fr": "Antennes de 16–17 articles, éperons 3:2:2 (rarement 2:2:2), grands ocelles ne touchant pas l'œil composé",
+          "pt": "Antenas com 16–17 segmentos, fórmula 3:2:2 (raro 2:2:2), ocelos grandes separados dos olhos compostos",
+          "de": "Fühler 16–17-gliedrig, Tibienspornformel 3:2:2 (selten 2:2:2), Ocellen groß und die Komplexaugen nicht berührend",
+          "ja": "触角 16–17 節、脛節端距式 3:2:2（まれに 2:2:2）、単眼は大きく複眼に接しない",
+          "ar": "قرن الاستشعار 16–17 عقلة، صيغة الأشواك 3:2:2 (ونادراً 2:2:2)، العيون البسيطة كبيرة لا تلامس العيون المركبة",
+          "hi": "ऐन्टेना 16–17 खंड, टिबिया काँटा सूत्र 3:2:2 (कभी-कभी 2:2:2), नेत्रक बड़े व संयुक्त नेत्र को नहीं छूते"
         }
       ]
     },
@@ -178,14 +318,28 @@
       "label": {
         "zh-CN": "工蚁上颚端齿与磨脊",
         "en": "Worker mandible apical tooth & molar ridges",
-        "es": "Mandíbula y crestas molares de la obrera"
+        "es": "Mandíbula y crestas molares de la obrera",
+        "vi": "Răng đỉnh và gờ nhai hàm trên mối thợ",
+        "fr": "Dent apicale et crêtes molaires des mandibules de l'ouvrier",
+        "pt": "Dente apical e cristas molares do operário",
+        "de": "Apikalzahn und Mahlleisten der Arbeitermandibel",
+        "ja": "職蟻の大顎端歯と研磨隆線",
+        "ar": "السن الطرفي وحواف الطحن في فك العامل",
+        "hi": "श्रमिक के मैन्डिबल का शीर्ष दांत व मोलर धारियाँ"
       },
       "states": [
         {
           "id": "small_apical_wood_feeding",
           "zh-CN": "食木型：左上颚端齿小，M3 发达，右上颚 M2 后缘直，磨脊发达",
           "en": "Wood-feeding: small apical tooth, well-developed M3, ridged molar plate",
-          "es": "Xilófaga: diente apical pequeño, M3 y crestas molares desarrolladas"
+          "es": "Xilófaga: diente apical pequeño, M3 y crestas molares desarrolladas",
+          "vi": "Kiểu ăn gỗ: răng đỉnh hàm trên trái nhỏ, M3 phát triển, bờ sau M2 hàm trên phải thẳng, gờ nhai phát triển",
+          "fr": "Type xylophage : petite dent apicale à la mandibule gauche, M3 développée, marge postérieure de M2 droite à la mandibule droite, crêtes molaires développées",
+          "pt": "Tipo xilófago: dente apical esquerdo pequeno, M3 desenvolvido, margem posterior de M2 direita reta, cristas molares desenvolvidas",
+          "de": "Holzfresser-Typ: Apikalzahn der linken Mandibel klein, M3 gut entwickelt, Hinterrand von M2 der rechten Mandibel gerade, Mahlleisten kräftig entwickelt",
+          "ja": "材食型：左上顎の端歯は小さく M3 が発達、右上顎 M2 後縁は直で研磨隆線が発達",
+          "ar": "نمط آكل للخشب: السن الطرفي في الفك الأيسر صغير، والسن M3 متطوّرة، والحافة الخلفية للسن M2 في الأيمن مستقيمة، وحواف الطحن متطوّرة",
+          "hi": "काष्ठभक्षी प्रकार: बाएं मैन्डिबल का शीर्ष दांत छोटा, M3 विकसित, दाएं के M2 का पश्च किनारा सीधा, मोलर धारियाँ विकसित"
         }
       ]
     },
@@ -198,20 +352,41 @@
       "label": {
         "zh-CN": "工蚁胫节距式",
         "en": "Worker tibial spur formula",
-        "es": "Espolones tibiales de la obrera"
+        "es": "Espolones tibiales de la obrera",
+        "vi": "Công thức cựa đỉnh ống chân mối thợ",
+        "fr": "Formule des éperons tibiaux de l'ouvrier",
+        "pt": "Fórmula de esporões tibiais do operário",
+        "de": "Tibienspornformel des Arbeiters",
+        "ja": "職蟻の脛節端距式",
+        "ar": "صيغة الأشواك الطرفية لساق العامل",
+        "hi": "श्रमिक का टिबिया काँटा सूत्र"
       },
       "states": [
         {
           "id": "3_2_2",
           "zh-CN": "3:2:2",
           "en": "3:2:2",
-          "es": "3:2:2"
+          "es": "3:2:2",
+          "vi": "3:2:2",
+          "fr": "3:2:2",
+          "pt": "3:2:2",
+          "de": "3:2:2",
+          "ja": "3:2:2",
+          "ar": "3:2:2",
+          "hi": "3:2:2"
         },
         {
           "id": "2_2_2",
           "zh-CN": "2:2:2",
           "en": "2:2:2",
-          "es": "2:2:2"
+          "es": "2:2:2",
+          "vi": "2:2:2",
+          "fr": "2:2:2",
+          "pt": "2:2:2",
+          "de": "2:2:2",
+          "ja": "2:2:2",
+          "ar": "2:2:2",
+          "hi": "2:2:2"
         }
       ]
     }

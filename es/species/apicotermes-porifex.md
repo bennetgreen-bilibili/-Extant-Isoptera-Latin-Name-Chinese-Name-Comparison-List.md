@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Luluabourg"
 distribution_zh: "刚果民主共和国"
 distribution_en: "Democratic Republic of the Congo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

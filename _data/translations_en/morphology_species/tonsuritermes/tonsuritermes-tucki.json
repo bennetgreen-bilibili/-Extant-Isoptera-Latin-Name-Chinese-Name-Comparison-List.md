@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Constantini et al. (2018) via Plazi/GBIF.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Soldierless species. Worker dimorphic with two fontanelle sizes; head capsule bears bristles of two distinct lengths, and tergite bristles are uniformly directed backwards. Inner face of the protibia bears two rows of spine-like bristles (generic diagnostic character)."
+    },
+    {
+      "label": "Worker",
+      "text": "Postclypeus moderately inflated; protibia inflated. Type 1 worker (W1) has the fontanelle occupying 3/4 of the head capsule in dorsal view; type 2 worker (W2) has the fontanelle occupying 1/4 to 1/2 of the head capsule in dorsal view."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Collected foraging in subterranean galleries, at tree bases, among leaf litter and sticks, and under rotting logs."
+    }
+  ]
+}

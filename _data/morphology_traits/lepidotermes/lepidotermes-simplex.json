@@ -1,33 +1,71 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
    "antennae": [
-    "触角 14 节。"
+    "触角 14 节，第 3 节短于第 2 节，第 4 节略短于第 3 节，第 5 节近等于第 2 节。"
+   ],
+   "color": [
+    "头褐黄色、前部略褐，体白色。"
+   ],
+   "fontanelle": [
+    "头疏被显微短毛，囟具短刚毛环。"
    ],
    "head": [
-    "头背面观近方形；"
+    "头近方形、长大于宽、向前端微窄而厚，具隆起的额突；",
+    "额隆起后方头顶轮廓平直不凹；",
+    "上颚近直、非常细窄、末端尖锐，近与头壳其余部分等长。"
+   ],
+   "labrum": [
+    "上唇矩形，长大于宽，前角圆钝，前缘几乎不凹。"
    ],
    "mandibles": [
-    "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；"
+    "上颚近直、非常细窄、末端尖锐，近与头壳其余部分等长。"
    ],
    "measurements": [
-    "多哥未定种标本量度（mm）：头长 1.14，头宽 1.05，左上颚长 1.29，前胸背板宽 0.482，后颏宽 0.638，后足胫节长 0.741。"
+    "体长约 5 mm，头连上颚长 2.85 mm，头长（不连上颚）约 1.67 mm，前胸背板宽 0.65 mm。"
+   ],
+   "pilosity": [
+    "头疏被显微短毛，囟具短刚毛环。"
+   ],
+   "postmentum": [
+    "后颏中后部具 1 个钝突。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前缘不凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头宽卵形、圆钝，触角着生处最宽。",
+    "触角 14 节，第 3、4 节等长且短于第 2 节，第 2 节略长于第 5 节，第 3–5 节较紧凑。"
+   ],
+   "color": [
+    "头小、黄白色，体白色、腹部透过肠内容物，腹部大而厚。"
+   ],
+   "head": [
+    "头宽卵形、圆钝，触角着生处最宽。"
+   ],
+   "mandibles": [
+    "上颚第 1 齿远大于第 2 齿。"
+   ],
+   "measurements": [
+    "体长 3.8 mm，头宽 0.84 mm。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前缘无缺口。"
    ]
   }
  },
  "diagnosis": [
-  "兵蚁头背面观近方形；",
-  "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
-  "触角 14 节。",
-  "上述特征仅据多哥的未定种标本，非完整属征。"
+  "原始文献以简单、矩形且前缘仅微凹的上唇作为区别于当时 fungifaber 类群其他种的主要特征。"
  ],
  "genus": "lepidotermes",
  "latin": "Lepidotermes simplex",
  "source": {
-  "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
-  "id": "S0845",
-  "locator": "p. 5, §3.2, Table 3"
+  "citation": "Holmgren N. 1913. Termiten aus Natal und dem Zululande. Gesammelt von Dr. Ivar Trägårdh. Entomologisk Tidskrift 34: 321–366.",
+  "id": "S0566",
+  "locator": "pp. 361–362"
  },
  "status": "ok",
  "zh": "简单鳞白蚁"

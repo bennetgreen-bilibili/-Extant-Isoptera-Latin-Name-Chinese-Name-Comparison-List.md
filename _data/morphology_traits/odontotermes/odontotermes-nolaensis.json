@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes nolaensis",
- "source": {},
+ "source": {
+  "citation": "Sands W. A. 1998. The Identification of Worker Castes of Termite Genera from Soils of Africa and the Middle East. Wallingford: CAB International, 500 pp.",
+  "id": "S2126",
+  "locator": "Chapter 6, Macrotermitinae (Odontotermes)"
+ },
  "status": "no_source",
  "zh": "诺拉土白蚁"
 }

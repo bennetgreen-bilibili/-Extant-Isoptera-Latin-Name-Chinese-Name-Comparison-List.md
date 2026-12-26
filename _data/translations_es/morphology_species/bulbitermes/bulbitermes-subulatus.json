@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de la descripción original de Holmgren (1914) (nombre original Eutermes subulatus) y registros de nidos de John (1925).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "El miembro con el soldado más grande del grupo constrictus. Cabeza gruesa, contorno frontal fuertemente cóncavo en el centro; nasus relativamente corto y grueso, cónico; mandíbulas con una punta cónica relativamente larga."
+    },
+    {
+      "label": "Soldado",
+      "text": "Cabeza gruesa, contorno frontal con fuerte concavidad central. Nasus relativamente corto y grueso, cónico. Antenas de 14 artejos, artejo 3 ligeramente más largo que el 2, artejo 4 ligeramente más largo que el 3. Mandíbulas con una porción apical cónica (pfriemenförmig) relativamente larga. Borde anterior del pronoto casi sin concavidad o solo muy débilmente cóncavo. Medidas (mm): longitud del cuerpo 4–4.5; longitud de la cabeza con nasus 1.82, sin nasus 1.14, anchura de la cabeza 1.22; anchura del pronoto 0.65."
+    },
+    {
+      "label": "Obrero",
+      "text": "Obrera mayor con antenas de 15 artejos, artejos 2, 3 y 4 casi iguales, borde anterior del pronoto cóncavo; longitud del cuerpo 5–5.5 mm, anchura de la cabeza 1.52 mm, anchura del pronoto 0.95 mm. Obrera menor con antenas de 14 artejos, artejo 3 ligeramente más largo que el 2, artejo 4 ligeramente más corto que el 2, borde anterior del pronoto débilmente cóncavo; longitud del cuerpo 5 mm, anchura de la cabeza 1.33 mm, anchura del pronoto 0.72 mm."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Los especímenes tipo fueron recolectados en un barranco de bosque primario muy húmedo en Bandar Baroe, Sumatra central, en amplias galerías húmedas cubiertas de musgo sobre troncos de árboles. John (1925) registró en Fort de Kock, Sumatra occidental, su nido construido en cavidades de raíces de árboles, parcialmente incrustado en madera podrida, compuesto principalmente por material leñoso laxo y localmente cartón duro, con galerías ramificadas y localmente ensanchadas que ascienden por el tronco."
+    }
+  ]
+}

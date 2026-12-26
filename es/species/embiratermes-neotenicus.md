@@ -28,6 +28,7 @@ distribution_en: "Peru, Brazil, French Guiana, Colombia, Suriname, Ecuador, Boli
 synonym_count: 1
 synonyms: "Armitermes (Armitermes) percutiens Emerson, 1925: 369-371"
 synonym_localities: "Guyana: Cuyuni-Mazaruni: Kartabo [6.38N 58.7W]"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

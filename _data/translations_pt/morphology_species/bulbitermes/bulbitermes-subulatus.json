@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir da descrição original de Holmgren (1914, originalmente como Eutermes subulatus) e dos registros de ninho de John (1925).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Maior soldado do grupo constrictus. Cabeça espessa, contorno frontal fortemente côncavo no meio; naso relativamente curto, grosso e cônico; mandíbulas com ponta cônica relativamente longa."
+    },
+    {
+      "label": "Soldado",
+      "text": "Cabeça espessa, contorno frontal com forte concavidade no meio. Naso relativamente curto e grosso, cônico. Antenas com 14 artículos, 3.º ligeiramente mais longo que o 2.º, 4.º ligeiramente mais longo que o 3.º. Mandíbulas com ponta relativamente longa e cônica (pfriemenförmig). Margem anterior do pronoto quase sem concavidade ou apenas muito fracamente côncava. Medidas (mm): comprimento do corpo 4–4.5; comprimento da cabeça com naso 1.82, sem naso 1.14, largura da cabeça 1.22; largura do pronoto 0.65."
+    },
+    {
+      "label": "Operário",
+      "text": "Operário maior: antenas com 15 artículos, 2.º, 3.º e 4.º quase iguais, margem anterior do pronoto côncava; comprimento do corpo 5–5.5 mm, largura da cabeça 1.52 mm, largura do pronoto 0.95 mm. Operário menor: antenas com 14 artículos, 3.º ligeiramente mais longo que o 2.º, 4.º ligeiramente mais curto que o 2.º, margem anterior do pronoto levemente côncava; comprimento do corpo 5 mm, largura da cabeça 1.33 mm, largura do pronoto 0.72 mm."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "O espécime-tipo foi coletado em cânion de floresta primária muito úmida em Bandar Baroe, Sumatra Central, em larga galeria úmida recoberta de musgo sobre tronco. John (1925) registrou em Fort de Kock (Sumatra Ocidental) seu ninho construído em cavidade de raiz de árvore, parcialmente inserido em madeira em decomposição, composto principalmente por material lenhoso frouxo e localmente papelão rígido, com galerias ramificadas e localmente alargadas subindo pelo tronco."
+    }
+  ]
+}

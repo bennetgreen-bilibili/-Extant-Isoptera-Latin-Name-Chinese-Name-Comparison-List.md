@@ -1,0 +1,8 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/termitogetonidae.jpg\" alt=\"Termitogeton umbilicatus テルミトゲトン・ウンビリカツス\" loading=\"lazy\">\n  <figcaption><i>Termitogeton umbilicatus</i> テルミトゲトン・ウンビリカツス · 撮影 <a href=\"https://www.inaturalist.org/observations/254743733\">Jonghyun Park</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/deed.zh\">CC BY 4.0</a>（iNaturalist、リサイズ済み）</figcaption>\n</figure>",
+  "paragraphs": [
+    "Termitogetoninae 亜科は Holmgren により 1910 年に設立され（1910a:286）(14)、2024 年のゲノム系統発生研究により亜科から科（Termitogetonidae）へと昇格した(21)。Termitogetonidae 科は単型で、Termitogeton Desneux, 1904 属のみを含む。科名の語根は Termitogeton で、termes とギリシャ語の geiton（隣人）から構成され、「Termes 属に近いもの」を意味する。本目録には 1 属 2 種を収録する。",
+    "分布上、本科は東洋区の小さな科であり、東南アジア（インドネシア、マレーシア）およびスリランカに分布し、熱帯雨林内の枯死材または腐朽材中に生息する。本科は真の職蟻を欠き、労働を担うのは擬職蟻である。兵蟻は額腺を具え、モノテルペンなどを含む防御・警報物質を分泌できる(29)。各階級の性比は 1:1 に近いが、兵蟻のみ雌が多い(30)。発育経路は 2 齢の幼虫、4 齢の擬職蟻(30)、1 齢のニンフを経て成虫に至る。翅芽は 2 齢で出現し、後続の脱皮で退化し、ニンフ期で再出現し、成熟コロニーは約千頭程度の個体数にすぎない。全階級の体躯は背腹に扁平で、樹皮下の生息環境への適応である。有翅成虫の頭部はほぼ三角形、複眼は小さく単眼が存在し、触角は 15 節、全身に毛を密生し、前胸背板は頭部より狭く前縁中央が葉状に突出し、翅面は細毛を密生し、前翅鱗は後翅鱗を覆わない。擬職蟻の左大顎は端歯と 3 枚の縁歯を具え、第 2 縁歯は端歯および第 1 縁歯より長く、各脚の脛節端距式は 2:2:2。兵蟻の頭部は三角形、後縁は強く波曲して中央が突出し、大顎は細長く縁歯を欠き（基部のみ細歯列を具える）、触角は 13–15 節、後脚基節は膨大する。",
+    "摂食機能群上、本科は Donovan ら（2001）が区分した第 I 摂食群に属し、後腸に共生するセルロース分解鞭毛虫および原核微生物に依存して熱帯雨林内の湿潤腐朽木を消化する（Brune, 2014）。営巣生活型上、本科は単木塊巣型（one-piece nester）であり、倒木および樹皮下の隙間に生息し、コロニー規模は小さく発育可塑性のある擬職蟻によって巣務を維持する（Parmentier & Roisin, 2003）。本科の現生種は東南アジア産の Termitogeton planus とスリランカ産の T. umbilicatus の 2 種のみであり、両者とも全階級が強く背腹扁平で、兵蟻頭部は三角形を呈しモノテルペン類の額腺化学防御を具え、Neoisoptera の早期分化における独特の形態的特化系統を代表している（Parmentier & Roisin, 2003; Šobotník et al., 2010）。"
+  ]
+}

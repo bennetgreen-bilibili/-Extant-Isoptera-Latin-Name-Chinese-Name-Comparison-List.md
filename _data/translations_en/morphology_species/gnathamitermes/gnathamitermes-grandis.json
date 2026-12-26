@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Light (1930) original description (as Amitermes grandis).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Of the tubiformans group, large and stout. Head broad ovate, widest behind middle, sides distinctly converging anteriorly; mandibles shorter than head, bent inward from basal third with strongly incurved ends and heavy, rough, brown bases; antennae 15-segmented, relatively slender; gula very slightly contracted if at all. Measurements (mm, n=5): head length 1.44–1.55 (avg 1.49), max head width 1.27–1.36 (avg 1.33), min head width 1.01–1.07 (avg 1.04), mandible length 1.26–1.36 (avg 1.32), pronotum width 0.81–0.88 (avg 0.84), head index 0.88–0.90, head-mandible index 0.87–0.93."
+    },
+    {
+      "label": "Worker",
+      "text": "Large; head yellow overlaid with pale smoky brown, broad with parallel anterior sides; antennae long, distal segments smoky black; clypeus fully as long as wide. Measurements (mm, n=5): head length 0.94–1.00 (avg 0.97), head width 1.10–1.16 (avg 1.12), pronotum width 0.69–0.76 (avg 0.73)."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Collected twice in Mexico, both times in and under cow chips in dry, open, sandy spots."
+    }
+  ]
+}

@@ -26,6 +26,7 @@ type_locality: "Indonesia: Sumatra: Solok, Gunung Talang, Lubuk Selasih, Air Sir
 distribution_zh: "印度尼西亚、新加坡、马来西亚、菲律宾"
 distribution_en: "Indonesia, Singapore, Malaysia, Philippines"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

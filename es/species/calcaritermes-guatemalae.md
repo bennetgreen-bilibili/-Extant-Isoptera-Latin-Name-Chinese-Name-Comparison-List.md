@@ -23,6 +23,7 @@ type_locality: "Guatemala: Mixco"
 distribution_zh: "中美洲、伯利兹、危地马拉、墨西哥、洪都拉斯"
 distribution_en: "Central America, Belize, Guatemala, Mexico, Honduras"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -28,6 +28,7 @@ distribution_en: "South Africa"
 synonym_count: 1
 synonyms: "Mirotermes ( Cubitermes ) truncatoides sordwana Fuller, 1925: 203"
 synonym_localities: "South Africa: Zululand, near Sordwana Bay"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

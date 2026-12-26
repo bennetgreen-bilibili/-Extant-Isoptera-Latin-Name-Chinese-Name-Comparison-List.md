@@ -1,0 +1,17 @@
+{
+  "note": "Compilado a partir de la clave taxonómica de termitas y registros ecológicos del Parque Nacional Rajaji, India, de Verma (1995).",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cápsula cefálica rectangular con bordes laterales paralelos; mandíbula izquierda con un diente grande y el borde interno fuertemente ganchudo por delante del diente. Índice cefálico (anchura máxima de la cabeza / longitud cefálica hasta la base lateral de la mandíbula) elevado, alcanzando 0.965; longitud del posmentón 0.67 mm, índice del posmentón (anchura/longitud) 0.82."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "En la clave del género Odontotermes del Parque Nacional Rajaji se opone a Odontotermes brunneus, pero esta especie presenta un índice cefálico notablemente mayor (0.965 vs. 0.75–0.87) y un posmentón más corto y ancho (longitud 0.67 mm, relación anchura/longitud 0.82, frente a una longitud de posmentón de 0.95–1.2 mm y relación anchura/longitud de 0.5–0.58 en O. brunneus)."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Registrada en plantaciones de eucalipto del bosque de Mohand, distrito de Saharanpur, India, donde se halló en simpatría con Odontotermes bhagwatii."
+    }
+  ]
+}

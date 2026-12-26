@@ -1,39 +1,15 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
-   "antennae": [
-    "触角长，12 节。"
-   ],
-   "head": [
-    "鼻为头长的 2/3，很窄、圆柱形、直；"
-   ],
-   "measurements": [
-    "鼻为头长的 2/3，很窄、圆柱形、直；"
-   ]
-  },
-  "worker": {
-   "antennae": [
-    "触角 15 节。"
-   ],
-   "mandibles": [
-    "上颚前两齿等大；"
-   ]
-  }
+  "worker": {}
  },
- "diagnosis": [
-  "兵蚁鼻长为头长的 2/3，很窄、圆柱形且直；",
-  "触角长，12 节。",
-  "工蚁唇基（clypeus）大而膨起，长为其宽之半；",
-  "上颚前两齿等大；",
-  "触角 15 节。"
- ],
+ "diagnosis": [],
  "genus": "ceylonitermes",
  "latin": "Ceylonitermes nivedita",
  "source": {
-  "citation": "Holmgren, N. 1913. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskapsakademiens Handlingar 50(2).",
-  "id": "S0089",
-  "locator": "pp. 189-191"
+  "citation": "Basak J., Sengupta R., Rajmohana K., Baraik B. 2020. A new nasute-termite Ceylonitermes nivedita sp. nov. (Isoptera: Termitidae) from India along with first record of worker dimorphism. Journal of Insect Biodiversity 19(1): 15-22.",
+  "id": "S1800",
+  "locator": "Abstract"
  },
  "status": "ok",
  "zh": "尼韦迪塔锡兰白蚁"

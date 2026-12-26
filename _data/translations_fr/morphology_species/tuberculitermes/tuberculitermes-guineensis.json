@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Silvestri (1914) (sous Tuberculitermes bycanistes var. guineensis).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Légèrement plus grande que la forme nominale T. bycanistes, et le soldat possède des antennes de 14 articles (la forme nominale compte typiquement 13 articles)."
+    },
+    {
+      "label": "Soldat",
+      "text": "Antennes de 14 articles, 2e article un peu plus long que le 3e, 3e un peu plus long que le 4e, 5e un peu plus long que le 4e. Longueur totale 6 mm, longueur céphalique 1.56 mm, largeur céphalique 1.10 mm, longueur mandibulaire 1.62 mm, longueur antennaire 2.08 mm, longueur du tibia postérieur 0.85 mm."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Antennes de 14 articles, 2e article plus court que le 3e, 5e nettement plus long que le 4e. Longueur totale 5 mm, longueur céphalique 0.86 mm, largeur céphalique 0.94 mm, longueur antennaire 1.34 mm, longueur du tibia postérieur 0.78 mm."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Récoltée 2 fois à la base de termitières de Cubitermes ; le nid est formé de petites chambres reliées par des galeries. Les soldats représentent environ 1/100 du nombre des ouvriers."
+    }
+  ]
+}

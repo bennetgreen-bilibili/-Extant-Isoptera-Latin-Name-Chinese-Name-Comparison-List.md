@@ -23,6 +23,7 @@ type_locality: "Bahamas: San Salvador Island, Dixon Settlement"
 distribution_zh: "巴哈马、圣萨尔瓦多岛"
 distribution_en: "Bahamas, San Salvador Island"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

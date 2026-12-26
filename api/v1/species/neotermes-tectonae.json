@@ -27,7 +27,81 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes tectonae",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 18–19 节。"
+    ],
+    "color": [
+     "体长 8–10 mm，体背栗褐色，头暗褐色，复眼黑色，腹面、触角及足黄褐色。"
+    ],
+    "eyes": [
+     "单眼紧靠复眼；"
+    ],
+    "legs": [
+     "足短，胫节端具 3 强刺，爪间垫发达。"
+    ],
+    "pronotum": [
+     "前胸背板与头等宽，宽大于长的 2 倍，四角圆。"
+    ],
+    "wings": [
+     "前翅径脉与前缘脉间具多条横脉，中脉平行于径脉且两者间具多条横脉；",
+     "后翅径脉与中脉部分愈合。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "复眼小、圆形、淡色斑状，位于触角基部上方。",
+     "触角 15 节，第 3 节褐色较深且大于第 2 与第 4 节。"
+    ],
+    "color": [
+     "体黄白色，头栗褐色，上颚黑色而基部褐色。",
+     "触角 15 节，第 3 节褐色较深且大于第 2 与第 4 节。"
+    ],
+    "eyes": [
+     "复眼小、圆形、淡色斑状，位于触角基部上方。"
+    ],
+    "legs": [
+     "足短，后足不达腹端，胫节端具 3 强刺。"
+    ],
+    "mandibles": [
+     "头大、长方形、较厚且两侧平行，额部向上颚方向扁平倾斜。",
+     "上颚较长，右上颚具 2 大齿与 1 小齿，左上颚具 6 小齿。"
+    ],
+    "measurements": [
+     "体长 10–12 mm，头连上颚长 4 mm。"
+    ],
+    "pronotum": [
+     "前胸背板略宽于头、宽为长的 3 倍，四角圆，前、后缘均微内凹。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "拟工蚁（原文称工蚁）体长 7–9 mm，体黄白色，头黄色；"
+    ],
+    "measurements": [
+     "拟工蚁（原文称工蚁）体长 7–9 mm，体黄白色，头黄色；"
+    ],
+    "pronotum": [
+     "前胸背板略窄于头、宽为长的 3 倍，前缘微凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "形态近似印度的 Neotermes assmuthi，是爪哇等地危害活立柚木（Tectona grandis）树干的重要林木害虫，被害树干 3–6 m 高处形成局部膨大瘤肿与树皮开裂。"
+  ],
+  "genus": "neotermes",
+  "latin": "Neotermes tectonae",
+  "source": {
+   "citation": "Dammerman, K. W. 1916. On a new species of Calotermes (Cal. tectonae nov. sp.) which attacks living teak trees. Tijdschrift voor Entomologie 58 (Suppl.): 98–100, pls. 3–4.",
+   "id": "S2146",
+   "locator": "pp. 98–100, pls. 3–4"
+  },
+  "status": "ok",
+  "zh": "柚木新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-tectonae/",
  "rank": "species",
  "subspecies": [],

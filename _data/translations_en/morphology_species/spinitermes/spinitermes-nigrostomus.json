@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from the original description in Holmgren (1906).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head ferruginous-yellow with a black mouth region and a black patch on the ventral gula. Sides of head parallel. Frons produced into a large, broad triangular projection extending beyond mid-labrum in dorsal view, flanked on each side by a smaller hairy tubercle. Labrum fairly broad, lateral margins produced into two diverging points. Mandibles long, stout, sabre-shaped; right mandible with a weakly developed blunt basal tooth. Antennae 14-segmented, segments 2, 3, and 4 equal in length, segment 5 markedly longer. Small brown pigmented spot behind each antennal base. Pronotum with upturned, entire anterior margin. Body length 6.1 mm; head length 2.1 mm; head width 1.12 mm; mandible length 1.5 mm."
+    },
+    {
+      "label": "Worker",
+      "text": "Head pale straw-yellow, sparsely hairy; abdomen appearing mottled brown-gray from gut contents. Head rounded; postclypeus divided medially. Antennae 14-segmented, segment 2 longer than 3, 3 equal to 4, 5 longer than 4. Body length 5–5.8 mm; head length 1.17 mm; head width 0.9 mm."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Type locality: Mojos, Bolivia. Reported by Holmgren (1906) as apparently inhabiting only dry regions."
+    }
+  ]
+}

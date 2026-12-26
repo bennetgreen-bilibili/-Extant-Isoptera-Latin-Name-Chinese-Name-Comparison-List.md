@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "En la clasificación morfológica de la válvula entérica del antiguo género Cubitermes de Josens & Deligne (2019), esta especie se incluye en el grupo de válvula entérica oculatus (actualmente perteneciente al género Nitiditermes). Este grupo presenta una válvula entérica de tipo básico (con ausencia secundaria de proyecciones en forma de pala), diagnosticada por un primer cojín primario (PC1) extremadamente largo que genera una marcada simetría bilateral y un alto índice de dominancia de PC1, además de cojines secundarios esbeltos en el obrero; agrupa especies pequeñas de las sabanas de África occidental."
+    },
+    {
+      "label": "Alado",
+      "text": "Caracteres del alado dentro del grupo: pequeño tamaño (longitud cefálica IHdL 0.97–1.05 mm, anchura cefálica IHdW 1.30–1.48 mm), ojos compuestos fuertemente salientes (IEyW 0.14–0.23 mm, IEyW/IHdW 0.095–0.13), bajo índice de distancia mínima ojo–ocelo (IEyOcD/IOcD 0.24–0.35), y pequeño índice de distancia diente apical–marginal en la mandíbula izquierda (IMlAmD/IMlmmD 0.91–1.01)."
+    },
+    {
+      "label": "Soldado",
+      "text": "Caracteres del soldado dentro del grupo: tamaño pequeño y cabeza corta (longitud cefálica SHdL 1.57–2.05 mm, SHdL/SHdW 1.09–1.28); válvula entérica de tipo básico sin palas, contorno nítido de los cojines primarios salvo en el extremo proximal, PC1 mucho más largo que los demás cojines primarios (SVP1-Pre > 1.25, índice de simetría bilateral SVP1-Bil 1.33–1.88) y frecuentemente ensanchado desde el cuarto proximal hasta la mitad; cojines secundarios no más anchos que los primarios."
+    },
+    {
+      "label": "Obrero",
+      "text": "Caracteres del obrero dentro del grupo: pequeño tamaño (anchura cefálica WHdW 0.93–1.17 mm, longitud de la metatibia WT3L 0.93–1.16 mm); válvula entérica de tipo básico con simetría bilateral, cojines primarios aproximadamente triangulares (más anchos cerca del extremo proximal y estrechándose distalmente), PC1 mucho más largo y a menudo más ancho que los demás cojines primarios (WVP1-Pre > 1.30), compuesto por zona proximal de espinas gruesas (40%–66%), zona media de espinas finas (10%–27%, 5–8 setas de soporte lateral por lado) y zona distal de setas (22%–38%, con 30–50 setas); extremo proximal de los cojines secundarios no más ancho que los primarios (alto índice de elongación), y SC12 y SC61 situados a ambos lados de PC1 frecuentemente débiles o ausentes."
+    }
+  ]
+}

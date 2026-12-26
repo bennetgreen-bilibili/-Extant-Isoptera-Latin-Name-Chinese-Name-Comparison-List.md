@@ -23,6 +23,7 @@ type_locality: "Italy: Tuscany: Grosseto Marina"
 distribution_zh: "意大利中部、托斯卡纳、美国"
 distribution_en: "central Italy, Tuscany, United States"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

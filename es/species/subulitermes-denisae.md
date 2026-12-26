@@ -26,6 +26,7 @@ type_locality: "Panama: Parque National Soberanía, near Limbo Camp, Pipeline Ro
 distribution_zh: "巴拿马、哥斯达黎加、尼加拉瓜"
 distribution_en: "Panama, Costa Rica, Nicaragua"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

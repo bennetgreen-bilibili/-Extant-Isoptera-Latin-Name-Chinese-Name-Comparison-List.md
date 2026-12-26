@@ -26,6 +26,7 @@ type_locality: "Sudan: Kaka"
 distribution_zh: "旧热带界、东非、非洲南部"
 distribution_en: "Old World tropics, East Africa, southern Africa"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

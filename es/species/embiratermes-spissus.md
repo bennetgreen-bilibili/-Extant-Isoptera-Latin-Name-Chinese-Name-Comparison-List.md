@@ -26,6 +26,7 @@ type_locality: "Guyana: East Berbice-Corentyne: Acarai Mountains, Itabu Creek [1
 distribution_zh: "哥伦比亚、秘鲁、巴西、厄瓜多尔、圭亚那、委内瑞拉"
 distribution_en: "Colombia, Peru, Brazil, Ecuador, Guyana, Venezuela"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

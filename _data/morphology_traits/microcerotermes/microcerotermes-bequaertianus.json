@@ -1,10 +1,51 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节小于相邻节。"
+   ],
+   "color": [
+    "头淡红黄色，向前渐深略带红褐；",
+    "上颚似 M. fuscotibialis，直至基部黑色（仅髁淡黄），基部近直、外段微内弯、端部弯曲更强，内缘具多数细齿。",
+    "胸、足及体乳白色。"
+   ],
+   "labrum": [
+    "上唇短舌形、向外收窄、两侧近直并具零星毛。"
+   ],
+   "measurements": [
+    "体长 6–6.5 mm，头连上颚长 3–3.15（正文作 3–3.5）mm，头宽 1 mm。"
+   ],
+   "pronotum": [
+    "前胸背板小、鞍形，前叶小而短窄，前缘中央无或极微弱凹陷，后叶弧形、后部中央具短而宽的纵沟。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节，第 3 节最小，第 2 节与第 4 节等长，末节最长呈长卵形；"
+   ],
+   "color": [
+    "头圆形、两侧略侧扁，红褐色具浅色细纹及汇于中央的三条白线；",
+    "唇基与额同色、两侧具褐斑，较宽、前缘直、中央具明显纵沟；"
+   ],
+   "measurements": [
+    "体长 5 mm，头宽 1 mm。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前叶与后叶等长但更窄，前缘中央无或几不可察缺刻。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "最接近 M. fuscotibialis，但兵蚁头略更长且相对更窄，呈规则长方形、两侧平直，而非如 M. fuscotibialis 般呈卵状长方形。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes bequaertianus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt, Y. 1913. Über Termiten aus dem inneren Kongo, Rhodesia und Deutsch-Ostafrika. Revue Zoologique Africaine 2(3): 354–391.",
+  "id": "S0644",
+  "locator": "pp. 378–380"
+ },
+ "status": "ok",
  "zh": "贝奎特锯白蚁"
 }

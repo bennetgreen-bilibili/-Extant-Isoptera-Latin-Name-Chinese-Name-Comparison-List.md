@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Holmgren (1914), originally described as Eutermes pusillus, and John (1925).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Smallest species of the constrictus group. Soldier agrees almost completely with B. constrictus, but antennae are always 13-segmented (usually 14-segmented in constrictus), and major worker antennae are 14-segmented (15-segmented in constrictus)."
+    },
+    {
+      "label": "Soldier",
+      "text": "Antennae always 13-segmented, segment III longer than II, IV as long as II. Measurements (mm): body length 3–3.15; head length with nasus 1.44, without nasus 0.83; head width 0.83; pronotum width 0.49."
+    },
+    {
+      "label": "Worker",
+      "text": "Major worker with 14-segmented antennae; segment II as long as III, IV distinctly shorter."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "John (1925) recorded colonies from rotten tree trunks and boards lying on the ground in Sumatra (Siak and Pajacombo/Harau)."
+    }
+  ]
+}

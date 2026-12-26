@@ -26,6 +26,7 @@ type_locality: "Ecuador: Morona-Santiago: Los Tayos [3.1S 78.2W]"
 distribution_zh: "南美洲、巴西、哥伦比亚、法属圭亚那、厄瓜多尔、圭亚那"
 distribution_en: "South America, Brazil, Colombia, French Guiana, Ecuador, Guyana"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

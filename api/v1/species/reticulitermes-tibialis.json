@@ -27,7 +27,31 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes tibialis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体长（含翅）约 10 mm，全体主要呈黑色，前胸背板较宽，足（包括胫节）呈黑色。"
+    ],
+    "measurements": [
+     "体长（含翅）约 10 mm，全体主要呈黑色，前胸背板较宽，足（包括胫节）呈黑色。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "有翅成虫体色深黑、前胸背板较宽且足胫节呈黑色，是该种区别于北美其他浅色胫节散白蚁（如西部散白蚁 R. hesperus）的经典形态鉴别特征。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes tibialis",
+  "source": {
+   "citation": "Banks N., Snyder T.E. 1920. A revision of the Nearctic termites. Bulletin of the United States National Museum 108: 1–228 (pp. 47–50).",
+   "id": "S2170",
+   "locator": "pp. 47–50 (summarized via Wikipedia)"
+  },
+  "status": "ok",
+  "zh": "黑胫散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-tibialis/",
  "rank": "species",
  "subspecies": [],

@@ -23,6 +23,7 @@ type_locality: "Australia: Western Australia: Victoria Park"
 distribution_zh: "澳大利亚"
 distribution_en: "Australia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

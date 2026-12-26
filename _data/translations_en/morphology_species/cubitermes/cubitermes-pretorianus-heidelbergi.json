@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Small-bodied Cubitermes taxon (valid; lectotype soldier from Gauteng, South Africa) belonging, together with the nominotypical form, to the bilobatus enteric valve pattern group with basic valves lacking spatulas and at most 6 lateral supporting bristles per side."
+    },
+    {
+      "label": "Worker",
+      "text": "Workers have basic enteric valves (bilobatus valve pattern group, without spatulas): all six primary cushions (PCs) are similar in arrangement and roughly triangular, widest near the upstream end with lateral margins converging gradually downstream and remaining parallel in the bristly part; the valve shows hexaradial to triradial symmetry, with odd PCs often somewhat longer than even PCs (in some cases PC1 is longer than PC3 and PC5, tending towards bilateral symmetry). An odd PC consists of a long upstream spiny part (38–58% of total length) with relatively strong spines, a short middle spiny part (8–15% of total length) with weaker spines and 3–6 lateral supporting spindle-like bristles on each side leaning on the funnel membrane, and a long downstream bristly part (27–49% of total length) with 15–50 straight or curved short bristles and possibly a few hooked ones. Secondary cushions (SCs) are wide upstream and narrow noticeably downstream, armed upstream with weaker spines (generally heterogeneously scattered) and downstream with short bristles."
+    },
+    {
+      "label": "Soldier",
+      "text": "In the soldier enteric valve, the primary cushions are barely or not at all outlined, lateral supporting bristles are very short or absent, and there are few bristles at the downstream end; secondary cushions resemble those of workers but bear less developed spines."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Hernández-Teixidor et al. (2024).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Although the original description (Grassé 1938) illustrated major and minor soldier forms, morphometric analysis (Hernández-Teixidor et al. 2024) shows that soldier measurements are not bimodal, instead exhibiting continuous size polymorphism from the largest to the smallest soldiers within each colony."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Endemic Canary Islands drywood termite complex comprising two deeply divergent cryptic mitochondrial clades (Clade A and Clade B) that cannot be differentiated by external morphology or morphometrics in either soldiers or imagos."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Infests woody plants, most commonly Rumex lunaria (Polygonaceae) and Erica arborea (Ericaceae). The two cryptic clades show elevational segregation, with Clade A peaking at 200–400 m and Clade B at 700–1000 m above sea level."
+    }
+  ]
+}

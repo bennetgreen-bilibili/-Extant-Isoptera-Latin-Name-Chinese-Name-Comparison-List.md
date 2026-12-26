@@ -31,7 +31,55 @@
  },
  "isTypeSpecies": false,
  "latin": "Pericapritermes brachygnathus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2、3 节等长，第 4 节较短。"
+    ],
+    "color": [
+     "头与触角黄色，上颚黑褐色，余部白黄色；"
+    ],
+    "fontanelle": [
+     "囟极小点状。"
+    ],
+    "head": [
+     "头长方形、细长，长超过宽的 2 倍以上，向前极微弱收窄；"
+    ],
+    "labrum": [
+     "上唇极短，前角不呈针状延伸，前缘不凹。"
+    ],
+    "mandibles": [
+     "上颚极短，左上颚强烈弯曲。"
+    ],
+    "measurements": [
+     "头长方形、细长，长超过宽的 2 倍以上，向前极微弱收窄；",
+     "量度（mm）：连上颚头长 4.23，去上颚头长 3.0，头宽 1.4。"
+    ],
+    "pilosity": [
+     "头具零星刚毛，腹背板具长刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板全缘无凹口。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "以极短的上颚与极细长的长方形头壳（去上颚头长 3.0 mm、头宽 1.4 mm）为显著特征；",
+   "与同为极短上颚的南美 Neocapritermes talpa 不同，本种具清晰点状囟；",
+   "与长头近扭白蚁（P. dolichocephalus）相比，本种头更大、矢状缝不位于纵沟内且前胸背板前缘完整无凹口。"
+  ],
+  "genus": "pericapritermes",
+  "latin": "Pericapritermes brachygnathus",
+  "source": {
+   "citation": "John, O. 1925. Termiten von Ceylon, der Malayischen Halbinsel, Sumatra, Java und den Aru-Inseln. Treubia, 6(3–4): 360–419.",
+   "id": "S2108",
+   "locator": "pp. 416–417"
+  },
+  "status": "ok",
+  "zh": "短颚近扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pericapritermes-brachygnathus/",
  "rank": "species",
  "subspecies": [],

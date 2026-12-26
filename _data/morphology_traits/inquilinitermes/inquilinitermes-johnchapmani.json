@@ -1,16 +1,15 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {},
  "diagnosis": [
-  "兵蚁额突圆钝，胫节距 2:2:2，且只见于 Constrictotermes 巢中；",
-  "Termes 的额突呈锥状、胫节距 3:3:2。"
+  "依据玻利维亚中北部莫霍斯平原（Llanos de Mojos）采集的兵蚁与工蚁描述，为客白蚁属第 4 种也是体型最小的物种。"
  ],
  "genus": "inquilinitermes",
  "latin": "Inquilinitermes johnchapmani",
  "source": {
-  "citation": "Constantino, R. 1999. Chave ilustrada para identificação dos gêneros de cupins (Insecta: Isoptera) que ocorrem no Brasil. Papéis Avulsos de Zoologia 40(25): 387–448.",
-  "id": "S0048",
-  "locator": "p. 418（兵蚁检索表）"
+  "citation": "Scheffrahn R. H. 2014. Inquilinitermes johnchapmani, a new termite (Isoptera: Termitidae: Termitinae) from the Llanos of north central Bolivia. Sociobiology 61(1): 95–99.",
+  "id": "S0351",
+  "locator": "Abstract"
  },
  "status": "no_source",
  "zh": "约翰查普曼客白蚁"

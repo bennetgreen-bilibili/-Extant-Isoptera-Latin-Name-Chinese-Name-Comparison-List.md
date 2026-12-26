@@ -31,7 +31,53 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes acangussu",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "头部具中等长刚毛（约与触角柄节等长）：两侧中部各 1 根（偶缺）、盘区中部 1 对、后部 1 对，鼻基附近具横列 4—7 根（两侧偶增 1—2 根）。",
+     "触角 15 节，向端部被毛渐密。"
+    ],
+    "color": [
+     "头壳与象鼻褐色至浅褐色（象鼻基部偶较淡或端部较深），后颏、唇基及触角窝周缘较淡、呈黄褐色，触角褐至黄褐色，背片黄褐色，腹板与足暗黄色。"
+    ],
+    "head": [
+     "头壳背观圆形，不含鼻时头长几等于头宽，侧观背缘几平直；",
+     "头部具中等长刚毛（约与触角柄节等长）：两侧中部各 1 根（偶缺）、盘区中部 1 对、后部 1 对，鼻基附近具横列 4—7 根（两侧偶增 1—2 根）。",
+     "头长连鼻/头宽 1.27—1.45（1.37），头壳长/头宽 0.85—1.00（0.93），鼻长/头壳长 0.44—0.51（0.46）。"
+    ],
+    "measurements": [
+     "量度（mm，括号内为均值）：头长连象鼻 1.90—2.25（2.05），鼻长 0.56—0.72（0.65），头宽 1.31—1.68（1.50），头高（不含后颏）0.94—1.13（1.02），触角长 2.19—2.50（2.38），前胸背板长 0.28—0.34（0.31），前胸背板宽 0.62—0.75（0.72），后足胫节长 1.56—1.94（1.78）；"
+    ],
+    "pilosity": [
+     "象鼻相对短，圆锥形，端部微向下弯，基部两侧各具 0—1 根刚毛，端部具约 4 根短刚毛与微毛。",
+     "触角 15 节，向端部被毛渐密。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节，第 3—5 节近等长且短于第 2 节与第 6 节。"
+    ],
+    "color": [
+     "小工蚁头淡褐黄色，触角白至淡黄色，胸部骨片与足白色，腹部骨片透明；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁单型、体型硕大，头宽 1.31—1.68 mm、头长连象鼻 1.90—2.25 mm，象鼻相对短而呈圆锥形、端部微下弯（鼻长/头壳长 0.44—0.51），触角 15 节；",
+   "头壳背观圆形、侧观背缘几平直，鼻基附近具一列 4—7 根刚毛。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes acangussu",
+  "source": {
+   "citation": "Bandeira, A. G. & Fontes, L. R. 1979. Nasutitermes acangussu, a new species of termite from Brazil (Isoptera, Termitidae, Nasutitermitinae). Revista Brasileira de Entomologia 23(3): 119–122.",
+   "id": "S2136",
+   "locator": "pp. 119–122"
+  },
+  "status": "ok",
+  "zh": "头大象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-acangussu/",
  "rank": "species",
  "subspecies": [],

@@ -1,10 +1,25 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角较黄颈木白蚁（K. flavicollis）兵蚁更短而粗壮。"
+   ],
+   "mandibles": [
+    "上颚外侧无基结节（basal tubercles）；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁上颚外侧缺失基结节，且触角较短粗，可据此与具外侧基结节的黄颈木白蚁（K. flavicollis）和意大利木白蚁（K. italicus）区分。"
+ ],
  "genus": "kalotermes",
  "latin": "Kalotermes monticola monticola",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ghesini S., Marini M. 2013. A dark-necked drywood termite (Isoptera: Kalotermitidae) in Italy: description of Kalotermes italicus sp. nov. Florida Entomologist 96(1): 200–211.",
+  "id": "S2164",
+  "locator": "pp. 208, 210 (citing Sjöstedt 1925)"
+ },
+ "status": "ok",
  "zh": "指名亚种"
 }

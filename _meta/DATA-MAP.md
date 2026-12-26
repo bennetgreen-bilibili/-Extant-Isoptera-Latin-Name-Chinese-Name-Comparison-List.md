@@ -9,7 +9,7 @@
 | `list_index_blocks.json` | `/list/` H1/intro/browse/refs (3-lang) | `list.md` (3-lang) |
 | `i18n.yml` | UI strings (`zh-CN`/`en`/`es`, 95 keys ea) | all templates |
 | `translation_glossary.yml` | abstract translation glossary | `/papers/` |
-| `translations_en/`,`translations_es/` | EN/ES morphology+fauna (`meta.json`+mirrored shards) | taxon/species pages |
+| `translations_en/`,`translations_es/`,`translations_vi/`,`translations_fr/`,`translations_pt/`,`translations_de/`,`translations_ja/`,`translations_ar/`,`translations_hi/` | 9-lang morphology+fauna (`meta.json`+mirrored shards) | taxon/species pages |
 | `etymology/` | genus+epithet etymology (`meta.json`+`genera/`+`epithets/`) | genus/species pages |
 | `genus_sources/` | per-genus morphology sources (lit/pages) | genus footnotes, worklist |
 | `taxon_literature/` | per-taxon lit entries (by rank) | genus/family lit blocks |
@@ -87,7 +87,7 @@
 | `taxon_literature` | `_data/taxon_literature/<rank>/<id>.json`+`meta.json` (`rank`:`family`/`subfamily`/`genus`/`species`) | 1 taxon lit | 287 |
 | `etymology` | `_data/etymology/meta.json`,`genera/<genus>.json`,`epithets/<init>.json` | genus/epithet | 353 |
 | `taxon_prose` | `_data/taxon_prose/<lang>/<families\|subfamilies>/<id>.json` | 1 fam/subfam | 94 |
-| `translations_en`/`translations_es` | see `_tools/data_shards.md` §2 | mirror src shard | 1085 ea |
+| `translations_en`/`translations_es`/`translations_vi`/`translations_fr`/`translations_pt`/`translations_de`/`translations_ja`/`translations_ar`/`translations_hi` | see `_tools/data_shards.md` §2 | mirror src shard | 2634 ea |
 | `papers` | `_data/papers/meta.json`+`genera/<genus>.json` | 1 genus papers | 327 |
 | `species_photos` | `_data/species_photos/meta.json`+`species/<genus>.json` | `{la:…}`/genus | 79 |
 | `authority_links` | `_data/authority_links/meta.json`+`taxa/<genus>.json` | 1 genus auth | 327 |

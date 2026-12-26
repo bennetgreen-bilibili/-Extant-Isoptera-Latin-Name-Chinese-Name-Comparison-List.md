@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "胄白蚁科（Stolotermitidae）分属专业性状",
     "en": "Stolotermitidae — Generic Diagnostic Characters",
-    "es": "Stolotermitidae — Caracteres diagnósticos de géneros"
+    "es": "Stolotermitidae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi họ Stolotermitidae",
+    "fr": "Stolotermitidae — Caractères diagnostiques génériques",
+    "pt": "Stolotermitidae — Caracteres diagnósticos por gênero",
+    "de": "Stolotermitidae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "カブトシロアリ科（Stolotermitidae）属分類用専門形質",
+    "ar": "فصيلة Stolotermitidae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Stolotermitidae कुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -13,42 +20,84 @@
       "caste": "soldier",
       "zh-CN": "前胸背板",
       "en": "Pronotum",
-      "es": "Pronoto"
+      "es": "Pronoto",
+      "vi": "Mảnh lưng ngực trước",
+      "fr": "Pronotum",
+      "pt": "Pronoto",
+      "de": "Pronotum",
+      "ja": "前胸背板",
+      "ar": "ظهر الصدر الأمامي",
+      "hi": "प्रोनोटम"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "legs",
       "caste": "soldier",
       "zh-CN": "足与尾须",
       "en": "Legs & cerci",
-      "es": "Patas y cercos"
+      "es": "Patas y cercos",
+      "vi": "Chân và lông đuôi",
+      "fr": "Pattes et cerques",
+      "pt": "Pernas e cercos",
+      "de": "Beine und Cerci",
+      "ja": "脚と尾須",
+      "ar": "الأرجل والقرون الشرجية",
+      "hi": "पैर व पुच्छलूम"
     },
     {
       "id": "pronotum_a",
       "caste": "alate",
       "zh-CN": "前胸背板与足",
       "en": "Pronotum & legs",
-      "es": "Pronoto y patas"
+      "es": "Pronoto y patas",
+      "vi": "Mảnh lưng ngực trước và chân",
+      "fr": "Pronotum et pattes",
+      "pt": "Pronoto e pernas",
+      "de": "Pronotum und Beine",
+      "ja": "前胸背板と脚",
+      "ar": "ظهر الصدر الأمامي والأرجل",
+      "hi": "प्रोनोटम व पैर"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "拟工蚁特征",
       "en": "Pseudergate characters",
-      "es": "Caracteres del pseudergado"
+      "es": "Caracteres del pseudergado",
+      "vi": "Đặc điểm giả mối thợ",
+      "fr": "Caractères du pseudergate",
+      "pt": "Caracteres do pseudergate",
+      "de": "Merkmale des Pseudergaten",
+      "ja": "擬職蟻の特徴",
+      "ar": "صفات العامل الكاذب",
+      "hi": "छद्मश्रमिक लक्षण"
     }
   ],
   "characters": [
@@ -61,20 +110,41 @@
       "label": {
         "zh-CN": "兵蚁前胸背板宽与头宽之比",
         "en": "Soldier pronotum width vs head width",
-        "es": "Anchura del pronoto vs cabeza"
+        "es": "Anchura del pronoto vs cabeza",
+        "vi": "Tỷ lệ chiều rộng mảnh lưng ngực trước so với đầu mối lính",
+        "fr": "Rapport largeur du pronotum / largeur de la tête du soldat",
+        "pt": "Razão entre largura do pronoto e largura da cabeça do soldado",
+        "de": "Verhältnis Pronotumbreite zu Kopfbreite beim Soldaten",
+        "ja": "兵蟻の前胸背板幅と頭幅の比",
+        "ar": "نسبة عرض ظهر الصدر الأمامي إلى عرض الرأس في الجندي",
+        "hi": "सैनिक के प्रोनोटम की चौड़ाई व सिर की चौड़ाई का अनुपात"
       },
       "states": [
         {
           "id": "wider_than_head",
           "zh-CN": "宽于头（约头宽 1.5 倍）",
           "en": "Wider than head (~1.5× head width)",
-          "es": "Más ancho que la cabeza (~1.5×)"
+          "es": "Más ancho que la cabeza (~1.5×)",
+          "vi": "Rộng hơn đầu (khoảng 1.5 lần chiều rộng đầu)",
+          "fr": "Plus large que la tête (environ 1,5× la largeur de la tête)",
+          "pt": "Mais largo que a cabeça (cerca de 1.5 vezes a largura cefálica)",
+          "de": "Breiter als der Kopf (etwa 1,5-fache Kopfbreite)",
+          "ja": "頭部より広い（頭幅の約 1.5 倍）",
+          "ar": "أعرض من الرأس (نحو 1.5 مرة من عرض الرأس)",
+          "hi": "सिर से चौड़ा (सिर की चौड़ाई का लगभग 1.5 गुना)"
         },
         {
           "id": "narrower_cordate",
           "zh-CN": "远窄于头、小而成心形",
           "en": "Much narrower than head, small cordate",
-          "es": "Mucho más estrecho, pequeño y cordiforme"
+          "es": "Mucho más estrecho, pequeño y cordiforme",
+          "vi": "Hẹp hơn đầu nhiều, nhỏ hình tim",
+          "fr": "Beaucoup plus étroit que la tête, petit et cordiforme",
+          "pt": "Muito mais estreito que a cabeça, pequeno e cordiforme",
+          "de": "Deutlich schmaler als der Kopf, klein und herzförmig",
+          "ja": "頭部よりはるかに狭く、小さく心臓形",
+          "ar": "أضيق بكثير من الرأس، صغير وقلبي الشكل",
+          "hi": "सिर से बहुत संकरा, छोटा व हृदयाकार"
         }
       ]
     },
@@ -87,20 +157,41 @@
       "label": {
         "zh-CN": "头壳扁平度与眼面",
         "en": "Head flatness & eye facets",
-        "es": "Aplanamiento cefálico y facetas oculares"
+        "es": "Aplanamiento cefálico y facetas oculares",
+        "vi": "Độ dẹt bao đầu và mặt mắt",
+        "fr": "Aplatissement de la tête et ommatidies",
+        "pt": "Achatamento cefálico e omatídeos oculares",
+        "de": "Kopfabflachung und Ommatidien",
+        "ja": "頭殻の扁平度と眼面",
+        "ar": "تفلطح محفظة الرأس وعُيينات العين",
+        "hi": "सिर आवरण का चपटापन व नेत्र सतह"
       },
       "states": [
         {
           "id": "very_flat_faceted_eyes",
           "zh-CN": "头与体更扁、眼明显具小眼面",
           "en": "Flatter head/body, distinct faceted eyes",
-          "es": "Cabeza muy plana, ojos con facetas"
+          "es": "Cabeza muy plana, ojos con facetas",
+          "vi": "Đầu và thân dẹt hơn, mắt rõ có mặt mắt con",
+          "fr": "Tête et corps plus aplatis, yeux composés distincts à facettes",
+          "pt": "Cabeça e corpo mais achatados, olhos distintos com omatídeos visíveis",
+          "de": "Kopf und Körper stärker abgeflacht, Augen deutlich mit sichtbaren Facetten",
+          "ja": "頭と体がより扁平で、眼は明瞭で個眼面をもつ",
+          "ar": "الرأس والجسم أكثر تفلطحاً، والعيون واضحة ذات عُيينات بارزة",
+          "hi": "सिर व शरीर अधिक चपटे, नेत्र स्पष्ट व नेत्रांशक (facets) युक्त"
         },
         {
           "id": "larger_less_flat",
           "zh-CN": "体型较大、头不如胄白蚁扁平",
           "en": "Larger body, head less flattened",
-          "es": "Cuerpo mayor, cabeza menos aplanada"
+          "es": "Cuerpo mayor, cabeza menos aplanada",
+          "vi": "Cơ thể lớn hơn, đầu không dẹt bằng Stolotermes",
+          "fr": "Corps plus grand, tête moins aplatie que chez les Stolotermes",
+          "pt": "Porte maior, cabeça menos achatada que em Stolotermes",
+          "de": "Körper größer, Kopf weniger stark abgeflacht",
+          "ja": "比較的大型で、頭は Stolotermes ほど扁平でない",
+          "ar": "الحجم أكبر، والرأس أقل تفلطحاً مما في Stolotermes",
+          "hi": "शरीर अपेक्षाकृत बड़ा, सिर Stolotermes जितना चपटा नहीं"
         }
       ]
     },
@@ -113,14 +204,28 @@
       "label": {
         "zh-CN": "胫节端距式",
         "en": "Tibial spur formula",
-        "es": "Fórmula de espolones tibiales"
+        "es": "Fórmula de espolones tibiales",
+        "vi": "Công thức cựa đỉnh ống chân",
+        "fr": "Formule des éperons tibiaux",
+        "pt": "Fórmula de esporões tibiais",
+        "de": "Tibienspornformel",
+        "ja": "脛節端距式",
+        "ar": "صيغة الأشواك الطرفية للساق",
+        "hi": "टिबिया शीर्ष काँटा सूत्र"
       },
       "states": [
         {
           "id": "3_3_2_or_2_2_2",
           "zh-CN": "前中胫 2–3 枚、后胫 2 枚（3:3:2 或 2:2:2）",
           "en": "Fore/mid 2–3, hind 2 (3:3:2 or 2:2:2)",
-          "es": "3:3:2 o 2:2:2"
+          "es": "3:3:2 o 2:2:2",
+          "vi": "Ống chân trước – giữa 2–3 cựa, ống chân sau 2 cựa (3:3:2 hoặc 2:2:2)",
+          "fr": "Tibias antérieur et médian à 2–3 éperons, tibia postérieur à 2 éperons (3:3:2 ou 2:2:2)",
+          "pt": "2–3 nas tíbias anteriores e médias, 2 na posterior (3:3:2 ou 2:2:2)",
+          "de": "Vorder- und Mitteltibien 2–3, Hintertibie 2 Sporne (3:3:2 oder 2:2:2)",
+          "ja": "前・中脛節 2–3 本、後脛節 2 本（3:3:2 または 2:2:2）",
+          "ar": "الأمامية والوسطى 2–3 أشواك، والخلفية شوكتان (3:3:2 أو 2:2:2)",
+          "hi": "अग्र-मध्य टिबिया पर 2–3, पश्च टिबिया पर 2 (3:3:2 या 2:2:2)"
         }
       ]
     },
@@ -134,7 +239,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -146,20 +258,41 @@
       "label": {
         "zh-CN": "有翅成虫前胸背板 Y 形凹陷",
         "en": "Alate pronotum Y-shaped depression",
-        "es": "Depresión en Y del pronoto del alado"
+        "es": "Depresión en Y del pronoto del alado",
+        "vi": "Vết lõm hình chữ Y trên mảnh lưng ngực trước mối cánh",
+        "fr": "Dépression en Y sur le pronotum de l'ailé",
+        "pt": "Depressão em Y no pronoto do alado",
+        "de": "Y-förmige Einsenkung des Pronotums beim Geflügelten",
+        "ja": "有翅虫の前胸背板 Y 字状凹み",
+        "ar": "الانخفاض على شكل حرف Y في ظهر الصدر الأمامي للمجنّح",
+        "hi": "पंखयुक्त वयस्क के प्रोनोटम पर Y-आकार का गड्ढा"
       },
       "states": [
         {
           "id": "y_shaped_narrow",
           "zh-CN": "远窄于头，具中央纵凹与前侧凹合成的 Y 形凹陷",
           "en": "Much narrower than head, with Y-shaped depression",
-          "es": "Estrecho, con depresión en Y"
+          "es": "Estrecho, con depresión en Y",
+          "vi": "Hẹp hơn đầu nhiều, có vết lõm chữ Y tạo bởi rãnh dọc giữa và rãnh trước bên",
+          "fr": "Beaucoup plus étroit que la tête, avec une dépression en Y formée d'un sillon longitudinal médian et de dépressions antéro-latérales",
+          "pt": "Muito mais estreito que a cabeça, com depressão em Y formada por sulcos mediano e ântero-laterais",
+          "de": "Deutlich schmaler als der Kopf, mit Y-förmiger Einsenkung aus mittlerer Längs- und vorderen Seitenfurchen",
+          "ja": "頭部よりはるかに狭く、中央縦凹と前側凹からなる Y 字状凹みをもつ",
+          "ar": "أضيق بكثير من الرأس، ذو انخفاض على شكل Y يتشكّل من أخدود وسطي طولي وانخفاضين أماميين جانبيين",
+          "hi": "सिर से बहुत संकरा, मध्य अनुदैर्ध्य व अग्र-पार्श्व गड्ढों से बना Y-आकार का गड्ढा युक्त"
         },
         {
           "id": "absent",
           "zh-CN": "无此特征",
           "en": "Absent",
-          "es": "Ausente"
+          "es": "Ausente",
+          "vi": "Không có đặc điểm này",
+          "fr": "Absent",
+          "pt": "Ausente",
+          "de": "Fehlend",
+          "ja": "この特徴をもたない",
+          "ar": "غائب",
+          "hi": "यह लक्षण अनुपस्थित"
         }
       ]
     },
@@ -173,7 +306,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -185,20 +325,41 @@
       "label": {
         "zh-CN": "拟工蚁前胸背板与尾须",
         "en": "Pseudergate pronotum & cerci",
-        "es": "Pronoto y cercos del pseudergado"
+        "es": "Pronoto y cercos del pseudergado",
+        "vi": "Mảnh lưng ngực trước và lông đuôi giả mối thợ",
+        "fr": "Pronotum et cerques du pseudergate",
+        "pt": "Pronoto e cercos do pseudergate",
+        "de": "Pronotum und Cerci des Pseudergaten",
+        "ja": "擬職蟻の前胸背板と尾須",
+        "ar": "ظهر الصدر الأمامي والقرون الشرجية للعامل الكاذب",
+        "hi": "छद्मश्रमिक का प्रोनोटम व पुच्छलूम"
       },
       "states": [
         {
           "id": "wide_pronotum_5_cerci",
           "zh-CN": "前胸背板宽展（非心形），尾须 5 节，无真工蚁",
           "en": "Broad pronotum (not cordate), 5-segmented cerci",
-          "es": "Pronoto ancho, cercos de 5 segmentos"
+          "es": "Pronoto ancho, cercos de 5 segmentos",
+          "vi": "Mảnh lưng ngực trước mở rộng (không hình tim), lông đuôi 5 đốt, không có mối thợ thực sự",
+          "fr": "Pronotum large (non cordiforme), cerques de 5 articles, sans vrai ouvrier",
+          "pt": "Pronoto amplo (não cordiforme), cercos com 5 segmentos, sem operários verdadeiros",
+          "de": "Pronotum breit (nicht herzförmig), Cerci 5-gliedrig, kein echter Arbeiter",
+          "ja": "前胸背板は幅広く（心臓形ではない）、尾須 5 節、真の職蟻なし",
+          "ar": "ظهر الصدر الأمامي عريض منبسط (غير قلبي)، القرون الشرجية 5 عقل، بلا عمال حقيقيين",
+          "hi": "प्रोनोटम चौड़ा-फैला (हृदयाकार नहीं), पुच्छलूम 5 खंड, वास्तविक श्रमिक नहीं"
         },
         {
           "id": "cordate_pronotum_flat",
           "zh-CN": "前胸背板小型近心形，头与体扁平，尾须 4–5 节",
           "en": "Small cordate pronotum, flattened head & body",
-          "es": "Pronoto pequeño cordiforme, cuerpo aplanado"
+          "es": "Pronoto pequeño cordiforme, cuerpo aplanado",
+          "vi": "Mảnh lưng ngực trước nhỏ gần hình tim, đầu và thân dẹt, lông đuôi 4–5 đốt",
+          "fr": "Pronotum petit et subcordiforme, tête et corps aplatis, cerques de 4–5 articles",
+          "pt": "Pronoto pequeno subcordiforme, cabeça e corpo achatados, cercos com 4–5 segmentos",
+          "de": "Pronotum klein und nahezu herzförmig, Kopf und Körper abgeflacht, Cerci 4–5-gliedrig",
+          "ja": "前胸背板は小さくほぼ心臓形、頭と体は扁平、尾須 4–5 節",
+          "ar": "ظهر الصدر الأمامي صغير شبه قلبي، الرأس والجسم مسطّحان، القرون الشرجية 4–5 عقل",
+          "hi": "प्रोनोटम छोटा व लगभग हृदयाकार, सिर व शरीर चपटे, पुच्छलूम 4–5 खंड"
         }
       ]
     }

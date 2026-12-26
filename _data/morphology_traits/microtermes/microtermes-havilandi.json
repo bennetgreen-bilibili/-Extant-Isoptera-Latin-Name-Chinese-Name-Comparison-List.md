@@ -1,10 +1,47 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 16 节；"
+   ],
+   "color": [
+    "前胸背板红黄色、无浅色斑纹，宽度等于两复眼尖端间的头宽。"
+   ],
+   "measurements": [
+    "头长 1.56 mm，头宽 1.33 mm，前胸背板长 0.72 mm、宽 1.25 mm。"
+   ],
+   "wings": [
+    "前翅长 14–15 mm，翅略带淡黄色，中脉（Mediana）始终自翅鳞发出；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3、4 节短；"
+   ],
+   "head": [
+    "头卵形、向前端明显收窄；"
+   ],
+   "labrum": [
+    "上唇伸过上颚中部。"
+   ],
+   "mandibles": [
+    "上颚细弱无齿；",
+    "上唇伸过上颚中部。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "体型大于 Microtermes incertus（Hagen）；",
+  "有翅成虫头长 1.56 mm、头宽 1.33 mm、前胸背板宽 1.25 mm、长 0.72 mm（相较 M. incertus 分别为 1.29 mm、1.03 mm、1.06 mm、0.68 mm）。"
+ ],
  "genus": "microtermes",
  "latin": "Microtermes havilandi",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Gesammelt von Dr. Ivar Trägårdh. Entomologisk Tidskrift 34: 321–366.",
+  "id": "S2157",
+  "locator": "pp. 330, 332, 334"
+ },
+ "status": "ok",
  "zh": "哈维兰小白蚁"
 }

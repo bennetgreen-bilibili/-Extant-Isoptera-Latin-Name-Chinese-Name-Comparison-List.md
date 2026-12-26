@@ -26,6 +26,7 @@ type_locality: "Bolivia: La Paz: Ixiamas [13.769S 68.127W]"
 distribution_zh: "巴西、玻利维亚"
 distribution_en: "Brazil, Bolivia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

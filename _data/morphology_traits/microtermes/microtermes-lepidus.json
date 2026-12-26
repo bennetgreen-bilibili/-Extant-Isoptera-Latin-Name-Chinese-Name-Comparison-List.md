@@ -1,10 +1,16 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "与同样以塞内加尔达喀尔为模式产地的 Microtermes hollandei Grassé, 1937 形态高度一致，近代分类学研究支持二者为同物异名。"
+ ],
  "genus": "microtermes",
  "latin": "Microtermes lepidus",
- "source": {},
+ "source": {
+  "citation": "Ndiaye, A. B., Ndiaye, A. & Roy, V. 2019. Diversity of Termites in Three Protected Areas of The Gambia (West Africa). Insects 10(5): 122.",
+  "id": "S0346",
+  "locator": "Tables 2–5 & Discussion"
+ },
  "status": "no_source",
  "zh": "可爱小白蚁"
 }

@@ -1,0 +1,8 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/cylindrotermitinae.jpg\" alt=\"Cylindrotermes sp. エントウシロアリの一種\" loading=\"lazy\">\n  <figcaption><i>Cylindrotermes</i> sp. エントウシロアリの一種 · 撮影 <a href=\"https://www.inaturalist.org/observations/330656812\">portioid</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/deed.zh\">CC BY 4.0</a>（iNaturalist、リサイズ済み）</figcaption>\n</figure>",
+  "paragraphs": [
+    "Cylindrotermitinae 亜科は Hellemans、Engel および Bourguignon により 2024 年に設立され(21)、模式属は Cylindrotermes Holmgren, 1906、亜科名は模式属から取られ、細長い円筒状の頭部と体躯（ギリシャ語 kylindros、円筒）を指す。本目録には 2 属 9 種を収録する。",
+    "両属は大西洋をまたぐ不連続分布を示す：Cephalotermes Silvestri 属は旧熱帯区属で、Cephalotermes rectangularis が西アフリカ、中アフリカ〜東アフリカに広く分布する；Cylindrotermes Holmgren 属は新熱帯区属で、所轄 8 種はいずれも新熱帯区産である。両属とも木食性で、職蟻の大顎は典型的な木食型である：Cephalotermes 属は土塚を築きコロニーが巨大で、巣中にしばしば 1 対の王と腹部が極度に膨大した女王がいる；Cylindrotermes 属は枯れ木中に生息しコロニーはより小さい。形態上、兵蟻の頭部は長く亜長方形で額突起を欠き、体表は短剛毛を被り、大顎は短く太く咬合—劈開型である。職蟻の回腸（P1）は長い管状で直腸の下方に腹ループを形成し、腸弁は 6 個の不等なパッドを具えて近縁群と区別できる。職蟻の左大顎端歯は第 1・2 縁歯の和とほぼ等長かそれより短く、第 3 縁歯は発達する。Cephalotermes 属の腹部が極度に膨大な女王はコロニーの成熟に伴い歩行能力を次第に失う（Cephalotermes の土塚コロニーのみに見られる）。2024 年の系統発生ゲノミクス証拠は両者が独立の単系統分枝を構成することを示し、本科中の非基部ながら高度に不連続な狭域遺存群を代表している。経済的には、Cylindrotermes nordenskioeldi はブラジル北東部のサトウキビ畑で有害と判定されている(51)。",
+    "摂食機能群区分によれば、本亜科の両属はいずれも第 II 摂食群（枯死材食性群、Donovan et al., 2001）に属するが、営巣生態では明瞭に分化する：旧熱帯区の Cephalotermes 属は西アフリカ〜中アフリカの熱帯雨林林床に硬く暗色の紙質—泥土混合地表蟻塚を築き、コロニーが巨大でその巣体はしばしば多様な寄居シロアリに利用され、森林の枯死材分解の重要な群である。新熱帯区の Cylindrotermes 属は多くが枯れ木や倒枝内部に弥散的な坑道を直接穿孔し、コロニー規模はより小さく、熱帯雨林およびサバンナに見られる。2024 年の系統発生ゲノミクス研究は本系統を亜科として独立させたが（Hellemans et al., 2024）、その大西洋をまたぐアフリカ—南米不連続分布は新生代の Termitidae 科の放散後に生じており、古いゴンドワナ古陸の隔離ではなく大洋横断拡散を反映している。"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après Ghesini & Marini (2015).",
+  "sections": [
+    {
+      "label": "Ailé",
+      "text": "Corps brun foncé à presque noir, densément velu ; clypéus et postclypéus brun jaunâtre pâle, postclypéus proéminent ; tarses et extrémités tibiales brun blanchâtre pâle ; membrane alaire gris fumé ; sans arolium. Yeux composés à 94–102 ommatidies, diamètre maximal 0.21–0.24 mm, diamètre minimal 0.16–0.20 mm ; distance entre l'ocelle et le bord de l'œil env. égale au diamètre de l'ocelle. Antennes généralement de 17 ou 18 articles (le plus souvent 18), avec asymétrie gauche-droite occasionnelle. Mensurations : longueur céphalique 0.97–1.06 mm (holotype 1.02 mm), largeur céphalique 0.99–1.04 mm (holotype 1.00 mm) ; longueur du pronotum 0.44–0.50 mm (holotype 0.47 mm), largeur 0.79–0.87 mm (holotype 0.87 mm) ; longueur de l'aile antérieure (de la suture basale à l'apex) 7.27–8.11 mm, longueur de l'aile postérieure 6.98–7.62 mm ; longueur du tibia postérieur 0.94–1.09 mm."
+    },
+    {
+      "label": "Soldat",
+      "text": "Capsule céphalique jaune ocre, postclypéus plus clair ; base mandibulaire jaune ocre, s'assombrissant vers l'apex ; thorax et abdomen blancs ; pattes sans arolium. Antennes de 13–17 articles, asymétrie du nombre d'articles fréquente entre les deux côtés, le 3e article est le plus court et le plus petit. Longueur du postmentum 0.91–1.15 mm, largeur maximale 0.43–0.47 mm, largeur minimale 0.15–0.19 mm."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "La description originale souligne qu'il est difficile de distinguer de manière fiable cette espèce des autres Reticulitermes apparentés de Méditerranée orientale sur la seule base de la morphologie externe, nécessitant une identification moléculaire par ADN mitochondrial (telles que les séquences COII et 16S)."
+    }
+  ]
+}

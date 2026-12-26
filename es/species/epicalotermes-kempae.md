@@ -23,6 +23,7 @@ type_locality: "Tanzania: Tanga District: Mwakijembe"
 distribution_zh: "肯尼亚、坦桑尼亚"
 distribution_en: "Kenya, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

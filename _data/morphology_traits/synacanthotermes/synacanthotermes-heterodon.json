@@ -1,64 +1,40 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
    "antennae": [
-    "头长形，两侧平行，自触角窝向前略收窄，扁平隆起，无眼。",
-    "额平，触角脊明显。",
-    "触角 15 节，第 2 节长于第 3 节。"
+    "触角 15 节，第 3 节最小。"
    ],
-   "head": [
-    "头长形，两侧平行，自触角窝向前略收窄，扁平隆起，无眼。"
+   "color": [
+    "体型很小，体及足白色；",
+    "头相对较大，具光泽的淡红黄色，扁拱，圆角矩形，前端宽平截；",
+    "上唇大，侧缘圆，末端具白色柔软的三尖结构（中尖略大）。"
    ],
-   "labrum": [
-    "上唇大、宽，基部收窄，端部具三裂的透明尖。"
-   ],
-   "legs": [
-    "前足胫节有 3 个端刺，前、中足胫节另有若干较短的侧刺。"
-   ],
-   "mandibles": [
-    "唇基短：基部前缘完全平直，两侧以大上颚基节为界；",
-    "上颚近中部略呈膝状，弱弯曲，端部相当长；",
-    "左上颚自中部向基部有 3 齿，第 1 齿最大，端部基部常略具缺刻；",
-    "右上颚只有一个大的、位于基部的阶状齿。"
-   ],
-   "pronotum": [
-    "前胸背板小，远狭于头，呈弱鞍形。"
-   ]
-  },
-  "worker": {
-   "antennae": [
-    "触角 15 节，第 2 节大于第 3、4 节。"
-   ],
-   "head": [
-    "前胸背板鞍形，前、后缘均凹入，宽度不及头宽之半。"
+   "fontanelle": [
+    "额部无囟，前部扁平；"
    ],
    "labrum": [
-    "上唇长大于宽，具几丁质带。"
+    "上唇大，侧缘圆，末端具白色柔软的三尖结构（中尖略大）。"
    ],
    "mandibles": [
-    "唇基略隆起，基部短于其半宽，后缘相当强凸、前缘略凹，端部相当大而透明，上颚基节相当大。",
-    "左上颚为 Termes 式齿系，第 2 齿大于第 1 齿；",
-    "右上颚有退化的第 2 齿，第 3 齿大于第 1 齿，上颚内缘如 Leucotermes。"
+    "上颚黑色，短而强健，左右异形：左上颚内缘基半部具 3 枚明显短齿（最上齿略大），基部另有一突起；",
+    "右上颚外缘中部下方强弯，内缘平直。"
+   ],
+   "measurements": [
+    "体长 3.5–4 mm，头连上颚长 1.6–1.7 mm，上颚长 0.55–0.6 mm。"
    ],
    "pronotum": [
-    "前胸背板鞍形，前、后缘均凹入，宽度不及头宽之半。"
+    "前胸背板大，卵形，中央具明显纵沟，前叶上翘微凹。"
    ]
   }
  },
- "diagnosis": [
-  "有翅成虫现已记载（trilobatus 的有翅成虫即原 angolensis，Weidner 1956 描述）。",
-  "兵蚁与工蚁触角均为 15 节，第 2 节长于第 3 节；",
-  "兵蚁无眼，额腺孔及额腺或许缺失，头两侧平行、扁平隆起；",
-  "前胸背板小，宽不及头宽之半，呈弱鞍形。",
-  "Holmgren 只承认一个种（heterodon，喀麦隆），并将其归入培菌白蚁。"
- ],
+ "diagnosis": [],
  "genus": "synacanthotermes",
  "latin": "Synacanthotermes heterodon",
  "source": {
-  "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familien Mastotermitidae, Protermitidae und Mesotermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166, Taf. 1–4.",
-  "id": "S0033",
-  "locator": "p. 21（archive.org 项 biostor-184513 页面图像）"
+  "citation": "Sjöstedt, Y. 1900. Monographie der Termiten Afrikas. Kongliga Svenska Vetenskaps-Akademiens Handlingar, 34(4): 1–236.",
+  "id": "S0118",
+  "locator": "pp. 185–186, pl. V figs. K1–K4, Eutermes heterodon"
  },
  "status": "ok",
  "zh": "异齿聚刺白蚁"

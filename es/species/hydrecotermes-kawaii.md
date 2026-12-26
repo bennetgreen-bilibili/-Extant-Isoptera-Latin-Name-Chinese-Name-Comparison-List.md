@@ -26,6 +26,7 @@ type_locality: "French Guiana: Nouragues Inselberg station [ 4.0884N 52.6814W ]"
 distribution_zh: "哥伦比亚、法属圭亚那、巴西、阿根廷、玻利维亚、巴拿马、巴拉圭、秘鲁、特立尼达和多巴哥"
 distribution_en: "Colombia, French Guiana, Brazil, Argentina, Bolivia, Panama, Paraguay, Peru, Trinidad and Tobago"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

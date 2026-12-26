@@ -26,6 +26,7 @@ type_locality: "Madagascar: Tolanaro (Fort Dauphin); Seychelles: Silhouette"
 distribution_zh: "马达加斯加、塞舌尔"
 distribution_en: "Madagascar, Seychelles"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

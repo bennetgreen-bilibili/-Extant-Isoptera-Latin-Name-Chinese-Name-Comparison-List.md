@@ -26,6 +26,7 @@ type_locality: "Indonesia: Sumatra: Mentawai Islands: Siberut Island: Simabuggei
 distribution_zh: "印度尼西亚、苏门答腊"
 distribution_en: "Indonesia, Sumatra"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

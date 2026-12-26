@@ -1,0 +1,17 @@
+{
+  "note": "Tổng hợp theo khóa định loại các loài mối và ghi nhận sinh thái tại Vườn quốc gia Rajaji, Ấn Độ của Verma (1995).",
+  "sections": [
+    {
+      "label": "Mối lính",
+      "text": "Hộp sọ hình chữ nhật, hai mép bên song song; hàm trên trái có răng lớn, mép trong phía trước răng cong móc mạnh. Chỉ số đầu (chiều rộng đầu tối đa / chiều dài đầu đến gốc bên hàm trên) cao, đạt 0.965; chiều dài hậu cằm 0.67 mm, chỉ số hậu cằm (rộng/dài) 0.82."
+    },
+    {
+      "label": "Đặc điểm chẩn đoán",
+      "text": "Trong khóa định loại chi Odontotermes của Vườn quốc gia Rajaji, loài này đối lập với Odontotermes brunneus, nhưng loài này có chỉ số đầu cao hơn rõ rệt (0.965 vs. 0.75–0.87), hậu cằm ngắn và rộng hơn (dài 0.67 mm, tỉ lệ rộng/dài 0.82, trong khi O. brunneus có hậu cằm dài 0.95–1.2 mm, tỉ lệ rộng/dài 0.5–0.58)."
+    },
+    {
+      "label": "Sinh học và làm tổ",
+      "text": "Ghi nhận tại rừng trồng bạch đàn thuộc rừng Mohand, khu vực Saharanpur, Ấn Độ, từng phát hiện sống cùng vùng với Odontotermes bhagwatii."
+    }
+  ]
+}

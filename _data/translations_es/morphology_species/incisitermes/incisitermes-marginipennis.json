@@ -1,0 +1,13 @@
+{
+  "note": "Elaborado a partir de PaDIL y literatura taxonómica mexicana.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Polimorfismo de soldados mayores y menores; el soldado mayor presenta una anchura cefálica superior a 2 mm. Cápsula cefálica grande, alargada a subrectangular, pardo anaranjado a pardo rojizo oscuro, fuertemente esclerotizada, con frente inclinada suavemente hacia el clípeo. Mandíbulas robustas y negras, curvadas hacia adentro con dentición interna prominente. El 3.º segmento antenal está extremadamente dilatado, fuertemente esclerotizado en forma de maza y supera ampliamente el doble de la longitud del 4.º. Pronoto amplio, casi igual o más ancho que la cabeza, con margen anterior cóncavo."
+    },
+    {
+      "label": "Alado",
+      "text": "Cabeza y pronoto pardos y anchos, ojos compuestos desarrollados, ocelos contiguos a los ojos y alas con pigmentación translúcida pardo ahumado oscuro."
+    }
+  ]
+}

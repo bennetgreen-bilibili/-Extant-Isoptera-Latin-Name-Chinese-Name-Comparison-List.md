@@ -1,10 +1,68 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节最短，第 4 节起渐长，末节（第 13 节）细长且长于前节。"
+   ],
+   "color": [
+    "头壳淡金黄色、前部略深，触角黄色，上颚深褐色，前胸背板、足及体淡黄色。",
+    "头壳近长方形、长约为宽的 1.5 倍，两侧平行，无额腺孔，具淡黄色眼点。",
+    "前唇基无毛、透明白色、薄而窄；"
+   ],
+   "labrum": [
+    "上唇舌形、无长毛。"
+   ],
+   "legs": [
+    "足长，中足最短、后足最长，胫节端距式 3:2:2，跗节 4 节；"
+   ],
+   "mandibles": [
+    "上颚颇长（0.90–1.00 mm），短于去上颚头长，外缘颇弯、内缘具细锯齿、端尖内弯。"
+   ],
+   "measurements": [
+    "上颚颇长（0.90–1.00 mm），短于去上颚头长，外缘颇弯、内缘具细锯齿、端尖内弯。",
+    "腹部卵状长圆形，尾须 2 节、长 0.5 mm。",
+    "全长 5.30–5.50 mm，头连上颚长 2.25–2.30 mm，头至上颚基长 1.37–1.50 mm，头最大宽 0.92–0.95 mm，后颏中长 0.87 mm × 最大宽 0.35–0.37 mm，前胸背板中长 0.30–0.37 mm × 最大宽 0.62 mm，头宽长比（W/L）0.63–0.67，上颚头长比（M/L）0.63–0.66。"
+   ],
+   "postmentum": [
+    "后颏中部下方具明显内凹，两侧向前缘收窄。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节，第 3 节最短；"
+   ],
+   "color": [
+    "头淡黄色，余体浅黄色。"
+   ],
+   "head": [
+    "头壳近圆形，具眼点；"
+   ],
+   "labrum": [
+    "上唇宽舌形；"
+   ],
+   "mandibles": [
+    "上颚为锯白蚁型；"
+   ],
+   "measurements": [
+    "体长 4.00–4.50（正模作 5.00）mm，头至上颚基长 0.75–0.87 mm，头最大宽 0.85–0.95 mm，前胸背板长 0.30 mm × 宽 0.62–0.65 mm。"
+   ],
+   "pronotum": [
+    "前胸背板、足及腹部似兵蚁。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与中东近缘种 M. diversus、M. gabrielis 及 M. buettikeri 的区别见头壳与上颚指数：本种最接近 M. diversus，但体型较大、上颚更粗壮且头壳更呈长方形；",
+  "左上颚长（M）0.95 mm、头至上颚基长（L）1.45 mm、头最大宽（W）0.94 mm，M/L = 0.65、L/M = 1.52、L/W = 1.54。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes chhotanii",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ghayourfar, R. 1998. Two new termite species from Iran, Anacanthotermes esmailii sp. nov. and Microcerotermes chhotanii sp. nov. (Isoptera: Hodotermitidae & Termitidae). Journal of Entomological Society of Iran 16–17: 15–21.",
+  "id": "S2129",
+  "locator": "pp. 15–17, Tables 3–5, Fig. 3"
+ },
+ "status": "ok",
  "zh": "乔塔里锯白蚁"
 }

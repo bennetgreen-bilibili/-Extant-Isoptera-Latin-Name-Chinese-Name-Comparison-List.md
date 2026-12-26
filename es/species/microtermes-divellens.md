@@ -26,6 +26,7 @@ type_locality: "Madagascar: Nosy Be"
 distribution_zh: "马达加斯加"
 distribution_en: "Madagascar"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

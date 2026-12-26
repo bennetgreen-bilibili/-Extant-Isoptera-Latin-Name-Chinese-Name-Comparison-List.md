@@ -26,6 +26,7 @@ type_locality: "Venezuela: Carabobo: Las Trincheras [10.3078N 68.0872W]"
 distribution_zh: "委内瑞拉"
 distribution_en: "Venezuela"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

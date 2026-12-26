@@ -25,6 +25,7 @@ distribution_en: "South America, Colombia, Ecuador, Brazil, Caribbean, Grenada, 
 synonym_count: 1
 synonyms: "Kalotermes ( Calcaritermes ) recessifrons Snyder, 1925: 156-157"
 synonym_localities: "Colombia: Magdalena: Cincinnati (plantation) [ 11.1N 74.0833W ]"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

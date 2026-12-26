@@ -1,10 +1,49 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 17 节，各节宽度均匀，第 3 节最短，第 4 节略长于第 5 节。"
+   ],
+   "color": [
+    "头红褐色（酒精浸制后加深），额缘与触角窝深褐色；",
+    "上颚大部棕黑色，近基部转为红褐色；",
+    "触角淡褐色；",
+    "胸腹部乳白色，具多数黄色刚毛。"
+   ],
+   "head": [
+    "头长矩形，后缘平弧形，两侧略向前收狭；"
+   ],
+   "labrum": [
+    "上唇圆尖，近长宽相等，具多数长刚毛；"
+   ],
+   "mandibles": [
+    "上颚粗壮，先端急剧内弯；",
+    "左上颚内缘中点略前方具 1 枚与内缘成直角突出的中齿，齿前内缘微锯齿状，齿后内缘较明显不规则；",
+    "右上颚内缘中部具 1 枚钝角齿；"
+   ],
+   "measurements": [
+    "头长矩形，后缘平弧形，两侧略向前收狭；",
+    "量度（mm，括号内为 11 头变化范围，括号外为正模）：头连上颚长 4.00（3.30–4.01），头长 2.64（2.52–2.75），头宽 1.96（1.80–2.12），上颚长 1.46（1.28–1.46），前胸背板宽 0.82（0.73–0.90，原文表列如此），前胸背板长 1.41（1.27–1.50，原文表列如此），后足胫节长 1.60（1.57–1.65）。"
+   ],
+   "pilosity": [
+    "上唇圆尖，近长宽相等，具多数长刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形，前叶大，前缘中部具明显凹刻，后缘宽阔而呈宽双叶状。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与坦噶土白蚁（Odontotermes tanganicus）近缘，但本种体型较小，头两侧更平直，上颚相对更长而纤细，且右上颚中齿更呈圆锥形。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes montanus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Harris W. V. 1960. Further records of East African termites—III. Proceedings of the Royal Entomological Society of London (B) 29(1–2): 17–21.",
+  "id": "S2114",
+  "locator": "pp. 17–18, Fig. 1"
+ },
+ "status": "ok",
  "zh": "高山土白蚁"
 }

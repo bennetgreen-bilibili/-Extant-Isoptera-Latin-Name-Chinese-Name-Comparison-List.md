@@ -1,37 +1,32 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "alate": {
-   "eyes": [
-    "后唇基与单眼之间、触角着生处上方有两个额斑，大于单眼；"
-   ],
-   "fontanelle": [
-    "两额斑与囟之间另有两个较小的三角形斑。"
-   ],
-   "head": [
-    "头背视梯形，侧视扁平；"
-   ]
-  },
   "worker": {
-   "antennae": [
-    "触角 14 节；"
+   "fontanelle": [
+    "I 型工蚁（W1）背观囟占据头壳的 3/4；",
+    "II 型工蚁（W2）背观囟占据头壳的 1/4 至 1/2。"
    ],
    "head": [
-    "头侧视扁平、背视圆；",
-    "囟缘清晰，凹陷于头顶，占头宽的 1/4 至 3/4；"
+    "I 型工蚁（W1）背观囟占据头壳的 3/4；",
+    "II 型工蚁（W2）背观囟占据头壳的 1/4 至 1/2。"
+   ],
+   "legs": [
+    "后唇基适度隆起，前足胫节膨大。"
    ]
   }
  },
  "diagnosis": [
-  "工蚁与有翅成虫的囟极大，背视占头宽直径的 1/4 至 3/4；",
-  "前足胫节内面具两列刺状刚毛。"
+  "无兵蚁属物种。",
+  "工蚁二型，囟（fontanelle）具两种尺寸；",
+  "头壳具两种长度分明的刚毛，腹部背板刚毛一致向后定向。",
+  "前足胫节内面具 2 列棘状刚毛（属级鉴别特征）。"
  ],
  "genus": "tonsuritermes",
  "latin": "Tonsuritermes tucki",
  "source": {
-  "citation": "Constantini, J. P.; Carrijo, T. F.; Palma-Onetto, V.; Scheffrahn, R.; Carnohan, L. P.; Šobotník, J.; Cancello, E. M. 2018. Tonsuritermes, a new soldierless termite genus and two new species from South America (Blattaria: Isoptera: Termitidae: Apicotermitinae). Zootaxa 4531(3): 383–394. DOI: 10.11646/zootaxa.4531.3.4",
+  "citation": "Constantini, J. P., Carrijo, T. F., Palma-Onetto, V., Scheffrahn, R., Carnohan, L. P., Šobotník, J., & Cancello, E. M. 2018. Tonsuritermes, a new soldierless termite genus and two new species from South America (Blattaria: Isoptera: Termitidae: Apicotermitinae). Zootaxa, 4531(3): 383–394.",
   "id": "S0070",
-  "locator": "pp. 384–387，「Diagnosis」段；pp. 384–387，「Imago」段；pp. 384–387，「Worker」段"
+  "locator": "Tonsuritermes tucki Diagnosis & Etymology/Biological notes"
  },
  "status": "ok",
  "zh": "塔克奇囟白蚁"

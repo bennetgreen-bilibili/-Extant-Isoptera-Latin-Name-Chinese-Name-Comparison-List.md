@@ -32,16 +32,20 @@
  "isTypeSpecies": false,
  "latin": "Amitermes gallagheri",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "soldier": {
-    "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+   "alate": {
+    "color": [
+     "头壳深褐色（含颊与后唇基）；"
     ],
-    "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+    "eyes": [
+     "囟宽卵圆形，小于单眼。"
+    ],
+    "fontanelle": [
+     "囟宽卵圆形，小于单眼。"
+    ],
+    "measurements": [
+     "连复眼头宽 1.16–1.17 mm；"
     ]
    }
   },
@@ -49,9 +53,9 @@
   "genus": "amitermes",
   "latin": "Amitermes gallagheri",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Sands W. A. 1992. The termite genus Amitermes in Africa and the Middle East. Natural Resources Institute Bulletin 51.",
+   "id": "S2189",
+   "locator": "Amitermes gallagheri treatment"
   },
   "status": "ok",
   "zh": "加拉格尔弓白蚁"

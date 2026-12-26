@@ -23,6 +23,7 @@ type_locality: "Lebanon: Benouaiti"
 distribution_zh: "地中海东岸、黎凡特"
 distribution_en: "eastern Mediterranean coast, Levant"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

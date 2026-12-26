@@ -26,6 +26,7 @@ type_locality: "South Africa: Natal: Conjeni, 6 mi S White Mfolozi River"
 distribution_zh: "非洲南部、南非"
 distribution_en: "southern Africa, South Africa"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,10 +1,53 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 19 节，第 2 节长于第 3 节，第 3、4 节近等长。"
+   ],
+   "color": [
+    "头褐色，囟周围、横带前部、唇基、口器与触角锈黄色；",
+    "前胸背板（除具粗横臂的 T 形斑与大肩斑外）、中后胸背板后部及腹部背面褐色；",
+    "中后胸背板前部及体腹面、足锈黄色；",
+    "翅褐色，具暗色亚前缘条纹与翅脉。"
+   ],
+   "eyes": [
+    "复眼颇大而强突出；",
+    "单眼大而突出，距复眼不足其短径之半；"
+   ],
+   "fontanelle": [
+    "囟位于头中央、隆起，周围略凹，由囟向前中线延伸一微楔形隆起；"
+   ],
+   "head": [
+    "体毛（含头部）颇密。",
+    "头宽卵形、向前收狭；"
+   ],
+   "measurements": [
+    "头宽卵形、向前收狭；",
+    "量度（mm）：连翅长 32，前翅长 28，体长（不含翅）13–14（原文“Länge ohne Flügel”与“Länge der Vorderflügel”两行数值似互置），头宽 2.96，前胸背板宽 2.58，前胸背板长 1.33。"
+   ],
+   "pronotum": [
+    "前胸背板（除具粗横臂的 T 形斑与大肩斑外）、中后胸背板后部及腹部背面褐色；",
+    "前胸背板颇宽，前角圆润，后缘微凹刻；"
+   ],
+   "wings": [
+    "翅褐色，具暗色亚前缘条纹与翅脉。",
+    "前翅中脉多分枝，具 8–9 支达翅缘，中脉与径分脉间具明显副脉网，肘脉约 13 支且多不分枝；",
+    "后翅中脉约 5–8 支。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原描述指出本种为当时已知印度-马来区体型最大的土白蚁属有翅成虫，近于 Odontotermes grandiceps 并与 O. taprobanes 类群相联系。",
+  "模式标本采自马来西亚太平 Maxwell's Hill 海拔 3500 英尺处灯诱。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes proximus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren N. 1914. Wissenschaftliche Ergebnisse einer Forschungsreise nach Ostindien, ausgeführt im Auftrage der Kgl. Preuss. Akademie der Wissenschaften zu Berlin von H. v. Buttel-Reepen. II. Termiten aus Sumatra, Java, Malacca und Ceylon. Zoologische Jahrbücher, Abteilung für Systematik, Geographie und Biologie der Tiere 36(2–3): 229–290.",
+  "id": "S2119",
+  "locator": "pp. 248–249, Taf. 7 Fig. 7"
+ },
+ "status": "ok",
  "zh": "最新土白蚁"
 }

@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Sjöstedt (1913) and Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Soldier with dark reddish-brown, very short subquadrate head (head length without mandibles under 2 mm) and 14-segmented antennae with articles 2 and 3 subequal (distinguishing it from 15-segmented relatives with article 3 clearly shorter than 2). In the enteric-valve grouping of Josens & Deligne (2019) for the former genus Cubitermes, this species belongs to the muneris valve pattern group (now placed in Ternicubitermes). Members share a basic enteric valve without sclerotized spatulae, triradial symmetry with high alternation indices in both workers and soldiers, elongate roughly rectangular odd primary cushions, and small to medium body size."
+    },
+    {
+      "label": "Soldier",
+      "text": "Total length 7 mm, head with mandibles 3.2 mm, head without mandibles 1.98 mm, head width 1.7 mm. Head dark reddish-brown, subquadrate in dorsal view (scarcely longer than wide), slightly narrowed anteriorly with straight sides, broadly rounded posterior corners, and gently curved posterior margin; frons higher than rest of head, somewhat swollen and rounded; fontanelle large, slightly wider than high, bordered by pale bristles; a groove on each side from lower lateral area toward mandibles; labrum broadly forked; mandibles slender, tapering distally and curved inward, black with reddish-yellow base; antennae 14-segmented, basal article shorter than articles 2–4 combined, article 3 slightly longer than or subequal to article 2; pronotum saddle-shaped, anterior lobe slightly shorter than posterior lobe, curved without median notch. Enteric valve assigned to the muneris pattern (based on a single non-type soldier)."
+    },
+    {
+      "label": "Worker",
+      "text": "Worker enteric valve basic and triradially symmetrical, odd primary cushions clearly longer than even PCs and elongate, roughly rectangular (lateral margins nearly parallel until narrowing at the bristly part), comprising a long upstream spiny part (42–56% of total length) with strong spines, a short middle spiny part (17–31%, with 11–18 lateral supporting bristles per side), and a downstream bristly part (22–30%, with 50–65 straight, curved, and hooked bristles); secondary cushions wide upstream, nearly filling the inter-PC space, narrowing downstream with homogeneous spine scattering."
+    }
+  ]
+}

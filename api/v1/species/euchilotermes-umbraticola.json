@@ -32,27 +32,64 @@
  "isTypeSpecies": false,
  "latin": "Euchilotermes umbraticola",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "worker": {
-    "mandibles": [
-     "有翅成虫—工蚁的右上颚第二缘齿消失；"
+   "alate": {
+    "antennae": [
+     "触角 17 节，第 3 节最短；"
     ],
-    "wings": [
-     "有翅成虫—工蚁的右上颚第二缘齿消失；"
+    "color": [
+     "头深褐色，后唇基略浅，前胸背板与头同色；"
+    ],
+    "measurements": [
+     "量度（mm）：头长至后唇基前缘 1.28（1.19–1.28），眼宽头宽 1.46（1.45–1.48），复眼最大径 0.37（0.35–0.37），前胸背板宽 1.37（1.28–1.43）、长 0.86（0.85–0.95），前翅长 12.5（12.3–12.5），后胫节长 1.86（1.72–1.88）。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 3 节最短；"
+    ],
+    "color": [
+     "头淡红黄色，上唇与触角略浅，上颚基部以外深红褐色，前胸背板淡黄色。"
+    ],
+    "fontanelle": [
+     "额平，囟背面可见；"
+    ],
+    "head": [
+     "头背面观两侧微凸、向前收窄；"
+    ],
+    "mandibles": [
+     "上颚除端部急内弯外几呈直线，近基部各具 1 枚圆钝齿（左侧更发达）；"
+    ],
+    "measurements": [
+     "量度（mm，变型与范围）：头连上颚长 4.23（4.08–4.37），头长至上颚基 2.77（2.70–2.85），头宽 2.03（2.01–2.08），左上颚长 1.54（1.46–1.63），前胸背板宽 1.13（1.13–1.25）、长 0.53（0.53–0.58），后胫节长 1.54（1.50–1.57）。"
+    ],
+    "pronotum": [
+     "前胸背板前缘中央凹入。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 15 节，第 3 节最短；"
+    ],
+    "color": [
+     "头极淡黄色，体余部乳白色。"
+    ],
+    "measurements": [
+     "量度（mm）：头长至后唇基前缘 1.09（1.09–1.21），头宽 1.23（1.21–1.25），左上颚长 0.71（0.67–0.73），前胸背板宽 0.81（0.77–0.85）、长 0.36（0.36–0.44），后胫节长 1.25（1.25–1.39）。"
+    ],
+    "pronotum": [
+     "前胸背板前缘不凹入。"
     ]
    }
   },
-  "diagnosis": [
-   "兵蚁上唇大而肉质，Emerson（1928）检索表以这一条单独列出该属。",
-   "该属长期只知 E. tensus 及其变种，1914 年由 Silvestri 作为新属发表。"
-  ],
+  "diagnosis": [],
   "genus": "euchilotermes",
   "latin": "Euchilotermes umbraticola",
   "source": {
-   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-   "id": "S0075",
-   "locator": "p. 419（兵蚁检索表）"
+   "citation": "Williams R. M. C. 1954. New East African Termitinae (Isoptera). Proc. R. Ent. Soc. Lond. (B) 23(11–12): 215–227.",
+   "id": "S2220",
+   "locator": "pp. 215–217"
   },
   "status": "ok",
   "zh": "隐蔽真唇白蚁"

@@ -28,6 +28,7 @@ distribution_en: "West Africa, Guinea, Liberia, Ghana, Côte d'Ivoire, Nigeria, 
 synonym_count: 1
 synonyms: "Basidentitermes bivalens Silvestri, 1914: 119-121"
 synonym_localities: "Cameroon: Victoria"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

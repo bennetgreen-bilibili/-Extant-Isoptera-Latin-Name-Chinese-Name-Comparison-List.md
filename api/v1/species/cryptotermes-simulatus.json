@@ -27,7 +27,29 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes simulatus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "head": [
+     "属澳大利亚中度截头型堆砂白蚁类群（与 C. tropicalis、C. primus、C. austrinus 及 C. queenslandis 同属一单系谱系），兵蚁头壳额缘突低矮或中部不明显，额缘突后方侧部具弱至中度皱纹，上颚相对较长且具明显边齿。"
+    ],
+    "mandibles": [
+     "属澳大利亚中度截头型堆砂白蚁类群（与 C. tropicalis、C. primus、C. austrinus 及 C. queenslandis 同属一单系谱系），兵蚁头壳额缘突低矮或中部不明显，额缘突后方侧部具弱至中度皱纹，上颚相对较长且具明显边齿。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes simulatus",
+  "source": {
+   "citation": "Roisin Y., Corbara B., Delsinne T., Orivel J., Leponce M. 2011. Cryptotermes (Isoptera, Kalotermitidae) on Espiritu Santo, Vanuatu: redescription of Cryptotermes albipes (Holmgren & Holmgren) and description of Cryptotermes penaoru sp. n. ZooKeys 148: 11–26.",
+   "id": "S0509",
+   "locator": "Discussion (p. 24)"
+  },
+  "status": "ok",
+  "zh": "似昆士兰堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-simulatus/",
  "rank": "species",
  "subspecies": [],

@@ -23,6 +23,7 @@ type_locality: "Japan: Yamaguchi Province: Atsugi"
 distribution_zh: "日本、朝鲜半岛、中国、台湾、韩国"
 distribution_en: "Japan, Korean Peninsula, China, Taiwan, South Korea"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

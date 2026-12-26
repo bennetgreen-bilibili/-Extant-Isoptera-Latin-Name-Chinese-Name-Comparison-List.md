@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from the original description by Silvestri (1914) as Pericapritermes urgens var. nigeriana.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Originally described as a variety of Pericapritermes urgens, distinguished from the nominate form by its distinctly smaller size (soldier head length without mandibles 2.08 mm, width 1.07–1.12 mm vs. 2.50 mm and 1.18 mm in nominate P. urgens)."
+    },
+    {
+      "label": "Soldier",
+      "text": "Smaller than nominate P. urgens. Measurements (mm): body length 6.0, head length without mandibles 2.08, head width 1.07–1.12, left mandible length 1.55–1.62, antennal length 2.08, hind tibia length 1.0."
+    },
+    {
+      "label": "Worker",
+      "text": "Measurements (mm): body length 4.0, head width 0.91."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Collected in southern Nigeria (Lagos, Olokemeji, Ibadan) exclusively from subterranean galleries excavated in humus-rich soil."
+    }
+  ]
+}

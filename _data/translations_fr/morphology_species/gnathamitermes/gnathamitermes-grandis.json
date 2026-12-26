@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après la description originalee de Light (1930) (nom original Amitermes grandis).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Appartient au groupe d'espèces tubiformans ; espèce grande et robuste. Tête largement ovale, plus large en arrière du milieu, côtés convergeant nettement vers l'avant ; mandibules plus courtes que la tête, coudées vers l'intérieur dès le 1/3 basal, apex fortement incurvés, base épaisse, rugueuse et brune ; antennes de 15 articles relativement élancées ; plaque gulaire à peine rétrécie. Mensurations (mm, n=5) : longueur céphalique 1.44–1.55 (moyenne 1.49), largeur maximale céphalique 1.27–1.36 (moyenne 1.33), minimale 1.01–1.07 (moyenne 1.04), longueur mandibulaire 1.26–1.36 (moyenne 1.32), largeur du pronotum 0.81–0.88 (moyenne 0.84), indice céphalique 0.88–0.90, indice tête–mandibule 0.87–0.93."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Grande taille, tête jaune couverte de brun enfumé clair, large à côtés antérieurs parallèles ; antennes longues, articles distaux noir enfumé ; clypéus presque aussi long que large. Mensurations (mm, n=5) : longueur céphalique 0.94–1.00 (moyenne 0.97), largeur céphalique 1.10–1.16 (moyenne 1.12), largeur du pronotum 0.69–0.76 (moyenne 0.73)."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Récoltée dans et sous des bouses de vache sèches sur des terrains sableux ouverts arides au Mexique (au nord de Tepic et à l'ouest de Guadalajara)."
+    }
+  ]
+}

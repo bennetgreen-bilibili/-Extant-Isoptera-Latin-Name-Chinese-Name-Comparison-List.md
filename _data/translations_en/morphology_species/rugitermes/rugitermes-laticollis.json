@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Scheffrahn (2015) and the identification key in ZooKeys 1000 (2020).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "In the key to Rugitermes of Bolivia and Peru (ZooKeys 1000, 2020), separated by maximum soldier head width averaging about 2 mm (vs. <1.7 mm in other regional species) and by the imago having a black head capsule, black pronotum, and black distal antennal articles."
+    },
+    {
+      "label": "Soldier",
+      "text": "Head capsule dark and robust, with prominent antennal carinae and anterolateral ridges and stout mandibles. Measurements (mm, n = 10; Scheffrahn 2015): head length to lateral mandible base 2.50–3.33 (mean 3.08); maximum head width 1.83–2.43 (mean 2.06); head height with maximum gula 1.40–1.83 (mean 1.64); pronotum length 1.00–1.17 (mean 1.08), width 1.93–2.76 (mean 2.21)."
+    },
+    {
+      "label": "Alate",
+      "text": "Head capsule, pronotum, and distal antennal articles black."
+    }
+  ]
+}

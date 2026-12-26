@@ -1,0 +1,21 @@
+{
+  "note": "Holmgren (1910) の原記載（原文ドイツ語、当初 Eutermes 属に配置）に基づき整理。",
+  "sections": [
+    {
+      "label": "識別形質",
+      "text": "N. chaquimayensis および N. peruanus に極めて近縁で、主に兵蟻の体型がより小さい点で区別される：兵蟻の頭長（鼻を含む）の最頻値は 1.45—1.5 mm に位置する。有翅虫（女王）および職蟻は N. chaquimayensis とほとんど明瞭な形態的差異がない。"
+    },
+    {
+      "label": "有翅虫",
+      "text": "女王標本に基づく記載で、N. chaquimayensis および N. peruanus と顕著な差異はない。検索表では前胸背板後縁がわずかに湾入するとされる。"
+    },
+    {
+      "label": "兵蟻",
+      "text": "N. chaquimayensis に極めて似るが体型は明らかに小さく、頭長（鼻を含む）の頻度ピークは 1.45—1.5 mm。"
+    },
+    {
+      "label": "職蟻",
+      "text": "N. chaquimayensis とほとんど区別できない。"
+    }
+  ]
+}

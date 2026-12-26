@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après la description originale de Holmgren (1910) (original en allemand, placé à l'origine comme Eutermes nigrita subsp. maheensis).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Proche de N. nigrita, distinguable surtout par la coloration : soldat à tête brun-rougeâtre, nasus plus clair et corps jaune-ferrugineux à brun-ferrugineux (et non noir foncé), tête souvent un peu plus grande et relativement plus large, pronotum sans échancrure médiane antérieure."
+    },
+    {
+      "label": "Soldat",
+      "text": "Tête brun-rougeâtre à nasus plus clair, corps jaune-ferrugineux à brun-ferrugineux ; tête souvent un peu plus grande et proportionnellement plus large que chez N. nigrita ; bord antérieur du pronotum sans échancrure médiane."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Coloration générale proche de celle du soldat, tête brun-rougeâtre, corps jaune-ferrugineux à brun-ferrugineux ; tête possiblement un peu plus large que chez N. nigrita, antennes similaires mais peut-être un peu plus courtes."
+    }
+  ]
+}

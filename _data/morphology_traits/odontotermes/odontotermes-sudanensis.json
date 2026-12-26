@@ -1,10 +1,26 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 16 节。"
+   ],
+   "mandibles": [
+    "上颚相对较短而粗壮，左右上颚各具 1 枚缘齿；"
+   ],
+   "measurements": [
+    "量度（mm）：头长 1.82–1.93，头宽 1.30–1.40，左上颚长 0.97–0.99。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes sudanensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ndiaye A. B., Ilboudo M. E., Sankara F., Bozdoğan H. 2021. Diversity of Termites (Termitoidae Latreille) of the West Burkina Faso. Current Trends in Entomology and Zoological Studies 4: 113.",
+  "id": "S2124",
+  "locator": "Description of Odontotermes sudanensis, Fig. 5"
+ },
+ "status": "ok",
  "zh": "苏丹土白蚁"
 }

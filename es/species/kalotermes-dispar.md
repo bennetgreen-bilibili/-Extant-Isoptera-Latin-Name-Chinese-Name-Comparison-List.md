@@ -23,6 +23,7 @@ type_locality: "Canary Islands (Spain): La Palma"
 distribution_zh: "西班牙"
 distribution_en: "Spain"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

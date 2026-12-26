@@ -28,6 +28,7 @@ distribution_en: "Democratic Republic of the Congo, Kenya, Malawi, Tanzania, Zam
 synonym_count: 1
 synonyms: "Eutermes ( Cubitermes ) bisulcatus Sjöstedt, 1914: 4-6"
 synonym_localities: "Malawi: Mlanje"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

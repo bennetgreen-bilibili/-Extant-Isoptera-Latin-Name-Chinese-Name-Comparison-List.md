@@ -1,32 +1,26 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
-   "fontanelle": [
-    "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。"
+   "antennae": [
+    "触角第 2 节略长于第 3 节，第 4 节略短于第 3 节及第 5 节。"
    ],
-   "head": [
-    "上颚略长于头壳，作军刀状；"
-   ],
-   "labrum": [
-    "上唇前缘在两侧角尖之间呈凸圆的弧形；"
-   ],
-   "mandibles": [
-    "上颚略长于头壳，作军刀状；"
+   "measurements": [
+    "大兵蚁：头长 1.69 mm，头宽 1.43 mm，上颚长 1.10 mm；",
+    "小兵蚁：头长 1.56 mm，头宽 1.37 mm，上颚长 1.36 mm（头较小而上颚相对更长）。"
    ]
   }
  },
  "diagnosis": [
-  "兵蚁头前部不覆盖上颚基部；",
-  "Emerson（1928）的埃塞俄比亚兵蚁检索表即以此与 Fastigitermes 分开，后者头前部覆盖上颚基部。",
-  "本亚属已知地点很少，分布（Map 20）因而难以说明。"
+  "产自尼日利亚南部奥洛克梅吉（Olokemeji），体型略大于喀麦隆维多利亚产的典型型（原 B. bivalens），兵蚁分大、小两主要形态；",
+  "与 B. aurivillii 相比，大兵蚁上颚较短、小兵蚁头较小。"
  ],
  "genus": "basidentitermes",
  "latin": "Basidentitermes mactus supera",
  "source": {
-  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-  "id": "S0075",
-  "locator": "p. 419（兵蚁检索表）"
+  "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "pp. 121–122, Fig. LXXI"
  },
  "status": "ok",
  "zh": "上亚种"

@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Sjöstedt (1907).",
+  "sections": [
+    {
+      "label": "Ailé",
+      "text": "Face dorsale y compris la tête brun foncé (et non jaune rougeâtre) ; ocelles petits, largement ovales, distants des yeux composés d'une longueur exactement égale à leur grand diamètre ; bord antérieur du pronotum présentant une échancrure médiane très nette ; pilosité de la tête et des antennes moins dense que chez Odontotermes aurora. Mensurations (mm) : envergure alaire 46–50, longueur totale avec ailes 26–28, longueur de l'aile antérieure 21.5–23 et largeur 5.5–6, longueur du corps avec la tête 11."
+    },
+    {
+      "label": "Soldat",
+      "text": "Aspect extérieur très proche du soldat d'Odontotermes stercorivorus, mais plus petit ; article 3 antennaire égal à l'article 4 (contrairement à cette dernière où l'article 4 est légèrement plus petit que le 3). Mensurations (mm) : longueur du corps 4.5, longueur de la tête avec mandibules 2.5, largeur de la tête 1."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Proche de l'ouvrière d'Odontotermes stercorivorus mais légèrement plus petite ; antennes de 17 articles, article 3 le plus petit, articles 4 et 5 égaux ; bord antérieur du pronotum profondément échancré au milieu."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "L'ailé est très proche d'Odontotermes aurora de Zanzibar, mais le dos et la tête sont brun foncé, la tête légèrement plus petite et plus étroite entre les yeux (65:70), l'échancrure médiane du bord antérieur du pronotum plus profonde et la pilosité céphalique plus éparse ; le soldat est très proche de celui d'O. stercorivorus, mais plus petit et avec les articles antennaires 3 et 4 de taille égale."
+    }
+  ]
+}

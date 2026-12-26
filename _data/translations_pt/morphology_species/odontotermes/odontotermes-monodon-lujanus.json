@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir da descrição de Wasmann (1911) com base em espécimes da região-tipo de Morumballe, Moçambique.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Soldado maior: comprimento do corpo 9 mm, comprimento da cabeça com mandíbulas 5.5 mm; antenas com 18 artículos; possui a mesma crista longitudinal frontal da subespécie nominal e igualmente carece de pontos oculares pigmentados. Soldado menor igual ao da subespécie nominal."
+    },
+    {
+      "label": "Operário",
+      "text": "Comprimento do corpo 5 mm, antenas com 19 artículos, demais caracteres iguais aos da subespécie nominal."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Distingue-se da subespécie nominal (soldado maior com antenas de 17 artículos e operário maior com antenas de 18 artículos) pelas antenas de 18 artículos no soldado maior e de 19 artículos no operário."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "Coletado em Morumballe, bacia do rio Zambeze, a 1900 m de altitude. 2 colônias foram observadas: uma nidificava sob um bloco de madeira (junto vivia a formiga Strumigenys lujae); a outra construía galerias através da alvenaria para invadir o interior e consumir esteiras de capim, emitindo ocasionalmente batidas características; no ninho vivia o estafilinídeo termitófilo Paederus termitophilus."
+    }
+  ]
+}

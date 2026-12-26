@@ -23,6 +23,7 @@ type_locality: "Mexico: Baja California Sur, five km east of Cabo San Lukas"
 distribution_zh: "墨西哥、洪都拉斯、危地马拉、尼加拉瓜"
 distribution_en: "Mexico, Honduras, Guatemala, Nicaragua"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

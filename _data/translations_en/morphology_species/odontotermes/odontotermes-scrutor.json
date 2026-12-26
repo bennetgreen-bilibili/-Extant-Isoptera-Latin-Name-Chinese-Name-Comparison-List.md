@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from the original description by Sjöstedt (1907).",
+  "sections": [
+    {
+      "label": "Alate",
+      "text": "Dorsal surface including head dark brown rather than yellowish-red; ocelli small, broadly oval, separated from the eyes by exactly their longer diameter; anterior margin of pronotum very distinctly incised medially; head and antennae less densely hairy than in Odontotermes aurora. Measurements (mm): wingspan 46–50, length with wings 26–28, forewing length 21.5–23, forewing width 5.5–6, body with head 11."
+    },
+    {
+      "label": "Soldier",
+      "text": "Very similar to Odontotermes stercorivorus, but even smaller; antennal segments 3 and 4 equal in size (unlike O. stercorivorus, in which segment 4 is slightly smaller than 3). Measurements (mm): total length 4.5, head with mandibles 2.5, head width 1."
+    },
+    {
+      "label": "Worker",
+      "text": "Close to Odontotermes stercorivorus but somewhat smaller; antennae 17-segmented, segment 3 smallest, segments 4 and 5 equal in length; anterior margin of pronotum deeply incised medially."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Alate very close to Odontotermes aurora from Zanzibar, differing in its dark brown dorsal coloration, slightly smaller head that is narrower across the eyes (65:70), deeper median incision on the anterior pronotal margin, and sparser head pubescence; soldier separated from O. stercorivorus by its smaller size and equal antennal segments 3 and 4."
+    }
+  ]
+}

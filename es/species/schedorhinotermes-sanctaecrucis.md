@@ -23,6 +23,7 @@ type_locality: "Solomon Islands: Santa Cruz Archipelago: Graciosa Bay"
 distribution_zh: "所罗门群岛"
 distribution_en: "Solomon Islands"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

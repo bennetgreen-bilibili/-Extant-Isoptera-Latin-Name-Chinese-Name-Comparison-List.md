@@ -1,0 +1,21 @@
+{
+  "note": "Zusammengestellt nach Ghesini & Marini (2013).",
+  "sections": [
+    {
+      "label": "Geflügeltes Geschlechtstier",
+      "text": "Kopf, Thorax und Abdominalsklerite dunkelbraun, Pronotum dunkelbraun bis fast schwarz; Femora braun, Fühler, Clypeus, Labrum und Tibien blass gelbbraun. Flügel unpigmentiert, zusammengefaltet weißlich erscheinend, Aderung sehr variabel und oft links-rechts asymmetrisch. Fühler 14–16-gliedrig mit häufiger bilateraler Asymmetrie (77.1% der Individuen). Komplexaugen aus 216–249 Ommatidien (Mittelwert 237.4 ± 10.43), größter Augendurchmesser 0.2–0.3 mm. Kleines Arolium vorhanden, kleiner als bei K. flavicollis. Maße: Kopflänge 1.1–1.5 mm (Mittelwert 1.3 mm), Kopfbreite 1.2–1.4 mm (Mittelwert 1.3 mm); Pronotumlänge 0.7–0.8 mm, Breite 1.3–1.6 mm; Hintertibienlänge 1.0–1.1 mm; Vorderflügellänge Weibchen 6.5–7.5 mm, Männchen 6.8–7.9 mm, Vorderflügelbreite Weibchen 1.9–2.3 mm, Männchen 2.0–2.4 mm."
+    },
+    {
+      "label": "Soldat",
+      "text": "Hinterkopf hellbraun, nach vorn zum Clypeus hin dunkler; Kopflänge etwa 1.4–1.5-mal der Kopfbreite (Kopflänge 1.9–2.4 mm, Mittelwert 2.1 mm; Kopfbreite 1.4–1.6 mm, Mittelwert 1.5 mm). Mandibeln dunkelbraun bis fast schwarz, 1.2–1.4 mm lang, außen mit basalen Tuberkeln. Augenflecken vorhanden, aber deutlich kleiner als bei Soldaten von K. flavicollis. Fühler 13–14-gliedrig. Pronotumlänge 0.6–0.8 mm, Breite 1.2–1.5 mm; Hintertibienlänge 1.0–1.2 mm."
+    },
+    {
+      "label": "Diagnostische Merkmale",
+      "text": "Das geflügelte Geschlechtstier unterscheidet sich von K. flavicollis durch sein dunkelbraunes bis fast schwarzes Pronotum, unpigmentierte Flügel und das kleinere Arolium; das Vorhandensein eines Aroliums trennt es von K. sinaicus (ohne Arolium). Der Soldat besitzt kleine Augenflecken und äußere basale Mandibeltuberkel und unterscheidet sich so von K. sinaicus (ohne Augenflecken, ohne Basaltuberkel, Kopf etwa doppelt so lang wie breit) sowie K. monticola (ohne Basaltuberkel); eine größere Kopfbreite als Mandibellänge und 13–14-gliedrige Fühler trennen ihn von K. maroccoensis."
+    },
+    {
+      "label": "Biologie und Nestbau",
+      "text": "Trockenholztermite mit meist kleinen Kolonien (in der Regel nicht mehr als wenige tausend Individuen), meist auf ein einzelnes Stück Totholz oder einen umgestürzten Stamm beschränkt."
+    }
+  ]
+}

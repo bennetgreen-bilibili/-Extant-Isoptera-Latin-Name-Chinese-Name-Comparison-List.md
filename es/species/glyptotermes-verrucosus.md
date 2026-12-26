@@ -23,6 +23,7 @@ type_locality: "(country unknown): ?"
 distribution_zh: "哥斯达黎加"
 distribution_en: "Costa Rica"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

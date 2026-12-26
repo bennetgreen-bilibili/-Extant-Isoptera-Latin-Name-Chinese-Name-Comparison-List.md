@@ -26,6 +26,7 @@ type_locality: "Ethiopia: Diré Daoua"
 distribution_zh: "东非肯尼亚、埃塞俄比亚、马拉维、坦桑尼亚"
 distribution_en: "East Africa, Kenya, Ethiopia, Malawi, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

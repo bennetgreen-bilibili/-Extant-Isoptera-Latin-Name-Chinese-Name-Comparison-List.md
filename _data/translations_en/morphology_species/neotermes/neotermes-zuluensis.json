@@ -1,0 +1,13 @@
+{
+  "note": "Adapted from Coaton's taxonomic accounts of South African Kalotermitidae (Journal of the Entomological Society of Southern Africa).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head capsule elongate with gently sloping frons and stout toothed mandibles. Antennae 13–17-segmented. Measurements: head length with mandibles 4.46–5.37 mm, head width 2.00–2.11 mm, left mandible length 1.83–2.12 mm, pronotum length 1.00–1.29 mm, pronotum width 2.29–2.92 mm."
+    },
+    {
+      "label": "Alate",
+      "text": "Head pale yellowish-brown with a lighter V-shaped mark on the frons and rounded pale spots near the inner margins of the eyes; compound eyes black, ocelli white; wings with heavily sclerotized media running close and parallel to the radial sector."
+    }
+  ]
+}

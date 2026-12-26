@@ -25,6 +25,7 @@ distribution_en: "Middle East, Kazakhstan, Uzbekistan, Iran, Turkmenistan"
 synonym_count: 1
 synonyms: "Anacanthotermes ahngerianus opacus Luppova, 1958: 102, 104"
 synonym_localities: "(country unknown): Sary-Khodga desert, village Sarchaly; Turkmenistan: Kizyl-Atrek, Meshed-Messerian Valley; Sumbar river valley, West Uzboy, Village Kum-Dag, Tutly"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

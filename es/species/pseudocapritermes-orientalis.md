@@ -26,6 +26,7 @@ type_locality: "Malaysia: Johore: Kluang Forest"
 distribution_zh: "巴基斯坦、印度、印度尼西亚、马来西亚"
 distribution_en: "Pakistan, India, Indonesia, Malaysia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

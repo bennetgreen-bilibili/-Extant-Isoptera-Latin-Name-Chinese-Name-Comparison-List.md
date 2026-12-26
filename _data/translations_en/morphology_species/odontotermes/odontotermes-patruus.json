@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from the original description by Sjöstedt (1913).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head brownish-red, elongate rectangular with rounded posterior corners, not narrowed anteriorly, about two-thirds as wide as long, weakly arched and rather flat dorsally; frons somewhat flattened, finely transversely wrinkled, with a barely noticeable raised fontanelle dot flanked on each side by a depressed pit and a keel fading upward from the inner mandibular base; antennae 17-segmented, segment 3 smallest, segment 2 about as long as 3 and 4 combined, segment 5 slightly smaller than adjacent segments, middle segments barrel-shaped and less than twice as long as wide, apical segment oval and slightly narrowed; labrum short, tongue-shaped, with scattered hairs; mandibles black with reddish base, slightly shorter than head width, each with a tooth near the middle of the inner margin, the inner margin below the tooth uneven on the left mandible and nearly smooth on the right; postmentum very broad and parallel-sided; pronotum narrower than head, anterior lobe deeply notched, posterior lobe flatly semicircular and posteriorly emarginate; head nearly smooth, legs and abdomen rather densely hairy. Measurements (mm): total length 7–8, head with mandibles 4–4.40, head without mandibles 2.50–3.10, head width 2–2.35, mandibles 1.50–1.60."
+    },
+    {
+      "label": "Worker",
+      "text": "Major worker: head brownish-red, short oval, narrowed anteriorly, rather densely hairy, frons paler and flattened behind the postclypeus, with a shallow punctiform pit at the center; postclypeus more yellowish than head, oval, weakly emarginate anteriorly, bordered by a brown spot on each side; first two mandibular teeth equal; antennae 17-segmented, slightly darkened distally, segment 3 smaller than adjacent segments and equal to 5, segment 4 slightly larger than adjacent segments; anterior lobe of pronotum somewhat triangularly compressed and deeply notched medially. Length 5 mm, head width 1.60 mm. Minor worker: smaller with a much smaller head; antennae 17-segmented, segment 3 very small and ring-like, segments 4 and 5 equal and slightly wider than long; pronotum rather high, somewhat triangular, deeply notched medially. Length 4.5 mm, head width 1.10 mm."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Closest to Odontotermes terricola in its elongate rectangular head with rounded posterior corners, but distinctly smaller (head with mandibles 4–4.40 mm, head width 2–2.35 mm, versus 5–5.20 mm and 2.50 mm in O. terricola)."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Type series collected in wooden posts (In Holzsäulen) in Katanga, Democratic Republic of the Congo."
+    }
+  ]
+}

@@ -1,10 +1,58 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头壳淡黄色至淡棕黄色，触角淡褐色，上唇半透明，左上颚黑色，右上颚红褐色，足与躯干乳白色至淡黄色。"
+   ],
+   "fontanelle": [
+    "囟横裂状，位于头部远端五分之一处，具小型囟腺。"
+   ],
+   "head": [
+    "头壳背面观近矩形、前端微收窄，前侧突短钝；",
+    "后颏棒状，长度不及头长之半，最狭处位于后部。"
+   ],
+   "mandibles": [
+    "左上颚强烈扭曲、深内弯、前端具长针状尖端；",
+    "右上颚呈刀片状，尖端细长尖锐且端部内弯。"
+   ],
+   "measurements": [
+    "体全长 4.20–4.40 mm。",
+    "主要量度（n = 7）：头连上颚长 3.30–3.66 mm（均值 3.44 mm），头至颚基长 1.68–1.83 mm（均值 1.76 mm），头最大宽 1.10–1.14 mm（均值 1.12 mm），头最大高 0.74–0.79 mm（均值 0.77 mm），枕至囟距 1.44–1.50 mm（均值 1.47 mm）；",
+    "上唇长 0.26–0.31 mm、宽 0.24–0.26 mm；",
+    "左上颚长 1.60–1.72 mm（均值 1.65 mm），右上颚长 1.50–1.60 mm（均值 1.56 mm）；",
+    "后颏长 0.70–0.83 mm、最大宽 0.30–0.35 mm、最狭宽 0.16–0.19 mm；",
+    "前胸背板长 0.28–0.31 mm、宽 0.51–0.56 mm。"
+   ],
+   "pilosity": [
+    "头部疏生毛，躯干密生毛。"
+   ],
+   "postmentum": [
+    "后颏棒状，长度不及头长之半，最狭处位于后部。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "color": [
+    "头壳与后唇基淡黄色；"
+   ],
+   "head": [
+    "头壳近方形至宽大于长；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与近缘种 Dicuspiditermes obtusus 形态相近，但可通过兵蚁上唇端部形态、头部前侧突及工蚁上颚特征相区分。"
+ ],
  "genus": "dicuspiditermes",
  "latin": "Dicuspiditermes leghugathrae",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Amina, P. & Rajmohana, K. 2020. A new species of Dicuspiditermes Krishna (Blattodea: Isoptera: Termitidae: Termitinae) from the Western Ghats, India. Oriental Insects.",
+  "id": "S1694",
+  "locator": "Soldier & worker descriptions, Table 1"
+ },
+ "status": "ok",
  "zh": "莱古加思突扭白蚁"
 }

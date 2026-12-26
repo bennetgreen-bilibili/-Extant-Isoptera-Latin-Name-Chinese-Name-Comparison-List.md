@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir da descrição original de Sjöstedt (1907) e dos registros ecológicos de Kemp (1955); originalmente conheciam-se apenas soldado e operário, sendo desconhecido o imago alado.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeça quase lisa com apenas cerdas esparsas, amarelo-avermelhada ou vermelho-amarelada, longo-retangular, margem posterior levemente arqueada, ângulos posteriores arredondados, lados retos, dorso muito suavemente convexo, fronte achatada com 1 depressão puntiforme de cada lado aproximadamente na altura das antenas; pós-mento de largura igual anterior e posteriormente, ligeiramente mais largo que as regiões laterais adjacentes da cabeça, margem anterior truncada reta; labro linguiforme, com poucas cerdas; mandíbulas curtas e robustas, bastante retas com ápices curvados para dentro, pretas com base avermelhada, cada uma com 1 dente evidente na margem interna, estando o da mandíbula esquerda mais adiante; antenas com 16 artículos, 2.º cerca da soma dos 3.º e 4.º, 4.º ligeiramente menor que o 3.º, artículos apicais gradualmente maiores e quase esféricos, apical oval e ligeiramente maior que o penúltimo; pronoto seliforme, margem anterior profundamente entalhada e posterior côncava; tórax, abdômen e pernas brancos, com pilosidade bastante densa e longa. Medidas (mm): comprimento do corpo 5–6, comprimento da cabeça com mandíbulas 2.7–3, largura da cabeça 1.2–1.3."
+    },
+    {
+      "label": "Operário",
+      "text": "Cabeça quase circular com lados levemente achatados, amarelo-acastanhada pálida, brilhante, esparsamente coberta por pelos curtos; fronte com mancha triangular branca translúcida, atrás da qual há 1 depressão puntiforme evidente e uma linha rasa fina voltada para trás; pós-clípeo oval, da cor da cabeça, com 1 mancha castanha de cada lado; antenas com 17 artículos, 3.º minúsculo, artículo basal cerca da soma dos 3 seguintes, 2.º igual à soma dos 3.º e 4.º, 4.º e 5.º iguais; pronoto seliforme, lobo anterior muito mais estreito que o posterior, triangular e profundamente entalhado no meio; corpo e pernas com pilosidade bastante densa. Medidas (mm): comprimento do corpo 4, largura da cabeça 1–1.3."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Mais próximo de Odontotermes transvaalensis, porém muito menor e com cabeça mais retangular; à época, a menor espécie conhecida do grupo africano badius."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "Constrói pequenos montículos de terra; na floresta mista do Kilimanjaro foi encontrado em grande número sob esterco de elefante. Em escavações de solo vermelho no nordeste da Tanzânia, soldados e operários também foram ocasionalmente encontrados em pequenas galerias a 20–60 cm de profundidade no subsolo."
+    }
+  ]
+}

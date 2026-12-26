@@ -27,6 +27,7 @@ parent_slug: "odontotermes-monodon"
 author_year: "Wasmann, 1902"
 type_locality: "Mozambique: Morumballe"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

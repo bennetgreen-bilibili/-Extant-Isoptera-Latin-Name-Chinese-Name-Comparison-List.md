@@ -26,6 +26,7 @@ type_locality: "Bolivia: El Beni: Ivón [11.13S 66.13W]"
 distribution_zh: "法属圭亚那、巴西、巴拉圭、玻利维亚、阿根廷、秘鲁"
 distribution_en: "French Guiana, Brazil, Paraguay, Bolivia, Argentina, Peru"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

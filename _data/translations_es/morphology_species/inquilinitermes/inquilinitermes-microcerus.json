@@ -1,0 +1,21 @@
+{
+  "note": "Elaborado a partir de Silvestri (1903) y Cristaldo et al. (2014).",
+  "sections": [
+    {
+      "label": "Alado",
+      "text": "Cabeza y pronoto castaño negruzco, dorso abdominal castaño y vientre pardo amarillento, alas pardo ahumado. Cabeza con ventana frontal estrecha y larga; antenas de 15 segmentos. Longitud con alas 11.7 mm, longitud corporal 6.5 mm, longitud antenal 1.6 mm, anchura cefálica 1.2 mm, longitud del ala anterior 9.5 mm, ala posterior 9 mm. Reina de 8 mm de longitud y 2.2 mm de anchura abdominal."
+    },
+    {
+      "label": "Soldado",
+      "text": "Cabeza ocre amarillento pálido, antenas de 14 segmentos; el 3.º ligeramente más corto que el 2.º, el 4.º ligeramente más corto que el 3.º y el 5.º casi igual al 3.º. Longitud corporal 5 mm, longitud mandibular 2.3 mm."
+    },
+    {
+      "label": "Obrero",
+      "text": "Antenas de 14 segmentos; el 3.º es más corto que la mitad del 2.º pero menos de la mitad de esa proporción, el 4.º es aproximadamente la mitad del 3.º. Longitud corporal 5 mm, anchura cefálica 1.05 mm, anchura abdominal 1.5 mm."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Hábitos similares a los de I. fur: inquilino obligado en nidos de Constrictotermes cyphergaster, generalmente confinado en galerías independientes cerca del núcleo del nido, alimentándose de materia orgánica muy descompuesta (como el revestimiento interno de las paredes). Experimentos conductuales muestran que sus obreros reconocen y siguen la feromona de rastro del hospedador, pero evitan claramente el rastro heteroespecífico en pruebas sin elección con extractos corporales totales, reflejando una estrategia comensal de evitación de conflictos."
+    }
+  ]
+}

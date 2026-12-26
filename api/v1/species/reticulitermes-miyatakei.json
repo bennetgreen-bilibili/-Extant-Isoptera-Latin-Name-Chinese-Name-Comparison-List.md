@@ -27,7 +27,39 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes miyatakei",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "head": [
+     "头壳两侧缘平直并向宽圆的后缘逐渐收窄（头最宽处位于前端）；"
+    ],
+    "labrum": [
+     "上唇较宽，上唇指数 1.0–1.21，背面毛通常短，偶见较长；"
+    ],
+    "mandibles": [
+     "上颚端部强烈向内弯曲。"
+    ],
+    "postmentum": [
+     "后颏狭长，后颏指数 I 平均值小于 0.3。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁头壳两侧平直且向后收窄、后颏狭长（后颏指数 I < 0.3）且上颚端部强弯，可与日本及台湾同属其余种类区分；",
+   "原描述中指出其与弯颚散白蚁（R. curvatus）均具端部强弯的上颚，但本种头形不同、体型较小且上唇较宽。",
+   "有翅成虫在原描述中未知。"
+  ],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes miyatakei",
+  "source": {
+   "citation": "Morimoto K. 1968. Termites of the genus Reticulitermes of Japan and Taiwan. Bulletin of the Government Forest Experiment Station 217: 43–73.",
+   "id": "S2163",
+   "locator": "pp. 66–67 (Key & Description)"
+  },
+  "status": "ok",
+  "zh": "宫武散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-miyatakei/",
  "rank": "species",
  "subspecies": [],

@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "圆球白蚁亚科（Sphaerotermitinae）属级确认性状",
     "en": "Sphaerotermitinae — Diagnostic Characters",
-    "es": "Sphaerotermitinae — Caracteres diagnósticos"
+    "es": "Sphaerotermitinae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận cấp chi phân họ Sphaerotermitinae",
+    "fr": "Sphaerotermitinae — Caractères diagnostiques",
+    "pt": "Sphaerotermitinae — Caracteres diagnósticos do gênero",
+    "de": "Sphaerotermitinae — Bestätigungsmerkmale auf Gattungsebene",
+    "ja": "Sphaerotermitinae 亜科 属級確認形質",
+    "ar": "أسرة Sphaerotermitinae — الصفات التشخيصية للجنس",
+    "hi": "Sphaerotermitinae उपकुल के वंश-पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -14,28 +21,56 @@
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "antennae",
       "caste": "soldier",
       "zh-CN": "触角与足",
       "en": "Antennae & legs",
-      "es": "Antenas y patas"
+      "es": "Antenas y patas",
+      "vi": "Râu và chân",
+      "fr": "Antennes et pattes",
+      "pt": "Antenas e pernas",
+      "de": "Fühler und Beine",
+      "ja": "触角と脚",
+      "ar": "قرون الاستشعار والأرجل",
+      "hi": "ऐन्टेना व पैर"
     },
     {
       "id": "alate_core",
       "caste": "alate",
       "zh-CN": "有翅成虫特征",
       "en": "Alate characters",
-      "es": "Caracteres del alado"
+      "es": "Caracteres del alado",
+      "vi": "Đặc điểm mối cánh",
+      "fr": "Caractères de l'ailé",
+      "pt": "Caracteres do alado",
+      "de": "Merkmale des Geflügelten",
+      "ja": "有翅虫の特徴",
+      "ar": "صفات الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के लक्षण"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -48,14 +83,28 @@
       "label": {
         "zh-CN": "兵蚁上颚弯曲与基锯齿",
         "en": "Soldier mandible curvature & basal serration",
-        "es": "Curvatura mandibular y aserrado basal"
+        "es": "Curvatura mandibular y aserrado basal",
+        "vi": "Độ cong và răng cưa gốc hàm trên mối lính",
+        "fr": "Courbure et dentelure basale des mandibules du soldat",
+        "pt": "Curvatura e serrilha basal das mandíbulas do soldado",
+        "de": "Krümmung und basale Sägung der Soldatenmandibeln",
+        "ja": "兵蟻の大顎の湾曲と基部鋸歯",
+        "ar": "انحناء الفكوك العلوية والتسنّن القاعدي للجندي",
+        "hi": "सैनिक के मैन्डिबल की वक्रता व आधारी दांते"
       },
       "states": [
         {
           "id": "left_stronger_serrate_right_smooth",
           "zh-CN": "左颚弯曲远强于右颚且近基部具锯齿与钝齿，右颚光滑",
           "en": "Left strongly bent with basal serrations + blunt tooth; right smooth",
-          "es": "Izquierda muy curvada con sierras basales; derecha lisa"
+          "es": "Izquierda muy curvada con sierras basales; derecha lisa",
+          "vi": "Hàm trái cong mạnh hơn nhiều so với hàm phải và gần gốc có răng cưa cùng răng tù, hàm phải nhẵn",
+          "fr": "Mandibule gauche beaucoup plus courbée que la droite, avec dentelure et dent obtuse près de la base ; mandibule droite lisse",
+          "pt": "Mandíbula esquerda muito mais curva que a direita, com serrilha e dente rombudo próximos à base; direita lisa",
+          "de": "Linke Mandibel deutlich stärker gebogen als rechte und basal mit Sägung und stumpfem Zahn, rechte glatt",
+          "ja": "左顎は右顎よりはるかに強く湾曲し基部付近に鋸歯と鈍歯をもち、右顎は平滑",
+          "ar": "الفك الأيسر أشد تقوّساً بكثير من الأيمن ويحمل قرب القاعدة تسنّناً وسناً كليلة، والأيمن أملس",
+          "hi": "बायाँ मैन्डिबल दाएं की तुलना में कहीं अधिक मुड़ा हुआ और आधार के निकट दांते व भोथरा दांत युक्त, दायाँ चिकना"
         }
       ]
     },
@@ -69,7 +118,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -81,14 +137,28 @@
       "label": {
         "zh-CN": "有翅成虫触角、单眼与距式",
         "en": "Alate antennae, ocelli & spurs",
-        "es": "Antenas, ocelos y espolones"
+        "es": "Antenas, ocelos y espolones",
+        "vi": "Râu, mắt đơn và công thức cựa đỉnh mối cánh",
+        "fr": "Antennes, ocelles et formule des éperons de l'ailé",
+        "pt": "Antenas, ocelos e esporões tibiais do alado",
+        "de": "Fühler, Ocellen und Spornformel des Geflügelten",
+        "ja": "有翅虫の触角・単眼および端距式",
+        "ar": "قرون الاستشعار والعيون البسيطة وصيغة الأشواك الطرفية للمجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना, नेत्रक व काँटा सूत्र"
       },
       "states": [
         {
           "id": "seg3_tiny_ocelli_close_222",
           "zh-CN": "触角第 3 节甚小，单眼大且极近复眼，端距式 2:2:2，无刺突",
           "en": "3rd antennal seg. very small, large ocelli very close to eyes, 2:2:2 spurs",
-          "es": "3.er seg. muy pequeño, ocelos muy cercanos, 2:2:2"
+          "es": "3.er seg. muy pequeño, ocelos muy cercanos, 2:2:2",
+          "vi": "Đốt râu thứ 3 rất nhỏ, mắt đơn lớn rất gần mắt kép, cựa đỉnh 2:2:2, không có gai nhô",
+          "fr": "3e article antennaire très petit, grands ocelles très proches des yeux composés, formule des éperons 2:2:2, sans styli",
+          "pt": "3º segmento antenal muito pequeno, ocelos grandes muito próximos aos olhos compostos, fórmula 2:2:2, sem estilos",
+          "de": "3. Fühlerglied sehr klein, Ocellen groß und sehr nahe an den Komplexaugen, Tibienspornformel 2:2:2, ohne Styli",
+          "ja": "触角第 3 節は甚だ小さく、単眼は大きく複眼に極めて近く、端距式 2:2:2、尾突起なし",
+          "ar": "العقلة الثالثة لقرن الاستشعار صغيرة جداً، العيون البسيطة كبيرة وقريبة جداً من العيون المركبة، الأشواك الطرفية 2:2:2، دون أشواك ذيلية (Styli)",
+          "hi": "ऐन्टेना का तीसरा खंड अत्यंत छोटा, नेत्रक बड़े व संयुक्त नेत्र के अत्यंत निकट, शीर्ष काँटा सूत्र 2:2:2, काँटा-रहित"
         }
       ]
     },
@@ -101,14 +171,28 @@
       "label": {
         "zh-CN": "工蚁触角与距式",
         "en": "Worker antennae & spurs",
-        "es": "Antenas y espolones de la obrera"
+        "es": "Antenas y espolones de la obrera",
+        "vi": "Râu và công thức cựa đỉnh mối thợ",
+        "fr": "Antennes et formule des éperons de l'ouvrier",
+        "pt": "Antenas e fórmula de esporões tibiais do operário",
+        "de": "Fühler und Spornformel des Arbeiters",
+        "ja": "職蟻の触角と端距式",
+        "ar": "قرون الاستشعار وصيغة الأشواك الطرفية للعامل",
+        "hi": "श्रमिक के ऐन्टेना व काँटा सूत्र"
       },
       "states": [
         {
           "id": "ant13_222",
           "zh-CN": "触角 13 节，胫节距式 2:2:2（细菌梳食性）",
           "en": "13 antennal segments, 2:2:2 spurs",
-          "es": "13 seg. antenales, 2:2:2"
+          "es": "13 seg. antenales, 2:2:2",
+          "vi": "Râu 13 đốt, cựa đỉnh ống chân 2:2:2 (ăn vườn vi khuẩn)",
+          "fr": "Antennes de 13 articles, formule des éperons tibiaux 2:2:2 (bactériophage à peignes)",
+          "pt": "Antenas com 13 segmentos, fórmula 2:2:2 (consumidor de favo bacteriano)",
+          "de": "Fühler 13-gliedrig, Tibienspornformel 2:2:2 (bakterienkammfressend)",
+          "ja": "触角 13 節、脛節端距式 2:2:2（細菌培養・摂食性）",
+          "ar": "قرون الاستشعار 13 عقلة، صيغة الأشواك الطرفية 2:2:2 (يتغذى على الأمشاط البكتيرية)",
+          "hi": "ऐन्टेना 13 खंड, टिबिया काँटा सूत्र 2:2:2 (जीवाणु-वाटिका भक्षी)"
         }
       ]
     }

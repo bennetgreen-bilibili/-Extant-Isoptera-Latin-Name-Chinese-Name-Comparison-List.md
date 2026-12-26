@@ -28,6 +28,7 @@ distribution_en: "southern Africa, South Africa"
 synonym_count: 1
 synonyms: "Microtermes havilandi intermedius Fuller, 1922: 98-99"
 synonym_localities: "South Africa: Orange Free State: Bloemfontein"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

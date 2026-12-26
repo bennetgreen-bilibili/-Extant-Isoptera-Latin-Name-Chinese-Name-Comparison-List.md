@@ -26,6 +26,7 @@ type_locality: "Singapore: ?"
 distribution_zh: "新加坡"
 distribution_en: "Singapore"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,6 +26,7 @@ type_locality: "South Africa: Natal: Nibele on the N extremity of St. Lucia"
 distribution_zh: "非洲南部、南非、赞比亚"
 distribution_en: "southern Africa, South Africa, Zambia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

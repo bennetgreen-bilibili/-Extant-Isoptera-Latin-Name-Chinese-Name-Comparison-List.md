@@ -26,6 +26,7 @@ type_locality: "Panama: Barro Colorado Island"
 distribution_zh: "中美洲、巴拿马"
 distribution_en: "Central America, Panama"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

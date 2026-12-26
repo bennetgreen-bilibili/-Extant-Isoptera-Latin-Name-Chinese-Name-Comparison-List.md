@@ -23,6 +23,7 @@ type_locality: "Papua New Guinea: New Britain: Ralum Louson"
 distribution_zh: "巴布亚新几内亚"
 distribution_en: "Papua New Guinea"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

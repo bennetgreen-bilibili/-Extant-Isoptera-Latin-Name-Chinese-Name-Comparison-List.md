@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de la descripción original de Sjöstedt (1907).",
+  "sections": [
+    {
+      "label": "Alado",
+      "text": "Superficie dorsal incluida la cabeza de color pardo oscuro (no amarillo rojizo); ocelos pequeños, ampliamente ovalados, separados de los ojos compuestos por una distancia exactamente igual a su diámetro mayor; borde anterior del pronoto con una escotadura central muy conspicua; pilosidad de la cabeza y las antenas menos densa que en Odontotermes aurora. Medidas (mm): envergadura alar 46–50, longitud total con alas 26–28, longitud del ala anterior 21.5–23 y anchura 5.5–6, longitud del cuerpo con la cabeza 11."
+    },
+    {
+      "label": "Soldado",
+      "text": "Aspecto externo muy similar al del soldado de Odontotermes stercorivorus, pero de menor tamaño; artejo 3 antenal igual al artejo 4 (a diferencia de esta última, donde el artejo 4 es ligeramente más pequeño que el 3). Medidas (mm): longitud del cuerpo 4.5, longitud de la cabeza con mandíbulas 2.5, anchura de la cabeza 1."
+    },
+    {
+      "label": "Obrero",
+      "text": "Similar a la obrera de Odontotermes stercorivorus pero ligeramente más pequeña; antenas de 17 artejos, artejo 3 el más pequeño, artejos 4 y 5 iguales; borde anterior del pronoto profundamente escotado en el centro."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "El alado es muy próximo a Odontotermes aurora de Zanzíbar, pero el dorso y la cabeza son pardo oscuros, la cabeza ligeramente más pequeña y más estrecha entre los ojos (65:70), la escotadura media del borde anterior del pronoto es más profunda y la pilosidad cefálica más escasa; el soldado es muy próximo al de O. stercorivorus, pero de menor tamaño y con los artejos antenales 3 y 4 de igual tamaño."
+    }
+  ]
+}

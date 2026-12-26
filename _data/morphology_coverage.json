@@ -1,8 +1,8 @@
 {
   "total": 3089,
-  "covered": 2305,
-  "uncovered": 784,
-  "coverage_pct": 74.6,
-  "genus_fallback": 403,
-  "none_at_all": 381
+  "covered": 2678,
+  "uncovered": 411,
+  "coverage_pct": 86.7,
+  "genus_fallback": 196,
+  "none_at_all": 215
 }

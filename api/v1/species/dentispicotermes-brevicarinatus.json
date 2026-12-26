@@ -32,30 +32,68 @@
  "isTypeSpecies": false,
  "latin": "Dentispicotermes brevicarinatus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "soldier": {
-    "head": [
-     "额突的形态（浅/陡、三角/狭梯形、后缘与头顶平面的夹角）为种间鉴别特征。"
+   "alate": {
+    "eyes": [
+     "蚁后头与前胸背板褐色，复眼间略深；",
+     "复眼较突出、中等大小；",
+     "单眼距复眼约等于其自身宽度；",
+     "量度（mm）：头宽 1.29，囟板宽 0.06、长 0.08，复眼宽 0.29，眼—单眼距 0.09，单眼长 0.13、宽 0.10，后唇基长 0.25、宽 0.53，前胸背板长 0.50、宽 0.96。"
     ],
-    "mandibles": [
-     "上颚细长、弹射式；",
-     "多数种上颚具边缘齿（唯 D. brevicarinatus 无边缘齿）；",
-     "末端钩约占上颚全长的 1/7（多数种）或约 1/3（D. pantanalis）；"
+    "fontanelle": [
+     "头圆形，囟板卵形位于浅凹内；"
+    ],
+    "head": [
+     "头圆形，囟板卵形位于浅凹内；"
+    ],
+    "measurements": [
+     "量度（mm）：头宽 1.29，囟板宽 0.06、长 0.08，复眼宽 0.29，眼—单眼距 0.09，单眼长 0.13、宽 0.10，后唇基长 0.25、宽 0.53，前胸背板长 0.50、宽 0.96。"
+    ],
+    "pronotum": [
+     "蚁后头与前胸背板褐色，复眼间略深；",
+     "前胸背板扁鞍形，后缘凹入。"
     ]
    },
-   "worker": {}
+   "soldier": {
+    "antennae": [
+     "触角 15 节，第 3 节短于第 4 节，第 4 节短于第 2 节。"
+    ],
+    "color": [
+     "头部中褐色，深于体部其余部分，几乎裸露无毛，仅具零星长毛；"
+    ],
+    "head": [
+     "头部中褐色，深于体部其余部分，几乎裸露无毛，仅具零星长毛；",
+     "背面观头部后方最宽，两侧略向前收敛；",
+     "额与头顶交界处具 1 个钝圆锥状直立角突。"
+    ],
+    "labrum": [
+     "上唇宽，前缘略呈三叶状。"
+    ],
+    "legs": [
+     "胫节距式 2:2:2。"
+    ],
+    "mandibles": [
+     "上颚适于弹击，细长对称，基部 1/3 外弯、外端 2/3 微内弯，端钩明显，磨板基部具齿状突。"
+    ],
+    "measurements": [
+     "量度（mm）：头长至上颚侧基 1.71–1.76，头高（角突端至后颏端）1.35–1.50，头宽 1.47–1.65，上唇宽 0.35–0.39，左上颚长 1.91–2.12，前胸背板宽 0.88–0.96，后胫节长 1.19–1.29。"
+    ],
+    "postmentum": [
+     "后颏短、强烈拱起；"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹，前部急剧上翘与后部约成 90°。"
+    ]
+   }
   },
-  "diagnosis": [
-   "兵蚁具细长、弹射式（snapping）的上颚，头部有圆锥形头额突起（cephalic projection，即额突），并具发达的大型黄色下唇腺、向后延伸深入腹部；",
-   "属土食性，工蚁肠瓣盔甲（enteric valve armature，EVA）具高度鉴别性。"
-  ],
+  "diagnosis": [],
   "genus": "dentispicotermes",
   "latin": "Dentispicotermes brevicarinatus",
   "source": {
-   "citation": "Scheffrahn, R. H. 2024. Dentispicotermes trapezia (Isoptera: Termitidae: Amitermitinae), a new termite species from the Pantanal-Chaco Region of South America. Zootaxa 5536(3): 447–453. doi:10.11646/zootaxa.5536.3.4",
-   "id": "S0102",
-   "locator": "pp. 447–448"
+   "citation": "Emerson A. E. 1950. Five new genera of termites from South America and Madagascar. Amer. Mus. Novit. 1444: 1–15.",
+   "id": "S2215",
+   "locator": "pp. 6–9"
   },
   "status": "ok",
   "zh": "短脊齿尖白蚁"

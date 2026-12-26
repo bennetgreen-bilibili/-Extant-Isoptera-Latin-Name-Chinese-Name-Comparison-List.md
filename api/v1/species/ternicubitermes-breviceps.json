@@ -53,20 +53,50 @@
  "isTypeSpecies": false,
  "latin": "Ternicubitermes breviceps",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "worker": {}
+   "soldier": {
+    "antennae": [
+     "触角 14 节，基节短于第 2–4 节之和，第 3 节略长于或近等于第 2 节；"
+    ],
+    "color": [
+     "头暗红褐色，背面观近正方形（仅略长于宽），向前略收窄，两侧直，后角宽圆，后缘微弯；",
+     "额腺孔大、略宽于高，具浅色刚毛环；",
+     "上颚纤细、向外收窄并向内弯曲，黑色、基部略红黄色；"
+    ],
+    "labrum": [
+     "上唇宽叉状；"
+    ],
+    "mandibles": [
+     "下侧部向大颚方向每侧具一沟；"
+    ],
+    "measurements": [
+     "体长 7 mm，头连上颚长 3.2 mm，不含上颚头长 1.98 mm，头宽 1.7 mm。"
+    ],
+    "pilosity": [
+     "额腺孔大、略宽于高，具浅色刚毛环；"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前叶略短于后叶，前缘弯曲无缺刻。"
+    ]
+   },
+   "worker": {
+    "pilosity": [
+     "工蚁肠瓣为基本型、三辐射对称，奇数主垫明显长于偶数主垫且呈细长近长方形（侧缘近平行直至刚毛区才收窄），由较长的上游粗刺区（占总长 42%–56%）、较短的中段细刺区（占 17%–31%，每侧具 11–18 根侧支撑刚毛）及下游刚毛区（占 22%–30%，具 50–65 根直、弯至钩状刚毛）组成；"
+    ]
+   }
   },
   "diagnosis": [
-   "本属工蚁肠瓣为基本型（basic EVA），一级垫呈纺锤形或大致长方形。",
-   "原文将本属对应 clade V 及 Josens & Deligne (2019) 的 muneris 与 bilobatodes 两型。"
+   "兵蚁头暗红褐色、极短而近正方形（不含上颚头长低于 2 mm），触角 14 节且第 2、3 节近等长（区别于触角 15 节、第 3 节明显短于第 2 节的近似种）。",
+   "在 Josens & Deligne (2019) 对原 Cubitermes 属的肠瓣形态分组中，本种归入 muneris 肠瓣型组（现隶属于三方白蚁属 Ternicubitermes）。",
+   "该组为基本型肠瓣（无硬化铲状突），工蚁与兵蚁均具较高的主垫交替指数与三辐射对称，奇数主垫细长而近长方形，多为中小型种类。"
   ],
   "genus": "ternicubitermes",
   "latin": "Ternicubitermes breviceps",
   "source": {
-   "citation": "Hellemans, S.; Deligne, J.; Roisin, Y.; Josens, G. 2021. Phylogeny and revision of the “Cubitermes complex” termites (Termitidae: Cubitermitinae). Systematic Entomology 46(1): 224–238. DOI: 10.1111/syen.12458",
-   "id": "S0073",
-   "locator": "接受稿 p. 16–17，行 367–368，「Diagnosis」（正式版页码不同）；接受稿 p. 17，行 373–374，「Etymology」（正式版页码不同）；接受稿 p. 17，行 375–376，「Comments」（正式版页码不同）"
+   "citation": "Sjöstedt, Y. 1913. Über Termiten aus dem inneren Kongo, Rhodesia und Deutsch-Ostafrika. Revue Zoologique Africaine 2(3): 354–391.",
+   "id": "S0543",
+   "locator": "pp. 372–373, 377"
   },
   "status": "ok",
   "zh": "短头三方白蚁"

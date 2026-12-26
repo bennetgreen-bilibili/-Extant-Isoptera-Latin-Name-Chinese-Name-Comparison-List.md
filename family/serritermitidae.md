@@ -38,6 +38,7 @@ breadcrumb:
 <h2>科级介绍</h2>
 <p>齿白蚁科由 Holmgren 于 1910 年建立（Serritermitidae Holmgren, 1910）(14)，模式属为 Serritermes Wasmann, 1897。科名词自模式属名，由拉丁语 serra（锯）与 termes 拼合，指本科兵蚁与繁殖蚁上颚具明显的锯状多齿缘。本名录收录 2 属 3 种。</p>
 <p>本科为新热带界特有小科，产南美北部（圭亚那地盾）至巴西。本科无真工蚁品级。两属生活方式迥异：Glossotermes 为木栖白蚁，栖于干腐倒木内；S. serrifer 则是白蚁中罕见的专性寄居者，终生寄居于白蚁科 Cornitermes cumulans 的地表垅巢内，不自筑巢，兵蚁上颚镰刀状、内缘具锯齿。本科兵蚁头长、侧缘呈弧形，头前具一小而呈盲端的囟门，不与额腺相通，触角12–15节（Serritermes 属12–13节，Glossotermes 属13–15节）；本科兵蚁额腺极为发达，自头部延伸至胸腹前半部，御敌时以自体爆裂方式经颈背释放分泌物(26)。</p>
+<p>在取食功能群上，本科属于 Donovan 等（2001）划分的第 I 取食群，依靠后肠共生的纤维素分解鞭毛虫与原核微生物进行消化（Brune, 2014）。在筑巢生活型上，本科仅有的两个属呈现截然不同的生态分化：舌白蚁属（Glossotermes）为栖居腐倒木的单块木巢型并具线性发育途径，而产自巴西中部塞拉多（Cerrado）生态区的锯齿白蚁（Serritermes serrifer）则是专性共栖（inquiline）生活型，终生营居于白蚁科角白蚁属（Cornitermes）垅巢的外壁中，直接取食宿主巢壁内富含有机质的暗色巢材（Barbosa &amp; Constantino, 2017）。在防御生物学上，本科兵蚁将极度膨大的额腺通过自体爆裂（自溶防御，autothysis）释放防御液，是低等白蚁中自杀式化学防御最极端的案例之一（Šobotník et al., 2010）。</p>
 <div class="taxon-refs">
 <h3>参考文献</h3>
 <ol>

@@ -1,0 +1,25 @@
+{
+  "note": "Compilado según la descripción original de Silvestri (1918).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Muy próximo a Neotermes meruensis de África Oriental, diferenciable por la cabeza relativamente más estrecha del soldado y sus antenas de 16 artejos."
+    },
+    {
+      "label": "Soldado",
+      "text": "Cuerpo blanco-cremoso oscuro, cabeza ferrugínea con frente amarillo-ferrugínea, base mandibular pardo-amarillenta y resto negro. Cabeza aprox. 1.3 veces más larga que ancha (individuos estándar 3.8 mm × 2.5 mm; menores 3.0 mm × 2.2 mm), lados paralelos, cabeza alta fuertemente convexa dorsalmente, bordes de las fosetas antenales apenas salientes. Longitud corporal 11–12 mm. Ojos compuestos pequeños oval-alargados amarillo-paja; labro aprox. 1.25 veces más ancho que largo con ángulos anteriores ampliamente redondeados y leve saliente central. Antenas de 3.0 mm y 16 artejos, 3.º ligeramente mayor que el 2.º y aprox. 1/3 mayor que el 4.º. Mandíbulas robustas (2.0–2.2 mm), solo ligeramente curvadas en el ápice con dientes robustos y relativamente largos. Pronoto ligeramente más del doble de ancho que largo, apenas más ancho que la cabeza, borde anterior levemente cóncavo, posterior casi recto y lados muy ampliamente redondeados. Tibia posterior 1.70 mm."
+    },
+    {
+      "label": "Alado",
+      "text": "Descrito a partir de reina: dorso pardo-amarillento ferrugíneo, vientre ligeramente más claro; cuerpo 11 mm, cabeza 1.95 mm, anchura interocular 1.43 mm, tibia posterior 1.45 mm. Cabeza aprox. 1/3 más larga que la anchura interocular, suturas cefálicas finas y claras; ojos compuestos moderadamente salientes, ocelos grandes contiguos a los ojos; 2.º artejo antenal aprox. 1/3 mayor que el 3.º y 3.º algo mayor que el 4.º. Pronoto ligeramente más ancho que la cabeza con ojos (aprox. 1/5 más ancho), borde anterior levemente cóncavo, posterior aún menos cóncavo, lados ampliamente redondeados. Escama del ala anterior ligeramente más larga que su anchura posterior. Patas robustas con arolio relativamente largo."
+    },
+    {
+      "label": "Obrero",
+      "text": "Pseudergates (llamados larva operaria en el original) blanco-cremosos con abdomen color avellana por el contenido intestinal; cuerpo 7 mm, anchura cefálica 1.95 mm, antena 1.70 mm, tibia posterior 1.30 mm. Cabeza casi tan larga como ancha, ojos compuestos blanco-cremosos; antenas de 14 artejos, 3.º igual al 2.º (con 1–2 marcas de división incompleta) y más del doble del 4.º. Pronoto ligeramente más ancho que la cabeza y ligeramente más del doble de ancho que largo."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Especímenes tipo recolectados en madera de ramas secas de una planta no identificada en Nefasit, Eritrea; en el intestino se registró el flagelado simbionte Devescovina nova."
+    }
+  ]
+}

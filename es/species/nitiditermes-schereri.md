@@ -26,6 +26,7 @@ type_locality: "Liberia: Cape Mesurado"
 distribution_zh: "刚果民主共和国、几内亚、科特迪瓦、利比里亚、塞拉利昂、坦桑尼亚"
 distribution_en: "Democratic Republic of the Congo, Guinea, Côte d'Ivoire, Liberia, Sierra Leone, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

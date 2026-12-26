@@ -31,7 +31,54 @@
  },
  "isTypeSpecies": false,
  "latin": "Pericapritermes dolichocephalus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2、3 节约等长，第 4 节较短。"
+    ],
+    "color": [
+     "头与触角黄色，上颚暗褐色，其余体部黄白色；"
+    ],
+    "fontanelle": [
+     "囟清晰点状；"
+    ],
+    "head": [
+     "头长方形、极细长，长超过宽的 2 倍以上；",
+     "上颚极短，长度约等于头宽（明显短于头长），左上颚强烈弯曲。"
+    ],
+    "labrum": [
+     "上唇极短，端部略宽，前缘无凹口，前角尖但不呈针状延伸。"
+    ],
+    "mandibles": [
+     "上颚极短，长度约等于头宽（明显短于头长），左上颚强烈弯曲。"
+    ],
+    "measurements": [
+     "头长方形、极细长，长超过宽的 2 倍以上；",
+     "量度（mm）：连上颚头长 3.56，去上颚头长 2.67，头宽 1.23。"
+    ],
+    "pilosity": [
+     "头具零星刚毛，腹背板具明显的后缘刚毛列。"
+    ],
+    "pronotum": [
+     "前胸背板前缘极微弱凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "上颚构造与茂物近扭白蚁（Pericapritermes buitenzorgi）相似，但本种体型更大、头壳远更细长（头长超过头宽的 2 倍以上，且头中缝位于浅纵沟内），上颚显著更短（长度仅约等于头宽）。"
+  ],
+  "genus": "pericapritermes",
+  "latin": "Pericapritermes dolichocephalus",
+  "source": {
+   "citation": "John, O. 1925. Termiten von Ceylon, der Malayischen Halbinsel, Sumatra, Java und den Aru-Inseln. Treubia, 6(3–4): 360–419.",
+   "id": "S2108",
+   "locator": "p. 416"
+  },
+  "status": "ok",
+  "zh": "长头近扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pericapritermes-dolichocephalus/",
  "rank": "species",
  "subspecies": [],

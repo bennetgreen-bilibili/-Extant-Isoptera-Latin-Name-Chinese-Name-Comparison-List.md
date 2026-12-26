@@ -32,30 +32,31 @@
  "isTypeSpecies": false,
  "latin": "Longipeditermes kistneri",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
     "antennae": [
-     "触角 14 节；",
-     "触角第 3 节等于或长于第 4 节；"
+     "大兵蚁（n=20）：头壳背面观略呈三角形，触角窝后极弱缢缩；",
+     "触角 14 节，第 3 节长度约为第 4 节的 1.5 倍；"
+    ],
+    "head": [
+     "大兵蚁（n=20）：头壳背面观略呈三角形，触角窝后极弱缢缩；"
     ],
     "mandibles": [
-     "上颚尖部具一枚明显的齿；"
+     "上颚具短至长的端突。"
+    ],
+    "measurements": [
+     "量度：含鼻头长（HLN）2.22–2.43 mm，头长（HL）1.62–1.68 mm，鼻长（NL）1.02–1.12 mm，NL/HL 0.66–0.73，前头宽（HWA）0.86–0.90 mm，后头宽（HWP）1.63–1.71 mm，头高（HH）0.98–1.04 mm，前胸背板长（PL）0.40–0.44 mm、宽（PW）0.77–0.82 mm。"
     ]
    }
   },
-  "diagnosis": [
-   "兵蚁二型，这一点在检索表中被特别标出（同群其余各属多为单型）；",
-   "鼻相对狭锥形，触角 14 节，头常缢缩，上颚尖部仅具一枚明显的齿，触角第 3 节等于或长于第 4 节。",
-   "Lacessititermes 第 3 节短于第 4 节且为单型；",
-   "Hospitalitermes 单型且上颚尖部无齿。"
-  ],
+  "diagnosis": [],
   "genus": "longipeditermes",
   "latin": "Longipeditermes kistneri",
   "source": {
-   "citation": "Holmgren N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-   "id": "S0033",
-   "locator": "p. 60（Imagines 检索表 aa 项后附注）；p. 62（Soldaten 检索表 B/bb/bb/c）；p. 65（亚属名录第 16 亚属）"
+   "citation": "Syaukani S. et al. 2019. Taxonomy of the genus Longipeditermes Holmgren (Termitidae, Nasutitermitinae) from the Greater Sundas, Southeast Asia. Zoosystematics and Evolution 95(2): 309–318.",
+   "id": "S1749",
+   "locator": "Plazi treatment"
   },
   "status": "ok",
   "zh": "基斯特纳长足白蚁"

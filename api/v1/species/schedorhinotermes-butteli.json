@@ -27,7 +27,32 @@
  },
  "isTypeSpecies": false,
  "latin": "Schedorhinotermes butteli",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 21 节；"
+    ],
+    "measurements": [
+     "量度（mm）：带翅体长 17，去翅体长 8–11，前翅长 14.5–15，头宽 2.24，前胸背板宽 1.94。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原描述仅知有翅成虫。",
+   "形态与透明长鼻白蚁（Schedorhinotermes translucens）极为相似，但体型显著更大（带翅长 17 mm、头宽 2.24 mm、前胸背板宽 1.94 mm），且触角多达 21 节。"
+  ],
+  "genus": "schedorhinotermes",
+  "latin": "Schedorhinotermes butteli",
+  "source": {
+   "citation": "Holmgren, N. 1914. Wissenschaftliche Ergebnisse einer Forschungsreise nach Ostindien, ausgeführt im Auftrage der Kgl. Preuss. Akademie der Wissenschaften zu Berlin von H. v. Buttel-Reepen. III. Termiten aus Sumatra, Java, Malacca und Ceylon. Zoologische Jahrbücher, Abteilung für Systematik, Geographie und Biologie der Tiere, 36(2–3): 229–290.",
+   "id": "S0524",
+   "locator": "pp. 241–242"
+  },
+  "status": "ok",
+  "zh": "巴特尔长鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/schedorhinotermes-butteli/",
  "rank": "species",
  "subspecies": [],

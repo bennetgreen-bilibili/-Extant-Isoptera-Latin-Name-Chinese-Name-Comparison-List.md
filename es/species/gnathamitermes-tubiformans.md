@@ -26,6 +26,7 @@ type_locality: "United States: Texas: Lapasas; Texas: San Saba"
 distribution_zh: "墨西哥、美国"
 distribution_en: "Mexico, United States"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

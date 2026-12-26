@@ -26,6 +26,7 @@ type_locality: "Mexico: Colima State: Colima"
 distribution_zh: "墨西哥"
 distribution_en: "Mexico"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

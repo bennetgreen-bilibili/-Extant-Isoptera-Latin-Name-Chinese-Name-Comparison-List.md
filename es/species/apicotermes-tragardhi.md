@@ -26,6 +26,7 @@ type_locality: "South Africa: Zululand: Mkosi"
 distribution_zh: "莫桑比克、南非、坦桑尼亚、津巴布韦"
 distribution_en: "Mozambique, South Africa, Tanzania, Zimbabwe"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

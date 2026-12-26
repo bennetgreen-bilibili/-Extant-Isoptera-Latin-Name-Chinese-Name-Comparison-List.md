@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Mukimbungu"
 distribution_zh: "旧热带界西非、中非、刚果民主共和国"
 distribution_en: "Old World tropics, West Africa, Central Africa, Democratic Republic of the Congo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

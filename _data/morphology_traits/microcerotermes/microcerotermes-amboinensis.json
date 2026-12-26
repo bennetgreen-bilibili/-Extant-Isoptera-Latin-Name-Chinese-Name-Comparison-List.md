@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "microcerotermes",
  "latin": "Microcerotermes amboinensis",
- "source": {},
+ "source": {
+  "citation": "Messer, A. C. 1984. Chalicodoma pluto: The world's largest bee rediscovered living communally in termite nests (Hymenoptera: Megachilidae). Journal of the Kansas Entomological Society 57(1): 165–168.",
+  "id": "S2134",
+  "locator": "pp. 165–168"
+ },
  "status": "no_source",
  "zh": "安汶锯白蚁"
 }

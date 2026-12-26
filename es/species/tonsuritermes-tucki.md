@@ -26,6 +26,7 @@ type_locality: "Brasil: Santa Catarina: Campos Novos [ 27.4S 51.22W ]"
 distribution_zh: "南美洲、巴西、哥伦比亚、法属圭亚那、巴拉圭、秘鲁"
 distribution_en: "South America, Brazil, Colombia, French Guiana, Paraguay, Peru"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

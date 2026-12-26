@@ -26,6 +26,7 @@ type_locality: "Iran: Sistan and Baluchistan Province: Saravan"
 distribution_zh: "伊朗"
 distribution_en: "Iran"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

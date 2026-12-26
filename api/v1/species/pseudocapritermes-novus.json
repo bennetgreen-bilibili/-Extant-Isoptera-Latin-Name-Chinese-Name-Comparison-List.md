@@ -90,7 +90,68 @@
  },
  "isTypeSpecies": false,
  "latin": "Pseudocapritermes novus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节短于第 3 节且为最短节。"
+    ],
+    "color": [
+     "头壳黄色，前部色较深、后部较浅；",
+     "囟腺与触角淡黄色；",
+     "上唇半透明带黄白色；",
+     "胸部与足黄白色，腹部白黄色；"
+    ],
+    "fontanelle": [
+     "囟小而圆，位于额突/额斜坡基部。"
+    ],
+    "head": [
+     "头部疏生毛，体部具中度疏密的长短毛。",
+     "头壳背面观近长方形，两侧近平行，额部明显向前倾斜，额突弱；",
+     "头中缝清晰，自头后缘向前延伸略超过至上颚基部头长的一半；"
+    ],
+    "labrum": [
+     "上唇半透明带黄白色；",
+     "上唇不对称，前侧角延伸为尖端细长突起，前缘微内凹。"
+    ],
+    "legs": [
+     "胫节端距式 3:2:2，跗节 4 节。"
+    ],
+    "mandibles": [
+     "上颚短于至上颚基部的头长；",
+     "左上颚扭曲、基半部强烈内弯，端部宽尖并形成微内弯的短弯喙，喙下方内缘强烈膨大；",
+     "右上颚刀片状，端部延伸为长而内弯的钝尖，内缘近直。"
+    ],
+    "measurements": [
+     "量度（mm，正模与副模范围）：至上颚基部头长 2.20–2.30（正模 2.30），头最大宽 1.40–1.45（正模 1.40），头厚 1.00–1.10，左上颚长 2.00–2.10，右上颚长 1.70–2.25，后颏长 1.00–1.20，后颏宽 0.30–0.35，后颏腰宽 0.20，前胸背板长 0.25–0.35、宽 0.75–0.80，后足胫节长 1.25–1.35，头宽/头长指数 0.60–0.63，上颚长/头长指数 0.88–0.91。"
+    ],
+    "pilosity": [
+     "头部疏生毛，体部具中度疏密的长短毛。"
+    ],
+    "postmentum": [
+     "后颏细长棍棒状，最窄腰部略低于最大宽与后缘连线。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘与后缘微弱凹入。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与不丹伪扭白蚁（Pseudocapritermes bhutanensis）头长和头宽范围重叠，但本种兵蚁左上颚强烈弯曲且端部喙突微弱内弯，喙突下方膨大部分的内缘较圆润（前者左上颚微弱弯曲、喙突显著内弯且下方膨大部分内缘近直）；",
+   "本种后颏较长而窄（长 1.00–1.20 mm，最大宽 0.30–0.35 mm，前者长 0.83 mm、宽 0.43 mm），前足胫节背刺粗壮明显。",
+   "与印度同属近缘种 P. tikadari 相比，本种头宽更宽（1.40–1.45 mm，后者 1.17–1.36 mm）而后颏最大宽更窄（0.30–0.35 mm，后者 0.37–0.40 mm）。"
+  ],
+  "genus": "pseudocapritermes",
+  "latin": "Pseudocapritermes novus",
+  "source": {
+   "citation": "Sengupta, R., Baraik, B., Rajmohana, K., Debnath, R., Dinesh, K.P. & Chinnu, I. 2026. Description of a new species of soil-dwelling termites (Blattodea: Termitidae: Mirocapritermitinae) from the Indian subcontinent. Journal of Insect Biodiversity and Systematics, 12(03): 537–545.",
+   "id": "S1236",
+   "locator": "pp. 539–542, Table 1"
+  },
+  "status": "ok",
+  "zh": "新伪扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-novus/",
  "rank": "species",
  "subspecies": [],

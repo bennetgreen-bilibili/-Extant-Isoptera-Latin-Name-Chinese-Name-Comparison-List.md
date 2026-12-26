@@ -28,62 +28,29 @@
  "isTypeSpecies": false,
  "latin": "Anacanthotermes sawensis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {
-    "labrum": [
-     "上唇中部隆起（A. viarum）或平直（A. vagans）；"
-    ],
-    "measurements": [
-     "小至中型，体长（不含翅）11–15.4 mm。",
-     "触角 29–31 节（baluchistanicus，头宽含眼 3.20–3.42 mm，复眼径 0.63–0.70 mm，前胸背板宽 2.53–2.90 mm）、26–29 节（macrocephalus，多为 27，阿富汗标本 24；",
-     "头宽 2.70–3.40 mm）、24–27 节（vagans）；",
-     "复眼与触角基部最小距离 0.13–0.16 mm（viarum、baluchistanicus）或 0.05–0.08 mm（macrocephalus）。"
-    ]
-   },
    "soldier": {
-    "antennae": [
-     "触角 23–25 节（baluchistanicus）；"
-    ],
     "color": [
-     "头红褐至栗褐色，近方形、略延长，两侧近平行、中部微凹，被中等长毛；"
-    ],
-    "labrum": [
-     "上唇宽大于长，遍布毛，前部毛较长；"
-    ],
-    "legs": [
-     "跗节 4 节。"
+     "头深黄色（上颚基部带褐色），上唇与触角淡黄色，胸部具光泽黄色，腹部铬黄色。"
     ],
     "mandibles": [
-     "上颚粗壮，具发育良好的缘齿，左颚长 2.71 mm（baluchistanicus 大兵）；"
+     "量度（mm，n=4，括号内为正模）：头连上颚长 4.20–4.80（4.40），头至上颚侧基长 2.45–2.70（2.55），头宽 2.20–2.50（2.30），左上颚长 1.65–1.85（1.75），复眼最大径 0.20–0.25（0.20）、最小径 0.15，上唇长 0.25–0.35（0.30），后颏长 1.30–1.70（1.50）、最宽 0.75–0.95（0.85）、腰宽 0.50–0.60（0.55），前胸背板长 1.00–1.10（1.00）、宽 1.50–1.70（1.60），后足胫节长 1.70–2.10（2.00）。"
     ],
     "measurements": [
-     "上颚粗壮，具发育良好的缘齿，左颚长 2.71 mm（baluchistanicus 大兵）；",
-     "后颏长（长 2.91 mm，最大宽 1.02 mm、最小宽 0.87 mm），扁平、两侧近平行，后三分之一侧缘弱凹成“腰”（viarum、macrocephalus）或不形成“腰”（baluchistanicus、vagans）；"
-    ],
-    "pronotum": [
-     "前胸背板前部弱隆起、凸，后缘中央深凹（baluchistanicus）、弱凹（viarum、macrocephalus）或不凹（vagans）；"
-    ]
-   },
-   "worker": {
-    "mandibles": [
-     "上颚具 2 枚缘齿，左颚两缘齿相距远，右颚两缘齿靠近。"
+     "量度（mm，n=4，括号内为正模）：头连上颚长 4.20–4.80（4.40），头至上颚侧基长 2.45–2.70（2.55），头宽 2.20–2.50（2.30），左上颚长 1.65–1.85（1.75），复眼最大径 0.20–0.25（0.20）、最小径 0.15，上唇长 0.25–0.35（0.30），后颏长 1.30–1.70（1.50）、最宽 0.75–0.95（0.85）、腰宽 0.50–0.60（0.55），前胸背板长 1.00–1.10（1.00）、宽 1.50–1.70（1.60），后足胫节长 1.70–2.10（2.00）。"
     ]
    }
   },
   "diagnosis": [
-   "Hodotermitinae（草白蚁亚科）三属之一，分布于北非、埃及、西亚、阿拉伯、中亚至西印度与南印度。",
-   "兵蚁头近方形至略长、两侧近平行，上颚粗壮内弯、具明显缘齿，左颚长与头长（至上颚基）之比，viarum 0.66–0.76、macrocephalus 0.53–0.66；",
-   "后颏后三分之一或具明显“腰”；",
-   "前胸背板后缘中央深凹、弱凹或不凹。",
-   "有翅成虫触角 24–31 节，上唇中部可隆起，复眼与触角基部距离 0.05–0.16 mm。"
+   "与乌巴齐无刺白蚁（Anacanthotermes ubachi）近缘，但本种体型较小、体色较浅、右上颚基部无瘤突，且触角端节呈卵圆形。"
   ],
   "genus": "anacanthotermes",
   "latin": "Anacanthotermes sawensis",
   "source": {
-   "citation": "Roonwal, M. L.; Bose, G. 1988. The Harvester Termites (Anacanthotermes) of the Indian Region. Identity, Distribution and Biology (Isoptera, Hodotermitidae). Records of the Zoological Survey of India, Occasional Paper No. 111: 1–68.",
-   "id": "S0105",
-   "locator": "pp. 3–5（属记述与检索表）"
+   "citation": "Al-Alawy S. A., Abdul-Rassoul M. S. & Al-Azawi A. F. 1990. Description of new species of termites (Insecta, Isoptera) from Iraq. Bulletin of the Iraq Natural History Museum 8(3): 25–33.",
+   "id": "S2188",
+   "locator": "pp. 25–33"
   },
   "status": "ok",
   "zh": "塞瓦无刺白蚁"

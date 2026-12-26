@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Termite de petite taille (espèce valide, lectotype : soldat de De Wildt, province de Gauteng, Afrique du Sud), appartenant au groupe de valve entérique bilobatus ; la valve est dépourvue de palettes et chaque coussinet primaire porte ≤ 6 soies de soutien par côté."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "L'ouvrier possède une valve entérique de type basique (groupe bilobatus, sans palettes) : les 6 coussinets primaires (PC) sont disposés de façon similaire, approximativement triangulaires, plus larges près de l'extrémité proximale, les bords latéraux se rétrécissant vers l'extrémité distale jusqu'à devenir presque parallèles dans la zone sétifère ; la valve présente une symétrie hexaradiaire à triradiaire, les coussinets primaires impairs étant souvent légèrement plus longs que les pairs (chez certains spécimens, PC1 est plus long que PC3 et PC5, tendant vers une symétrie bilatérale). Les coussinets primaires impairs comportent 3 segments : une longue zone épineuse proximale (38%–58% de la longueur totale) à épines assez robustes ; une courte zone épineuse médiane (8%–15%) à épines légèrement plus faibles, portant de chaque côté 3–6 soies de soutien latéral fusiformes appuyées sur la membrane de l'entonnoir ; et une longue zone sétifère distale (27%–49%) portant 15–50 soies courtes droites ou courbées et quelques soies crochues. Les coussinets secondaires (SC) sont larges proximalement et nettement rétrécis distalement, avec des épines relativement faibles proximalement (réparties de façon inégale chez la plupart des espèces, absentes localement) et des soies courtes distalement."
+    },
+    {
+      "label": "Soldat",
+      "text": "Les coussinets primaires de la valve entérique du soldat sont presque sans contour ou indistincts, les soies de soutien latéral sont très courtes ou absentes et l'extrémité distale ne porte que quelques soies ; les coussinets secondaires sont similaires à ceux de l'ouvrier mais avec des épines plus faiblement développées."
+    }
+  ]
+}

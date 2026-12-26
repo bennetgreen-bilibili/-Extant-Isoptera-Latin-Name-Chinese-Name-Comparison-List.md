@@ -26,6 +26,7 @@ type_locality: "Saudi Arabia: Wadi Tumair"
 distribution_zh: "中东、沙特阿拉伯、伊朗、也门"
 distribution_en: "Middle East, Saudi Arabia, Iran, Yemen"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

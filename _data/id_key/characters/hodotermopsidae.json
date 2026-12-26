@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "原白蚁科（Hodotermopsidae）科属确认性状",
     "en": "Hodotermopsidae — Diagnostic Characters",
-    "es": "Hodotermopsidae — Caracteres diagnósticos"
+    "es": "Hodotermopsidae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận họ/chi họ Hodotermopsidae",
+    "fr": "Hodotermopsidae — Caractères diagnostiques",
+    "pt": "Hodotermopsidae — Caracteres diagnósticos da família/gênero",
+    "de": "Hodotermopsidae — Bestätigungsmerkmale auf Familien- und Gattungsebene",
+    "ja": "オオシロアリ科（Hodotermopsidae）科属確認形質",
+    "ar": "فصيلة Hodotermopsidae — الصفات التشخيصية للفصيلة والجنس",
+    "hi": "Hodotermopsidae कुल के कुल-वंश पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -13,42 +20,84 @@
       "caste": "soldier",
       "zh-CN": "头壳与囟",
       "en": "Head capsule & fontanelle",
-      "es": "Cápsula cefálica y fontanela"
+      "es": "Cápsula cefálica y fontanela",
+      "vi": "Bao đầu và lỗ trán",
+      "fr": "Capsule céphalique et fontanelle",
+      "pt": "Cápsula cefálica e fontanela",
+      "de": "Kopfkapsel und Fontanelle",
+      "ja": "頭殻と泉孔",
+      "ar": "محفظة الرأس واليافوخ",
+      "hi": "सिर आवरण व फॉन्टेनेल"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "legs",
       "caste": "soldier",
       "zh-CN": "足与尾须",
       "en": "Legs & cerci",
-      "es": "Patas y cercos"
+      "es": "Patas y cercos",
+      "vi": "Chân và lông đuôi",
+      "fr": "Pattes et cerques",
+      "pt": "Pernas e cercos",
+      "de": "Beine und Cerci",
+      "ja": "脚と尾須",
+      "ar": "الأرجل والقرون الشرجية",
+      "hi": "पैर व पुच्छलूम"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "alate_core",
       "caste": "alate",
       "zh-CN": "有翅成虫特征",
       "en": "Alate characters",
-      "es": "Caracteres del alado"
+      "es": "Caracteres del alado",
+      "vi": "Đặc điểm mối cánh",
+      "fr": "Caractères de l'ailé",
+      "pt": "Caracteres do alado",
+      "de": "Merkmale des Geflügelten",
+      "ja": "有翅虫の特徴",
+      "ar": "صفات الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के लक्षण"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "拟工蚁特征",
       "en": "Pseudergate characters",
-      "es": "Caracteres del pseudergado"
+      "es": "Caracteres del pseudergado",
+      "vi": "Đặc điểm giả mối thợ",
+      "fr": "Caractères du pseudergate",
+      "pt": "Caracteres do pseudergate",
+      "de": "Merkmale des Pseudergaten",
+      "ja": "擬職蟻の特徴",
+      "ar": "صفات العامل الكاذب",
+      "hi": "छद्मश्रमिक लक्षण"
     }
   ],
   "characters": [
@@ -61,14 +110,28 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head shape",
-        "es": "Forma de la cabeza del soldado"
+        "es": "Forma de la cabeza del soldado",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "broad_flat_rounded",
           "zh-CN": "宽扁近圆形，后缘与两侧圆弧状",
           "en": "Broadly flattened, subcircular with rounded sides",
-          "es": "Ancha y aplanada, subcircular"
+          "es": "Ancha y aplanada, subcircular",
+          "vi": "Rộng dẹt gần tròn, bờ sau và hai bên cong hình cung",
+          "fr": "Largement aplatie et presque ronde, bords latéraux et marge postérieure arrondis",
+          "pt": "Ampla e achatada, quase circular, margem posterior e laterais arredondadas",
+          "de": "Breit abgeflacht, nahezu rund, Hinterrand und Seiten abgerundet",
+          "ja": "幅広く扁平でほぼ円形、後縁と両側は円弧状",
+          "ar": "عريضة مسطّحة وشبه دائرية، الحافة الخلفية والجانبان مقوّسان",
+          "hi": "चौड़ा, चपटा व लगभग गोलाकार, पश्च किनारा व दोनों पार्श्व चापाकार"
         }
       ]
     },
@@ -81,14 +144,28 @@
       "label": {
         "zh-CN": "上颚缘齿数",
         "en": "Mandibular marginal teeth",
-        "es": "Dientes marginales mandibulares"
+        "es": "Dientes marginales mandibulares",
+        "vi": "Số răng biên hàm trên",
+        "fr": "Nombre de dents marginales des mandibules",
+        "pt": "Número de dentes marginais das mandíbulas",
+        "de": "Anzahl der Marginalzähne der Mandibeln",
+        "ja": "大顎の縁歯数",
+        "ar": "عدد الأسنان الهامشية للفكوك العلوية",
+        "hi": "मैन्डिबल के उपांत दांतों की संख्या"
       },
       "states": [
         {
           "id": "l4_r3",
           "zh-CN": "左上颚 4 枚缘齿、右上颚 3 枚",
           "en": "Left 4 marginal teeth, right 3",
-          "es": "Izquierda 4 dientes, derecha 3"
+          "es": "Izquierda 4 dientes, derecha 3",
+          "vi": "Hàm trên trái 4 răng biên, hàm trên phải 3 răng",
+          "fr": "Mandibule gauche à 4 dents marginales, droite à 3 dents",
+          "pt": "4 dentes marginais na mandíbula esquerda, 3 na direita",
+          "de": "Linke Mandibel mit 4 Marginalzähnen, rechte mit 3",
+          "ja": "左上顎 4 枚の縁歯、右上顎 3 枚",
+          "ar": "4 أسنان هامشية في الفك الأيسر، و3 في الأيمن",
+          "hi": "बाएं मैन्डिबल पर 4 उपांत दांत, दाएं पर 3"
         }
       ]
     },
@@ -101,14 +178,28 @@
       "label": {
         "zh-CN": "后足胫节侧刺与尾须",
         "en": "Hind tibia lateral spines & cerci",
-        "es": "Espinas laterales de la tibia posterior y cercos"
+        "es": "Espinas laterales de la tibia posterior y cercos",
+        "vi": "Gai bên ống chân sau và lông đuôi",
+        "fr": "Épines latérales du tibia postérieur et cerques",
+        "pt": "Espinhos laterais da tíbia posterior e cercos",
+        "de": "Seitendornen der Hintertibie und Cerci",
+        "ja": "後脚脛節の側刺と尾須",
+        "ar": "الأشواك الجانبية للساق الخلفية والقرون الشرجية",
+        "hi": "पश्च टिबिया के पार्श्व काँटे व पुच्छलूम"
       },
       "states": [
         {
           "id": "hind_2_lateral_cerci_4_6",
           "zh-CN": "后胫 4 端刺 + 2 侧刺（前中胫无侧刺），尾须 4–6 节",
           "en": "Hind tibia 4 apical + 2 lateral spines; cerci 4–6 segments",
-          "es": "Tibia posterior con 4 apicales + 2 laterales; cercos 4–6 seg."
+          "es": "Tibia posterior con 4 apicales + 2 laterales; cercos 4–6 seg.",
+          "vi": "Ống chân sau 4 cựa đỉnh + 2 gai bên (chân trước và giữa không có gai bên), lông đuôi 4–6 đốt",
+          "fr": "Tibia postérieur à 4 épines apicales + 2 épines latérales (tibias antérieur et médian sans épines latérales) ; cerques de 4–6 articles",
+          "pt": "Tíbia posterior com 4 espinhos apicais + 2 laterais (tíbias anteriores e médias sem laterais), cercos com 4–6 segmentos",
+          "de": "Hintertibie mit 4 Apikalspornen + 2 Seitendornen (Vorder- und Mitteltibien ohne Seitendornen), Cerci 4–6-gliedrig",
+          "ja": "後脛節 4 端刺 + 2 側刺（前・中脛節は側刺なし）、尾須 4–6 節",
+          "ar": "الساق الخلفية بها 4 أشواك طرفية + شوكتان جانبيتان (الأمامية والوسطى دون أشواك جانبية)، والقرون الشرجية 4–6 عقل",
+          "hi": "पश्च टिबिया पर 4 शीर्ष काँटे + 2 पार्श्व काँटे (अग्र-मध्य टिबिया पर पार्श्व काँटे नहीं), पुच्छलूम 4–6 खंड"
         }
       ]
     },
@@ -122,7 +213,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -134,14 +232,28 @@
       "label": {
         "zh-CN": "单眼与尾须",
         "en": "Ocelli & cerci",
-        "es": "Ocelos y cercos"
+        "es": "Ocelos y cercos",
+        "vi": "Mắt đơn và lông đuôi",
+        "fr": "Ocelles et cerques",
+        "pt": "Ocelos e cercos",
+        "de": "Ocellen und Cerci",
+        "ja": "単眼と尾須",
+        "ar": "العيون البسيطة والقرون الشرجية",
+        "hi": "नेत्रक व पुच्छलूम"
       },
       "states": [
         {
           "id": "no_ocelli_4_6_cerci",
           "zh-CN": "无单眼，跗节 4 节，尾须 4–6 节，前胸背板扁平窄于头",
           "en": "Ocelli absent, 4-segmented tarsi, 4–6-segmented cerci",
-          "es": "Sin ocelos, tarsos de 4 seg., cercos de 4–6 seg."
+          "es": "Sin ocelos, tarsos de 4 seg., cercos de 4–6 seg.",
+          "vi": "Không có mắt đơn, bàn chân 4 đốt, lông đuôi 4–6 đốt, mảnh lưng ngực trước dẹt hẹp hơn đầu",
+          "fr": "Ocelles absents, tarses de 4 articles, cerques de 4–6 articles, pronotum plat plus étroit que la tête",
+          "pt": "Sem ocelos, tarsos com 4 segmentos, cercos com 4–6 segmentos, pronoto plano mais estreito que a cabeça",
+          "de": "Keine Ocellen, Tarsen 4-gliedrig, Cerci 4–6-gliedrig, Pronotum flach und schmaler als der Kopf",
+          "ja": "単眼なし、跗節 4 節、尾須 4–6 節、前胸背板は扁平で頭部より狭い",
+          "ar": "العيون البسيطة غائبة، الرسغ 4 عقل، القرون الشرجية 4–6 عقل، ظهر الصدر الأمامي مسطّح أضيق من الرأس",
+          "hi": "नेत्रक अनुपस्थित, टार्सस 4-खंडीय, पुच्छलूम 4–6 खंड, प्रोनोटम चपटा व सिर से संकरा"
         }
       ]
     },
@@ -154,14 +266,28 @@
       "label": {
         "zh-CN": "拟工蚁尾须与前胸背板",
         "en": "Pseudergate cerci & pronotum",
-        "es": "Cercos y pronoto del pseudergado"
+        "es": "Cercos y pronoto del pseudergado",
+        "vi": "Lông đuôi và mảnh lưng ngực trước giả mối thợ",
+        "fr": "Cerques et pronotum du pseudergate",
+        "pt": "Cercos e pronoto do pseudergate",
+        "de": "Cerci und Pronotum des Pseudergaten",
+        "ja": "擬職蟻の尾須と前胸背板",
+        "ar": "القرون الشرجية وظهر الصدر الأمامي للعامل الكاذب",
+        "hi": "छद्मश्रमिक के पुच्छलूम व प्रोनोटम"
       },
       "states": [
         {
           "id": "pseudergate_4_6_cerci",
           "zh-CN": "无真工蚁（拟工蚁），尾须 4–6 节，前胸背板扁平窄于头",
           "en": "Pseudergate, 4–6-segmented cerci, flat pronotum narrower than head",
-          "es": "Pseudergado, cercos de 4–6 seg., pronoto plano"
+          "es": "Pseudergado, cercos de 4–6 seg., pronoto plano",
+          "vi": "Không có mối thợ thực sự (giả mối thợ), lông đuôi 4–6 đốt, mảnh lưng ngực trước dẹt hẹp hơn đầu",
+          "fr": "Sans vrai ouvrier (pseudergate), cerques de 4–6 articles, pronotum plat plus étroit que la tête",
+          "pt": "Sem operários verdadeiros (pseudergate), cercos com 4–6 segmentos, pronoto plano mais estreito que a cabeça",
+          "de": "Kein echter Arbeiter (Pseudergat), Cerci 4–6-gliedrig, Pronotum flach und schmaler als der Kopf",
+          "ja": "真の職蟻なし（擬職蟻）、尾須 4–6 節、前胸背板は扁平で頭部より狭い",
+          "ar": "بلا عمال حقيقيين (عامل كاذب)، القرون الشرجية 4–6 عقل، ظهر الصدر الأمامي مسطّح أضيق من الرأس",
+          "hi": "वास्तविक श्रमिक नहीं (छद्मश्रमिक), पुच्छलूम 4–6 खंड, प्रोनोटम चपटा व सिर से संकरा"
         }
       ]
     }

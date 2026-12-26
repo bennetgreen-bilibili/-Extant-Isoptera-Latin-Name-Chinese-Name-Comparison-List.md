@@ -1,0 +1,17 @@
+{
+  "note": "Compilado a partir de la descripción original de Holmgren (1906) (como Eutermes velox).",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Soldados dimórficos. Soldado mayor: cabeza pardo negruzca, ampliamente en forma de mancuerna en vista dorsal; nasus relativamente corto con pelos finos en el ápice amarillo ferruginoso, márgenes laterales de la frente con 2 concavidades; antenas largas de 14 artejos; patas muy largas. Longitud corporal 3.82 mm, longitud cefálica 1.44 mm, anchura cefálica máxima 0.67 mm, anchura mínima media 0.57 mm, longitud del nasus 0.45 mm. Soldado menor: coloración y pilosidad iguales a las del soldado mayor, pero la cabeza no se ensancha claramente por delante de la constricción; nasus, antenas y patas relativamente más largos. Longitud corporal 3 mm, longitud cefálica 1.26 mm, anchura cefálica máxima 0.67 mm, anchura en la constricción 0.49 mm, longitud del nasus 0.45 mm."
+    },
+    {
+      "label": "Obrero",
+      "text": "Longitud corporal 4 mm, longitud cefálica 1.32 mm, anchura cefálica 1.17 mm. Antenas de 15 artejos, 2.º artejo algo más largo que el 3.º, artejos 3.º y 4.º iguales."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "De movimientos sumamente rápidos. Según la descripción original, la forma típica con soldados dimórficos se conoce únicamente de zonas áridas de Bolivia."
+    }
+  ]
+}

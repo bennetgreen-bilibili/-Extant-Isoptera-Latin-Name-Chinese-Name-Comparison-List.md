@@ -28,6 +28,7 @@ distribution_en: "South Africa"
 synonym_count: 1
 synonyms: "Mirotermes ( Cubitermes ) duplex nduma Fuller, 1925: 205"
 synonym_localities: "South Africa: Natal: Pongolo River, near Nduma"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

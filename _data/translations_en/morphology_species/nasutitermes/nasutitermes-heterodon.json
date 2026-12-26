@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Huang et al. (2000); originally described as Mironasutitermes heterodon Gao & He, 1988.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Both soldiers and workers are trimorphic (major, medium, and minor forms). Major soldier with a broadly rounded head capsule emarginate at the middle of the posterior margin, strongly elevated posterior dorsal profile, upturned nasus tip, distinct mandibular points, usually 13-segmented antennae (occasionally 14-segmented), head length with nasus 2.05–2.24 mm and head width 1.31–1.41 mm; medium soldier with 13-segmented antennae and head length with nasus 1.85–1.90 mm; minor soldier with 12-segmented antennae, indistinct or absent mandibular points, and head length with nasus 1.728–1.752 mm."
+    },
+    {
+      "label": "Soldier",
+      "text": "Trimorphic. Major soldier: head brown, nasus dark brown, antennae yellowish brown, anterior lobe of pronotum dark brown and posterior lobe paler, legs pale yellow; head very sparsely hairy with slightly more hairs at the nasus tip; head subcircular, widest slightly behind middle, posterior margin indented medially, dorsal profile strongly elevated posteriorly and lower medially, nasus base slightly swollen with upturned tip, mandibular points distinct; antennae mostly 13-segmented (rarely 14-segmented), in 13-segmented specimens segment 2 slender, slightly shorter than segment 4 and about half as long as segment 3; pronotum saddle-shaped with a median anterior notch; measurements: head length with nasus 2.05–2.24 (mean 2.14) mm, head length without nasus 1.31–1.37 (1.35) mm, head width 1.31–1.41 (1.36) mm, head height with postmentum 1.00–1.10 (1.06) mm, pronotum width 0.70–0.78 (0.74) mm, hind tibia length 1.50–1.65 (1.56) mm. Medium soldier: head brownish yellow, nasus reddish brown, head oblate-circular, nasus conical, mandibular points indistinct, antennae 13-segmented, pronotum without distinct anterior or posterior median notches; head length with nasus 1.85–1.90 (1.87) mm, without nasus 1.00–1.07 (1.04) mm, head width 1.11–1.20 (1.16) mm, head height 0.81–0.89 (0.85) mm, pronotum width 0.52–0.68 (0.59) mm, hind tibia length 1.25–1.32 (1.29) mm. Minor soldier: head pale brownish yellow, nasus pale reddish brown, head broadly rounded, nasus slender conical, mandibular points absent or indistinct, antennae 12-segmented with segment 3 nearly as long as segment 1; head length with nasus 1.728–1.752 (1.74) mm, without nasus 0.96 mm, head width 1.02–1.044 (1.032) mm, head height 0.792–0.816 (0.804) mm, pronotum width 0.552 mm, hind tibia length 1.076 mm."
+    },
+    {
+      "label": "Worker",
+      "text": "Trimorphic. Major worker: head dark yellowish brown with a distinct pale T-shaped suture, broadly rounded and widest before middle, postclypeus convex and about three times as wide as long, antennae 14–15-segmented (mostly 14-segmented), pronotum saddle-shaped with a distinct median anterior notch; head length to tip of labrum 1.50–1.55 (1.53) mm, head width 1.24–1.34 (1.27) mm, pronotum width 0.76–0.85 (0.79) mm. Medium worker: slightly smaller than major worker, antennae 14-segmented; head length to tip of labrum 1.50–1.55 (1.53) mm, head width 1.15–1.24 (1.20) mm, pronotum width 0.76–0.85 (0.79) mm. Minor worker: smaller than medium worker, antennae 14-segmented; head length to tip of labrum 1.224–1.32 (1.28) mm, head width 1.008–1.08 (1.032) mm, pronotum width 0.528–0.60 (0.576) mm."
+    }
+  ]
+}

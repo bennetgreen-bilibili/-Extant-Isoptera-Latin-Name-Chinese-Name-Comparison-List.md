@@ -23,6 +23,7 @@ type_locality: "Libya: Uadi (Wadi) M’bellum"
 distribution_zh: "利比亚、埃及、以色列、突尼斯"
 distribution_en: "Libya, Egypt, Israel, Tunisia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

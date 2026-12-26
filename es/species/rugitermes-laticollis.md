@@ -23,6 +23,7 @@ type_locality: "Bolivia: La Paz: La Paz [ 16.5S 68.15W ]"
 distribution_zh: "厄瓜多尔、玻利维亚"
 distribution_en: "Ecuador, Bolivia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

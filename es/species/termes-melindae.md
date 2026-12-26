@@ -26,6 +26,7 @@ type_locality: "Belize: Melinda Forest Station, Stann Creek Valley"
 distribution_zh: "中美洲、墨西哥、伯利兹、开曼群岛"
 distribution_en: "Central America, Mexico, Belize, Cayman Islands"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

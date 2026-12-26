@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 905,
+ "count": 936,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -234,6 +234,17 @@
    "s": "amitermes-insolitus",
    "t": "后颏宽，约头宽 1/3，几乎无缢缩。",
    "z": "异常弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes kavarattiensis",
+   "s": "amitermes-kavarattiensis",
+   "t": "后颏棍棒状；",
+   "z": "卡瓦拉蒂弓白蚁"
   },
   {
    "b": "species",
@@ -538,17 +549,6 @@
     "soldier"
    ],
    "g": "angulitermes",
-   "l": "Angulitermes braunsi",
-   "s": "angulitermes-braunsi",
-   "t": "后颏短、棍棒状；",
-   "z": "布劳恩斯角白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "angulitermes",
    "l": "Angulitermes elsenburgi",
    "s": "angulitermes-elsenburgi",
    "t": "后颏短、棍棒状；",
@@ -575,17 +575,6 @@
    "s": "angulitermes-fletcheri",
    "t": "后颏棒状，长 0.45、最大宽 0.30、腰宽 0.25 mm。",
    "z": "弗莱彻角白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "angulitermes",
-   "l": "Angulitermes frontalis",
-   "s": "angulitermes-frontalis",
-   "t": "后颏短、棍棒状；",
-   "z": "显额角白蚁"
   },
   {
    "b": "species",
@@ -659,10 +648,43 @@
     "soldier"
    ],
    "g": "apicotermes",
+   "l": "Apicotermes arquieri",
+   "s": "apicotermes-arquieri",
+   "t": "后颏中部明显窄于前端；",
+   "z": "阿奎尔尖白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes desneuxi",
+   "s": "apicotermes-desneuxi",
+   "t": "后颏中部宽大，仅在前端之后轻微收窄；",
+   "z": "德纳尖白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apicotermes",
    "l": "Apicotermes gurgulifex",
    "s": "apicotermes-gurgulifex",
    "t": "后颏、前胸背板与前足基节与 A. desneuxi 十分相似。后颏长 2.04／1.60；后颏最宽 0.73／0.59；后颏最窄 0.67／0.44；",
    "z": "喉头尖白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "apicotermes",
+   "l": "Apicotermes lamani",
+   "s": "apicotermes-lamani",
+   "t": "后颏较长，后三分之一（全长约三分之二处）收窄不甚剧烈；",
+   "z": "拉曼尖白蚁"
   },
   {
    "b": "species",
@@ -1715,6 +1737,17 @@
     "soldier"
    ],
    "g": "dentispicotermes",
+   "l": "Dentispicotermes brevicarinatus",
+   "s": "dentispicotermes-brevicarinatus",
+   "t": "后颏短、强烈拱起；",
+   "z": "短脊齿尖白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dentispicotermes",
    "l": "Dentispicotermes trapezia",
    "s": "dentispicotermes-trapezia",
    "t": "后颏向下伸出颊下，但不甚显著。最大头高（后颏至额突）1.25, 1.17；最大后颏宽 0.20, 0.19；最大后颏高 0.16, 0.16；",
@@ -1741,6 +1774,17 @@
    "s": "dicuspiditermes-boseae",
    "t": "后颏棍棒状；",
    "z": "鲍斯突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes leghugathrae",
+   "s": "dicuspiditermes-leghugathrae",
+   "t": "后颏棒状，长度不及头长之半，最狭处位于后部。",
+   "z": "莱古加思突扭白蚁"
   },
   {
    "b": "species",
@@ -1780,6 +1824,17 @@
    "c": [
     "soldier"
    ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes spinitibialis",
+   "s": "dicuspiditermes-spinitibialis",
+   "t": "后颏细长，中部下方最窄，近端部下方最宽。",
+   "z": "刺胫突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "dihoplotermes",
    "l": "Dihoplotermes inusitatus",
    "s": "dihoplotermes-inusitatus",
@@ -1787,14 +1842,14 @@
    "z": "非凡双戟白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "dihoplotermes",
    "l": "Dihoplotermes taurus",
    "s": "dihoplotermes-taurus",
-   "t": "后颏中部较窄，前部略宽于后部，后缘有 1 枚侧观可见的刺状突。",
+   "t": "后颏具钝顶棘状突；",
    "z": "公牛双戟白蚁"
   },
   {
@@ -2672,6 +2727,17 @@
     "soldier"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes asperatus",
+   "s": "glyptotermes-asperatus",
+   "t": "后颏近黑、中部收缩不甚。",
+   "z": "粗糙树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes baliochilus",
    "s": "glyptotermes-baliochilus",
    "t": "从侧面看额背角几乎不抬起，额坡四十五度上下，头背缘与后颏底缘都接近直线；后颏的长度约为其腰部宽度的七倍，最宽处在颏的前三分之一，前缘之后有几条横纹，腰区位于中点偏后，两侧平行并逐渐向后张开。",
@@ -3048,10 +3114,32 @@
     "soldier"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes magsaysayi",
+   "s": "glyptotermes-magsaysayi",
+   "t": "后颏中部较宽。",
+   "z": "麦格赛赛树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes mandibulicinus",
    "s": "glyptotermes-mandibulicinus",
    "t": "侧面观额背角略隆，额坡约四十五度，头背缘微微拱起，后颏底缘平直。后颏长度为最狭处的五倍，最宽区位于前面三分之一之后，该区中央有一淡色点状隆起，腰区落在后面三分之一。",
    "z": "翘颚树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes marlatti",
+   "s": "glyptotermes-marlatti",
+   "t": "后颏中部收窄。",
+   "z": "马拉特树白蚁"
   },
   {
    "b": "species",
@@ -3181,6 +3269,17 @@
     "soldier"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes parvulus",
+   "s": "glyptotermes-parvulus",
+   "t": "喉部（后颏）后段等宽，前段铲形扩大并具略外张的暗色边缘。",
+   "z": "细小树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes parvus",
    "s": "glyptotermes-parvus",
    "t": "后颏前部约占全长三分之一，最窄处在后部末端。",
@@ -3196,6 +3295,17 @@
    "s": "glyptotermes-pinangae",
    "t": "后颏长为最大宽的两倍，后端最狭。",
    "z": "槟榔树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes planus",
+   "s": "glyptotermes-planus",
+   "t": "后颏中部较窄。",
+   "z": "平扁树白蚁"
   },
   {
    "b": "species",
@@ -3325,6 +3435,17 @@
     "soldier"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes suturis",
+   "s": "glyptotermes-suturis",
+   "t": "后颏细长、中部窄；",
+   "z": "缝合树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes taruni",
    "s": "glyptotermes-taruni",
    "t": "后颏长，棍棒状，具窄长腰部；",
@@ -3441,17 +3562,6 @@
    "z": "赵氏树白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heimitermes",
-   "l": "Heimitermes laticeps",
-   "s": "heimitermes-laticeps",
-   "t": "后颏最宽处在下颚基部之后，最宽处两侧圆，向后渐直并收缢，凹入的后缘之前有一小缢；后颏侧缝除前部外全长可见。",
-   "z": "宽头埃姆白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -3479,32 +3589,10 @@
     "soldier"
    ],
    "g": "heterotermes",
-   "l": "Heterotermes aethiopicus",
-   "s": "heterotermes-aethiopicus",
-   "t": "后颏略窄、无毛；",
-   "z": "埃塞俄比亚异白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heterotermes",
    "l": "Heterotermes assu",
    "s": "heterotermes-assu",
    "t": "后颏略窄、无毛；",
    "z": "大异白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heterotermes",
-   "l": "Heterotermes aureus",
-   "s": "heterotermes-aureus",
-   "t": "后颏略窄、无毛；",
-   "z": "金黄异白蚁"
   },
   {
    "b": "species",
@@ -3578,17 +3666,6 @@
     "soldier"
    ],
    "g": "heterotermes",
-   "l": "Heterotermes lauralinearum",
-   "s": "heterotermes-lauralinearum",
-   "t": "后颏略窄、无毛；",
-   "z": "劳拉利纳异白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heterotermes",
    "l": "Heterotermes longicatena",
    "s": "heterotermes-longicatena",
    "t": "后颏略窄、无毛；",
@@ -3615,28 +3692,6 @@
    "s": "heterotermes-maculatus",
    "t": "后颏略窄、无毛；",
    "z": "斑点异白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heterotermes",
-   "l": "Heterotermes occiduus",
-   "s": "heterotermes-occiduus",
-   "t": "后颏略窄、无毛；",
-   "z": "西部异白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heterotermes",
-   "l": "Heterotermes pamatatensis",
-   "s": "heterotermes-pamatatensis",
-   "t": "后颏略窄、无毛；",
-   "z": "帕玛塔塔异白蚁"
   },
   {
    "b": "species",
@@ -3694,14 +3749,14 @@
    "z": "游荡异白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "heterotermes",
    "l": "Heterotermes wittmeri",
    "s": "heterotermes-wittmeri",
-   "t": "后颏略窄、无毛；",
+   "t": "后颏细长，腰部宽度几乎为前四分之一处最大宽的一半。",
    "z": "威特默异白蚁"
   },
   {
@@ -4183,17 +4238,6 @@
     "soldier"
    ],
    "g": "labiocapritermes",
-   "l": "Labiocapritermes microcephalus",
-   "s": "labiocapritermes-microcephalus",
-   "t": "后颏棒状，腰部明显收窄。",
-   "z": "小头唇扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "labiocapritermes",
    "l": "Labiocapritermes wayanadensis",
    "s": "labiocapritermes-wayanadensis",
    "t": "后颏棒状，腰部明显收窄。",
@@ -4299,14 +4343,36 @@
    "z": "肮脏怒白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes lounsburyi",
+   "s": "lepidotermes-lounsburyi",
+   "t": "后颏腹面隆凸。",
+   "z": "劳恩斯伯里鳞白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes simplex",
+   "s": "lepidotermes-simplex",
+   "t": "后颏中后部具 1 个钝突。",
+   "z": "简单鳞白蚁"
+  },
+  {
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "machadotermes",
    "l": "Machadotermes inflatus",
    "s": "machadotermes-inflatus",
-   "t": "后颏具少数或无毛，粗大，深伸至头壳下方；",
+   "t": "后颏厚重、深垂于头壳之下。",
    "z": "过高剑白蚁"
   },
   {
@@ -4590,6 +4656,17 @@
     "soldier"
    ],
    "g": "macrotermes",
+   "l": "Macrotermes michaelseni",
+   "s": "macrotermes-michaelseni",
+   "t": "小兵蚁：头壳一致橙褐色，仅后颏两侧较深；",
+   "z": "米夏埃尔森大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
    "l": "Macrotermes orthognathus",
    "s": "macrotermes-orthognathus",
    "t": "后颏作狭条状，两侧近平行。",
@@ -4677,22 +4754,22 @@
    "c": [
     "soldier"
    ],
+   "g": "macrotermes",
+   "l": "Macrotermes zhui",
+   "s": "macrotermes-zhui",
+   "t": "后颏狭长、中部收缩而宽于端部。",
+   "z": "朱氏大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "mapinguaritermes",
    "l": "Mapinguaritermes marizalensis",
    "s": "mapinguaritermes-marizalensis",
    "t": "后颏两侧凹、侧缘波状；",
    "z": "马里扎尔红懒白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "mapinguaritermes",
-   "l": "Mapinguaritermes peruanus",
-   "s": "mapinguaritermes-peruanus",
-   "t": "后颏两侧凹。",
-   "z": "秘鲁红懒白蚁"
   },
   {
    "b": "species",
@@ -4726,6 +4803,17 @@
    "s": "microcerotermes-chaudhryi",
    "t": "后颏呈棒状，腰部位于后三分之一处，长 0.70–1.01 mm；",
    "z": "乔德里锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes chhotanii",
+   "s": "microcerotermes-chhotanii",
+   "t": "后颏中部下方具明显内凹，两侧向前缘收窄。",
+   "z": "乔塔里锯白蚁"
   },
   {
    "b": "species",
@@ -4803,6 +4891,17 @@
    "s": "microcerotermes-labioangulatus-labioangulatus",
    "t": "后颏棒状，腰在近中部之后略收窄；",
    "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes labioangulatus wahkdaitensis",
+   "s": "microcerotermes-labioangulatus-wahkdaitensis",
+   "t": "后颏呈棒状（club-shaped），中部之后略收窄成腰；",
+   "z": "瓦克代特亚种"
   },
   {
    "b": "species",
@@ -4902,6 +5001,28 @@
    "s": "microcerotermes-rhombinidus",
    "t": "后颏平坦，宽区位于前段三分之一处，腰区近后缘；",
    "z": "菱巢锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes sistaniensis",
+   "s": "microcerotermes-sistaniensis",
+   "t": "后颏近长方形、中部内凹、侧缘向前收窄；",
+   "z": "锡斯坦锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes varaminicus",
+   "s": "microcerotermes-varaminicus",
+   "t": "后颏近长方形、中部下方微弱内凹，两侧自最宽处向前缘收窄。",
+   "z": "瓦拉明锯白蚁"
   },
   {
    "b": "species",
@@ -5012,6 +5133,17 @@
    "s": "microtermes-kairoonae",
    "t": "后颏与颊同头色；后颏短而宽。",
    "z": "凯罗娜小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes kasaiensis",
+   "s": "microtermes-kasaiensis",
+   "t": "后颏带状、中部略前最宽；",
+   "z": "开赛小白蚁"
   },
   {
    "b": "species",
@@ -5979,6 +6111,17 @@
     "soldier"
    ],
    "g": "neotermes",
+   "l": "Neotermes sanctaecrucis",
+   "s": "neotermes-sanctaecrucis",
+   "t": "后颏中部极窄，宽近为前部的 1/3。",
+   "z": "圣克鲁斯新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
    "l": "Neotermes shimogensis",
    "s": "neotermes-shimogensis",
    "t": "后颏长，棒状；",
@@ -6071,6 +6214,17 @@
    "s": "nitiditermes-sierraleonicus",
    "t": "后颏宽带状（前部宽约为触角基节长的 2 倍），向后收窄；",
    "z": "塞拉利昂净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "noditermes",
+   "l": "Noditermes lamanianus",
+   "s": "noditermes-lamanianus",
+   "t": "后颏带状等宽，中部形成侧面观三角形、正面观方形的明显向下突起。",
+   "z": "拉曼节白蚁"
   },
   {
    "b": "species",
@@ -6210,6 +6364,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes classicus",
+   "s": "odontotermes-classicus",
+   "t": "后颏宽带状，前缘直；",
+   "z": "无产土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes conignathus",
    "s": "odontotermes-conignathus",
    "t": "后颏长约为宽的两倍。",
@@ -6265,10 +6430,32 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes fidens",
+   "s": "odontotermes-fidens",
+   "t": "后颏及前胸背板亦随头形相对较窄。",
+   "z": "纤齿土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes flammifrons",
    "s": "odontotermes-flammifrons",
    "t": "后颏宽，两侧强烈向收，前、后缘圆；",
    "z": "红额土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes fockianus",
+   "s": "odontotermes-fockianus",
+   "t": "后颏极宽带状，前部明显收狭、前缘宽直；",
+   "z": "福克土白蚁"
   },
   {
    "b": "species",
@@ -6529,6 +6716,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes mohandi",
+   "s": "odontotermes-mohandi",
+   "t": "后颏长 0.67 mm，后颏指数（宽/长）0.82。",
+   "z": "莫汉德土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes obesus",
    "s": "odontotermes-obesus",
    "t": "后颏长大于宽，前方生有细毛。",
@@ -6599,6 +6797,17 @@
    "s": "odontotermes-paraoblongatus",
    "t": "后颏端部有一对短毛，稍后另有一对刚毛；后颏延长而平，长约为宽的2.5倍，两侧中部弱凹、上下微凸；",
    "z": "似矩形土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes patruus",
+   "s": "odontotermes-patruus",
+   "t": "后颏极宽且前后等宽；",
+   "z": "伯伯土白蚁"
   },
   {
    "b": "species",
@@ -6705,6 +6914,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes stercorivorus",
+   "s": "odontotermes-stercorivorus",
+   "t": "后颏前后等宽，略宽于相邻头侧部，前缘平截；",
+   "z": "食粪土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes takensis",
    "s": "odontotermes-takensis",
    "t": "后颏前部有数根刚毛；后颏中度拱起，长约宽的1.5倍，最宽处在中部，侧缘凸。",
@@ -6764,6 +6984,17 @@
    "s": "odontotermes-yarangensis",
    "t": "后颏长 0.71/0.72；后颏宽 0.50—0.54/0.52；",
    "z": "亚让土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes zambesiensis",
+   "s": "odontotermes-zambesiensis",
+   "t": "后颏带状较宽，中点前方微收狭，前缘平截、前角斜切；",
+   "z": "赞比西土白蚁"
   },
   {
    "b": "species",
@@ -7628,6 +7859,17 @@
    "c": [
     "soldier"
    ],
+   "g": "pseudhamitermes",
+   "l": "Pseudhamitermes longignathus",
+   "s": "pseudhamitermes-longignathus",
+   "t": "后颏拱起，最窄处距后缘近于距最宽处。",
+   "z": "长颚伪钩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "pseudocapritermes",
    "l": "Pseudocapritermes bhutanensis",
    "s": "pseudocapritermes-bhutanensis",
@@ -7677,6 +7919,17 @@
    "s": "pseudocapritermes-minutus",
    "t": "后颏最宽处在最前端，向后稍收，最狭处位于后部三分之一。",
    "z": "小伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes novus",
+   "s": "pseudocapritermes-novus",
+   "t": "后颏细长棍棒状，最窄腰部略低于最大宽与后缘连线。",
+   "z": "新伪扭白蚁"
   },
   {
    "b": "species",
@@ -7776,6 +8029,17 @@
    "s": "reticulitermes-altus",
    "t": "后颏宽区位于前段五分之一处，前侧边平行后急剧扩张，腰部区域狭长且两侧平行，腰缩指〇·三二至〇·三五。",
    "z": "高山散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes amamianus",
+   "s": "reticulitermes-amamianus",
+   "t": "后颏较宽（后颏指数 I > 0.3）。",
+   "z": "奄美散白蚁"
   },
   {
    "b": "species",
@@ -8257,6 +8521,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes kanmonensis",
+   "s": "reticulitermes-kanmonensis",
+   "t": "兵蚁鉴别主要依据头壳形态、后颏后部宽长比以及前胸背板被毛密度；",
+   "z": "关门散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes labralis",
    "s": "reticulitermes-labralis",
    "t": "后颏宽区位于前五分之一至四分之一段之间，腰区宽短，两侧略呈宽弧形，腰缩指数零点四零至零点五零，约当头宽的六分之一。",
@@ -8456,6 +8731,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes miyatakei",
+   "s": "reticulitermes-miyatakei",
+   "t": "后颏狭长，后颏指数 I 平均值小于 0.3。",
+   "z": "宫武散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes nanjiangensis",
    "s": "reticulitermes-nanjiangensis",
    "t": "后颏宽区约在前段四分之一处，前侧边近平行而后扩展，腰区细狭，两侧宽弧形，腰缩指数零点二三至零点二八。",
@@ -8471,6 +8757,17 @@
    "s": "reticulitermes-neochinensis",
    "t": "后颏宽区位于五分之一段之前，腰区长而近平行，腰缩指数零点三三至零点三九。",
    "z": "新中华散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes okinawanus",
+   "s": "reticulitermes-okinawanus",
+   "t": "后颏较宽（后颏指数 I > 0.3）。",
+   "z": "冲绳散白蚁"
   },
   {
    "b": "species",
@@ -9269,6 +9566,17 @@
    "c": [
     "soldier"
    ],
+   "g": "silvestritermes",
+   "l": "Silvestritermes gnomus",
+   "s": "silvestritermes-gnomus",
+   "t": "头最大宽 0.75–0.77，头高（不含后颏）0.59–0.64；",
+   "z": "标记西尔韦斯特里白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "sinocapritermes",
    "l": "Sinocapritermes mushae",
    "s": "sinocapritermes-mushae",
@@ -9643,6 +9951,17 @@
    "c": [
     "soldier"
    ],
+   "g": "subulitermes",
+   "l": "Subulitermes constricticeps",
+   "s": "subulitermes-constricticeps",
+   "t": "头、象鼻、后颏及前胸背板密被众多微毛。头最大宽 0.49–0.59，头高（不含后颏）0.33–0.35；",
+   "z": "缩头锥白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "synhamitermes",
    "l": "Synhamitermes labioangulatus",
    "s": "synhamitermes-labioangulatus",
@@ -9967,6 +10286,28 @@
    "s": "uncitermes-almeriae",
    "t": "后颏近长方形。",
    "z": "阿尔梅里弯钩白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes acutifrons",
+   "s": "unguitermes-acutifrons",
+   "t": "后颏腹面无突起。",
+   "z": "尖额爪白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "unguitermes",
+   "l": "Unguitermes bidentatus",
+   "s": "unguitermes-bidentatus",
+   "t": "后颏中后部腹面延伸为短粗凿状突，两侧呈瘤状向前下方伸出。",
+   "z": "双齿爪白蚁"
   }
  ],
  "label": "后颏",

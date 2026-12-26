@@ -24,6 +24,7 @@ parent_slug: "kalotermes-monticola"
 author_year: "Sjöstedt, 1925"
 type_locality: "Algeria: Massif de l’Edough"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

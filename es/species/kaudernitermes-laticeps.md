@@ -28,6 +28,7 @@ distribution_en: "Madagascar, Mayotte"
 synonym_count: 2
 synonyms: "Eutermes canaliculatus Wasmann, 1897: 168-169; Eutermes mitis Sjöstedt, 1902: 40"
 synonym_localities: "Madagascar: Andrangoloaka; Nosy Be; Madagascar: ?"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

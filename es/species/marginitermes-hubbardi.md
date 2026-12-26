@@ -23,6 +23,7 @@ type_locality: "United States: Arizona: Tucson"
 distribution_zh: "北美、美国、墨西哥"
 distribution_en: "North America, United States, Mexico"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

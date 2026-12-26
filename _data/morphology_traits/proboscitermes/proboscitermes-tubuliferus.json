@@ -1,17 +1,30 @@
 {
- "basis": "genus",
- "castes": {},
- "diagnosis": [
-  "兵蚁头前部延伸成非常大而显著的鼻状突，头两侧圆；",
-  "Tuberculitermes 同样有大的鼻状突但头呈长方形，Orthotermes 无鼻状突、头两侧平直。"
- ],
+ "basis": "species",
+ "castes": {
+  "worker": {
+   "antennae": [
+    "触角 14 节。"
+   ],
+   "eyes": [
+    "头卵圆形，后唇基后缘显著弧凸、强膨隆（长大于宽之半），无复眼和单眼；"
+   ],
+   "legs": [
+    "前胸背板鞍形，前足基节前缘具凸缘但无粗棘毛；",
+    "前足胫节端距 3 枚，第 3 枚发育良好。"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前足基节前缘具凸缘但无粗棘毛；"
+   ]
+  }
+ },
+ "diagnosis": [],
  "genus": "proboscitermes",
  "latin": "Proboscitermes tubuliferus",
  "source": {
-  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-  "id": "S0075",
-  "locator": "p. 419（兵蚁检索表）"
+  "citation": "Silvestri F. 1914. Boll. Lab. Zool. Gen. Agr. Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "p. 117"
  },
- "status": "no_source",
+ "status": "ok",
  "zh": "具管象鼻白蚁"
 }

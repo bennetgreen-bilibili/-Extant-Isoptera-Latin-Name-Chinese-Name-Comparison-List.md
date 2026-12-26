@@ -1,0 +1,8 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/archotermopsidae.jpg\" alt=\"Archotermopsis kuznetsovi クズネツォフオオシロアリ\" loading=\"lazy\">\n  <figcaption>Archotermopsis kuznetsovi クズネツォフオオシロアリ</figcaption>\n</figure>",
+  "paragraphs": [
+    "Archotermopsidae 科は Engel、Grimaldi および Krishna により 2009 年に設立された（Engel, Grimaldi & Krishna, 2009: 11）(5)。模式属は Archotermopsis Desneux, 1904。科名は模式属に由来し、Archotermopsis はギリシャ語の archaios（古い）と Termopsis（元シロアリ属名）の合成語である。本科はいわゆる「湿材シロアリ」（dampwood termites）の一支であり、兵蟻の大顎は頑丈で明瞭な端歯と縁歯を具え、頭部は扁平で囟（頭腺孔）を欠き、個体は大型である。兵蟻の頭背には Y 字縫合線が見られ、複眼は退化し、触角は 19—27 節、左大顎の縁歯は 3 枚、右大顎は 2 枚、前胸背板は扁平で頭部より狭く、跗節は 5 節。有翅成虫は明瞭な単眼を具え、体は大型である。本目録には 2 属 5 種を収録する。",
+    "本科は北温帯に不連続分布する：Zootermopsis 属は北米西部（西海岸から南西部）に限られ、Archotermopsis 属は中国、ベトナム、南アジアおよびその近隣地域に分布する。両属とも高湿環境の腐朽倒木や切り株内に生息し、単木塊巣（one-piece nest）を営み、コロニーは生涯食源を離れず、擬職蟻が労働を担う。Zootermopsis angusticollis は 1999 年前後にハワイ（マウイ島高標高域）に定着し、Zootermopsis nevadensis は 2000 年に日本の川西（Kawanishi）で初確認された(4)。本科は乾燥環境への適応力が弱く、一般に乾燥した建築材を加害しないが、Zootermopsis 属は北米太平洋沿岸で湿った木造部材を加害し、地域の重要な湿材シロアリ類建築害虫となっている(6)",
+    "摂食機能群上、本科は Donovan ら（2001）が区分した第 I 摂食群に属し、後腸に共生するセルロース分解鞭毛虫および原核微生物に依存して湿潤な腐朽木を消化する（Brune, 2014）。営巣生活型上、本科は典型的な単木塊巣型（one-piece nester）であり、巣穴と食源が一体化している。このような基部シロアリ類では、兵蟻形態と生殖機能を併せ持つ「生殖兵蟻」（soldier neotenics）も時に見られる（Masuoka et al., 2021）。Zootermopsis 属の Zootermopsis nevadensis は世界で初めて全ゲノム解読が完了したシロアリ種であり（Terrapon et al., 2014）、膜翅目とゴキブリ目における真社会性の独立進化の分子機構を比較する上での重要なモデル系を提供している。"
+  ]
+}

@@ -26,6 +26,7 @@ type_locality: "Senegal: Niokolo-Koba region, near Niokolo-Koba on trail of Bang
 distribution_zh: "塞内加尔"
 distribution_en: "Senegal"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

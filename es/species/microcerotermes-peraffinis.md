@@ -26,6 +26,7 @@ type_locality: "Samoa: Ninafoon"
 distribution_zh: "大洋洲、汤加、萨摩亚"
 distribution_en: "Oceania, Tonga, Samoa"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

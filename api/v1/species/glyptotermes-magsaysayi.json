@@ -27,7 +27,77 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes magsaysayi",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "雄性有翅成虫头黄褐色，具光泽，长大于宽，散生长短毛；",
+     "上唇浅褐具毛；",
+     "触角浅黄褐色，13 节，第 3 节略短于第 2 或第 4 节。",
+     "翅白色、前缘区带黄色，具点刻；",
+     "腹背板浅黄褐色。"
+    ],
+    "eyes": [
+     "复眼黑色近圆（长径 0.20 mm），距头侧缘小于眼短径，距头后缘为眼径的 3 倍；",
+     "单眼大、透明，斜近复眼。"
+    ],
+    "head": [
+     "复眼黑色近圆（长径 0.20 mm），距头侧缘小于眼短径，距头后缘为眼径的 3 倍；"
+    ],
+    "labrum": [
+     "上唇浅褐具毛；"
+    ],
+    "legs": [
+     "足黄色，爪间具爪间垫，后足胫节长 0.80 mm。"
+    ],
+    "measurements": [
+     "全长连翅 8.50 mm（检索表作 8.20 mm），脱翅长 5.00 mm；",
+     "头长至上唇端 1.40 mm，连眼头宽 1.20 mm。",
+     "前胸背板色略浅于头，宽为长的 2 倍（长 0.60 mm，宽 1.20 mm），前缘浅圆凹，两侧圆。"
+    ],
+    "wings": [
+     "前翅长 7.40 mm，宽 1.90 mm，中脉与前缘脉紧邻并行直达翅端，肘脉略位于翅中央下方、具 16 分支至下缘并达翅端，翅上缘具毛。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "眼斑透明，大于触角窝。",
+     "触角 11 节，第 3 节不膨大，短于第 2 节与第 4 节。"
+    ],
+    "color": [
+     "头黄褐色，具稀疏长毛，长大于宽；"
+    ],
+    "legs": [
+     "后足股节不膨大，后足胫节长 0.80 mm。"
+    ],
+    "mandibles": [
+     "左右上颚均具 2 枚端部缘齿，左上颚长 0.80 mm。"
+    ],
+    "measurements": [
+     "全长 6.50 mm；",
+     "头长连上颚 2.60 mm，不含上颚（至前缘）1.80 mm，头宽 1.30 mm。",
+     "前胸背板色较头浅，宽大于长（长 0.60 mm，宽 1.10 mm），前缘浅凹。"
+    ],
+    "postmentum": [
+     "后颏中部较宽。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "在菲律宾已知树白蚁属 3 种中，本种有翅成虫体长 8.20–8.50 mm、触角 13 节，大于触角 12 节的 G. chapmani（约 7 mm）；",
+   "兵蚁额部浅而圆地呈二叶状，头较长（连上颚 2.60 mm）、黄褐色、触角 11 节，介于短头的 G. chapmani（头连上颚 1.15 mm）与额具深 V 形叶、头更长的 G. franciae（头连上颚 3.30 mm、触角 12–13 节）之间。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes magsaysayi",
+  "source": {
+   "citation": "Snyder, T. E. 1958. Two new Glyptotermes from the Philippines (Isoptera, Kalotermitidae). Proceedings of the Entomological Society of Washington 60(5): 229–231.",
+   "id": "S2139",
+   "locator": "pp. 230–231"
+  },
+  "status": "ok",
+  "zh": "麦格赛赛树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-magsaysayi/",
  "rank": "species",
  "subspecies": [],

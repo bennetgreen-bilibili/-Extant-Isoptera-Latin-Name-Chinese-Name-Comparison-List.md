@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "始钩白蚁亚科（Protohamitermitinae）分属专业性状",
     "en": "Protohamitermitinae — Generic Diagnostic Characters",
-    "es": "Protohamitermitinae — Caracteres diagnósticos de géneros"
+    "es": "Protohamitermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Protohamitermitinae",
+    "fr": "Protohamitermitinae — Caractères diagnostiques génériques",
+    "pt": "Protohamitermitinae — Caracteres diagnósticos por gênero",
+    "de": "Protohamitermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "Protohamitermitinae 亜科 属分類用専門形質",
+    "ar": "أسرة Protohamitermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Protohamitermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,21 +21,42 @@
       "caste": "worker",
       "zh-CN": "工蚁头壳与触角",
       "en": "Worker head & antennae",
-      "es": "Cabeza y antenas de la obrera"
+      "es": "Cabeza y antenas de la obrera",
+      "vi": "Bao đầu và râu mối thợ",
+      "fr": "Tête et antennes de l'ouvrier",
+      "pt": "Cabeça e antenas do operário",
+      "de": "Kopf und Fühler des Arbeiters",
+      "ja": "職蟻の頭殻と触角",
+      "ar": "رأس العامل وقرون استشعاره",
+      "hi": "श्रमिक का सिर आवरण व ऐन्टेना"
     },
     {
       "id": "a_head",
       "caste": "alate",
       "zh-CN": "有翅成虫头壳与触角",
       "en": "Alate head & antennae",
-      "es": "Cabeza y antenas del alado"
+      "es": "Cabeza y antenas del alado",
+      "vi": "Bao đầu và râu mối cánh",
+      "fr": "Tête et antennes de l'ailé",
+      "pt": "Cabeça e antenas do alado",
+      "de": "Kopf und Fühler des Geflügelten",
+      "ja": "有翅虫の頭殻と触角",
+      "ar": "رأس الفرد المجنّح وقرون استشعاره",
+      "hi": "पंखयुक्त वयस्क का सिर आवरण व ऐन्टेना"
     },
     {
       "id": "a_ocellus",
       "caste": "alate",
       "zh-CN": "有翅成虫单眼与复眼",
       "en": "Alate ocelli & eyes",
-      "es": "Ocelos y ojos del alado"
+      "es": "Ocelos y ojos del alado",
+      "vi": "Mắt đơn và mắt kép mối cánh",
+      "fr": "Ocelles et yeux composés de l'ailé",
+      "pt": "Ocelos e olhos compostos do alado",
+      "de": "Ocellen und Komplexaugen des Geflügelten",
+      "ja": "有翅虫の単眼と複眼",
+      "ar": "العيون البسيطة والمركبة في الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के नेत्रक व संयुक्त नेत्र"
     }
   ],
   "characters": [
@@ -41,7 +69,14 @@
       "label": {
         "zh-CN": "工蚁触角节数",
         "en": "Worker antennal segments",
-        "es": "Segmentos antenales de la obrera"
+        "es": "Segmentos antenales de la obrera",
+        "vi": "Số đốt râu mối thợ",
+        "fr": "Nombre d'articles antennaires de l'ouvrier",
+        "pt": "Número de segmentos antenais do operário",
+        "de": "Fühlergliederzahl des Arbeiters",
+        "ja": "職蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار العامل",
+        "hi": "श्रमिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -54,7 +89,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -67,14 +109,28 @@
       "label": {
         "zh-CN": "有翅成虫单眼与复眼位置",
         "en": "Alate ocellus–eye position",
-        "es": "Posición ocelo–ojo"
+        "es": "Posición ocelo–ojo",
+        "vi": "Vị trí mắt đơn và mắt kép mối cánh",
+        "fr": "Position des ocelles par rapport aux yeux composés chez l'ailé",
+        "pt": "Posição dos ocelos em relação aos olhos compostos do alado",
+        "de": "Lage von Ocellus und Komplexauge beim Geflügelten",
+        "ja": "有翅虫の単眼と複眼の位置",
+        "ar": "موضع العين البسيطة بالنسبة للعين المركبة في المجنّح",
+        "hi": "पंखयुक्त वयस्क में नेत्रक व संयुक्त नेत्र की स्थिति"
       },
       "states": [
         {
           "id": "separated",
           "zh-CN": "单眼与复眼明显分开（超过一个眼径）",
           "en": "Separated by more than one eye diameter",
-          "es": "Separado por más de un diámetro ocular"
+          "es": "Separado por más de un diámetro ocular",
+          "vi": "Mắt đơn tách xa mắt kép (hơn một đường kính mắt)",
+          "fr": "Ocelles nettement séparés de l'œil composé (de plus d'un diamètre oculaire)",
+          "pt": "Ocelos claramente separados dos olhos compostos (mais de um diâmetro ocular)",
+          "de": "Ocellus deutlich vom Komplexauge getrennt (mehr als ein Augendurchmesser)",
+          "ja": "単眼は複眼から明瞭に離れる（眼径の 1 倍以上）",
+          "ar": "العين البسيطة مفصولة بوضوح عن العين المركبة (بأكثر من قطر عين واحدة)",
+          "hi": "नेत्रक व संयुक्त नेत्र स्पष्ट रूप से पृथक (एक नेत्र व्यास से अधिक)"
         }
       ]
     }

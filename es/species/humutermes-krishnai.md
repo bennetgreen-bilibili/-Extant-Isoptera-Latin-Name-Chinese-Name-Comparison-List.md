@@ -26,6 +26,7 @@ type_locality: "French Guiana: Nouragues Inselberg station [ 4.0884N 52.6814W ]"
 distribution_zh: "新热带界、巴拿马、哥伦比亚、法属圭亚那、巴西、厄瓜多尔"
 distribution_en: "Neotropics, Panama, Colombia, French Guiana, Brazil, Ecuador"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

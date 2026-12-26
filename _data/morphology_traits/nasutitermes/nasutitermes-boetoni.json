@@ -1,10 +1,58 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节与第 2 节等长或稍长，第 4 节短于第 3 节；"
+   ],
+   "color": [
+    "头深褐色，腹部背板黄褐色、腹板麦秆色，触角黄褐色，前胸背板前缘褐色；"
+   ],
+   "head": [
+    "头宽卵形，两侧向前会聚；",
+    "象鼻圆锥形，前面与头前面平齐，基部背面微隆；"
+   ],
+   "measurements": [
+    "头宽卵形，两侧向前会聚；",
+    "量度：体长 3.20—3.80 mm，头长连象鼻 1.28—1.38 mm，头长不连鼻 0.84 mm，头宽 0.84 mm。"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形、甚短，前缘凸出、无凹刻。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 2 节与第 3 节等长，第 4 节短于第 3 节；"
+   ],
+   "color": [
+    "头栗褐色，头缝、横带前缘、唇基基部与腹部淡黄色；"
+   ],
+   "head": [
+    "头近方形，长略大于宽；"
+   ],
+   "mandibles": [
+    "上颚端部细短；"
+   ],
+   "measurements": [
+    "量度：体长 3.50 mm，前胸背板宽 0.44 mm。"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形，前缘无凹刻。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫未知。",
+  "兵蚁头深褐色、宽卵形，两侧向前收窄，象鼻圆锥形且基部背面微隆，触角 13 节，第 3 节等长或略长于第 2 节、第 4 节短于第 3 节；",
+  "头长连象鼻 1.28—1.38 mm，头长不连鼻与头宽均为 0.84 mm。"
+ ],
  "genus": "nasutitermes",
  "latin": "Nasutitermes boetoni",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Oshima, M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8(3): 553–585.",
+  "id": "S0570",
+  "locator": "pp. 579–580, pl. X fig. 11 (as Eutermes (Tumulitermes) boetoni)"
+ },
+ "status": "ok",
  "zh": "博顿象白蚁"
 }

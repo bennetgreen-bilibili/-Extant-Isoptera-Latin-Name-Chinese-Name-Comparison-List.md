@@ -1,0 +1,9 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/microcerotermitinae.jpg\" alt=\"Microcerotermes subtilis スレンダーノコシロアリ\" loading=\"lazy\">\n  <figcaption><i>Microcerotermes subtilis</i> スレンダーノコシロアリ · 撮影 <a href=\"https://www.inaturalist.org/observations/231264472\">Observatoire Régional de Lutte Anti-Termites</a> · <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.zh\">CC BY-NC 4.0</a>（iNaturalist、リサイズ済み）</figcaption>\n</figure>",
+  "paragraphs": [
+    "Microcerotermitinae 亜科は Holmgren により 1910 年に設立され（Microcerotermitinae Holmgren, 1910）(14)、模式属は Microcerotermes Silvestri, 1901、亜科名は模式属（ギリシャ語 mikros、小さい、cero、角）に由来する。Syntermitinae 亜科と関係が密接だが、姉妹群とは完全には確定できていない。本目録には 2 属 150 種を収録する。",
+    "本亜科は汎熱帯分布で、東洋区、アフリカ熱帯およびオーストラリア区などの各主要区系に広く分布し、もう 1 属は主に新熱帯区南錐体に見られる。食性は木食—草食の広スペクトル群に属し、多くは土壌—木材界面で朽木や枯れ草を摂食する。兵蟻の頭部は細長く額部に突起はなく、大顎は穿刺—劈開型。兵蟻の額前部に小さな点状または細縫状の囟を具える。大顎は短く太く端縁が内弯して鉤状になり、左大顎は 1 小歯を具え右大顎はほとんど無歯、触角は 13–14 節、端距式は 2:2:2。職蟻は単型。巣は多くが地下または地表の小巣で、一般に大型の顕著な土塚は築かない。(3)",
+    "摂食機能群区分によれば、本亜科は典型的な第 II 摂食群（枯死材およびイネ科草本食性、Donovan et al., 2001）に属する。営巣習性上、Microcerotermes 属は高度な可塑性を示す：咀嚼した木屑と糞を接着してできた緻密な暗色カルトン巣（carton nest）は地下や地表土丘にも、樹幹や樹枝上の樹上カルトン巣にも構築でき、狭い泥質または紙質の覆道を通って採餌地点へ連絡する。さらに、多くの Microcerotermes 種は多巣性（polydomous、単一コロニーが複数の連結巣体を占める）であり、副生殖虫（幼態/職蟻型生殖虫）を極めて分化させやすいため、コロニーに強い分群拡散力と撹乱耐性をもたらし、汎熱帯の森林、サバンナ、マングローブおよび都市緑地で最も普通かつ広分布の枯死材分解者の 1 つとなっている。2024 年の系統発生ゲノミクス研究は独立亜科の地位を回復させた（Hellemans et al., 2024）。",
+    "経済的には、本亜科はいくつかの重要害虫を含む：M. diversus はイラン(59)（フーゼスターン州）、イラクおよびオマーンで最も破壊的な建築木材害虫であり、イラン、イラクおよびサウジアラビアにおけるナツメヤシ（Phoenix dactylifera）の主要害虫でもある。南米の M. strunckii は果樹園の二次害虫(60)、M. arboreus はパッションフルーツの二次害虫である。"
+  ]
+}

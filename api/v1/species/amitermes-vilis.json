@@ -32,16 +32,14 @@
  "isTypeSpecies": false,
  "latin": "Amitermes vilis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
-    "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
-    ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚粗壮、镰刀状内弯，左上颚内缘具明显缘齿。"
+    ],
+    "measurements": [
+     "中东地区标本量度（mm，括号内为均值）：头长 1.04–1.61（1.42），最大头宽 0.90–1.16（1.08），上颚着生处头宽 0.75–0.89（0.82），上颚长 0.68–0.86（0.77）。"
     ]
    }
   },
@@ -49,9 +47,9 @@
   "genus": "amitermes",
   "latin": "Amitermes vilis",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Sands W. A. 1992. The termite genus Amitermes in Africa and the Middle East. Natural Resources Institute Bulletin 51.",
+   "id": "S2189",
+   "locator": "Amitermes vilis treatment"
   },
   "status": "ok",
   "zh": "讨厌弓白蚁"

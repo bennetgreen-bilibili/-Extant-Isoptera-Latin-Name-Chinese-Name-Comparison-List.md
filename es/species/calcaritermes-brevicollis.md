@@ -23,6 +23,7 @@ type_locality: "Panama: ?"
 distribution_zh: "巴拿马、伯利兹、哥伦比亚、哥斯达黎加、尼加拉瓜"
 distribution_en: "Panama, Belize, Colombia, Costa Rica, Nicaragua"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,10 +1,16 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "最接近伊朗种 M. varaminicus，但本种兵蚁头壳颜色更深，且后唇基明显与额区分。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes shahroudiensis",
- "source": {},
+ "source": {
+  "citation": "Ghayourfar, R. 2005. A new termite species from Iran, Microcerotermes shahroudiensis sp. nov. (Isoptera: Termitidae). Zootaxa 1012(1): 39–44.",
+  "id": "S1877",
+  "locator": "p. 39 (Abstract)"
+ },
  "status": "no_source",
  "zh": "沙赫鲁德锯白蚁"
 }

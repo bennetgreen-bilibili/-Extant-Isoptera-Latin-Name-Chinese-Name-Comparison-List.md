@@ -28,6 +28,7 @@ distribution_en: "southern Africa, South Africa"
 synonym_count: 1
 synonyms: "Mirotermes ( Procubitermes ) havilandicus Fuller, 1925: 186-187"
 synonym_localities: "South Africa: Natal: Haviland Rail"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

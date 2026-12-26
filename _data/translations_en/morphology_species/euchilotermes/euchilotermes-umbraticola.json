@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Williams (1954) original description (as Crenetermes umbraticola).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head pale reddish-yellow, labrum and antennae slightly paler, mandibles dark red-brown beyond paler bases, pronotum pale yellow. Head sides slightly convex, narrowing anteriorly; forehead flat, fontanelle visible dorsally; antennae 15-segmented (segment 3 shortest); mandibles almost straight until sharply incurved tips, each with a rounded basal tooth (better developed on left); anterior pronotal margin emarginate medially. Measurements (mm, morphotype and range): head with mandibles 4.23 (4.08–4.37), head to mandible base 2.77 (2.70–2.85), head width 2.03 (2.01–2.08), left mandible 1.54 (1.46–1.63), pronotum 0.53 (0.53–0.58) × 1.13 (1.13–1.25), hind tibia 1.54 (1.50–1.57)."
+    },
+    {
+      "label": "Worker",
+      "text": "Head very pale yellow, rest of body cream-white. Postclypeus strongly inflated, about three-fifths as long as wide; fontanelle indistinct; antennae 15-segmented (segment 3 shortest); anterior margin of pronotum not emarginate. Measurements (mm): head to front of postclypeus 1.09 (1.09–1.21), head width 1.23 (1.21–1.25), left mandible 0.71 (0.67–0.73), pronotum 0.36 (0.36–0.44) × 0.81 (0.77–0.85), hind tibia 1.25 (1.25–1.39)."
+    },
+    {
+      "label": "Alate",
+      "text": "Head dark brown, postclypeus slightly paler, pronotum same color as head; antennae 17-segmented (segment 3 shortest); wings dusky brown. Measurements (mm): head to front of postclypeus 1.28 (1.19–1.28), head width including eyes 1.46 (1.45–1.48), greatest eye diameter 0.37 (0.35–0.37), pronotum 0.86 (0.85–0.95) × 1.37 (1.28–1.43), fore wing length 12.5 (12.3–12.5), hind tibia 1.86 (1.72–1.88)."
+    }
+  ]
+}

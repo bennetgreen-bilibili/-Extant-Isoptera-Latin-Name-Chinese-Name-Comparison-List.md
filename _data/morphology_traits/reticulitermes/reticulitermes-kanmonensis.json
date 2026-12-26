@@ -1,10 +1,29 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "兵蚁鉴别主要依据头壳形态、后颏后部宽长比以及前胸背板被毛密度；"
+   ],
+   "pilosity": [
+    "与同域分布的栖北散白蚁九州亚种（R. speratus kyushuensis）相比，本种兵蚁前胸背板上的刚毛数量及密度显著更高。"
+   ],
+   "postmentum": [
+    "兵蚁鉴别主要依据头壳形态、后颏后部宽长比以及前胸背板被毛密度；"
+   ],
+   "pronotum": [
+    "与同域分布的栖北散白蚁九州亚种（R. speratus kyushuensis）相比，本种兵蚁前胸背板上的刚毛数量及密度显著更高。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "reticulitermes",
  "latin": "Reticulitermes kanmonensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Takematsu Y. 1999. The genus Reticulitermes (Isoptera: Rhinotermitidae) in Japan, with description of a new species. Entomological Science 2(2): 231–243.",
+  "id": "S2177",
+  "locator": "pp. 231–243"
+ },
+ "status": "ok",
  "zh": "关门散白蚁"
 }

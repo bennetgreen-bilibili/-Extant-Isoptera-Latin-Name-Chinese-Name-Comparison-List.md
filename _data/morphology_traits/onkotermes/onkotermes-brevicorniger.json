@@ -1,26 +1,37 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "alate": {},
   "soldier": {
+   "antennae": [
+    "触角 13–15 节（模式产地 Cosquín 记为 13 节，1903 年补述记 15 节，Corumbà 标本 14 节）。"
+   ],
+   "color": [
+    "头锈色，其余体部污乳白色。"
+   ],
+   "labrum": [
+    "上唇短、亚方形，前角略圆。"
+   ],
+   "legs": [
+    "胫节具 3 枚端距。"
+   ],
    "mandibles": [
-    "上颚刃部并非必然强烈弯曲，可在微弯至强烈弯曲之间变化；",
-    "上颚刃部较长的种类，其弯曲程度似更明显。"
-   ]
-  },
-  "worker": {
-   "head": [
-    "头部可呈圆形，不限于梯形。"
+    "上颚短而镰状、端尖，内缘具 1 枚三角形齿。"
+   ],
+   "measurements": [
+    "体长 5 mm，头长 1.3 mm、宽 1.0 mm，上颚长 0.6 mm。"
    ]
   }
  },
- "diagnosis": [],
+ "diagnosis": [
+  "觅食群体通常仅由数百头工蚁组成，兵蚁罕见；",
+  "工蚁腹部体壁透明，腹面观可见显著前伸的混合段及特征性消化道盘曲，便于常规鉴定。"
+ ],
  "genus": "onkotermes",
  "latin": "Onkotermes brevicorniger",
  "source": {
-  "citation": "Torales G. J.; Fontes L. R. 2008. Onkotermes corochus, a new species of termite from Argentina (Isoptera, Termitidae, Termitinae). Sociobiology 52(3): 471–484.",
-  "id": "S0573",
-  "locator": "p. 472 / 0001-0014.txt"
+  "citation": "Silvestri F. 1901. Nota preliminare sui Termitidi sud-americani. Boll. Mus. Zool. Anat. Comp. Torino 16(389): 1–8.",
+  "id": "S2228",
+  "locator": "p. 4"
  },
  "status": "ok",
  "zh": "短角倒钩白蚁"

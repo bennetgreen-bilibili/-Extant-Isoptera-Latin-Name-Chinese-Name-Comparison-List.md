@@ -26,6 +26,7 @@ type_locality: "India: Rajasthan: Bharatpur district, 5 km northwest of Kumber T
 distribution_zh: "南亚、印度拉贾斯坦"
 distribution_en: "South Asia, Rajasthan, India"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

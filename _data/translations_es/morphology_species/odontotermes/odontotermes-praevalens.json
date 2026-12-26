@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de la descripción original de John (1925) (nombre original Odontotermes robustus John, 1925; renombrado O. praevalens por John, 1926 debido a homonimia).",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza pardo amarillenta, mandíbulas negras, terguitos torácicos amarillos, resto del cuerpo blanco amarillento; cabeza con poquísimas setas, resto del cuerpo con pilosidad bastante densa. Cabeza plana y muy ancha (longitud apenas 0.29 veces mayor que la anchura), cuadrada desde los alvéolos antenales hasta el occipucio, solo débilmente estrechada hacia delante; fontanela inconspicua, con placa fontanelar; posclípeo estrecho y muy corto; labro bastante largo, en forma de pequeño triángulo agudo, cubriendo justo el diente medio de la mandíbula izquierda; mandíbulas sumamente robustas, ligeramente curvadas, sin incluir la base su longitud es solo aproximadamente 2.28 veces su anchura basal; mandíbula izquierda con 1 diente muy corto, grueso y romo por delante del punto medio, mandíbula derecha al mismo nivel solo con un leve vestigio dental; antenas de 17 artejos, artejo 3 mucho más corto que el 2 y ligeramente más corto que el 4, artejo 5 igual al 3. Pronoto relativamente estrecho respecto a la anchura cefálica, lóbulos anterior y posterior de igual longitud, borde anterior claramente escotado, borde posterior débilmente cóncavo. Medidas (mm): longitud del cuerpo 9.5, longitud de la cabeza con mandíbulas 4.33, longitud de la cabeza sin mandíbulas 3.0, anchura de la cabeza 2.33, anchura del pronoto 1.67."
+    },
+    {
+      "label": "Obrero",
+      "text": "Coloración corporal igual a la del soldado, cabeza y cuerpo con pilosidad bastante densa. Cabeza ovalada, fontanela situada aproximadamente en el centro cefálico y hundida, sin manchas oculares; posclípeo ligeramente más corto que la mitad de su anchura, bastante fuertemente convexo; antenas de 19 artejos, artejo 3 más corto que el 2, artejo 4 más largo que el 3; borde anterior del pronoto escotado, borde posterior débilmente cóncavo. Medidas (mm): longitud del cuerpo 7.5, anchura de la cabeza 2.6, anchura del pronoto 1.13."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Supera en tamaño corporal a las demás especies del género Odontotermes de la región indomalaya, destacándose por su cápsula cefálica cuadrada muy ancha y plana y sus robustas mandíbulas; en comparación con O. horni y O. feae, que le siguen en tamaño, estas dos presentan cabezas claramente más estrechas (fuertemente estrechada hacia delante en O. feae) y mandíbulas más delgadas y curvadas. El autor original especuló que el soldado y la obrera de esta especie podrían ser conespecíficos con O. proximus, descrito por Holmgren únicamente a partir del alado."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Los especímenes tipo fueron recolectados en Segamat, Johor, península de Malaca, bajo trozos de madera en el suelo y en un gran montículo compuesto, habitado simultáneamente por Macrotermes gilvus y Odontotermes sarawakensis, entre otras especies."
+    }
+  ]
+}

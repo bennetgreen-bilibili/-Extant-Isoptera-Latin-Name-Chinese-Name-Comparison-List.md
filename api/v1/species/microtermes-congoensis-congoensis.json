@@ -25,7 +25,49 @@
   }
  },
  "latin": "Microtermes congoensis congoensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "前胸背板褐色并具浅色斑纹，前缘略具缺刻，宽等于或窄于头宽；"
+    ],
+    "eyes": [
+     "单眼距复眼约半个单眼径；"
+    ],
+    "measurements": [
+     "翅透明无色，前翅长 9–12.5 mm。"
+    ],
+    "wings": [
+     "翅透明无色，前翅长 9–12.5 mm。"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "具大、小两型，触角 12 节，第 3 节约与第 2 节等长；"
+    ],
+    "mandibles": [
+     "大兵蚁：上唇短、不伸过上颚之半，头连上颚长 1.65 mm。"
+    ],
+    "measurements": [
+     "小兵蚁：上唇长、伸过上颚之半以上，头连上颚长 1.17 mm，头宽 0.6 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes congoensis congoensis",
+  "source": {
+   "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Gesammelt von Dr. Ivar Trägårdh. Entomologisk Tidskrift 34: 321–366.",
+   "id": "S2157",
+   "locator": "pp. 333–334"
+  },
+  "status": "ok",
+  "zh": "指名亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-congoensis-congoensis/",
  "parent": {
   "latin": "Microtermes congoensis",

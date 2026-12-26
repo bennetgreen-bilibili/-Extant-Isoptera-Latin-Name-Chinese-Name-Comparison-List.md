@@ -26,6 +26,7 @@ type_locality: "Brasil: Roraima: Ilha de Maracá [3.4N 61.65W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

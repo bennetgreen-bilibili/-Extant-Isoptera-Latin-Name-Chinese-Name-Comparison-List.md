@@ -26,6 +26,7 @@ type_locality: "India: Kerala: Kottayam, Pinnakkanadu [ 9.63N 76.76E ]"
 distribution_zh: "印度、印度尼西亚"
 distribution_en: "India, Indonesia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

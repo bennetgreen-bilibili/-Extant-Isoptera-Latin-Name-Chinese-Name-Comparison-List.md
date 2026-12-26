@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Holmgren (1914) (nom original Eutermes pusillus) et les données de John (1925).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Le plus petit membre du groupe constrictus. Le soldat est presque identique à celui de B. constrictus, mais les antennes ont constamment 13 articles (14 le plus souvent chez la seconde), et l'ouvrière majeure a des antennes de 14 articles (15 chez la seconde)."
+    },
+    {
+      "label": "Soldat",
+      "text": "Antennes constamment de 13 articles, article 3 plus long que le 2, article 4 égal au 2. Mensurations (mm) : longueur du corps 3–3.15 ; longueur de la tête avec nasus 1.44, sans nasus 0.83, largeur de la tête 0.83 ; largeur du pronotum 0.49."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Ouvrière majeure à antennes de 14 articles, articles 2 et 3 égaux, article 4 nettement plus court."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "John (1925) mentionne des récoltes à Sumatra (Siak, Pajacombo/Harau) dans des troncs en décomposition et des planches tombées au sol."
+    }
+  ]
+}

@@ -31,7 +31,28 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes buettikeri",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "据 Ghayourfar (1998) 引述 Chhotani & Bose (1979) 的对比量度：左上颚长（M）1.05 mm，头至上颚基长（L）1.10 mm，头最大宽（W）0.86 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与伊朗及中东近缘种 M. diversus、M. gabrielis 及 M. chhotanii 相比，本种兵蚁上颚长与头至上颚基长近等（M/L = 0.95、L/M = 1.05），头长宽比居中（L/W = 1.28），介于头较短宽的 M. gabrielis（L/W = 1.11）与头较狭长的 M. diversus（L/W = 1.55）和 M. chhotanii（L/W = 1.54）之间。"
+  ],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes buettikeri",
+  "source": {
+   "citation": "Ghayourfar, R. 1998. Two new termite species from Iran, Anacanthotermes esmailii sp. nov. and Microcerotermes chhotanii sp. nov. (Isoptera: Hodotermitidae & Termitidae). Journal of Entomological Society of Iran 16–17: 15–21.",
+   "id": "S2129",
+   "locator": "p. 17 Table 5"
+  },
+  "status": "ok",
+  "zh": "比特铁克锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-buettikeri/",
  "rank": "species",
  "subspecies": [],

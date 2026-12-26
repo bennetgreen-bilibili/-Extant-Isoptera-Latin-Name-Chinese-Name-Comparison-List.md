@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "microcerotermes",
  "latin": "Microcerotermes indistinctus",
- "source": {},
+ "source": {
+  "citation": "Barca, R. R. B., Lucena, E. F. & Vasconcellos, A. 2018. Nest population structure and wood litter consumption by Microcerotermes indistinctus (Isoptera) in a seasonally dry tropical forest, northeastern Brazil. Insects 9(3): 97.",
+  "id": "S2132",
+  "locator": "p. 1 (Abstract)"
+ },
  "status": "no_source",
  "zh": "模糊锯白蚁"
 }

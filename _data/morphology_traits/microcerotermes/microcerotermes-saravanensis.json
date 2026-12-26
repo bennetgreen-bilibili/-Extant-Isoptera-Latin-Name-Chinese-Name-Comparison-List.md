@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "microcerotermes",
  "latin": "Microcerotermes saravanensis",
- "source": {},
+ "source": {
+  "citation": "Ghayourfar, R., Mohammadpour, K., Asgari, M. & Hooshyar, H. 2005. Taxonomic study and estimation of worker and soldier caste proportions in subterranean termite populations of Minab and Saravan date palm orchards. Iranian Journal of Forest and Range Protection Research 3(2): 145–159.",
+  "id": "S2135",
+  "locator": "pp. 146, 151–152, 155 Tables 4–5"
+ },
  "status": "no_source",
  "zh": "萨拉万锯白蚁"
 }

@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de la descripción original de Holmgren (1914) (nombre original Eutermes pusillus) y registros de John (1925).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "El miembro más pequeño del grupo constrictus. El soldado es casi idéntico al de B. constrictus, pero las antenas tienen invariablemente 13 artejos (la segunda suele tener 14) y la obrera mayor tiene antenas de 14 artejos (la segunda 15)."
+    },
+    {
+      "label": "Soldado",
+      "text": "Antenas invariablemente de 13 artejos, artejo 3 más largo que el 2, artejo 4 igual al 2. Medidas (mm): longitud del cuerpo 3–3.15; longitud de la cabeza con nasus 1.44, sin nasus 0.83, anchura de la cabeza 0.83; anchura del pronoto 0.49."
+    },
+    {
+      "label": "Obrero",
+      "text": "Obrera mayor con antenas de 14 artejos, artejos 2 y 3 iguales, artejo 4 notablemente más corto."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "John (1925) registró su recolecta en Sumatra (Siak, Pajacombo/Harau) en troncos en descomposición y tablas caídas en el suelo."
+    }
+  ]
+}

@@ -26,6 +26,7 @@ type_locality: "Liberia: ?"
 distribution_zh: "西非、科特迪瓦、塞内加尔、尼日利亚、冈比亚、几内亚、利比里亚"
 distribution_en: "West Africa, Côte d'Ivoire, Senegal, Nigeria, Gambia, Guinea, Liberia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

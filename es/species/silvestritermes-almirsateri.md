@@ -26,6 +26,7 @@ type_locality: "Brasil: Mato Grosso: Poconé [16.26S 56.629W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

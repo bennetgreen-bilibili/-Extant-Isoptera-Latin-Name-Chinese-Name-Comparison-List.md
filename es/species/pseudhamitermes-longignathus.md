@@ -26,6 +26,7 @@ type_locality: "Thailand: Huay Yang"
 distribution_zh: "泰国"
 distribution_en: "Thailand"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

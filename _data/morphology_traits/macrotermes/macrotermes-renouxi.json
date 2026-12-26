@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "macrotermes",
  "latin": "Macrotermes renouxi",
- "source": {},
+ "source": {
+  "citation": "莫建初等. 白蚁学 (转引 Bignell & Eggleton 2000).",
+  "id": "S2162",
+  "locator": "001-200.txt, p. 185"
+ },
  "status": "no_source",
  "zh": "勒努大白蚁"
 }

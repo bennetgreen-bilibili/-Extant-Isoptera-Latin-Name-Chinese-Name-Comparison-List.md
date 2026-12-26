@@ -67,7 +67,46 @@
  },
  "isTypeSpecies": false,
  "latin": "Coptotermes nanus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节。"
+    ],
+    "fontanelle": [
+     "头壳呈泪滴形，额端具显著囟孔；",
+     "头最大宽与囟孔内径之比为 7.8:1，头长（含上颚）与上唇长之比为 5.8:1。"
+    ],
+    "head": [
+     "头壳呈泪滴形，额端具显著囟孔；",
+     "头最大宽与囟孔内径之比为 7.8:1，头长（含上颚）与上唇长之比为 5.8:1。"
+    ],
+    "measurements": [
+     "体型极为微小，兵蚁不含上颚体长仅 2.75–3.01 mm（约为澳大利亚常见乳白蚁体型的一半）。"
+    ],
+    "pilosity": [
+     "前胸背板扁平至弱鞍状，具特征性刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板扁平至弱鞍状，具特征性刚毛。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "以其极小体型（不含上颚体长 2.75–3.01 mm）及 13 节触角与常见澳大利亚乳白蚁区分；",
+   "与库鲁拉乳白蚁（C. cooloola）相比，本种头壳呈泪滴形，头宽与囟孔内径比值更大（7.8:1 对 6.7:1），头长（含上颚）与上唇长比值更小（5.8:1 对 7.0:1）。"
+  ],
+  "genus": "coptotermes",
+  "latin": "Coptotermes nanus",
+  "source": {
+   "citation": "Lee T.R.C., Evans T.A., Cameron S.L., Ho S.Y.W., Namyatova A.A., Lo N. 2017. A review of the status of Coptotermes (Isoptera: Rhinotermitidae) species in Australia with the description of two new small termite species from northern and eastern Australia. Invertebrate Systematics 31(2): 180–190.",
+   "id": "S2171",
+   "locator": "pp. 180–190"
+  },
+  "status": "ok",
+  "zh": "侏儒乳白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/coptotermes-nanus/",
  "rank": "species",
  "subspecies": [],

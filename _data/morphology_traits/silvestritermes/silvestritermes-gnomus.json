@@ -1,41 +1,81 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
-   "head": [
-    "头背视圆，或侧缘圆而后侧角成角；"
-   ],
-   "labrum": [
-    "额管圆锥形，背视伸出上唇之外。"
-   ]
-  },
-  "worker": {
+  "alate": {
    "antennae": [
-    "触角 13 或 14 节。"
+    "触角 14 节；"
+   ],
+   "color": [
+    "头壳圆形，乌贼墨褐色（sepia brown）；",
+    "前胸背板梯形而短，褐色。"
+   ],
+   "eyes": [
+    "复眼大而圆，眼-单眼距小于单眼宽；",
+    "复眼最大径 0.30；"
    ],
    "fontanelle": [
-    "囟椭圆但极不显（S. lanei 除外）；"
+    "额囟椭圆形、中等大、透明；"
    ],
    "head": [
-    "头圆，额缝不显；"
+    "头壳圆形，乌贼墨褐色（sepia brown）；",
+    "5 头有翅成虫测量（mm）：头长（至上颚外侧基部）0.61–0.64，连眼最大头宽 0.86–0.89，头高（不含后颏）0.41–0.43；"
+   ],
+   "legs": [
+    "后足胫节长 0.89–0.98。"
+   ],
+   "measurements": [
+    "5 头有翅成虫测量（mm）：头长（至上颚外侧基部）0.61–0.64，连眼最大头宽 0.86–0.89，头高（不含后颏）0.41–0.43；"
+   ],
+   "pronotum": [
+    "前胸背板梯形而短，褐色。",
+    "前胸背板最大长 0.36–0.37，最大宽 0.64–0.68；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节。"
+   ],
+   "color": [
+    "头铁锈色，象鼻铁锈橙色，前胸背板橙色，足黄色。"
+   ],
+   "head": [
+    "头壳圆形，侧面观头顶凸隆。",
+    "头最大宽 0.75–0.77，头高（不含后颏）0.59–0.64；"
    ],
    "labrum": [
-    "后唇基与上唇同有翅成虫；"
+    "上唇短，背面不可见。"
    ],
-   "wings": [
-    "后唇基与上唇同有翅成虫；"
+   "legs": [
+    "前足基节无突起。",
+    "后足胫节长 0.73–0.75。"
+   ],
+   "mandibles": [
+    "上颚细长，强烈弯曲，短于象鼻；",
+    "左右上颚近基部各具 1 枚缘齿（左侧齿大于右侧），齿与上颚端之间内缘具微细锯齿。",
+    "上颚交叉长 0.52–0.55；"
+   ],
+   "measurements": [
+    "5 头兵蚁测量（mm）：连鼻头长 1.36–1.41，象鼻长 0.61–0.64；"
+   ],
+   "postmentum": [
+    "头最大宽 0.75–0.77，头高（不含后颏）0.59–0.64；"
+   ],
+   "pronotum": [
+    "前胸背板最大宽 0.45–0.50；"
    ]
-  }
+  },
+  "worker": {}
  },
  "diagnosis": [
-  "兵蚁与 Armitermes 的区别在于：前、中、后胸背板边缘无一行短粗刺。"
+  "兵蚁与 S. minutus 接近，但后者头部按比例更宽、象鼻更短；",
+  "本种有翅成虫亦较后者小，头部相对较窄且额囟非大型三角形。"
  ],
  "genus": "silvestritermes",
  "latin": "Silvestritermes gnomus",
  "source": {
-  "citation": "Rocha, M. M.; Cancello, E. M.; Carrijo, T. F. 2012. Neotropical termites: revision of Armitermes Wasmann (Isoptera, Termitidae, Syntermitinae) and phylogeny of the Syntermitinae. Systematic Entomology 37(4): 793–827. DOI: 10.1111/j.1365-3113.2012.00645.x",
-  "id": "S0072",
-  "locator": "p. 811–812，「Soldier」段；p. 812，「Comparisons」段；p. 812，「Worker」段"
+  "citation": "Constantino, R. 1991. Termites (Isoptera) from the lower Japurá River, Amazonas State, Brazil. Boletim do Museu Paraense Emílio Goeldi, Série Zoologia 7(2): 189–224.",
+  "id": "S2203",
+  "locator": "pp. 209–211"
  },
  "status": "ok",
  "zh": "标记西尔韦斯特里白蚁"

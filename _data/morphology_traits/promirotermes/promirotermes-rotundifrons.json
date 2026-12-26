@@ -1,45 +1,81 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "soldier": {
+  "alate": {
    "antennae": [
-    "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；"
+    "触角 15 节，第 3 节短于第 2 节，与第 4 节近等长。"
    ],
    "color": [
-    "头黄色、向前强烈收窄、两侧近平直；",
-    "上颚长而细、黑色、适于弹跳；"
+    "雄虫栗褐色，节间与侧板草黄色，翅淡烟褐色。"
    ],
-   "head": [
-    "头黄色、向前强烈收窄、两侧近平直；",
-    "与 M. bellicosi（前胸背板前缘深裂）、M. gracilipes（更大、头侧不甚直）、M. holmgreni（额突更隆起、头侧不直）相区别。"
-   ],
-   "labrum": [
-    "上唇前缘凹、末端呈两尖；"
-   ],
-   "mandibles": [
-    "上颚长而细、黑色、适于弹跳；"
+   "eyes": [
+    "头长略大于宽，眼大突出，单眼距复眼小于单眼纵径；"
    ],
    "measurements": [
-    "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；",
-    "量度（mm）：含颚头长 3.00–3.10、头宽 1.10–1.17、触角 2.20、前胸背板 0.27×0.55、后足胫节 1.27、左颚 1.77–1.84。"
+    "量度：连翅体长 10.5 mm，体长（无翅）6 mm，头宽 0.8 mm，前翅长 9 mm、宽 2.3 mm，触角长 1.6 mm，后足胫节长 1.15 mm。"
    ],
    "pronotum": [
-    "前胸背板前缘微凹。"
+    "前胸背板近半圆形，宽略小于长的 2 倍。"
+   ],
+   "wings": [
+    "前翅中脉发出 2 支，肘脉 8 支。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角细长，14 节，向前伸时略超出上颚尖端；"
+   ],
+   "color": [
+    "体草黄色，头淡赭黄色，上颚黑色。"
+   ],
+   "head": [
+    "头长较宽约多 1/4，刚毛极疏；"
+   ],
+   "labrum": [
+    "上唇长略超上颚长的 1/4，前缘深凹，两侧尖出。"
+   ],
+   "mandibles": [
+    "触角细长，14 节，向前伸时略超出上颚尖端；",
+    "上唇长略超上颚长的 1/4，前缘深凹，两侧尖出。",
+    "上颚细长杆状，略弯曲，内缘近端稍宽后渐尖，右上颚略短于左上颚。"
+   ],
+   "measurements": [
+    "量度：体长（不含上颚）3.5 mm，头长（不含上颚）1.36 mm，头宽 1.08 mm，上颚长 1.7 mm，后足胫节长 0.94 mm。"
+   ],
+   "pilosity": [
+    "头长较宽约多 1/4，刚毛极疏；"
+   ],
+   "pronotum": [
+    "前胸背板鞍形，前叶前缘宽圆、中央无缺口。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 3 节略短于第 2 节，与第 4 节近等长或略长。"
+   ],
+   "color": [
+    "体草黄色，头乳白色，腹部因食物内容物呈灰色。"
+   ],
+   "head": [
+    "头长宽近等，后唇基极度膨隆。"
+   ],
+   "measurements": [
+    "头长宽近等，后唇基极度膨隆。",
+    "体长 4.5 mm，头宽 0.93 mm，触角长 1.45 mm，后足胫节长 0.86 mm。"
    ]
   }
  },
  "diagnosis": [
-  "兵蚁头向前显著收窄、两侧近直；",
-  "上唇前缘凹、末端呈两尖；",
-  "上颚长而细、黑色、适于弹跳（snapping）；",
-  "触角 14 节、第 3 节甚长。"
+  "最初以 Mirotermes rotundifrons 描述。",
+  "兵蚁额中央向前突成宽而短的圆钝额突，几乎达上唇基线水平；",
+  "上唇前缘深凹，两侧尖锐突出。"
  ],
  "genus": "promirotermes",
  "latin": "Promirotermes rotundifrons",
  "source": {
-  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-  "id": "S0075",
-  "locator": "pp. 541–542"
+  "citation": "Silvestri F. 1908. Termitidae. In: Schultze L. Zoologische und anthropologische Ergebnisse einer Forschungsreise im westlichen und zentralen Südafrika. Denkschriften der Medicinisch-Naturwissenschaftlichen Gesellschaft zu Jena 13: 71–82.",
+  "id": "S2200",
+  "locator": "pp. 78–80"
  },
  "status": "ok",
  "zh": "圆额前奇白蚁"

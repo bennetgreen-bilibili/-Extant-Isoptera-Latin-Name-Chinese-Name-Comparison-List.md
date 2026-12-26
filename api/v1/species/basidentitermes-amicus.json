@@ -32,34 +32,42 @@
  "isTypeSpecies": false,
  "latin": "Basidentitermes amicus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
-    "fontanelle": [
-     "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。"
+    "antennae": [
+     "触角推测为 14 节（模式标本完整一侧呈 13 节但第 3 节特大似由第 3、4 节愈合）；"
     ],
-    "head": [
-     "上颚略长于头壳，作军刀状；"
+    "color": [
+     "头浅红褐色，侧缘大部平行、触角前方渐收窄，后缘圆钝；",
+     "胸与腹部淡色，具大量短毛。"
     ],
     "labrum": [
-     "上唇前缘在两侧角尖之间呈凸圆的弧形；"
+     "上唇大，侧缘弯曲，前缘两侧角尖锐，中央具适度隆凸的中叶、其上着生 3 对细刚毛；"
     ],
     "mandibles": [
-     "上颚略长于头壳，作军刀状；"
+     "上颚细长、暗色，左上颚内面近基部具一锐利缺刻；"
+    ],
+    "measurements": [
+     "体长 4.70 mm，头宽 1.46 mm，前胸背板宽 0.71 mm。"
+    ],
+    "pilosity": [
+     "上唇大，侧缘弯曲，前缘两侧角尖锐，中央具适度隆凸的中叶、其上着生 3 对细刚毛；"
+    ],
+    "pronotum": [
+     "前胸背板前缘微凹；"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁头前部不覆盖上颚基部；",
-   "Emerson（1928）的埃塞俄比亚兵蚁检索表即以此与 Fastigitermes 分开，后者头前部覆盖上颚基部。",
-   "本亚属已知地点很少，分布（Map 20）因而难以说明。"
+   "兵蚁体型小于 B. malelaensis，头浅红褐色，额区急斜，额腺孔大而周缘具毛，上唇前缘具尖角及微凸中叶（生 3 对细刚毛），左上颚内面近基部具锐缺刻，侧面观喉颏不向下突出。"
   ],
   "genus": "basidentitermes",
   "latin": "Basidentitermes amicus",
   "source": {
-   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-   "id": "S0075",
-   "locator": "p. 419（兵蚁检索表）"
+   "citation": "Harris, W. V. 1936. A list of the termites of Tanganyika Territory, with descriptions of two new species. Bulletin of Entomological Research 27(3): 361–368.",
+   "id": "S2201",
+   "locator": "pp. 367–368, Fig. 3"
   },
   "status": "ok",
   "zh": "友善基齿白蚁"

@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "杆白蚁科（Stylotermitidae）科属确认性状",
     "en": "Stylotermitidae — Diagnostic Characters",
-    "es": "Stylotermitidae — Caracteres diagnósticos"
+    "es": "Stylotermitidae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận họ/chi họ Stylotermitidae",
+    "fr": "Stylotermitidae — Caractères diagnostiques",
+    "pt": "Stylotermitidae — Caracteres diagnósticos da família/gênero",
+    "de": "Stylotermitidae — Bestätigungsmerkmale auf Familien- und Gattungsebene",
+    "ja": "ハシラシロアリ科（Stylotermitidae）科属確認形質",
+    "ar": "فصيلة Stylotermitidae — الصفات التشخيصية للفصيلة والجنس",
+    "hi": "Stylotermitidae कुल के कुल-वंश पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -13,35 +20,70 @@
       "caste": "soldier",
       "zh-CN": "足与尾须",
       "en": "Legs & cerci",
-      "es": "Patas y cercos"
+      "es": "Patas y cercos",
+      "vi": "Chân và lông đuôi",
+      "fr": "Pattes et cerques",
+      "pt": "Pernas e cercos",
+      "de": "Beine und Cerci",
+      "ja": "脚と尾須",
+      "ar": "الأرجل والقرون الشرجية",
+      "hi": "पैर व पुच्छलूम"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -54,14 +96,28 @@
       "label": {
         "zh-CN": "跗节节数",
         "en": "Tarsal segments",
-        "es": "Segmentos tarsales"
+        "es": "Segmentos tarsales",
+        "vi": "Số đốt bàn chân",
+        "fr": "Nombre d'articles tarsaux",
+        "pt": "Número de segmentos tarsais",
+        "de": "Anzahl der Tarsenglieder",
+        "ja": "跗節の節数",
+        "ar": "عدد عقل الرسغ",
+        "hi": "टार्सस खंडों की संख्या"
       },
       "states": [
         {
           "id": "3_segmented",
           "zh-CN": "3 节（现存白蚁中极罕见）",
           "en": "3-segmented (rare among extant termites)",
-          "es": "3 segmentos (muy raro en termitas)"
+          "es": "3 segmentos (muy raro en termitas)",
+          "vi": "3 đốt (rất hiếm gặp ở mối hiện sinh)",
+          "fr": "3 articles (extrêmement rare parmi les termites actuels)",
+          "pt": "3 segmentos (extremamente raro entre as térmitas viventes)",
+          "de": "3 Glieder (bei rezenten Termiten äußerst selten)",
+          "ja": "3 節（現生シロアリ中で極めて希少）",
+          "ar": "3 عقل (نادر جداً بين النمل الأبيض الحي)",
+          "hi": "3 खंड (जीवित दीमकों में अत्यंत दुर्लभ)"
         }
       ]
     },
@@ -74,14 +130,28 @@
       "label": {
         "zh-CN": "上颚与上唇",
         "en": "Mandibles & labrum",
-        "es": "Mandíbulas y labro"
+        "es": "Mandíbulas y labro",
+        "vi": "Hàm trên và môi trên",
+        "fr": "Mandibules et labre",
+        "pt": "Mandíbulas e labro",
+        "de": "Mandibeln und Labrum",
+        "ja": "大顎と上唇",
+        "ar": "الفكوك العلوية والشفة العليا",
+        "hi": "मैन्डिबल व लेब्रम"
       },
       "states": [
         {
           "id": "saber_1_2_blunt_semicircular",
           "zh-CN": "上颚军刀状粗强、内缘中下 1–2 小钝齿；上唇半圆无透明端",
           "en": "Robust saber mandibles with 1–2 blunt teeth; semicircular labrum",
-          "es": "Mandíbulas en sable con 1–2 dientes romos; labro semicircular"
+          "es": "Mandíbulas en sable con 1–2 dientes romos; labro semicircular",
+          "vi": "Hàm trên hình kiếm cong khỏe, giữa – dưới bờ trong có 1–2 răng tù nhỏ; môi trên bán nguyệt không mút trong suốt",
+          "fr": "Mandibules en sabre robustes, 1–2 petites dents obtuses vers le milieu/bas du bord interne ; labre semi-circulaire sans bordure hyaline",
+          "pt": "Mandíbulas em sabre robustas com 1–2 pequenos dentes rombudos na porção médio-inferior da margem interna; labro semicircular sem ápice hialino",
+          "de": "Mandibeln säbelförmig und kräftig mit 1–2 kleinen stumpfen Zähnen im mittleren bis unteren Innenrand; Labrum halbkreisförmig ohne hyaline Spitze",
+          "ja": "大顎はサーベル状で太く強く内縁中下に 1–2 個の小鈍歯；上唇は半円形で透明な先端を欠く",
+          "ar": "الفكوك سيفية قوية غليظة بـ 1–2 سن كليلة صغيرة أسفل منتصف الحافة الداخلية؛ الشفة العليا نصف دائرية بلا طرف شفاف",
+          "hi": "मैन्डिबल तलवारनुमा व मजबूत, भीतरी किनारे के मध्य-निचले भाग में 1–2 छोटे भोथरे दांत; लेब्रम अर्धवृत्ताकार व पारदर्शी सिरा-रहित"
         }
       ]
     },
@@ -94,14 +164,28 @@
       "label": {
         "zh-CN": "胫节端距式与尾须",
         "en": "Tibial spurs & cerci",
-        "es": "Espolones tibiales y cercos"
+        "es": "Espolones tibiales y cercos",
+        "vi": "Công thức cựa đỉnh ống chân và lông đuôi",
+        "fr": "Formule des éperons tibiaux et cerques",
+        "pt": "Fórmula de esporões tibiais e cercos",
+        "de": "Tibienspornformel und Cerci",
+        "ja": "脛節端距式と尾須",
+        "ar": "صيغة الأشواك الطرفية والقرون الشرجية",
+        "hi": "टिबिया शीर्ष काँटा सूत्र व पुच्छलूम"
       },
       "states": [
         {
           "id": "3_2_2_cerci_2",
           "zh-CN": "端距 3:2:2，尾须 2 节，无刺突",
           "en": "Spurs 3:2:2, 2-segmented cerci, styli absent",
-          "es": "Espolones 3:2:2, cercos 2 seg., sin estilos"
+          "es": "Espolones 3:2:2, cercos 2 seg., sin estilos",
+          "vi": "Cựa đỉnh 3:2:2, lông đuôi 2 đốt, không có gai nhô",
+          "fr": "Formule des éperons 3:2:2, cerques de 2 articles, sans styli",
+          "pt": "Fórmula 3:2:2, cercos com 2 segmentos, sem estilos",
+          "de": "Spornformel 3:2:2, Cerci 2-gliedrig, ohne Styli",
+          "ja": "端距式 3:2:2、尾須 2 節、尾突起なし",
+          "ar": "الأشواك الطرفية 3:2:2، القرون الشرجية من عقلتين، والأشواك الذيلية (Styli) غائبة",
+          "hi": "शीर्ष काँटा सूत्र 3:2:2, पुच्छलूम 2 खंड, काँटा-रहित"
         }
       ]
     },
@@ -115,7 +199,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -128,7 +219,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -140,14 +238,28 @@
       "label": {
         "zh-CN": "工蚁跗节节数与距式",
         "en": "Worker tarsal segments & spurs",
-        "es": "Tarsos y espolones de la obrera"
+        "es": "Tarsos y espolones de la obrera",
+        "vi": "Số đốt bàn chân và công thức cựa mối thợ",
+        "fr": "Nombre d'articles tarsaux et formule des éperons de l'ouvrier",
+        "pt": "Número de segmentos tarsais e fórmula de esporões do operário",
+        "de": "Tarsengliederzahl und Spornformel des Arbeiters",
+        "ja": "職蟻の跗節節数と端距式",
+        "ar": "عدد عقل الرسغ وصيغة الأشواك الطرفية للعامل",
+        "hi": "श्रमिक के टार्सस खंड व काँटा सूत्र"
       },
       "states": [
         {
           "id": "tarsi_3_spurs_322",
           "zh-CN": "跗节 3 节（本科独有），端距式 3:2:2，前胸背板扁平窄于头",
           "en": "3-segmented tarsi (diagnostic for family), 3:2:2 spurs, flat pronotum",
-          "es": "Tarsos de 3 segmentos (diagnóstico), 3:2:2, pronoto plano"
+          "es": "Tarsos de 3 segmentos (diagnóstico), 3:2:2, pronoto plano",
+          "vi": "Bàn chân 3 đốt (độc nhất họ này), cựa đỉnh 3:2:2, mảnh lưng ngực trước dẹt hẹp hơn đầu",
+          "fr": "Tarses de 3 articles (diagnostique pour la famille), formule des éperons 3:2:2, pronotum plat plus étroit que la tête",
+          "pt": "Tarsos com 3 segmentos (exclusivo da família), fórmula 3:2:2, pronoto plano mais estreito que a cabeça",
+          "de": "Tarsen 3-gliedrig (familiendiagnostisch), Tibienspornformel 3:2:2, Pronotum flach und schmaler als der Kopf",
+          "ja": "跗節 3 節（本科特有）、端距式 3:2:2、前胸背板は扁平で頭部より狭い",
+          "ar": "الرسغ من 3 عقل (صفة تشخيصية فريدة للفصيلة)، الأشواك الطرفية 3:2:2، ظهر الصدر الأمامي مسطّح أضيق من الرأس",
+          "hi": "टार्सस 3-खंडीय (केवल इसी कुल में), शीर्ष काँटा सूत्र 3:2:2, प्रोनोटम चपटा व सिर से संकरा"
         }
       ]
     }

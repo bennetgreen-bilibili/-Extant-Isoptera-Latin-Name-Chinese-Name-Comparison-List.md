@@ -31,7 +31,26 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes mediocris",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "体长3.5 mm，头连上颚长1.65 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes mediocris",
+  "source": {
+   "citation": "Sjöstedt Y. 1911. Termitidae novae a Cl. Dom. Maurice de Rothschild ex Aethiopia reportatae. Entomologisk Tidskrift 32(3–4): 171–172.",
+   "id": "S2110",
+   "locator": "p. 171"
+  },
+  "status": "ok",
+  "zh": "温和土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-mediocris/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Wasmann's (1911) description of material from Morumballe, Mozambique.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Major soldier: total length 9 mm, head with mandibles 5.5 mm; antennae 18-segmented; longitudinal frontal keel present as in nominate O. monodon, pigmented eye-spot absent. Minor soldier as in the nominate subspecies."
+    },
+    {
+      "label": "Worker",
+      "text": "Length 5 mm, antennae 19-segmented, otherwise as in the nominate subspecies."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Separated from nominate O. monodon monodon by having 18-segmented antennae in the major soldier and 19-segmented antennae in the worker (versus 17- and 18-segmented, respectively, in the nominate form)."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Collected at Morumballe, Zambezi (1900 m elevation). One colony nested under a piece of wood beside a colony of the ant Strumigenys lujae; a second colony tunneled through a masonry floor to feed on a straw mat indoors, producing characteristic audible tapping noises and hosting the termitophilous staphylinid beetle Paederus termitophilus."
+    }
+  ]
+}

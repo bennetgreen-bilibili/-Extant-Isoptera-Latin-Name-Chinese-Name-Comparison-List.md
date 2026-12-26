@@ -1,0 +1,17 @@
+{
+  "note": "Établi d'après Hernández-Teixidor et al. (2024).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "La description originale (Grassé, 1938) distinguait des soldats majeurs et mineurs ; les analyses morphométriques modernes (Hernández-Teixidor et al., 2024) montrent que la taille des soldats au sein de la colonie n'est pas bimodale, mais présente un polymorphisme de taille continu des plus grands aux plus petits individus."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Complexe de termites de bois sec endémique des îles Canaries ; les analyses d'ADN mitochondrial révèlent deux lignées cryptiques profondément divergentes (Clade A et Clade B), sans différences morphologiques ni morphométriques significatives entre les deux chez les soldats comme chez les ailés."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Fore le bois mort de diverses plantes ligneuses, le plus souvent Rumex lunaria (Polygonaceae) et Erica arborea (Ericaceae). Les deux lignées cryptiques présentent une différenciation altitudinale : Clade A se concentre aux altitudes moyennes (200–400 m) et Clade B à plus haute altitude (700–1000 m)."
+    }
+  ]
+}

@@ -23,6 +23,7 @@ type_locality: "Democratic Republic of the Congo: Mukimbungu"
 distribution_zh: "刚果民主共和国、加纳、科特迪瓦、乌干达"
 distribution_en: "Democratic Republic of the Congo, Ghana, Ivory Coast, Uganda"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

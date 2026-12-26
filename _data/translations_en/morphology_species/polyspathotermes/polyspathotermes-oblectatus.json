@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Josens & Deligne (2019) (as Cubitermes oblectatus).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Sole species of the oblectatus enteric valve pattern group defined by Josens & Deligne (2019). Distinguished from the six-spatulate sulcifrons group by having only three sclerotized spatulae on primary cushions PC3, PC4, and PC5, giving the enteric valve bilateral symmetry."
+    },
+    {
+      "label": "Worker",
+      "text": "Enteric valve with PC3, PC4, and PC5 ending downstream in protruding yellow-to-brown sclerotized spatulae: PC4 spatula symmetric with two right angles, whereas PC3 and PC5 spatulae end in acute angles pointing toward PC4; PC3 and PC5 bear crests higher than wide, PC4 bears a lower crest. PC1 consists of an upstream spiny section (25–31% of length), a middle section with 18–23 lateral supporting bristles per side (37–39%), and a bristly section with 140–160 curved soft bristles (32–36%). PC4 spatula (15–21% of length) bears 15–20 very short tooth-like spines per side. Secondary cushions generally 2–3 times wider than primary cushions."
+    },
+    {
+      "label": "Soldier",
+      "text": "Enteric valve retains the three spatulae on PC3, PC4, and PC5, but they are weakly developed with blunt downstream ends; secondary cushions wider than primary cushions, widest in the upstream fourth or third."
+    }
+  ]
+}

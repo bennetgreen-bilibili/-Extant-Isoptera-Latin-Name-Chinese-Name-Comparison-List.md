@@ -1,0 +1,17 @@
+{
+  "note": "Elaborado a partir de Hernández-Teixidor et al. (2024).",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "La descripción original (Grassé, 1938) distinguía entre soldados mayores y menores; análisis morfométricos modernos (Hernández-Teixidor et al., 2024) demuestran que el tamaño de los soldados dentro de la colonia no es bimodal, sino que presenta un polimorfismo de tamaño continuo desde los individuos mayores hasta los menores."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Complejo de termitas de madera seca endémico de las islas Canarias; los análisis de ADN mitocondrial revelan dos linajes crípticos profundamente divergentes (Clade A y Clade B), sin diferencias morfológicas ni morfométricas significativas distinguibles entre ambos ni en soldados ni en alados."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Barrena madera muerta de diversas plantas leñosas, principalmente Rumex lunaria (Polygonaceae) y Erica arborea (Ericaceae). Ambos linajes crípticos muestran diferenciación altitudinal: Clade A se concentra en altitudes medias (200–400 m) y Clade B en altitudes mayores (700–1000 m)."
+    }
+  ]
+}

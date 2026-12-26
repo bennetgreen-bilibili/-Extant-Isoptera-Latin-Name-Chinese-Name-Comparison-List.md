@@ -32,39 +32,42 @@
  "isTypeSpecies": true,
  "latin": "Tuberculitermes bycanistes",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
-    "head": [
-     "头后缘两侧各有一近齿状突起；",
-     "上颚与头壳等长，直，末端钩状弯转。"
+    "antennae": [
+     "后下角伸出尖齿状突起，触角窝上部伸出长角状突起；",
+     "触角 13 节，第 1 节与后 2 节之和等长。"
+    ],
+    "color": [
+     "头淡黄色，短矩形，背观角圆，触角后明显收窄；",
+     "上唇淡黄，窄长矩形，端角具小突。",
+     "上颚与头等长，细直，端部钩弯，红黑色。"
     ],
     "labrum": [
-     "上唇远长于宽；"
+     "上唇淡黄，窄长矩形，端角具小突。"
     ],
     "mandibles": [
-     "上颚与头壳等长，直，末端钩状弯转。"
-    ]
-   },
-   "worker": {
-    "mandibles": [
-     "有翅成虫—工蚁的右上颚第二缘齿消失；"
+     "上颚与头等长，细直，端部钩弯，红黑色。"
     ],
-    "wings": [
-     "有翅成虫—工蚁的右上颚第二缘齿消失；"
+    "measurements": [
+     "体长（不连上颚）3.8–4 mm，头连上颚长 2.7 mm，头长（至额角尖）1.4 mm，上颚长 1.2–1.4 mm，头宽 1 mm。"
+    ],
+    "pilosity": [
+     "额部上方整体伸成一斜向上、前端平截的额角，其下缘密生细毛。"
+    ],
+    "pronotum": [
+     "前胸背板小，前叶大且直立无凹缺。"
     ]
    }
   },
-  "diagnosis": [
-   "兵蚁头前部延伸成大而显著的鼻状突，头呈长方形；",
-   "Proboscitermes 头两侧圆。"
-  ],
+  "diagnosis": [],
   "genus": "tuberculitermes",
   "latin": "Tuberculitermes bycanistes",
   "source": {
-   "citation": "Holmgren, N. 1912. Termitenstudien 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4).",
-   "id": "S0033",
-   "locator": "p. 108（Untergattungen 检索表 ee 项）"
+   "citation": "Sjöstedt, Y. 1905. Über eine Termitensammlung aus Kongo und anderen Teilen von Afrika. Arkiv för Zoologi, 2(16): 1–20.",
+   "id": "S2113",
+   "locator": "pp. 14–15, Eutermes bycanistes"
   },
   "status": "ok",
   "zh": "噪犀鸟小瘤白蚁"

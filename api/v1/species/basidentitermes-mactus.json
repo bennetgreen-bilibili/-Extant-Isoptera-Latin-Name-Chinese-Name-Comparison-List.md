@@ -32,34 +32,48 @@
  "isTypeSpecies": false,
  "latin": "Basidentitermes mactus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
-    "fontanelle": [
-     "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。"
+    "color": [
+     "头锈色至赭锈色。"
     ],
     "head": [
-     "上颚略长于头壳，作军刀状；"
+     "头黄褐色、略长于宽，后角圆钝，两侧近平行微凸，向前微收窄，上颚短于头宽约 1/3、渐细且端部略外展，亚颏向下宽凸突出，触角 14 节（第 2 节略长于第 3 节，第 3 节长于第 4 节约 1/3），前胸背板前叶中央略凹，前足胫节内侧具 4–6 根短粗端刺。"
     ],
-    "labrum": [
-     "上唇前缘在两侧角尖之间呈凸圆的弧形；"
+    "legs": [
+     "头黄褐色、略长于宽，后角圆钝，两侧近平行微凸，向前微收窄，上颚短于头宽约 1/3、渐细且端部略外展，亚颏向下宽凸突出，触角 14 节（第 2 节略长于第 3 节，第 3 节长于第 4 节约 1/3），前胸背板前叶中央略凹，前足胫节内侧具 4–6 根短粗端刺。"
     ],
-    "mandibles": [
-     "上颚略长于头壳，作军刀状；"
+    "measurements": [
+     "大兵蚁（短颚型）：体长 4.2 mm，头长 1.59–1.69 mm，头宽 1.30–1.57 mm，上颚长 0.84–1.10 mm，触角长 1.69 mm，后足胫节长 1.04 mm；",
+     "小兵蚁（长颚型）：体长 4.2 mm，头长 1.34 mm，头宽 1.27 mm，上颚长 1.26 mm（近等于头宽、更细长），触角 14 节（长 1.30 mm），后足胫节长 1.04 mm；",
+     "小兵蚁（短颚型）：头长 1.55 mm，头宽 1.24 mm，上颚长 0.84 mm，较长颚型更短粗。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "唇基强隆，触角 14 节，第 2 节长于第 3 节，第 5 节略长于第 4 节；"
+    ],
+    "color": [
+     "体草黄色，头乳淡褐色，腹因肠内容物呈灰色。"
+    ],
+    "measurements": [
+     "体长 4 mm，头长 0.78 mm，头宽 0.85 mm，触角长 1.20 mm，后足胫节长 0.85 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前叶缘无缺刻。"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁头前部不覆盖上颚基部；",
-   "Emerson（1928）的埃塞俄比亚兵蚁检索表即以此与 Fastigitermes 分开，后者头前部覆盖上颚基部。",
-   "本亚属已知地点很少，分布（Map 20）因而难以说明。"
+   "兵蚁高度多型，具大兵蚁（短颚型）与小兵蚁（含长颚型与短颚型），体型小于 B. aurivillii，兵蚁与工蚁触角均为 14 节。"
   ],
   "genus": "basidentitermes",
   "latin": "Basidentitermes mactus",
   "source": {
-   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-   "id": "S0075",
-   "locator": "p. 419（兵蚁检索表）"
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+   "id": "S0534",
+   "locator": "pp. 119–121, Fig. LXX"
   },
   "status": "ok",
   "zh": "荣耀基齿白蚁"

@@ -1,10 +1,46 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "背面观整体淡赭黄色，额区、前胸背板及中胸背板中区极淡赭黄色；",
+    "复眼近黑色，单眼白色。"
+   ],
+   "eyes": [
+    "头顶赭黄色，复眼至枕部间两侧略加深；",
+    "复眼近黑色，单眼白色。",
+    "复眼大而不突出。"
+   ],
+   "head": [
+    "头顶赭黄色，复眼至枕部间两侧略加深；",
+    "头背面观卵圆形，蜕裂线（Y 形缝）清晰（尤以后支及分叉处明显），额区 V 形斑极淡；",
+    "前胸背板与含眼头宽等宽，前缘中等均匀内凹，侧缘微外凸，后缘微凹；"
+   ],
+   "pilosity": [
+    "背板边缘具较长刚毛，中区散布较短刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板与含眼头宽等宽，前缘中等均匀内凹，侧缘微外凸，后缘微凹；",
+    "多数个体前胸背板无明显 T 形斑或仅极淡。"
+   ]
+  },
+  "soldier": {
+   "head": [
+    "具堆砂白蚁属典型的截头型（phragmotic）防卫头壳，用于堵塞坑道口。"
+   ],
+   "measurements": [
+    "头长（含额缘突）1.19–1.41 mm（均值约 1.34 mm），头长至上颚尖 1.37–1.59 mm（均值约 1.48 mm）。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "cryptotermes",
  "latin": "Cryptotermes bracketti",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Scheffrahn R.H., Křeček J., Chase J.A., Maharajh B., Mangold J.R. 2006. Taxonomy, biogeography, and notes on termites (Isoptera: Kalotermitidae, Rhinotermitidae, Termitidae) of the Bahamas and Turks and Caicos Islands. Annals of the Entomological Society of America 99(3): 463–486.",
+  "id": "S1129",
+  "locator": "pp. 463–486"
+ },
+ "status": "ok",
  "zh": "布拉克特堆砂白蚁"
 }

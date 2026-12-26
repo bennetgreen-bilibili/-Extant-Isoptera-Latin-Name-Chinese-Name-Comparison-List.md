@@ -26,6 +26,7 @@ type_locality: "Yemen: Socotra: Homil: Khor Garieh"
 distribution_zh: "中东/阿拉伯半岛"
 distribution_en: "Middle East / Arabian Peninsula"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

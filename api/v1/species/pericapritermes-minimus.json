@@ -31,7 +31,31 @@
  },
  "isTypeSpecies": false,
  "latin": "Pericapritermes minimus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 13 节，为属内唯一具 13 节触角的种。"
+    ],
+    "mandibles": [
+     "具近扭白蚁属典型的粗壮厚实不对称弹击式上颚（端部无钩、左上颚中部强弯）、前缘近直的上唇与微小点状囟；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "在近扭白蚁属（Pericapritermes）已知物种中，兵蚁触角通常为 14 节，唯独本种兵蚁具 13 节触角（Krishna 1968 将喀麦隆产 P. amplignathus Harris, 1956 归为本种次定同物异名）。"
+  ],
+  "genus": "pericapritermes",
+  "latin": "Pericapritermes minimus",
+  "source": {
+   "citation": "Krishna, K. 1968. Phylogeny and generic reclassification of the Capritermes complex (Isoptera, Termitidae, Termitinae). Bulletin of the American Museum of Natural History, 138(5): 261–323.",
+   "id": "S0746",
+   "locator": "pp. 293–294"
+  },
+  "status": "ok",
+  "zh": "最小近扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pericapritermes-minimus/",
  "rank": "species",
  "subspecies": [],

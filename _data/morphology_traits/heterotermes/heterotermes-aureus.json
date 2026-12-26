@@ -1,66 +1,32 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "alate": {
-   "antennae": [
-    "触角一般 15–19 节；",
-    "触角一般 18 节（偶 17）；"
-   ],
-   "eyes": [
-    "复眼小而平；",
-    "单眼位于头前方、眼前；",
-    "复眼平，眼前方有小单眼。"
-   ],
-   "head": [
-    "头近卵形，前部窄于后部；",
-    "单眼位于头前方、眼前；",
-    "种级（H. paradoxus）：头略伸长、具数百根毛；"
-   ],
-   "pronotum": [
-    "前胸背板伸长、窄于头。",
-    "前胸背板伸长、中等宽；"
-   ]
-  },
   "soldier": {
-   "antennae": [
-    "触角 13–18 节。",
-    "触角一般 13 节；"
-   ],
    "head": [
-    "头长而窄、呈矩形；"
+    "大型种，头壳极少毛；"
    ],
    "labrum": [
-    "上唇短至中等，约为上颚长的一半；",
-    "上唇伸长、端部尖锐；"
+    "上唇细长具尖端但无细针状突。"
    ],
    "mandibles": [
-    "上唇短至中等，约为上颚长的一半；",
-    "上颚剑形，端部微弯；",
-    "左上颚基部具一齿及若干锯齿；",
-    "右上颚基部无齿与锯齿；",
-    "上颚端部微弯。"
+    "上颚略粗，端部明显内弯；"
    ],
    "measurements": [
-    "头长而窄、呈矩形；"
-   ],
-   "postmentum": [
-    "后颏略窄、无毛；"
-   ],
-   "pronotum": [
-    "前胸背板短而窄，约具 50 根毛；"
+    "量度（mm，Table 41）：至上颚侧基部头长 1.50，头最大宽 0.90，头指数（宽/长）0.60，上颚长（自上髁基至尖端）1.00，头-上颚长指数 0.72，后颏最小中长 1.00、最大宽 0.40、腰宽 0.20，前胸背板最大长 0.48、最大宽 0.70，前胸背板指数（长/宽）0.60，前胸背板-头宽指数 0.88。"
    ]
   }
  },
  "diagnosis": [
-  "本属以如下组合与其他鼻白蚁亚科成员相区别：兵蚁头长而窄、呈矩形，上颚剑形、端部微弯，左上颚基部具一齿及若干锯齿，右上颚基部无齿也无锯齿；",
-  "有翅成虫头近卵形、前部窄于后部，单眼位于头前方、复眼之前，触角一般 15–19 节，前胸背板伸长而窄于头。"
+  "在 Maiti (2006) 世界异白蚁属兵蚁检索表中，本种为大型种（头长 1.50 mm、头宽 0.90 mm），头壳毛极稀疏；",
+  "上颚较粗壮、端部明显内弯；",
+  "上唇细长且端部尖锐，但不具细针状尖突（与上唇宽钝的 H. sulcatus 区分）。"
  ],
  "genus": "heterotermes",
  "latin": "Heterotermes aureus",
  "source": {
-  "citation": "Roisin, Y.; Bourguignon, T. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys 148: 55–103. https://doi.org/10.3897/zookeys.148.1826",
-  "id": "S0038",
-  "locator": "Genus Heterotermes: Diagnosis; species accounts of H. vagus and H. paradoxus"
+  "citation": "Maiti, P.K. 2006. A taxonomic monograph on the world species of termites of the family Rhinotermitidae (Isoptera: Insecta). Memoirs of the Zoological Survey of India, 20(4): i–vii + 1–272.",
+  "id": "S0720",
+  "locator": "pp. 109–110, 142 (Key & Table 41, Fig. 54A)"
  },
  "status": "ok",
  "zh": "金黄异白蚁"

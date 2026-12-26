@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la redescription de Sjöstedt (1900) des spécimens types de Gerstäcker et les notes complémentaires de Wasmann (1911) ; ailé inconnu.",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Soldat majeur : tête jaune rougeâtre (parfois plus sombre), rectangulaire-ovale, presque sans rétrécissement vers l'avant, dos faiblement convexe, lisse et brillant ; partie antérieure du front légèrement aplatie, portant 1 crête longitudinale saillante et obtusément arrondie, et 1 dépression ponctiforme nette de chaque côté entre la crête et l'alvéole antennaire ; mandibules d'environ la moitié de la longueur céphalique, robustes, incurvées à l'apex, légèrement recourbées vers le haut en vue latérale, chacune portant 1 petite dent nette vers le milieu du bord interne ; labre linguiforme, portant peu de soies ; antennes de 17 articles, article basal le plus grand et, comme l'article 2 plus petit, cylindrique, article 3 plus court que les articles adjacents, articles médians légèrement plus grands ; pronotum assez grand, légèrement plus étroit que la tête ; corps blanc jaunâtre, à pilosité rougeâtre, pattes jaune pâle ; longueur du corps 10–11 mm. Soldat mineur ressemblant au soldat mineur d'Odontotermes badius."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Ouvrière majeure : corps blanc, tête jaune rougeâtre pâle ; antennes de 18 articles, article 4 nettement plus court que les articles adjacents ; longueur du corps 4 mm. Ouvrière mineure : tête plus petite, antennes de 17 articles (16 articles chez les jeunes individus dont les articles 3 et 4 ne sont pas encore complètement séparés)."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Le soldat majeur présente une crête longitudinale marquée sur le front, des antennes de 17 articles, et l'ouvrière majeure des antennes de 18 articles (ce qui la distingue d'O. monodon lujanus dont le soldat majeur a des antennes de 18 articles et l'ouvrière de 19 articles)."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "À Quilimane (Mozambique), trouvée dans un nid lâche et irrégulier à grandes chambres sous un tas de décombres ; à Sankuru (République démocratique du Congo), également observée dans des galeries de boue sous l'écorce."
+    }
+  ]
+}

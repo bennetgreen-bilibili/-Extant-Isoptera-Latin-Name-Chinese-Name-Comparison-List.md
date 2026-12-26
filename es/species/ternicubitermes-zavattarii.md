@@ -26,6 +26,7 @@ type_locality: "Ethiopia: Galla-Borana: Neghelli"
 distribution_zh: "埃塞俄比亚、肯尼亚、坦桑尼亚"
 distribution_en: "Ethiopia, Kenya, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

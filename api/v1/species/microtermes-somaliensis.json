@@ -52,7 +52,49 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes somaliensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角黄色、16 节，基节略长于第 2、3 节之和，第 2 节大于第 3 节，第 4 节最小，第 5、6 节近球形且等大，向外各节渐大，端节窄卵形、略长于亚端节。"
+    ],
+    "color": [
+     "头栗褐色、卵形、前端收窄，两眼间具小型隆起囟点；",
+     "唇基黄色、中度隆起、卵形，后缘弧形、前缘平截微凹，中央具黑线；",
+     "触角黄色、16 节，基节略长于第 2、3 节之和，第 2 节大于第 3 节，第 4 节最小，第 5、6 节近球形且等大，向外各节渐大，端节窄卵形、略长于亚端节。",
+     "翅酒精浸渍下透明、略带微黄，前缘脉褐黄色，中脉向亚前缘区发出甚多细支；",
+     "体与足浅黄白色，腹背略深。"
+    ],
+    "eyes": [
+     "复眼大、圆形、突出；",
+     "单眼宽卵形，仅隔窄隙近接复眼；"
+    ],
+    "head": [
+     "前胸背板浅黄色、与两眼间头宽等宽，圆角近方形至极短横卵形、宽略大于长，前叶小、后缘中央强烈凹刻；"
+    ],
+    "measurements": [
+     "量度：翅展 32 mm，连翅长 17.5 mm，前翅长 15 mm、宽 4 mm，体连头长 8 mm。"
+    ],
+    "pronotum": [
+     "前胸背板浅黄色、与两眼间头宽等宽，圆角近方形至极短横卵形、宽略大于长，前叶小、后缘中央强烈凹刻；"
+    ],
+    "wings": [
+     "翅酒精浸渍下透明、略带微黄，前缘脉褐黄色，中脉向亚前缘区发出甚多细支；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "microtermes",
+  "latin": "Microtermes somaliensis",
+  "source": {
+   "citation": "Sjöstedt, Y. 1912. Neue Termiten aus Tripolis, Ober-Ägypten, Abessinien, Erithrea, dem Galla- und Somalilande. Arkiv för Zoologi 7(27): 1–17.",
+   "id": "S0540",
+   "locator": "pp. 15–16"
+  },
+  "status": "ok",
+  "zh": "索马里小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-somaliensis/",
  "rank": "species",
  "subspecies": [],

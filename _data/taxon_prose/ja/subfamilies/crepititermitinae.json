@@ -1,0 +1,9 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/crepititermitinae.png\" alt=\"Crepititermes verruculosus イボヒビキシロアリ\" loading=\"lazy\">\n  <figcaption><i>Crepititermes verruculosus</i> イボヒビキシロアリ · 出典 <a href=\"https://doi.org/10.1038/s41467-024-51028-y\">Hellemans et al. 2024, Nat Commun 15:6724</a>（補足資料）· <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh\">CC BY-NC-ND 4.0</a></figcaption>\n</figure>",
+  "paragraphs": [
+    "Crepititermitinae 亜科は Hellemans、Engel および Bourguignon により 2024 年に設立され(21)、模式属は Crepititermes Emerson, 1925、亜科名は模式属名（ラテン語 crepitus、破裂音）に由来する。本目録には 1 属 1 種を収録する。",
+    "1 属 1 種のみを含むため、その特徴がすなわち亜科の特徴である。唯一の種は南アメリカに分布する：ブラジル、コロンビア、フランス領ギアナ、ガイアナ、ボリビア、エクアドル、パラグアイ、ペルーおよびトリニダード・トバゴ。食性は腐植質（土壌）食性。兵蟻の頭部はほぼ長方形で額は扁平、上唇端縁は凹み側角は鋭利、大顎は対称弾き顎（symmetrical snapping mandibles）。その職蟻は外敵防御に自己爆発(21)（autothysis）を行い、攪乱されると胸腹部境界の体背が破裂して粘性の腸内容物を露出し外敵を防ぐ。後腸 P3 に盲嚢を具え砂嚢に柱状帯を具えるなどの特徴は Cubitermitinae と近縁群の中間にあり、高等シロアリの早期分枝の代表群の 1 つである。",
+    "Rocha & Cuezzo (2015)(45) は本種の職蟻消化管の形態と原位ループ様式を初めて体系的に記載した。有翅成虫はかつて Emerson (1925) によりガイアナ Kartabo の正模式標本に基づいて記載された（Crepititermes verruculosus の正模式標本は成虫である）。Roonwal & Verma (1980)(46) はさらに翅面の微細彫刻を記載した。フランス領ギアナ Petit Saut 個体群の職蟻腸内メタゲノムにも配列解読記録があり（Mikaelyan et al., 2015）(47)、土生高等シロアリの腸内共生細菌を研究する材料を提供している。",
+    "生態機能上、Crepititermes verruculosus は第 III–IV 摂食群の腐植質・土壌食性群に属し（Donovan et al., 2001）、南米の熱帯雨林およびサバンナ（アマゾン〜セラード）の表層土壌や倒木下に広く隠蔽的に生息し、また他の新熱帯区シロアリの蟻塚内に寄居客（inquiline）としてしばしば生息し、湿潤熱帯土壌の有機物分解に参与する。防御上、本種は兵蟻と職蟻の 2 セットの特化戦略を併せ持つ：兵蟻は細長い対称弾き撃ち大顎を互いに押し当てて弾性位置エネルギーを蓄え、解放時に冴えた破裂音（属名 Crepititermes はここに由来）を発し、狭い坑道内で侵入者を弾き撃退し、職蟻の自己破裂防御と相補的に機能する。2024 年の系統発生ゲノミクス改訂により、多系統であった従来の Termitinae 亜科から単型亜科として独立させられた（Hellemans et al., 2024）。"
+  ]
+}

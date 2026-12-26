@@ -1,10 +1,23 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "measurements": [
+    "据 Ghesini 等（2024）对地中海欧美散白蚁各亚种的形态测量比较，科西嘉亚种兵蚁头长均值为 1.86 ± 0.05 mm，显著长于西西里亚种（均值约 1.72 mm）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "分布于科西嘉岛与撒丁岛的岛屿亚种；",
+  "与西西里亚种（R. l. siculus）相比，兵蚁头部及后足胫节明显更长，在有翅成虫前胸背板宽、眼径与触角节数及线粒体基因序列上亦清晰分化。"
+ ],
  "genus": "reticulitermes",
  "latin": "Reticulitermes lucifugus corsicus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ghesini S., Luchetti A., Marini M. 2024. Molecular and morphometrical characterization of Sicilian Reticulitermes termites (Blattodea, Termitoidae, Rhinotermitidae) with the description of a new subspecies. Bulletin of Insectology 77(1): 31–38.",
+  "id": "S2167",
+  "locator": "pp. 31–38"
+ },
+ "status": "ok",
  "zh": "科西嘉亚种"
 }

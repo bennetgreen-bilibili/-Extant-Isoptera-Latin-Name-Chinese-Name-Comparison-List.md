@@ -1,0 +1,17 @@
+{
+  "note": "Compilado según la descripción original de Das & Choudhury (2020).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "La diferencia principal frente a la subespecie nominal M. labioangulatus labioangulatus es que el soldado de esta subespecie presenta mandíbulas más cortas que la mitad de la longitud de la cabeza sin mandíbulas (en la nominal son mayores que la mitad), además de diferir en las proporciones antenales: en el soldado el 2.º artejo es ligeramente más largo que el 4.º, y el 4.º casi igual o ligeramente más largo que el 5.º (en la nominal el 4.º es claramente más largo que el 5.º); en el obrero el 5.º artejo es más largo o casi igual al 4.º."
+    },
+    {
+      "label": "Soldado",
+      "text": "Antenas de 13 artejos, 2.º ligeramente más largo que el 4.º, 4.º casi igual o ligeramente más largo que el 5.º; longitud mandibular menor que la mitad de la longitud cefálica sin mandíbulas; postmento claviforme (club-shaped) con leve estrechamiento tras el centro; pronoto en silla de montar. Medidas: longitud cefálica (HL) 1.90–2.15 mm, anchura cefálica (HW) 1.10–1.20 mm, longitud mandibular (ML) 0.95–1.05 mm, longitud del pronoto (PL) 0.55–0.60 mm y anchura (PW) 0.90–0.95 mm, longitud del postmento (PoL) 1.45–1.60 mm y anchura (PoW) 0.45–0.50 mm."
+    },
+    {
+      "label": "Obrero",
+      "text": "Antenas de 13 artejos, 5.º artejo más largo o casi igual al 4.º; pronoto en silla de montar con escotadura clara en el borde anterior y leve concavidad en el posterior."
+    }
+  ]
+}

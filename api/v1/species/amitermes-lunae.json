@@ -32,16 +32,26 @@
  "isTypeSpecies": false,
  "latin": "Amitermes lunae",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
+    "antennae": [
+     "触角 15 节；"
+    ],
+    "color": [
+     "头壳顶面头腺上方淡黄色；"
+    ],
     "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "量度（mm，正模 / 副模）：最大头宽 1.09 / 1.07，最大头长（后缘至左上颚髁）1.33 / 1.33，最大头高（后颏至头顶）0.86 / 0.84，左上颚最大长 0.80 / 0.79，前胸背板最大宽 0.72 / 0.69，前胸背板最大长 0.35 / 0.35，后足胫节长 0.99 / 0.94。"
     ],
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚镰刀状，内缘具明显缘齿。"
+    ],
+    "measurements": [
+     "量度（mm，正模 / 副模）：最大头宽 1.09 / 1.07，最大头长（后缘至左上颚髁）1.33 / 1.33，最大头高（后颏至头顶）0.86 / 0.84，左上颚最大长 0.80 / 0.79，前胸背板最大宽 0.72 / 0.69，前胸背板最大长 0.35 / 0.35，后足胫节长 0.99 / 0.94。"
+    ],
+    "wings": [
+     "有翅成虫未知。"
     ]
    }
   },
@@ -49,9 +59,9 @@
   "genus": "amitermes",
   "latin": "Amitermes lunae",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Scheffrahn R. H. & Huchet J.-B. 2010. A new termite species (Isoptera: Termitidae: Termitinae: Amitermes) and first record of a subterranean termite from the coastal desert of South America. Zootaxa 2328(1): 65–68.",
+   "id": "S0577",
+   "locator": "pp. 65–68"
   },
   "status": "ok",
   "zh": "卢纳弓白蚁"

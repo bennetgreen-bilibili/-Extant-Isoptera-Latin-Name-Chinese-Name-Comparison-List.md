@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Azevedo, Dambros & Morais (2019).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Unlike D. inusitatus, soldiers are not dimorphic; postmentum bears a blunt spine-like protuberance; worker gizzard bears a spine."
+    },
+    {
+      "label": "Soldier",
+      "text": "Monomorphic. Asymmetric snapping mandibles with two anterolateral spines near the mandibular base above the condyle; asymmetrical labrum; spine-like protuberance with a blunt apex on the postmentum; tibial spur formula 3:2:2. Measurements (mm): head length with projection 2.07–2.51 (mean 2.32), without projection 1.53–2.00 (mean 1.86), head height 0.76–0.89 (mean 0.84), pronotum width 0.56–0.66 (mean 0.63), hind tibia length 0.94–1.07 (mean 1.02)."
+    },
+    {
+      "label": "Worker",
+      "text": "Apical teeth distinctly larger than first marginal teeth; right mandible lacks second marginal tooth; left mandible lacks third marginal tooth and its molar tooth is separated from M1+2 by a small incision; gizzard with a spine. Measurements (mm): head length 0.98–1.10 (mean 1.05), head height 0.38–0.44 (mean 0.39), pronotum width 0.41–0.48 (mean 0.44), hind tibia length 0.80–0.85 (mean 0.82)."
+    },
+    {
+      "label": "Alate",
+      "text": "Measurements (mm): head length ~1.16, head height ~0.51, pronotum width ~0.90, hind tibia length ~1.25."
+    }
+  ]
+}

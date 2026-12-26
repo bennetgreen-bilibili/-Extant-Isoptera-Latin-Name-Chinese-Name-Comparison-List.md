@@ -27,7 +27,54 @@
  },
  "isTypeSpecies": false,
  "latin": "Reticulitermes hesperus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体圆柱形，深褐至近黑色；"
+    ],
+    "head": [
+     "前胸背板窄于含眼头宽，近方形至圆钝，后缘平直或微凹。"
+    ],
+    "measurements": [
+     "不含翅体长约 4.0–5.0 mm，含翅总长约 7.5–9.0 mm。"
+    ],
+    "pronotum": [
+     "前胸背板窄于含眼头宽，近方形至圆钝，后缘平直或微凹。"
+    ],
+    "wings": [
+     "翅细长半透明，呈淡灰褐色，前翅长约 6.0–7.5 mm，具散白蚁属典型的网状翅脉。"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "头壳细长呈长方形，骨化强烈，淡黄褐色；"
+    ],
+    "mandibles": [
+     "上颚细长，端部呈“S”形弯曲。"
+    ],
+    "measurements": [
+     "体长约 6.0–7.0 mm。",
+     "头长（不含上颚）约 1.30–1.50 mm，头宽约 0.90–1.10 mm。",
+     "前胸背板鞍状，明显窄于头宽（前胸背板宽约 0.60–0.75 mm），前缘具明显缺刻或凹入并略上翘。"
+    ],
+    "pronotum": [
+     "前胸背板鞍状，明显窄于头宽（前胸背板宽约 0.60–0.75 mm），前缘具明显缺刻或凹入并略上翘。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "reticulitermes",
+  "latin": "Reticulitermes hesperus",
+  "source": {
+   "citation": "Banks N., Snyder T.E. 1920. A revision of the Nearctic termites. Bulletin of the United States National Museum 108: 1–228 (pp. 50–51).",
+   "id": "S2169",
+   "locator": "pp. 50–51 (and PaDIL / UF-IFAS)"
+  },
+  "status": "ok",
+  "zh": "西部散白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/reticulitermes-hesperus/",
  "rank": "species",
  "subspecies": [],

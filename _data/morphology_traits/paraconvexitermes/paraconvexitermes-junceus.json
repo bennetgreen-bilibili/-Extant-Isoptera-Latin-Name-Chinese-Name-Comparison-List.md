@@ -1,27 +1,16 @@
 {
- "basis": "genus",
- "castes": {
-  "soldier": {
-   "antennae": [
-    "触角 11 节；"
-   ],
-   "head": [
-    "与 Sinqasapatermes 的差别在于刚毛式与兵蚁头壳形状。"
-   ],
-   "pilosity": [
-    "与 Sinqasapatermes 的差别在于刚毛式与兵蚁头壳形状。"
-   ]
-  },
-  "worker": {}
- },
- "diagnosis": [],
+ "basis": "species",
+ "castes": {},
+ "diagnosis": [
+  "原隶凸白蚁属（Convexitermes），由 Cancello & Noirot (2003) 根据工蚁消化道与兵蚁等比较特征连同 P. nigricornis 一并移入近凸白蚁属（Paraconvexitermes）。"
+ ],
  "genus": "paraconvexitermes",
  "latin": "Paraconvexitermes junceus",
  "source": {
-  "citation": "Cuezzo, C. & Nickle, D. A. 2011. A new genus and species of termites (Isoptera, Termitidae, Nasutitermitinae) from the rainforest of northern Peru. ZooKeys 159: 1–9.",
-  "id": "S0057",
-  "locator": "兵蚁、工蚁比较段"
+  "citation": "Cancello E. M. & Noirot C. 2003. Annales de la Société Entomologique de France 39(2): 187–193.",
+  "id": "S0428",
+  "locator": "Abstract"
  },
- "status": "ok",
+ "status": "no_source",
  "zh": "细长近凸白蚁"
 }

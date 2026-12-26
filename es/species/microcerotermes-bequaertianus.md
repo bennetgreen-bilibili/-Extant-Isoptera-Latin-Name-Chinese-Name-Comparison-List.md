@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Limumbashi"
 distribution_zh: "刚果民主共和国、科特迪瓦"
 distribution_en: "Democratic Republic of the Congo, Côte d'Ivoire"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

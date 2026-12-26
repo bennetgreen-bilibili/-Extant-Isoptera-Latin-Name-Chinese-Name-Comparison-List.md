@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Oshima (1920), originally described as Calotermes (Neotermes) lagunensis.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head reddish brown, anteclypeus yellowish white, labrum yellow, antennae amber-colored, mandibles black-brown (paler proximally), pronotum yellowish, abdomen milk-white; head sparingly pilose, abdominal tergites and sternites roughly covered with spiny hairs. Body length 9.00–11.00 mm; head length with mandibles 3.93–4.58 mm, without mandibles 2.67–3.20 mm, head width 2.13–2.40 mm. Head cylindrical, sides nearly straight and parallel, posterior border rounded, forehead gradually inclined anteriorly; rudimentary eyes and fontanelle absent; antennae 15-segmented, segment 1 cylindrical and very large, segment 2 shorter than 3, segment 4 equal to 2. Anteclypeus trapezoidal, nearly one-fourth as long as broad; postclypeus not separated from forehead; labrum tongue-shaped, slightly longer than broad. Mandibles stout with piercing incurved tip; right mandible with two subequal triangular teeth; left mandible with six teeth (apical two subequal and sharp, third exceedingly low, fourth molar-like with concave cutting surface, fifth broad and low, sixth triangular and sharp). Pronotum as broad as head (width 2.13–2.40 mm, length 1.00–1.13 mm), subreniform, anterior border nearly straight, posterior border obscurely bilobed, sides converging posteriorly."
+    },
+    {
+      "label": "Worker",
+      "text": "Pseudergate (termed worker in original text) with yellowish head and milk-white thorax and abdomen; abdominal tergites with two transverse series of spiny hairs. Body length 10.00 mm, head width 2.00 mm, pronotum width 2.06 mm. Head spherical, anterolateral corners of postclypeus brown; antennae 15-segmented, segment 2 nearly as long as 3, segment 4 ring-shaped and about half as long as 3. Pronotum nearly as broad as head, quadrilateral, anterior and posterior borders nearly straight, lateral borders slightly convex and not converging posteriorly."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Type series collected on 7 March 1917 in an old palm stub at Paete, Laguna Province, Luzon, Philippines."
+    }
+  ]
+}

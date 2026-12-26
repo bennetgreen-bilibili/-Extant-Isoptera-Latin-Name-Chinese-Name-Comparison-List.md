@@ -26,6 +26,7 @@ type_locality: "India: Kerala"
 distribution_zh: "印度（喀拉拉）"
 distribution_en: "India (Kerala)"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "No agrupamento morfológico da válvula entérica do antigo gênero Cubitermes de Josens & Deligne (2019), esta espécie é incluída no grupo de válvula entérica oculatus (atualmente pertencente ao gênero Nitiditermes). Esse grupo apresenta válvula entérica de tipo básico (com ausência secundária de projeções em forma de pá), caracterizada por um primeiro coxim primário (PC1) extremamente longo conferindo marcada simetria bilateral e alto índice de dominância de PC1, além de coxins secundários esguios no operário; reúne pequenas espécies das savanas da África Ocidental."
+    },
+    {
+      "label": "Alado",
+      "text": "Caracteres do alado no grupo: pequeno porte (comprimento cefálico IHdL 0.97–1.05 mm, largura cefálica IHdW 1.30–1.48 mm), olhos compostos fortemente salientes (IEyW 0.14–0.23 mm, IEyW/IHdW 0.095–0.13), baixo índice de distância mínima olho–ocelo (IEyOcD/IOcD 0.24–0.35) e pequeno índice de distância dente apical–marginal da mandíbula esquerda (IMlAmD/IMlmmD 0.91–1.01)."
+    },
+    {
+      "label": "Soldado",
+      "text": "Caracteres do soldado no grupo: pequeno porte e cabeça curta (comprimento cefálico SHdL 1.57–2.05 mm, SHdL/SHdW 1.09–1.28); válvula entérica de tipo básico sem pás, contorno nítido dos coxins primários exceto na extremidade proximal, PC1 muito mais longo que os demais coxins primários (SVP1-Pre > 1.25, índice de simetria bilateral SVP1-Bil 1.33–1.88) e frequentemente muito alargado do quarto proximal até o meio; coxins secundários não mais largos que os primários."
+    },
+    {
+      "label": "Operário",
+      "text": "Caracteres do operário no grupo: pequeno porte (largura cefálica WHdW 0.93–1.17 mm, comprimento da metatíbia WT3L 0.93–1.16 mm); válvula entérica de tipo básico com simetria bilateral, coxins primários aproximadamente triangulares (mais largos próximos à extremidade proximal e estreitando-se distalmente), PC1 muito mais longo e frequentemente mais largo que os demais coxins primários (WVP1-Pre > 1.30), composto por zona proximal de espinhos grossos (40%–66%), zona média de espinhos finos (10%–27%, 5–8 cerdas de suporte lateral por lado) e zona distal de cerdas (22%–38%, com 30–50 cerdas); extremidade proximal dos coxins secundários não mais larga que os primários (alto índice de alongamento), e SC12 e SC61 situados de cada lado de PC1 frequentemente fracos ou ausentes."
+    }
+  ]
+}

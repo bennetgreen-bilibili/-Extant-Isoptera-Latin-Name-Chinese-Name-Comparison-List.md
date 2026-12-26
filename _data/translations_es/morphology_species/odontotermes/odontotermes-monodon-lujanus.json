@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir del relato de Wasmann (1911) sobre especímenes del área típica de Morumballe, Mozambique.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Soldado mayor: longitud del cuerpo 9 mm, longitud de la cabeza con mandíbulas 5.5 mm; antenas de 18 artejos; presenta la misma cresta longitudinal frontal que la subespecie nominotípica y carece igualmente de manchas oculares pigmentadas. Soldado menor igual a la subespecie nominotípica."
+    },
+    {
+      "label": "Obrero",
+      "text": "Longitud del cuerpo 5 mm, antenas de 19 artejos; los demás caracteres iguales a la subespecie nominotípica."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Se distingue de la subespecie nominotípica (soldado mayor con antenas de 17 artejos, obrera mayor con antenas de 18 artejos) por presentar antenas de 18 artejos en el soldado mayor y de 19 artejos en la obrera."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Recolectada en Morumballe, cuenca del río Zambeze, a 1900 m de altitud. Se observaron dos colonias: una anidaba bajo un trozo de madera (junto a la hormiga Strumigenys lujae); la otra construía galerías a través de un suelo de ladrillo para invadir esteras interiores y alimentarse, produciendo ocasionalmente un característico sonido de golpeteo durante su actividad; en el interior del nido se encontró el estafilínido termitófilo Paederus termitophilus."
+    }
+  ]
+}

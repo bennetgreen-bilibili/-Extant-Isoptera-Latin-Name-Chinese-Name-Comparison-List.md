@@ -26,6 +26,7 @@ type_locality: "Tanzania: East Usambara: Mt. Daluni"
 distribution_zh: "刚果民主共和国、几内亚、肯尼亚、马拉维、坦桑尼亚"
 distribution_en: "Democratic Republic of the Congo, Guinea, Kenya, Malawi, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

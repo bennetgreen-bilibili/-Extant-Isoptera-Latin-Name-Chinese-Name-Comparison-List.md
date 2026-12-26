@@ -26,47 +26,59 @@
  },
  "latin": "Promirotermes holmgreni holmgreni",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
     "antennae": [
-     "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；"
+     "上颚长于头壳，触角 14 节，第 3 节长于第 2 节。"
     ],
     "color": [
-     "头黄色、向前强烈收窄、两侧近平直；",
-     "上颚长而细、黑色、适于弹跳；"
+     "体乳白色，头淡赭黄色，上颚黑色。"
     ],
     "head": [
-     "头黄色、向前强烈收窄、两侧近平直；",
-     "与 M. bellicosi（前胸背板前缘深裂）、M. gracilipes（更大、头侧不甚直）、M. holmgreni（额突更隆起、头侧不直）相区别。"
+     "上颚长于头壳，触角 14 节，第 3 节长于第 2 节。"
     ],
     "labrum": [
-     "上唇前缘凹、末端呈两尖；"
-    ],
-    "mandibles": [
-     "上颚长而细、黑色、适于弹跳；"
+     "上唇短，前缘具不同程度凹入，前角尖锐；"
     ],
     "measurements": [
-     "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；",
-     "量度（mm）：含颚头长 3.00–3.10、头宽 1.10–1.17、触角 2.20、前胸背板 0.27×0.55、后足胫节 1.27、左颚 1.77–1.84。"
+     "量度（模式标本，Silvestri 1912）：头宽 1.10 mm，上颚长 1.75 mm，触角长 2.08 mm，后足胫节长 1.10 mm。",
+     "奥洛克梅吉标本（Silvestri 1914）：头长 1.43 mm，头宽 1.10 mm，上颚长 1.76 mm；",
+     "拉各斯标本略大（头长 1.50 mm，头宽 1.24 mm，上颚长 1.76 mm）。"
+    ],
+    "pilosity": [
+     "额部在头腺开口上方形成极短的圆隆起并具少数刚毛；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 4、5 节近等长。"
+    ],
+    "color": [
+     "体乳白色，腹部因食物呈灰白色。"
+    ],
+    "head": [
+     "头圆，唇基显著隆凸。"
+    ],
+    "measurements": [
+     "体长 4 mm，头长 0.84 mm，后足胫节长约 0.89 mm。"
     ],
     "pronotum": [
-     "前胸背板前缘微凹。"
+     "前胸背板前叶上翘，前缘宽圆。"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁头向前显著收窄、两侧近直；",
-   "上唇前缘凹、末端呈两尖；",
-   "上颚长而细、黑色、适于弹跳（snapping）；",
-   "触角 14 节、第 3 节甚长。"
+   "Promirotermes 属模式种（指名亚种）。",
+   "与近缘种相比，兵蚁头型与较长的上颚具明显区分特征；",
+   "额部在头腺开口上方呈圆钝短隆起，前胸背板前叶上翘且前缘中央几乎不凹。"
   ],
   "genus": "promirotermes",
   "latin": "Promirotermes holmgreni holmgreni",
   "source": {
-   "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-   "id": "S0075",
-   "locator": "pp. 541–542"
+   "citation": "Silvestri F. 1912. Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thomè, Annobon, Principe e Fernando Poo. Annali del Museo Civico di Storia Naturale di Genova (3) 5 (45): 211–255.",
+   "id": "S0927",
+   "locator": "pp. 252–253"
   },
   "status": "ok",
   "zh": "指名亚种"

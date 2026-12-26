@@ -1,10 +1,41 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，总长约 1.60—1.85 mm，第 3 节长于第 2 节，第 2 节短于第 4 节，第 4 节短于第 5 节；"
+   ],
+   "measurements": [
+    "正常兵蚁头长连象鼻约 1.60—1.85 mm，象鼻长约 0.65—0.80 mm，头宽约 1.13—1.25 mm；",
+    "触角 13 节，总长约 1.60—1.85 mm，第 3 节长于第 2 节，第 2 节短于第 4 节，第 4 节短于第 5 节；"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形、前部翘起。"
+   ]
+  },
+  "worker": {
+   "measurements": [
+    "大工蚁头长至上颚 1.60—1.70 mm，触角长 1.85 mm，后足胫节长 1.60 mm；"
+   ],
+   "pilosity": [
+    "前胸背板马鞍形、前部抬起且前缘中央具缺刻，被刚毛与微毛。"
+   ],
+   "pronotum": [
+    "前胸背板马鞍形、前部抬起且前缘中央具缺刻，被刚毛与微毛。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁头长连象鼻 1.60—1.85 mm、鼻长 0.65—0.80 mm、头宽 1.13—1.25 mm，触角 13 节、长 1.60—1.85 mm，第 3 节长于第 2 节、第 2 节短于第 4 节、第 4 节短于第 5 节；",
+  "大工蚁头长至上颚 1.60—1.70 mm、触角长 1.85 mm、后足胫节长 1.60 mm。"
+ ],
  "genus": "nasutitermes",
  "latin": "Nasutitermes similis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ensaf, A., Betsch, J.-M., Garrouste, R. E., & Nel, A. 2003. New data on Nasutitermes from French Guiana (Isoptera: Termitidae: Nasutitermitinae). Annales de la Société entomologique de France (N.S.) 39(3): 239–245.",
+  "id": "S2137",
+  "locator": "pp. 239–245"
+ },
+ "status": "ok",
  "zh": "相似象白蚁"
 }

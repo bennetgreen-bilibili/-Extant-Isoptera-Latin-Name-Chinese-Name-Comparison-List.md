@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Holmgren (1906), originally described as Eutermes velox.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Dimorphic. Major soldier: head blackish brown with several long bristles, broadly dumbbell-shaped in dorsal view; nasus relatively short with ferruginous-yellow finely hairy apex; frontal profile with two concavities anterior to middle; antennae long, 14-segmented; legs very long. Body length 3.82 mm; head length 1.44 mm; maximum head width 0.67 mm; minimum width at constriction 0.57 mm; nasus length 0.45 mm. Minor soldier: similar in color and pilosity, but head does not widen appreciably anterior to the constriction; nasus, antennae, and legs relatively longer. Body length 3 mm; head length 1.26 mm; maximum head width 0.67 mm; width at constriction 0.49 mm; nasus length 0.45 mm."
+    },
+    {
+      "label": "Worker",
+      "text": "Body length 4 mm; head length 1.32 mm; head width 1.17 mm. Antennae 15-segmented, segment 2 slightly longer than 3, segments 3 and 4 equal."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Extremely rapid in movement. Reported by Holmgren (1906) as occurring with both soldier forms exclusively in dry areas."
+    }
+  ]
+}

@@ -1,33 +1,63 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
-   "antennae": [
-    "触角 14 节。"
-   ],
    "color": [
-    "头背面观近长方形、橙色；"
+    "额缘黑褐色。",
+    "触角淡黄色，14 节，基节粗大等于第 2–4 节之和，第 3、4 节等大，第 2 节略长。"
+   ],
+   "fontanelle": [
+    "头淡红黄色，短矩形，宽约等于自囟窝起的长度，两侧直，后缘微圆，前部最高。",
+    "额截平，具非常明显的囟，其下方有 2 条沟状凹陷通向上颚；"
    ],
    "head": [
-    "头背面观近长方形、橙色；"
+    "头淡红黄色，短矩形，宽约等于自囟窝起的长度，两侧直，后缘微圆，前部最高。",
+    "上颚与头长相等，细而微弯，基部内缘具 1 个大突（左侧三角尖锐、右侧圆钝），右侧上方另有 1 枚极小齿。",
+    "前胸背板小，宽为头宽之半，前缘无缺口。"
    ],
    "labrum": [
-    "上唇顶端分叉；"
+    "上唇深叉状，两支略斜伸。"
+   ],
+   "mandibles": [
+    "额截平，具非常明显的囟，其下方有 2 条沟状凹陷通向上颚；",
+    "上颚与头长相等，细而微弯，基部内缘具 1 个大突（左侧三角尖锐、右侧圆钝），右侧上方另有 1 枚极小齿。"
+   ],
+   "measurements": [
+    "量度：体长 5 mm，头连上颚长 1.5 mm，头宽 0.65–0.70 mm。"
+   ],
+   "postmentum": [
+    "后颏带状等宽，中部形成侧面观三角形、正面观方形的明显向下突起。"
+   ],
+   "pronotum": [
+    "前胸背板小，宽为头宽之半，前缘无缺口。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 3、4 节等长，第 2 节略长。"
+   ],
+   "color": [
+    "头小，短卵形，淡黄白色；",
+    "体因透过肠内容物呈黑灰色。"
+   ],
+   "measurements": [
+    "量度：体长 5 mm，头宽 0.9 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央无缺口，前叶大于后叶。"
    ]
   }
  },
  "diagnosis": [
-  "所观察的 3 种兵蚁头背面观近长方形、橙色；",
-  "上唇顶端分叉；",
-  "触角 14 节。",
-  "上述特征据多哥标本，非完整属征。"
+  "最初以 Eutermes lamanianus 描述。",
+  "兵蚁与 E. arboricola 近缘，但极易由后颏中部向下的三角形截端突起（正面观方形、暗边）及更尖锐的黑褐色上额缘加以区分。"
  ],
  "genus": "noditermes",
  "latin": "Noditermes lamanianus",
  "source": {
-  "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
-  "id": "S0845",
-  "locator": "p. 5, §3.3, Tables 4–6"
+  "citation": "Sjöstedt Y. 1905. Über eine Termitensammlung aus Kongo und anderen Teilen von Afrika. Arkiv för Zoologi 2(16): 1–20.",
+  "id": "S2113",
+  "locator": "pp. 15–17"
  },
  "status": "ok",
  "zh": "拉曼节白蚁"

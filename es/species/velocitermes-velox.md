@@ -26,6 +26,7 @@ type_locality: "Bolivia: La Paz: Mojos [14.5667S 68.8833W]"
 distribution_zh: "巴西、玻利维亚、秘鲁"
 distribution_en: "Brazil, Bolivia, Peru"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

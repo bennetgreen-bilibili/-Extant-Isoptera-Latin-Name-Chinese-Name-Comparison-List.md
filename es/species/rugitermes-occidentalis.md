@@ -23,6 +23,7 @@ type_locality: "Argentina: Tucumán: Santa Ana [ 27.4667S 65.6833W ]"
 distribution_zh: "巴西、阿根廷、乌拉圭"
 distribution_en: "Brazil, Argentina, Uruguay"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

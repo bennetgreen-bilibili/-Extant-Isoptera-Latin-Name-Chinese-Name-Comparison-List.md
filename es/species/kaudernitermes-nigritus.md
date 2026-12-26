@@ -28,6 +28,7 @@ distribution_en: "Madagascar, Seychelles"
 synonym_count: 1
 synonyms: "Eutermes nigrita rectirostris Wasmann, 1910: 127"
 synonym_localities: "Madagascar: St. Marie Island"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

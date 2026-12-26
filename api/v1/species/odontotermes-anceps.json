@@ -31,7 +31,26 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes anceps",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "体长8–9 mm，头连上颚长3.5–4 mm，头宽2–2.7 mm，上颚长1–1.4 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes anceps",
+  "source": {
+   "citation": "Sjöstedt Y. 1911. Termitidae novae a Cl. Dom. Maurice de Rothschild ex Aethiopia reportatae. Entomologisk Tidskrift 32(3–4): 171–172.",
+   "id": "S2110",
+   "locator": "p. 171"
+  },
+  "status": "ok",
+  "zh": "裂头土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-anceps/",
  "rank": "species",
  "subspecies": [],

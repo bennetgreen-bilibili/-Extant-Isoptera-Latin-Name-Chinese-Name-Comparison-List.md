@@ -26,6 +26,7 @@ type_locality: "Brasil: Minas Gerais: Montes Claros [16.72S 43.87W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

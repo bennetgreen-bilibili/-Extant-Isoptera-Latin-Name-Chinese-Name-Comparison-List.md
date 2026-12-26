@@ -32,16 +32,22 @@
  "isTypeSpecies": false,
  "latin": "Amitermes socotrensis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "soldier": {
-    "head": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+   "alate": {
+    "eyes": [
+     "复眼最大径 0.23–0.27 mm；",
+     "囟宽卵圆形、微凹或局部下陷，中心位于两复眼后缘连线之后，大小约与单眼相当。"
     ],
+    "measurements": [
+     "连复眼头宽 0.97–1.07 mm；",
+     "复眼最大径 0.23–0.27 mm；"
+    ]
+   },
+   "soldier": {
     "mandibles": [
-     "上颚弯曲、通常短于头长；",
-     "上颚基部起于头部前侧角附近、内缘光滑。"
+     "上颚长与上颚着生处头宽之比为 1.14–1.27；",
+     "上颚缘齿以远的内缘平直或微呈波状。"
     ]
    }
   },
@@ -49,9 +55,9 @@
   "genus": "amitermes",
   "latin": "Amitermes socotrensis",
   "source": {
-   "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-   "id": "S0101",
-   "locator": "couplets 23 & 25, pp. 10–11"
+   "citation": "Sands W. A. 1992. The termite genus Amitermes in Africa and the Middle East. Natural Resources Institute Bulletin 51.",
+   "id": "S2189",
+   "locator": "Amitermes socotrensis treatment"
   },
   "status": "ok",
   "zh": "索科特拉弓白蚁"

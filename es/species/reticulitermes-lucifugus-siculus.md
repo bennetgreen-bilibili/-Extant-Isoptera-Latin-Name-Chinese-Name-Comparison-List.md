@@ -24,6 +24,7 @@ parent_slug: "reticulitermes-lucifugus"
 author_year: "Ghesini, Luchetti & Marini, 2024"
 type_locality: "Italy: Sicily"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

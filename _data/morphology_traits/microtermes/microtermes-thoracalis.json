@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "microtermes",
  "latin": "Microtermes thoracalis",
- "source": {},
+ "source": {
+  "citation": "Sidahmed, O. A. A., Eldoush, K. O. A. M. & Taha, A. K. 2009. A Note on the Effect of Aqueous Filtrates of Argel Plant Parts (Solenostemma argel, Del Hyne) on the Mortality of Cotton Soil Termite (Microtermes thoracalis Sjost.) (Isoptera: Termitidae). University of Khartoum Journal of Agricultural Sciences 17(3).",
+  "id": "S2161",
+  "locator": "Abstract & text"
+ },
  "status": "no_source",
  "zh": "胸突小白蚁"
 }

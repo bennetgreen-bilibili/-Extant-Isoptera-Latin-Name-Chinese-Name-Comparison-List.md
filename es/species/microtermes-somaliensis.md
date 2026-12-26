@@ -26,6 +26,7 @@ type_locality: "Somalia: Bardera"
 distribution_zh: "东非、索马里"
 distribution_en: "East Africa, Somalia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

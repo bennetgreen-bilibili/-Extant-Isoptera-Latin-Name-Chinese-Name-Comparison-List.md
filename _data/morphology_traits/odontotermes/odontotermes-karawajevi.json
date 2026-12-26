@@ -1,10 +1,69 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角16节，第3节略短于第2节，第4节近等于第3节，第5节略短于第4节（第2:3:4:5节长比约为11:8:7:6）。"
+   ],
+   "color": [
+    "头褐黄色，上颚黑色，其余体部黄色；"
+   ],
+   "fontanelle": [
+    "囟不明显，具囟板。"
+   ],
+   "head": [
+    "头近长方形，向前仅极微收狭，长较宽多约0.28，背面强隆；"
+   ],
+   "labrum": [
+    "上唇相对较长，恰盖过上颚中齿，端呈钝尖。"
+   ],
+   "mandibles": [
+    "上唇相对较长，恰盖过上颚中齿，端呈钝尖。",
+    "上颚细长、极微弯曲；",
+    "左上颚于前三分之一处具一直角小齿，右上颚于同一水平具一退化齿痕。"
+   ],
+   "measurements": [
+    "体长5.0 mm，头连上颚长2.67 mm，头长（不含上颚）1.83 mm，头宽1.43 mm，前胸背板宽0.9 mm。"
+   ],
+   "pilosity": [
+    "头被毛稀疏，体被毛较密。"
+   ],
+   "pronotum": [
+    "前胸背板前缘无凹切。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角17节，第3节显著短于第2节并短于第4节，第5节略长于第3节而短于第4节。"
+   ],
+   "fontanelle": [
+    "头卵形，囟极明显且深陷，位于头中部之后；"
+   ],
+   "head": [
+    "体色同兵蚁，头部被毛较密。",
+    "头卵形，囟极明显且深陷，位于头中部之后；"
+   ],
+   "measurements": [
+    "体长3.5 mm，头宽1.23 mm，前胸背板宽0.63 mm。"
+   ],
+   "pilosity": [
+    "体色同兵蚁，头部被毛较密。"
+   ],
+   "pronotum": [
+    "前胸背板前缘凹切，后缘微凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "最接近 O. dives，但兵蚁体型较小，头更呈长方形，上颚更细长，上唇较短，触角16节。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes karawajevi",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "John O. 1925. Termiten von Ceylon, der Malayischen Halbinsel, Sumatra, Java und den Aru-Inseln. Treubia 6(3–4): 360–419.",
+  "id": "S2108",
+  "locator": "pp. 389–390"
+ },
+ "status": "ok",
  "zh": "卡拉瓦土白蚁"
 }

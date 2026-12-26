@@ -31,7 +31,47 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes balingtauagensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "象鼻细长，鼻基隆起长而显著，头在触角后方一定距离处微弱缢缩；",
+     "触角 12 节，长近头长（连鼻）的 3/4，第 2、3 节最短且近等长。"
+    ],
+    "color": [
+     "头烟黄色，象鼻较深、浅黄褐色，背板淡黄色、几丁质化很弱；"
+    ],
+    "head": [
+     "触角 12 节，长近头长（连鼻）的 3/4，第 2、3 节最短且近等长。",
+     "头宽/头长指数 0.93—1.00（典型 1.00），鼻/头长指数 0.60—0.70（典型 0.69），足伸长指数 0.85。"
+    ],
+    "mandibles": [
+     "上颚具长端部。"
+    ],
+    "measurements": [
+     "典型标本量度（吕宋黎刹省 Taytay）：头长连象鼻 1.32 mm，头长不连鼻 0.78 mm，象鼻长 0.54 mm，头后延量 0.27 mm，头高 0.53 mm，头宽 0.78 mm，前足胫节长 0.66 mm；",
+     "头宽/头长指数 0.93—1.00（典型 1.00），鼻/头长指数 0.60—0.70（典型 0.69），足伸长指数 0.85。"
+    ],
+    "wings": [
+     "有翅成虫未知。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "在菲律宾具锥形/针状象鼻的象白蚁中，以兵蚁触角后方具极微弱缢缩及上颚游离端部长为主要鉴别特征；",
+   "触角 12 节，头烟黄色，头长连象鼻 1.32 mm、头宽 0.78 mm、象鼻长 0.54 mm。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes balingtauagensis",
+  "source": {
+   "citation": "Light, S. F. & Wilson, F. J. 1936. The nasute termites of the Philippines. The Philippine Journal of Science 60(4): 461–520.",
+   "id": "S0549",
+   "locator": "pp. 505–506, fig. 19 (as Nasutitermes balintauacensis)"
+  },
+  "status": "ok",
+  "zh": "巴林他象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-balingtauagensis/",
  "rank": "species",
  "subspecies": [],

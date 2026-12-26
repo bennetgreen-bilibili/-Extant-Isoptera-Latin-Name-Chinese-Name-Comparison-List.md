@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from the soldier identification key and ecological records in Verma (1995), Fauna of Rajaji National Park.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head capsule rectangular with parallel lateral margins; tooth on left mandible large, inner margin of left mandible strongly hooked beyond the tooth. Head index (maximum head width / length to lateral base of mandible) high, 0.965; postmentum length 0.67 mm; postmentum index (width / length) 0.82."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Keyed alongside Odontotermes brunneus, from which it differs in its higher head index (0.965 vs. 0.75–0.87), shorter postmentum (0.67 mm vs. 0.95–1.2 mm), and higher postmentum width/length index (0.82 vs. 0.5–0.58)."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Recorded in Eucalyptus plantations in Mohand Forest, Saharanpur District, India, occurring in association with Odontotermes bhagwatii."
+    }
+  ]
+}

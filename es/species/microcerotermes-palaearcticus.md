@@ -26,6 +26,7 @@ type_locality: "Algeria: Laghouat"
 distribution_zh: "阿尔及利亚、摩洛哥、突尼斯"
 distribution_en: "Algeria, Morocco, Tunisia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

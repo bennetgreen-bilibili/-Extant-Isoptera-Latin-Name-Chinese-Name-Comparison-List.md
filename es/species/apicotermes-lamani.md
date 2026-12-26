@@ -26,6 +26,7 @@ type_locality: "Congo: Madzia-District, 55 km west of Brazzaville"
 distribution_zh: "安哥拉、刚果、刚果民主共和国、坦桑尼亚"
 distribution_en: "Angola, Congo, Democratic Republic of the Congo, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

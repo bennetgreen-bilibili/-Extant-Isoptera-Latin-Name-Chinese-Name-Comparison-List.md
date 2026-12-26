@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "尖白蚁亚科（Apicotermitinae）分属专业性状",
     "en": "Apicotermitinae — Generic Diagnostic Characters",
-    "es": "Apicotermitinae — Caracteres diagnósticos de géneros"
+    "es": "Apicotermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Apicotermitinae",
+    "fr": "Apicotermitinae — Caractères diagnostiques génériques",
+    "pt": "Apicotermitinae — Caracteres diagnósticos por gênero",
+    "de": "Apicotermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "アピコテルメス亜科（Apicotermitinae）属分類用専門形質",
+    "ar": "أسرة Apicotermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Apicotermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,35 +21,70 @@
       "caste": "worker",
       "zh-CN": "工蚁体态、前胫节与距式",
       "en": "Worker habitus, fore tibia & spurs",
-      "es": "Obrera: hábito, tibia anterior y espolones"
+      "es": "Obrera: hábito, tibia anterior y espolones",
+      "vi": "Hình thái mối thợ, ống chân trước và công thức cựa",
+      "fr": "Habitus, tibia antérieur et éperons de l'ouvrier",
+      "pt": "Habitus, tíbia anterior e esporões do operário",
+      "de": "Habitus, Vordertibien und Spornformel des Arbeiters",
+      "ja": "職蟻の体態・前脛節および端距式",
+      "ar": "هيئة العامل وساقه الأمامية وأشواكها",
+      "hi": "श्रमिक की शारीरिक बनावट, अग्र टिबिया व काँटा सूत्र"
     },
     {
       "id": "w_mandibles",
       "caste": "worker",
       "zh-CN": "工蚁上颚齿式",
       "en": "Worker mandibular dentition",
-      "es": "Dentición mandibular de la obrera"
+      "es": "Dentición mandibular de la obrera",
+      "vi": "Công thức răng hàm trên mối thợ",
+      "fr": "Dentition mandibulaire de l'ouvrier",
+      "pt": "Dentição mandibular do operário",
+      "de": "Mandibelbezahnung des Arbeiters",
+      "ja": "職蟻の大顎歯式",
+      "ar": "تسّنن الفكوك العلوية للعامل",
+      "hi": "श्रमिक के मैन्डिबल का दंत सूत्र"
     },
     {
       "id": "w_gut",
       "caste": "worker",
       "zh-CN": "工蚁消化道与肠瓣",
       "en": "Worker gut & enteric valve",
-      "es": "Intestino y válvula entérica de la obrera"
+      "es": "Intestino y válvula entérica de la obrera",
+      "vi": "Ống tiêu hóa và van ruột mối thợ",
+      "fr": "Tube digestif et valvule entérique de l'ouvrier",
+      "pt": "Trato digestivo e válvula entérica do operário",
+      "de": "Verdauungstrakt und Darmventil des Arbeiters",
+      "ja": "職蟻の消化管と腸弁",
+      "ar": "القناة الهضمية والصمام المعوي للعامل",
+      "hi": "श्रमिक की आहार नाल व आंत्र कपाट"
     },
     {
       "id": "s_caste",
       "caste": "soldier",
       "zh-CN": "兵蚁存在与头颚形态",
       "en": "Soldier presence, head & mandibles",
-      "es": "Presencia, cabeza y mandíbulas del soldado"
+      "es": "Presencia, cabeza y mandíbulas del soldado",
+      "vi": "Sự hiện diện của mối lính và hình thái đầu – hàm",
+      "fr": "Présence du soldat, tête et mandibules",
+      "pt": "Presença, cabeça e mandíbulas do soldado",
+      "de": "Vorkommen sowie Kopf- und Mandibelform des Soldaten",
+      "ja": "兵蟻の有無と頭顎形態",
+      "ar": "وجود الجندي وشكل الرأس والفكوك",
+      "hi": "सैनिक की उपस्थिति व सिर-मैन्डिबल आकारिकी"
     },
     {
       "id": "a_head",
       "caste": "alate",
       "zh-CN": "有翅成虫触角、单眼与翅",
       "en": "Alate antennae, ocelli & wings",
-      "es": "Antenas, ocelos y alas del alado"
+      "es": "Antenas, ocelos y alas del alado",
+      "vi": "Râu, mắt đơn và cánh mối cánh",
+      "fr": "Antennes, ocelles et ailes de l'ailé",
+      "pt": "Antenas, ocelos e asas do alado",
+      "de": "Fühler, Ocellen und Flügel des Geflügelten",
+      "ja": "有翅虫の触角・単眼および翅",
+      "ar": "قرون الاستشعار والعيون البسيطة وأجنحة المجنّح",
+      "hi": "पंखयुक्त वयस्क के ऐन्टेना, नेत्रक व पंख"
     }
   ],
   "characters": [
@@ -55,20 +97,41 @@
       "label": {
         "zh-CN": "同巢兵蚁有无",
         "en": "Soldier caste presence in colony",
-        "es": "Presencia de casta soldado"
+        "es": "Presencia de casta soldado",
+        "vi": "Sự hiện diện của mối lính trong tổ",
+        "fr": "Présence de la caste des soldats dans la colonie",
+        "pt": "Presença de soldados no mesmo ninho",
+        "de": "Vorkommen der Soldatenkaste im Nest",
+        "ja": "同巣内の兵蟻の有無",
+        "ar": "وجود طبقة الجنود في المستعمرة",
+        "hi": "एक ही घोंसले में सैनिक की उपस्थिति"
       },
       "states": [
         {
           "id": "soldierless",
           "zh-CN": "无兵蚁类群（仅有工蚁与有翅成虫）",
           "en": "Soldierless (worker & alate only)",
-          "es": "Sin soldados"
+          "es": "Sin soldados",
+          "vi": "Nhóm không có mối lính (chỉ có mối thợ và mối cánh)",
+          "fr": "Sans soldats (ouvriers et ailés uniquement)",
+          "pt": "Grupo sem soldados (apenas operários e alados)",
+          "de": "Soldatenlose Gruppe (nur Arbeiter und Geflügelte)",
+          "ja": "無兵蟻群（職蟻と有翅虫のみ）",
+          "ar": "مجموعات عديمة الجنود (عمال وأفراد مجنّحة فقط)",
+          "hi": "सैनिक-विहीन समूह (केवल श्रमिक व पंखयुक्त वयस्क)"
         },
         {
           "id": "soldiered",
           "zh-CN": "具兵蚁类群",
           "en": "Soldier caste present",
-          "es": "Con casta soldado"
+          "es": "Con casta soldado",
+          "vi": "Nhóm có mối lính",
+          "fr": "Caste des soldats présente",
+          "pt": "Grupo com soldados",
+          "de": "Gruppe mit Soldatenkaste",
+          "ja": "有兵蟻群",
+          "ar": "مجموعات ذات جنود",
+          "hi": "सैनिक-युक्त समूह"
         }
       ]
     },
@@ -81,32 +144,67 @@
       "label": {
         "zh-CN": "工蚁前足胫节形态",
         "en": "Worker fore tibia shape",
-        "es": "Forma de la tibia anterior"
+        "es": "Forma de la tibia anterior",
+        "vi": "Hình dạng ống chân trước mối thợ",
+        "fr": "Forme du tibia antérieur de l'ouvrier",
+        "pt": "Forma da tíbia anterior do operário",
+        "de": "Form der Vordertibie des Arbeiters",
+        "ja": "職蟻の前脚脛節の形態",
+        "ar": "شكل ساق الرجل الأمامية للعامل",
+        "hi": "श्रमिक के अग्र टिबिया का आकार"
       },
       "states": [
         {
           "id": "strongly_inflated",
           "zh-CN": "强烈或明显膨大（粗短掘土型）",
           "en": "Strongly / distinctly inflated",
-          "es": "Fuertemente engrosada"
+          "es": "Fuertemente engrosada",
+          "vi": "Phình mạnh hoặc phình rõ (kiểu đào đất ngắn khỏe)",
+          "fr": "Fortement ou nettement renflé (type fouisseur)",
+          "pt": "Forte ou nitidamente dilatada (fossorial robusta)",
+          "de": "Stark oder deutlich verdickt (kurz-kräftiger Grabtyp)",
+          "ja": "強くまたは明瞭に膨大（太短く掘土型）",
+          "ar": "منتفخة بشدة أو بوضوح (نمط حفّار قصير وغليظ)",
+          "hi": "अत्यधिक या स्पष्ट रूप से फूला हुआ (छोटा-मोटा खनन प्रकार)"
         },
         {
           "id": "moderately_inflated",
           "zh-CN": "中等或弱膨大",
           "en": "Moderately or weakly inflated",
-          "es": "Moderada o levemente engrosada"
+          "es": "Moderada o levemente engrosada",
+          "vi": "Phình vừa hoặc yếu",
+          "fr": "Modérément ou faiblement renflé",
+          "pt": "Moderada ou fracamente dilatada",
+          "de": "Mäßig oder schwach verdickt",
+          "ja": "中程度または弱く膨大",
+          "ar": "منتفخة بدرجة متوسطة أو ضعيفة",
+          "hi": "मध्यम या हल्का फूला हुआ"
         },
         {
           "id": "slender",
           "zh-CN": "细长、不膨大",
           "en": "Slender, not inflated",
-          "es": "Delgada, no engrosada"
+          "es": "Delgada, no engrosada",
+          "vi": "Mảnh dài, không phình",
+          "fr": "Fin et allongé, non renflé",
+          "pt": "Delgada, não dilatada",
+          "de": "Schlank, nicht verdickt",
+          "ja": "細長く、膨大しない",
+          "ar": "نحيلة، غير منتفخة",
+          "hi": "पतला-लंबा, बिना फूला"
         },
         {
           "id": "scooped",
           "zh-CN": "具长勺状凹槽",
           "en": "Long scooped excavation",
-          "es": "Excavación larga en cuchara"
+          "es": "Excavación larga en cuchara",
+          "vi": "Có rãnh lõm dài hình thìa",
+          "fr": "Avec une longue excavation en cuillère",
+          "pt": "Com longa escavação em colher",
+          "de": "Mit langer, löffelförmiger Vertiefung",
+          "ja": "長いスプーン状の凹溝をもつ",
+          "ar": "ذات أخدود طويل مغرفي الشكل",
+          "hi": "लंबी चम्मच जैसी खाँच वाला"
         }
       ]
     },
@@ -119,20 +217,41 @@
       "label": {
         "zh-CN": "工蚁胫节端距式",
         "en": "Worker tibial spur formula",
-        "es": "Fórmula de espolones tibiales"
+        "es": "Fórmula de espolones tibiales",
+        "vi": "Công thức cựa đỉnh ống chân mối thợ",
+        "fr": "Formule des éperons tibiaux de l'ouvrier",
+        "pt": "Fórmula de esporões tibiais do operário",
+        "de": "Tibienspornformel des Arbeiters",
+        "ja": "職蟻の脛節端距式",
+        "ar": "صيغة الأشواك الطرفية لساق العامل",
+        "hi": "श्रमिक का टिबिया शीर्ष काँटा सूत्र"
       },
       "states": [
         {
           "id": "2_2_2",
           "zh-CN": "2:2:2（前胫 2 端距）",
           "en": "2:2:2",
-          "es": "2:2:2"
+          "es": "2:2:2",
+          "vi": "2:2:2 (ống chân trước 2 cựa đỉnh)",
+          "fr": "2:2:2 (2 éperons au tibia antérieur)",
+          "pt": "2:2:2 (2 esporões apicais na tíbia anterior)",
+          "de": "2:2:2 (Vordertibie mit 2 Apikalspornen)",
+          "ja": "2:2:2（前脛節 2 端距）",
+          "ar": "2:2:2 (شوكَتان طرفيتان في الساق الأمامية)",
+          "hi": "2:2:2 (अग्र टिबिया पर 2 शीर्ष काँटे)"
         },
         {
           "id": "3_2_2",
           "zh-CN": "3:2:2（前胫 3 端距）",
           "en": "3:2:2",
-          "es": "3:2:2"
+          "es": "3:2:2",
+          "vi": "3:2:2 (ống chân trước 3 cựa đỉnh)",
+          "fr": "3:2:2 (3 éperons au tibia antérieur)",
+          "pt": "3:2:2 (3 esporões apicais na tíbia anterior)",
+          "de": "3:2:2 (Vordertibie mit 3 Apikalspornen)",
+          "ja": "3:2:2（前脛節 3 端距）",
+          "ar": "3:2:2 (3 أشواك طرفية في الساق الأمامية)",
+          "hi": "3:2:2 (अग्र टिबिया पर 3 शीर्ष काँटे)"
         }
       ]
     },
@@ -145,20 +264,41 @@
       "label": {
         "zh-CN": "工蚁上颚端齿长度",
         "en": "Worker mandible apical tooth length",
-        "es": "Longitud del diente apical mandibular"
+        "es": "Longitud del diente apical mandibular",
+        "vi": "Chiều dài răng đỉnh hàm trên mối thợ",
+        "fr": "Longueur de la dent apicale des mandibules de l'ouvrier",
+        "pt": "Comprimento do dente apical da mandíbula do operário",
+        "de": "Länge des Apikalzahns der Arbeitermandibel",
+        "ja": "職蟻の大顎端歯の長さ",
+        "ar": "طول السن الطرفي للفك العلوي للعامل",
+        "hi": "श्रमिक के मैन्डिबल के शीर्ष दांत की लंबाई"
       },
       "states": [
         {
           "id": "short",
           "zh-CN": "端齿短（短于或近等于第一缘齿）",
           "en": "Short (shorter than or subequal to M1+2)",
-          "es": "Corto (menor o subigual a M1+2)"
+          "es": "Corto (menor o subigual a M1+2)",
+          "vi": "Răng đỉnh ngắn (ngắn hơn hoặc gần bằng răng biên thứ 1)",
+          "fr": "Courte (plus courte ou subégale à la 1re dent marginale)",
+          "pt": "Curto (menor ou quase igual ao primeiro dente marginal)",
+          "de": "Kurz (kürzer als oder etwa so lang wie der erste Marginalzahn)",
+          "ja": "端歯が短い（第 1 縁歯より短いかほぼ等長）",
+          "ar": "قصير (أقصر من السن الهامشي الأول أو مساوٍ له تقريباً)",
+          "hi": "शीर्ष दांत छोटा (पहले उपांत दांत से छोटा या लगभग बराबर)"
         },
         {
           "id": "long",
           "zh-CN": "端齿长（明显长于第一缘齿）",
           "en": "Long (distinctly longer than M1+2)",
-          "es": "Largo (claramente mayor que M1+2)"
+          "es": "Largo (claramente mayor que M1+2)",
+          "vi": "Răng đỉnh dài (dài hơn rõ so với răng biên thứ 1)",
+          "fr": "Longue (nettement plus longue que la 1re dent marginale)",
+          "pt": "Longo (nitidamente maior que o primeiro dente marginal)",
+          "de": "Lang (deutlich länger als der erste Marginalzahn)",
+          "ja": "端歯が長い（第 1 縁歯より明瞭に長い）",
+          "ar": "طويل (أطول بوضوح من السن الهامشي الأول)",
+          "hi": "शीर्ष दांत लंबा (पहले उपांत दांत से स्पष्ट लंबा)"
         }
       ]
     },
@@ -171,20 +311,41 @@
       "label": {
         "zh-CN": "工蚁肠瓣（P2）刺与骨化",
         "en": "Worker enteric valve (P2) armature",
-        "es": "Armadura de la válvula entérica (P2)"
+        "es": "Armadura de la válvula entérica (P2)",
+        "vi": "Gai và mức độ kitin hóa van ruột (P2) mối thợ",
+        "fr": "Armature et sclérification de la valvule entérique (P2) de l'ouvrier",
+        "pt": "Espinhos e esclerotinização da válvula entérica (P2) do operário",
+        "de": "Bedornung und Sklerotisierung des Darmventils (P2) des Arbeiters",
+        "ja": "職蟻の腸弁（P2）の棘と硬化",
+        "ar": "تسليح الصمام المعوي (P2) للعامل وتصلّبه",
+        "hi": "श्रमिक के आंत्र कपाट (P2) के काँटे व दृढ़ीकरण"
       },
       "states": [
         {
           "id": "spiny_sclerotized",
           "zh-CN": "具明显棘刺、强骨化垫或锯齿鳞片",
           "en": "Distinctly spiny / strongly sclerotized",
-          "es": "Con espinas / fuertemente esclerotizada"
+          "es": "Con espinas / fuertemente esclerotizada",
+          "vi": "Có gai rõ, đệm kitin hóa mạnh hoặc vảy răng cưa",
+          "fr": "Nettement épineuse, coussinets fortement sclérifiés ou écailles dentelées",
+          "pt": "Com espinhos distintos, almofadas fortemente esclerotinizadas ou escamas serrilhadas",
+          "de": "Mit deutlichen Dornen, stark sklerotisierten Polstern oder gezähnten Schuppen",
+          "ja": "明瞭な棘刺、強硬化クッションまたは鋸歯状鱗片をもつ",
+          "ar": "مزود بأشواك واضحة أو وسائد قوية التصلّب أو حراشف مسنّنة",
+          "hi": "स्पष्ट काँटे, अत्यधिक दृढ़ीकृत गद्दियाँ या दाँतेदार शल्क युक्त"
         },
         {
           "id": "weak_or_unarmed",
           "zh-CN": "无刺或仅具弱鳞片 / 简单膜质",
           "en": "Unarmed or weak scales only",
-          "es": "Sin espinas o escamas débiles"
+          "es": "Sin espinas o escamas débiles",
+          "vi": "Không có gai hoặc chỉ có vảy yếu / màng đơn giản",
+          "fr": "Inerme ou seulement de faibles écailles / membraneuse simple",
+          "pt": "Sem espinhos ou apenas com escamas fracas / membrana simples",
+          "de": "Unbewehrt oder nur mit schwachen Schuppen / einfach membranös",
+          "ja": "棘がなく、弱い鱗片 / 単純な膜質のみ",
+          "ar": "عديم الأشواك أو ذو حراشف ضعيفة / غشائي بسيط فقط",
+          "hi": "काँटा-रहित या केवल कमजोर शल्क / सरल झिल्लीमय"
         }
       ]
     },
@@ -197,20 +358,41 @@
       "label": {
         "zh-CN": "工蚁中肠—后肠接合（混合段）",
         "en": "Worker mesenteron–proctodeum junction",
-        "es": "Unión mesenterio–proctodeo"
+        "es": "Unión mesenterio–proctodeo",
+        "vi": "Chỗ nối ruột giữa – ruột sau mối thợ (đoạn hỗn hợp)",
+        "fr": "Jonction mésentéron–proctodéum (segment mixte) de l'ouvrier",
+        "pt": "Junção intestino médio–posterior (segmento misto) do operário",
+        "de": "Übergang Mitteldarm–Enddarm (gemischtes Segment) des Arbeiters",
+        "ja": "職蟻の中腸—後腸接合部（混合節）",
+        "ar": "اتصال المعي المتوسط بالمعي الخلفي للعامل (القطعة المختلطة)",
+        "hi": "श्रमिक का मध्यांत्र–पश्चांत्र जोड़ (मिश्रित खंड)"
       },
       "states": [
         {
           "id": "simple_transverse",
           "zh-CN": "简单横直 / 无重叠（缺混合段）",
           "en": "Simple transverse / no overlap (no mixed segment)",
-          "es": "Simple transversal sin solapamiento"
+          "es": "Simple transversal sin solapamiento",
+          "vi": "Ngang thẳng đơn giản / không chồng lấn (thiếu đoạn hỗn hợp)",
+          "fr": "Simple et transversale / sans chevauchement (sans segment mixte)",
+          "pt": "Simples transversal / sem sobreposição (sem segmento misto)",
+          "de": "Einfach quer / ohne Überlappung (kein gemischtes Segment)",
+          "ja": "単純な横直 / 重なりなし（混合節を欠く）",
+          "ar": "بسيط مستعرض / دون تداخل (غياب القطعة المختلطة)",
+          "hi": "सरल अनुप्रस्थ-सीधा / बिना आच्छादन (मिश्रित खंड अनुपस्थित)"
         },
         {
           "id": "mixed_or_overlapping",
           "zh-CN": "具混合段或明显重叠",
           "en": "Mixed segment / distinct overlap present",
-          "es": "Con segmento mixto o solapamiento"
+          "es": "Con segmento mixto o solapamiento",
+          "vi": "Có đoạn hỗn hợp hoặc chồng lấn rõ rệt",
+          "fr": "Segment mixte ou chevauchement net présent",
+          "pt": "Com segmento misto ou sobreposição distinta",
+          "de": "Gemischtes Segment oder deutliche Überlappung vorhanden",
+          "ja": "混合節または明瞭な重なりをもつ",
+          "ar": "توجد قطعة مختلطة أو تداخل واضح",
+          "hi": "मिश्रित खंड या स्पष्ट आच्छादन युक्त"
         }
       ]
     },
@@ -224,7 +406,14 @@
       "label": {
         "zh-CN": "工蚁触角节数",
         "en": "Worker antennal segments",
-        "es": "Segmentos antenales de la obrera"
+        "es": "Segmentos antenales de la obrera",
+        "vi": "Số đốt râu mối thợ",
+        "fr": "Nombre d'articles antennaires de l'ouvrier",
+        "pt": "Número de segmentos antenais do operário",
+        "de": "Fühlergliederzahl des Arbeiters",
+        "ja": "職蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار العامل",
+        "hi": "श्रमिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -236,20 +425,41 @@
       "label": {
         "zh-CN": "兵蚁品级有无",
         "en": "Soldier caste",
-        "es": "Casta soldado"
+        "es": "Casta soldado",
+        "vi": "Sự hiện diện đẳng cấp mối lính",
+        "fr": "Présence de la caste des soldats",
+        "pt": "Presença da casta de soldados",
+        "de": "Soldatenkaste",
+        "ja": "兵蟻階級の有無",
+        "ar": "وجود طبقة الجنود",
+        "hi": "सैनिक जाति की उपस्थिति"
       },
       "states": [
         {
           "id": "present",
           "zh-CN": "具兵蚁",
           "en": "Present",
-          "es": "Presente"
+          "es": "Presente",
+          "vi": "Có mối lính",
+          "fr": "Soldats présents",
+          "pt": "Com soldados",
+          "de": "Vorhanden",
+          "ja": "兵蟻あり",
+          "ar": "الجنود موجودة",
+          "hi": "सैनिक उपस्थित"
         },
         {
           "id": "absent",
           "zh-CN": "无兵蚁（请切换「工蚁/拟工蚁」鉴定）",
           "en": "Absent (switch to Worker tab)",
-          "es": "Ausente (use pestaña Obrera)"
+          "es": "Ausente (use pestaña Obrera)",
+          "vi": "Không có mối lính (chuyển sang mục «Mối thợ/Giả mối thợ» để định loại)",
+          "fr": "Sans soldats (passer à l'onglet « Ouvrier / Pseudergate »)",
+          "pt": "Sem soldados (alterne para a aba «Operário/Pseudergate»)",
+          "de": "Fehlend (zur Bestimmung zum Reiter „Arbeiter/Pseudergaten“ wechseln)",
+          "ja": "兵蟻なし（「職蟻/擬職蟻」に切り替えて同定）",
+          "ar": "عديمة الجنود (يرجى التبديل إلى تبويب «العامل/العامل الكاذب»)",
+          "hi": "सैनिक अनुपस्थित (कृपया पहचान हेतु 'श्रमिक/छद्मश्रमिक' पर जाएँ)"
         }
       ]
     },
@@ -262,26 +472,54 @@
       "label": {
         "zh-CN": "兵蚁上颚内缘齿",
         "en": "Soldier mandibular teeth",
-        "es": "Dientes mandibulares del soldado"
+        "es": "Dientes mandibulares del soldado",
+        "vi": "Răng bờ trong hàm trên mối lính",
+        "fr": "Dents du bord interne des mandibules du soldat",
+        "pt": "Dentes na margem interna das mandíbulas do soldado",
+        "de": "Innenrandzähne der Soldatenmandibeln",
+        "ja": "兵蟻の大顎内縁歯",
+        "ar": "الأسنان الهامشية الداخلية للفك العلوي للجندي",
+        "hi": "सैनिक के मैन्डिबल के भीतरी किनारे के दांत"
       },
       "states": [
         {
           "id": "single_tooth",
           "zh-CN": "各具 1 枚明显齿",
           "en": "1 distinct tooth per mandible",
-          "es": "1 diente por mandíbula"
+          "es": "1 diente por mandíbula",
+          "vi": "Mỗi bên có 1 răng rõ",
+          "fr": "1 dent distincte par mandibule",
+          "pt": "1 dente distinto em cada mandíbula",
+          "de": "Jeweils 1 deutlicher Zahn",
+          "ja": "各々 1 枚の明瞭な歯をもつ",
+          "ar": "سن واحدة واضحة في كل فك",
+          "hi": "प्रत्येक पर 1 स्पष्ट दांत"
         },
         {
           "id": "multi_or_serrate",
           "zh-CN": "具 2 枚以上齿或锯齿",
           "en": "2+ teeth or serrate",
-          "es": "2+ dientes o aserradas"
+          "es": "2+ dientes o aserradas",
+          "vi": "Có 2 răng trở lên hoặc răng cưa",
+          "fr": "2 dents ou plus, ou dentelé",
+          "pt": "2 ou mais dentes ou serrilhado",
+          "de": "2 oder mehr Zähne oder gesägt",
+          "ja": "2 枚以上の歯または鋸歯をもつ",
+          "ar": "سِنّان فأكثر أو حافة مسنّنة",
+          "hi": "2 से अधिक दांत या आरी जैसे दांते"
         },
         {
           "id": "smooth_weak",
           "zh-CN": "光滑无齿或极弱小齿",
           "en": "Smooth or minute denticle",
-          "es": "Lisas o diente diminuto"
+          "es": "Lisas o diente diminuto",
+          "vi": "Nhẵn không răng hoặc răng cực yếu",
+          "fr": "Lisse sans dent ou denticule très faible",
+          "pt": "Lisa sem dentes ou dentículo mínimo",
+          "de": "Glatt ohne Zähne oder nur mit winzigem Zähnchen",
+          "ja": "平滑無歯または極めて弱い小歯",
+          "ar": "أملس دون أسنان أو سنين ضعيف جداً",
+          "hi": "चिकना दंतरहित या अत्यंत कमजोर छोटा दांत"
         }
       ]
     },
@@ -294,20 +532,41 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head shape",
-        "es": "Forma de la cabeza del soldado"
+        "es": "Forma de la cabeza del soldado",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "rectangular_elongate",
           "zh-CN": "长方形 / 圆筒形",
           "en": "Rectangular / cylindrical",
-          "es": "Rectangular / cilíndrica"
+          "es": "Rectangular / cilíndrica",
+          "vi": "Hình chữ nhật / hình trụ",
+          "fr": "Rectangulaire / cylindrique",
+          "pt": "Retangular / cilíndrica",
+          "de": "Rechteckig / zylindrisch",
+          "ja": "長方形 / 円筒形",
+          "ar": "مستطيل / أسطواني",
+          "hi": "आयताकार / बेलनाकार"
         },
         {
           "id": "ovoid_rounded",
           "zh-CN": "卵形 / 梨形 / 近圆",
           "en": "Ovoid / pear-shaped / rounded",
-          "es": "Ovoide / redondeada"
+          "es": "Ovoide / redondeada",
+          "vi": "Hình bầu dục / hình quả lê / gần tròn",
+          "fr": "Ovoïde / piriforme / presque ronde",
+          "pt": "Oval / piriforme / subcircular",
+          "de": "Eiförmig / birnenförmig / nahezu rund",
+          "ja": "卵形 / 梨形 / ほぼ円形",
+          "ar": "بيضاوي / كمثري / شبه دائري",
+          "hi": "अंडाकार / नाशपाती जैसा / लगभग गोलाकार"
         }
       ]
     },
@@ -321,7 +580,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -333,20 +599,41 @@
       "label": {
         "zh-CN": "有翅成虫单眼与复眼位置",
         "en": "Alate ocellus–eye distance",
-        "es": "Posición ocelo–ojo"
+        "es": "Posición ocelo–ojo",
+        "vi": "Vị trí mắt đơn và mắt kép mối cánh",
+        "fr": "Position des ocelles par rapport aux yeux composés chez l'ailé",
+        "pt": "Posição dos ocelos em relação aos olhos compostos do alado",
+        "de": "Lage von Ocellus und Komplexauge beim Geflügelten",
+        "ja": "有翅虫の単眼と複眼の位置",
+        "ar": "موضع العين البسيطة بالنسبة للعين المركبة في المجنّح",
+        "hi": "पंखयुक्त वयस्क में नेत्रक व संयुक्त नेत्र की स्थिति"
       },
       "states": [
         {
           "id": "touching_close",
           "zh-CN": "相接或极近复眼",
           "en": "Touching or very close to eye",
-          "es": "Tocando o muy cerca del ojo"
+          "es": "Tocando o muy cerca del ojo",
+          "vi": "Chạm hoặc rất gần mắt kép",
+          "fr": "Contigus ou très proches de l'œil",
+          "pt": "Em contato ou muito próximos ao olho composto",
+          "de": "Das Komplexauge berührend oder sehr nahe daran",
+          "ja": "複眼に接するか極めて近い",
+          "ar": "متلامسة أو قريبة جداً من العين المركبة",
+          "hi": "सटे हुए या संयुक्त नेत्र के अत्यंत निकट"
         },
         {
           "id": "separated",
           "zh-CN": "与复眼明显分离",
           "en": "Clearly separated from eye",
-          "es": "Claramente separado del ojo"
+          "es": "Claramente separado del ojo",
+          "vi": "Tách biệt rõ khỏi mắt kép",
+          "fr": "Nettement séparés de l'œil",
+          "pt": "Claramente separados do olho composto",
+          "de": "Deutlich vom Komplexauge getrennt",
+          "ja": "複眼から明瞭に離れる",
+          "ar": "مفصولة بوضوح عن العين المركبة",
+          "hi": "संयुक्त नेत्र से स्पष्ट रूप से पृथक"
         }
       ]
     },
@@ -360,7 +647,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     }
   ]

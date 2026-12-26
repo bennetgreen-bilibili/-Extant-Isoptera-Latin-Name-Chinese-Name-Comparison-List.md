@@ -1,10 +1,33 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "头壳较狭长，最宽处位于中部略后方并向前逐渐收窄；"
+   ],
+   "labrum": [
+    "上唇狭长，具长端侧毛（paraterminal setae），唇基毛长；"
+   ],
+   "mandibles": [
+    "右上颚内缘呈缓和弯曲状。"
+   ],
+   "postmentum": [
+    "后颏较宽（后颏指数 I > 0.3）。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "兵蚁上唇狭长且具长端侧毛，与黄胸散白蚁（R. flaviceps）近缘；",
+  "与台湾指名亚种相比，本种兵蚁头壳自中部略后方最宽处向前收窄，且右上颚内缘呈缓和弯曲而非平直仅端部内弯。",
+  "有翅成虫在原描述中未知。"
+ ],
  "genus": "reticulitermes",
  "latin": "Reticulitermes amamianus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Morimoto K. 1968. Termites of the genus Reticulitermes of Japan and Taiwan. Bulletin of the Government Forest Experiment Station 217: 43–73.",
+  "id": "S2163",
+  "locator": "pp. 66, 68–69 (as R. flaviceps amamianus)"
+ },
+ "status": "ok",
  "zh": "奄美散白蚁"
 }

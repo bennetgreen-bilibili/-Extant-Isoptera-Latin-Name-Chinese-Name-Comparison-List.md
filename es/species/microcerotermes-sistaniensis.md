@@ -26,6 +26,7 @@ type_locality: "Iran: Sistan: Zabol region: Zehak city: Shadi village"
 distribution_zh: "伊朗、锡斯坦-俾路支"
 distribution_en: "Iran, Sistan and Baluchestan"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

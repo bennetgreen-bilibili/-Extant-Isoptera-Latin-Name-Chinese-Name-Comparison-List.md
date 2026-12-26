@@ -1,42 +1,78 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "alate": {
+   "antennae": [
+    "触角第 2 节略长于第 3 节 2 倍，第 3、4 节近等长，第 5 节近第 4 节 2 倍长。"
+   ],
+   "color": [
+    "体栗色，头黑栗色，唇基浅栗色。"
+   ],
    "eyes": [
-    "头顶在单眼之间平缓均匀地凸起；",
-    "复眼较平、中等大小，距头下缘略小于其直径的三分之一。"
+    "复眼大而突出，单眼距复眼甚近；"
    ],
-   "fontanelle": [
-    "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-    "囟孔长形，位于头面短窄的凹窝内；"
+   "measurements": [
+    "蚁后体长 25 mm，腹宽 5 mm，头长 1.30 mm，头宽 1.16 mm，复眼纵径 0.45 mm，后足胫节长 1.56 mm；",
+    "蚁王体长 7 mm。"
    ],
-   "head": [
-    "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-    "头顶在单眼之间平缓均匀地凸起；"
+   "pronotum": [
+    "前胸背板后缘中央略凹，中、后胸背板后缘深凹且后角圆钝。"
    ]
   },
   "soldier": {
-   "fontanelle": [
-    "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+   "antennae": [
+    "触角 15 节，第 2 节近第 3 节 2 倍长，第 4 节微长于第 3 节，第 5 节略长于第 4 节；"
+   ],
+   "color": [
+    "体乳白色，头赭锈色至砖锈色，上颚黑色。"
+   ],
+   "head": [
+    "上颚略长于头宽，渐细、微弯、端尖；"
+   ],
+   "labrum": [
+    "上唇前缘宽而深凹，前角渐狭、端微尖；"
    ],
    "mandibles": [
-    "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+    "上颚略长于头宽，渐细、微弯、端尖；"
+   ],
+   "measurements": [
+    "体长 7 mm，头长 2.0 mm，头宽 1.56 mm，上颚长 1.82 mm，触角长 2.10 mm，后足胫节长 0.90 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前叶中央略凹；"
    ]
   },
   "worker": {
-   "mandibles": [
-    "上颚与 Cubitermes、Procubitermes、Noditermes、Lepidotermes、Mucrotermes 相似；",
-    "左上颚端部到第一缘齿末端的距离大于第一缘齿末端到第三缘齿末端的距离。"
+   "antennae": [
+    "触角 14 节，第 3 节具裸露基部分节且略长于第 4 节；"
+   ],
+   "color": [
+    "体草黄色，头乳黄白色，腹灰色。"
+   ],
+   "measurements": [
+    "体长 5 mm，头宽 1.15 mm，触角长 1.56 mm，后足胫节长 1.04 mm。",
+    "工蚁属组内特征：小型（头宽 WHdW 0.93–1.17 mm，后足胫节长 WT3L 0.93–1.16 mm）；"
+   ],
+   "pilosity": [
+    "肠瓣基本型、具双侧对称，主垫大致呈三角形（最宽处近上游端，向下游渐收窄），PC1 远长且常宽于其余主垫（WVP1-Pre > 1.30），由上游粗刺区（40%–66%）、中段细刺区（10%–27%，每侧 5–8 根侧支撑刚毛）及下游刚毛区（22%–38%，具 30–50 根刚毛）组成；"
+   ],
+   "pronotum": [
+    "前胸背板前叶圆钝无缺刻。"
    ]
   }
  },
- "diagnosis": [],
+ "diagnosis": [
+  "本种为 oculatus 肠瓣型组的模式代表种。",
+  "有翅成虫复眼大而显著突出（纵径 0.45 mm，种加词 oculatus 由此而来），兵蚁头向前略收窄，可与 N. curtatus 区分。",
+  "在 Josens & Deligne (2019) 对原 Cubitermes 属的肠瓣形态分组中，本种归入 oculatus 肠瓣型组（现隶属于净白蚁属 Nitiditermes）。",
+  "该组为基本型肠瓣（次生缺失铲状突），以极长的第一主垫（PC1）带来显著的双侧对称与高 PC1 优势指数、以及工蚁细长的次垫为鉴别要点，为西非稀树草原的小型种类。"
+ ],
  "genus": "nitiditermes",
  "latin": "Nitiditermes oculatus",
  "source": {
-  "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
-  "id": "S0100",
-  "locator": "pp. 3–4（Nitiditermes 有翅成虫）"
+  "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "pp. 103–105, Fig. LX"
  },
  "status": "ok",
  "zh": "眼显净白蚁"

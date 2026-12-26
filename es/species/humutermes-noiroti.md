@@ -26,6 +26,7 @@ type_locality: "Panama: Barro Colorado Island"
 distribution_zh: "新热带界"
 distribution_en: "Neotropics"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

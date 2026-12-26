@@ -27,7 +27,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Neotermes arthurimuelleri",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角褐黄色，16 节，第 1 节与第 2、3 节之和等长，第 2 节长于第 3 节（第 3 节明显最窄），第 4、5 节最短，其后各节迅速增大，第 13–15 节仅略短于第 1 节且端宽为基宽的 3 倍，第 16 节较短。"
+    ],
+    "color": [
+     "体暗栗褐色、具光泽，口器周缘较浅；",
+     "触角褐黄色，16 节，第 1 节与第 2、3 节之和等长，第 2 节长于第 3 节（第 3 节明显最窄），第 4、5 节最短，其后各节迅速增大，第 13–15 节仅略短于第 1 节且端宽为基宽的 3 倍，第 16 节较短。"
+    ],
+    "eyes": [
+     "单眼距复眼约等于自身直径。"
+    ],
+    "head": [
+     "头近圆形，具稀疏刚毛。",
+     "前胸背板远宽于头，两侧陡降呈领状环抱头部，前缘强凹，具明显纵中缝。"
+    ],
+    "pilosity": [
+     "头近圆形，具稀疏刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板远宽于头，两侧陡降呈领状环抱头部，前缘强凹，具明显纵中缝。"
+    ],
+    "wings": [
+     "翅哑光褐色、不透明，前翅最大宽 2.5 mm；",
+     "前翅径分脉具 8 支，中脉基部骨化较弱、与径分脉间具约 8 条横脉、端部简单分叉且叉前向后斜出 1–2 条不明显支脉至翅端，肘脉具 16–18 支；",
+     "后翅径分脉具 4 支，与中脉间具 4–5 条横脉，中脉具明显支脉达翅端。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "以巴西里约热内卢科科瓦多山采集的有翅成虫建种，归属 Neotermes castaneus 种群；",
+   "单眼距复眼约等于其自身直径，触角 16 节，前胸背板显著宽于头且两侧陡降呈领状包覆头部。"
+  ],
+  "genus": "neotermes",
+  "latin": "Neotermes arthurimuelleri",
+  "source": {
+   "citation": "Rosen, K. von. 1912. Neue Termiten aus der zoologischen Staatssammlung in München sowie einigen anderen Sammlungen. Zoologischer Anzeiger 39(5–6): 221–232.",
+   "id": "S2147",
+   "locator": "pp. 221–222"
+  },
+  "status": "ok",
+  "zh": "阿图尔米勒新白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/neotermes-arthurimuelleri/",
  "rank": "species",
  "subspecies": [],

@@ -1,10 +1,44 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节；"
+   ],
+   "head": [
+    "前胸背板前缘中央无缺刻，略宽于头宽；"
+   ],
+   "measurements": [
+    "翅透明无色，前翅长 8–13 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央无缺刻，略宽于头宽；"
+   ],
+   "wings": [
+    "翅透明无色，前翅长 8–13 mm。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节短；"
+   ],
+   "labrum": [
+    "上唇伸过上颚中部。"
+   ],
+   "mandibles": [
+    "上颚内缘具显微级细齿；",
+    "上唇伸过上颚中部。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "microtermes",
  "latin": "Microtermes tragardhi",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren, N. 1913. Termiten aus Natal und dem Zululande. Gesammelt von Dr. Ivar Trägårdh. Entomologisk Tidskrift 34: 321–366.",
+  "id": "S2157",
+  "locator": "pp. 333–334"
+ },
+ "status": "ok",
  "zh": "特雷高小白蚁"
 }

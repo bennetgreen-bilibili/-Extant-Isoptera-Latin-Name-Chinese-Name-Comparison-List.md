@@ -1,10 +1,20 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "wings": [
+    "与白蚁科大多数类群有翅成虫具上皮性额腺及贮囊的祖征不同，本种有翅成虫独立丧失了具贮囊的功能性额腺（在培菌的大白蚁亚科中属罕见退化特征）。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "microtermes",
  "latin": "Microtermes toumodiensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Kutalová, K., Bourguignon, T., Sillam-Dussès, D., Hanus, R., Roisin, Y. & Šobotník, J. 2013. Armed reproductives: Evolution of the frontal gland in imagoes of Termitidae. Arthropod Structure & Development 42(4): 339–348.",
+  "id": "S2160",
+  "locator": "pp. 339–348"
+ },
+ "status": "ok",
  "zh": "图莫迪小白蚁"
 }

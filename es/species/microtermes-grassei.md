@@ -26,6 +26,7 @@ type_locality: "Ivory Coast: Akakro"
 distribution_zh: "西非、多哥、冈比亚"
 distribution_en: "West Africa, Togo, Gambia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

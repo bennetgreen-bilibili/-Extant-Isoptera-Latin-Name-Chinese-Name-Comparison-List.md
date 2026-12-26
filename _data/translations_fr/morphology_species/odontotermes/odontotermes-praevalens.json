@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de John (1925) (nom original Odontotermes robustus John, 1925, renommé O. praevalens par John, 1926 pour cause d'homonymie).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Tête brun jaunâtre, mandibules noires, tergites thoraciques jaunes, reste du corps blanc jaunâtre ; tête portant très peu de soies, reste du corps à pilosité assez dense. Tête plate et très large (longueur dépassant la largeur de seulement 0.29 fois environ), carrée des alvéoles antennaires à l'occiput, seulement faiblement rétrécie vers l'avant ; fontanelle indistincte, avec plaque fontanellaire ; postclypéus étroit et très court ; labre assez long, en petit triangle pointu, recouvrant exactement la dent médiane de la mandibule gauche ; mandibules extrêmement robustes, légèrement courbées, leur longueur sans la base n'étant que d'environ 2.28 fois leur largeur basale ; mandibule gauche portant en avant du milieu 1 dent très courte, épaisse et obtuse, mandibule droite ne présentant qu'un faible vestige dentaire à la même hauteur ; antennes de 17 articles, article 3 beaucoup plus court que le 2 et légèrement plus court que le 4, article 5 égal au 3. Pronotum relativement étroit par rapport à la largeur de la tête, lobes antérieur et postérieur d'égale longueur, bord antérieur nettement échancré, bord postérieur faiblement concave. Mensurations (mm) : longueur du corps 9.5, longueur de la tête avec mandibules 4.33, longueur de la tête sans mandibules 3.0, largeur de la tête 2.33, largeur du pronotum 1.67."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Coloration corporelle identique à celle du soldat, tête et corps à pilosité assez dense. Tête ovale, fontanelle située vers le centre de la tête et enfoncée, sans taches oculaires ; postclypéus légèrement plus court que la moitié de sa largeur, assez fortement convexe ; antennes de 19 articles, article 3 plus court que le 2, article 4 plus long que le 3 ; bord antérieur du pronotum échancré, bord postérieur faiblement concave. Mensurations (mm) : longueur du corps 7.5, largeur de la tête 2.6, largeur du pronotum 1.13."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Dépasse par sa taille les autres espèces du genre Odontotermes de la région indo-malaise, remarquable par sa capsule céphalique carrée très large et plate et ses mandibules robustes ; comparativement à O. horni et O. feae qui la suivent en taille, ces deux dernières ont la tête nettement plus étroite (fortement rétrécie vers l'avant chez O. feae) et des mandibules plus fines et plus courbées. L'auteur original supposait que le soldat et l'ouvrière de cette espèce pourraient être conspécifiques avec O. proximus, décrit par Holmgren uniquement d'après l'ailé."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Les spécimens types ont été récoltés à Segamat, Johor (péninsule Malaise), sous des morceaux de bois au sol et dans une grande termitière composite abritant simultanément Macrotermes gilvus et Odontotermes sarawakensis, entre autres espèces."
+    }
+  ]
+}

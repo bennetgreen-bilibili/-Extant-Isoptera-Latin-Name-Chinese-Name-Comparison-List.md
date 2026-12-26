@@ -1,45 +1,36 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
    "antennae": [
-    "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；"
-   ],
-   "color": [
-    "头黄色、向前强烈收窄、两侧近平直；",
-    "上颚长而细、黑色、适于弹跳；"
-   ],
-   "head": [
-    "头黄色、向前强烈收窄、两侧近平直；",
-    "与 M. bellicosi（前胸背板前缘深裂）、M. gracilipes（更大、头侧不甚直）、M. holmgreni（额突更隆起、头侧不直）相区别。"
+    "触角 14 节，第 3 节较第 2 节长约 1/2，第 4 节近等于第 2 节。"
    ],
    "labrum": [
-    "上唇前缘凹、末端呈两尖；"
-   ],
-   "mandibles": [
-    "上颚长而细、黑色、适于弹跳；"
+    "上唇前缘深而宽凹，两侧微凸。"
    ],
    "measurements": [
-    "触角 14 节（第 3 节甚长、约 0.22–0.32 mm，第 2 与第 4 节约等长）；",
-    "量度（mm）：含颚头长 3.00–3.10、头宽 1.10–1.17、触角 2.20、前胸背板 0.27×0.55、后足胫节 1.27、左颚 1.77–1.84。"
+    "量度：体长 5.5 mm，头长 1.45 mm，头宽 1.20 mm，上颚长 1.82 mm，触角长 2.50 mm，后足胫节长 1.30 mm。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角第 2 节较第 3 节长约 1/2，第 3 节较第 4 节长约 1/2。"
    ],
-   "pronotum": [
-    "前胸背板前缘微凹。"
+   "measurements": [
+    "量度：体长 5.2 mm，头长 0.95 mm，头宽 1.04 mm，触角长 1.56 mm，后足胫节长 1.04 mm。"
    ]
   }
  },
  "diagnosis": [
-  "兵蚁头向前显著收窄、两侧近直；",
-  "上唇前缘凹、末端呈两尖；",
-  "上颚长而细、黑色、适于弹跳（snapping）；",
-  "触角 14 节、第 3 节甚长。"
+  "最初作为 P. holmgreni 的变种（var. redundans）描述，体型较指名种略大；",
+  "上唇前缘凹入深而宽，侧缘略微隆凸。"
  ],
  "genus": "promirotermes",
  "latin": "Promirotermes redundans",
  "source": {
-  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-  "id": "S0075",
-  "locator": "pp. 541–542"
+  "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "p. 133"
  },
  "status": "ok",
  "zh": "常见前奇白蚁"

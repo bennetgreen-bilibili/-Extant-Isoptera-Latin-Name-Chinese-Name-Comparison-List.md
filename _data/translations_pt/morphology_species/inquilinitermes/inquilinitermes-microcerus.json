@@ -1,0 +1,21 @@
+{
+  "note": "Elaborado a partir de Silvestri (1903) e Cristaldo et al. (2014).",
+  "sections": [
+    {
+      "label": "Alado",
+      "text": "Cabeça e pronoto castanho-enegrecidos, dorso abdominal castanho e ventre pardo-amarelado, asas pardo-esfumaçadas. Cabeça com janela frontal estreita e longa; antenas de 15 artículos. Comprimento com asas 11.7 mm, comprimento corporal 6.5 mm, comprimento antenal 1.6 mm, largura cefálica 1.2 mm, asa anterior 9.5 mm, asa posterior 9 mm. Rainha de 8 mm de comprimento e 2.2 mm de largura abdominal."
+    },
+    {
+      "label": "Soldado",
+      "text": "Cabeça ocre-amarelada pálida, antenas de 14 artículos; o 3º ligeiramente mais curto que o 2º, o 4º ligeiramente mais curto que o 3º e o 5º quase igual ao 3º. Comprimento corporal 5 mm, comprimento mandibular 2.3 mm."
+    },
+    {
+      "label": "Operário",
+      "text": "Antenas de 14 artículos; o 3º mais curto que a metade do 2º, o 4º cerca de metade do 3º. Comprimento corporal 5 mm, largura cefálica 1.05 mm, largura abdominal 1.5 mm."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "Hábitos semelhantes aos de I. fur: inquilino obrigatório em ninhos de Constrictotermes cyphergaster, geralmente restrito a galerias independentes próximas ao núcleo do ninho, alimentando-se de matéria orgânica muito decomposta (como o revestimento interno das paredes). Experimentos comportamentais mostram que seus operários reconhecem e seguem o feromônio de trilha do hospedeiro, mas evitam claramente a trilha heteroespecífica em testes sem escolha com extratos corporais totais, refletindo uma estratégia comensal de evitação de conflitos."
+    }
+  ]
+}

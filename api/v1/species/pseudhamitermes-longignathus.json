@@ -32,54 +32,46 @@
  "isTypeSpecies": false,
  "latin": "Pseudhamitermes longignathus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
     "antennae": [
-     "触角 14 节。"
+     "触角 13 节（部分标本第 4 节似有亚分节），第 2 节长于第 3 节而短于第 4 节。"
+    ],
+    "color": [
+     "上颚红褐色，基部较浅。"
     ],
     "fontanelle": [
-     "囟周围有少数刚毛；",
-     "额在囟前具一纵凹。"
+     "头黄色，囟周围略暗；"
     ],
     "head": [
-     "头部略延长，两侧平行或向前微弱收窄，毛被稀疏。"
+     "头黄色，囟周围略暗；"
     ],
     "labrum": [
-     "上唇完整，长大于宽，全表面具刚毛。"
-    ],
-    "legs": [
-     "胫节距 2-2-2；",
-     "跗节 4 节。"
+     "上唇长于宽，穹窿形，两侧直。"
     ],
     "mandibles": [
-     "上颚除端部外弯曲不大，内缘具一延伸至整个前半部的锋利刀刃，其末端形成一钝齿。"
+     "上颚长，端部钩状，各具一位于中部略下方、向后指向的小齿。"
     ],
-    "pilosity": [
-     "头部略延长，两侧平行或向前微弱收窄，毛被稀疏。",
-     "囟周围有少数刚毛；",
-     "上唇完整，长大于宽，全表面具刚毛。"
-    ]
-   },
-   "worker": {
-    "mandibles": [
-     "上颚端齿明显较第 1 缘齿发达。"
+    "postmentum": [
+     "后颏拱起，最窄处距后缘近于距最宽处。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，侧叶突出，前后缘均凸出且无凹缺。"
     ]
    }
   },
   "diagnosis": [
-   "模式种 Pseudhamitermes khmerensis nov.。",
-   "兵蚁与工蚁的形态均支持其归入 Amitermitinae；",
-   "兵蚁与 Ahamitermes、Amitermes 近缘（后唇基双叶状、额腺发达并开口于纵凹之后、胫节距式、上唇延长且全表面被毛、上颚轮廓），工蚁左上颚与 Ahamitermes 相似；",
-   "肠瓣具 6 条纵嵴，3 长 3 短，支持其置于 Amitermitinae 并与 Ahamitermes 近缘；",
-   "部分消化道特征又提示与 Termitinae 有联系。"
+   "上颚长于头壳之半，具小型向后指向的齿（位于中部略下方），借上颚形状明显区别于印马地区已知所有 Amitermes 物种。",
+   "与巴基斯坦西部的 A. belli 最接近，但本种上颚更弯曲且相对更长；",
+   "与 A. dentatus 和 A. paradentatus 不同，后者上颚齿更大且向侧方指向。"
   ],
   "genus": "pseudhamitermes",
   "latin": "Pseudhamitermes longignathus",
   "source": {
-   "citation": "Noirot C. 1966. Description et affinités de deux nouveaux genres d'Amitermitinæ (Isoptera, Termitidæ). Insectes Sociaux 13(4): 329–345. https://doi.org/10.1007/BF02222393",
-   "id": "S0840",
-   "locator": "pp. 329-330, 335-336, Pseudhamitermes (Soldats, Ouvriers; Affinités)"
+   "citation": "Ahmad, M. 1965. Termites (Isoptera) of Thailand. Bulletin of the American Museum of Natural History, 131(1): 1–113.",
+   "id": "S0565",
+   "locator": "pp. 72–73, fig. 72, Amitermes longignathus"
   },
   "status": "ok",
   "zh": "长颚伪钩白蚁"

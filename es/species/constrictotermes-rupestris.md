@@ -26,6 +26,7 @@ type_locality: "Brasil: Goiás: Serra da Mesa [13.8288S 48.3211W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

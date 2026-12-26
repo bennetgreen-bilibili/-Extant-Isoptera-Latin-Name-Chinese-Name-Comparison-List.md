@@ -26,6 +26,7 @@ type_locality: "Brasil: Goiás: Cristianópolis [17.1992S 48.7058W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

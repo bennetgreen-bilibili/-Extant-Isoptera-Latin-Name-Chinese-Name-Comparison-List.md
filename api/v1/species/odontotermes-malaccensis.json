@@ -31,7 +31,70 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes malaccensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角伸达头后缘，17节；"
+    ],
+    "color": [
+     "头黄色至褐黄色，上颚端部褐色至黑色，体白黄色；"
+    ],
+    "fontanelle": [
+     "囟不明显，囟腺退化；"
+    ],
+    "head": [
+     "头卵形，向前略收狭，背面平缓隆起；",
+     "触角伸达头后缘，17节；"
+    ],
+    "labrum": [
+     "上唇舌形，端呈钝三角形，疏被毛。"
+    ],
+    "mandibles": [
+     "上颚较长、镰刀形；",
+     "左上颚略超过中部处具一较强壮的齿，右上颚无此类齿。"
+    ],
+    "measurements": [
+     "体长6 mm，头连上颚长3.23 mm，头长（不含上颚）2.05 mm，头宽1.63 mm，前胸背板宽1.29 mm。"
+    ],
+    "pilosity": [
+     "头仅具零星刚毛，腹节被毛较密并夹有数根长刚毛。",
+     "上唇舌形，端呈钝三角形，疏被毛。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前缘凹切，后缘宽凹。"
+    ]
+   },
+   "worker": {
+    "color": [
+     "大工蚁头淡黄色、体白色，头疏被直立毛，腹背板密被细毛；"
+    ],
+    "fontanelle": [
+     "头略呈圆角五边形，囟明显、位于头中央，后唇基较短而较强隆，触角19节（第2节等于第3、4节之和，第3节短于第4节，第5节等于第4节），前胸背板前后缘均凹；",
+     "小工蚁色较浅、被毛较密，头圆角五边形，囟不明显，后唇基略长于大工蚁，触角17节（第2节几等于第3、4节之和，第3节等于第4节，第5节短于第4节），前胸背板前缘凹切；"
+    ],
+    "head": [
+     "头略呈圆角五边形，囟明显、位于头中央，后唇基较短而较强隆，触角19节（第2节等于第3、4节之和，第3节短于第4节，第5节等于第4节），前胸背板前后缘均凹；",
+     "小工蚁色较浅、被毛较密，头圆角五边形，囟不明显，后唇基略长于大工蚁，触角17节（第2节几等于第3、4节之和，第3节等于第4节，第5节短于第4节），前胸背板前缘凹切；"
+    ],
+    "measurements": [
+     "体长3.8–4 mm，头宽1.67 mm，前胸背板宽0.95 mm。",
+     "体长3–3.25 mm，头宽1.14 mm，前胸背板宽0.76 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes malaccensis",
+  "source": {
+   "citation": "Holmgren N. 1914. Wissenschaftliche Ergebnisse einer Forschungsreise nach Ostindien... III. Termiten aus Sumatra, Java, Malacca und Ceylon. Zoologische Jahrbücher, Abteilung für Systematik 36: 229–290.",
+   "id": "S0524",
+   "locator": "pp. 247–248"
+  },
+  "status": "ok",
+  "zh": "马六甲土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-malaccensis/",
  "rank": "species",
  "subspecies": [],

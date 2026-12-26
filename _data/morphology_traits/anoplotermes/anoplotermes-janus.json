@@ -1,60 +1,27 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "alate": {
-   "antennae": [
-    "触角恒 15 节，第 3 节通常远短于相邻节；"
-   ],
-   "eyes": [
-    "头很宽，通常密被毛，复眼小而突出；",
-    "单眼中等大，与复眼的距离不一；"
-   ],
-   "fontanelle": [
-    "囟或很靠后，或位于头中部；"
-   ],
-   "legs": [
-    "胫节 2 端距；"
-   ],
-   "mandibles": [
-    "上颚具 1 枚大端齿，略延长；"
-   ],
-   "pilosity": [
-    "头很宽，通常密被毛，复眼小而突出；",
-    "翅暗色、被毛并具刺，脉序如 Eutermes；"
-   ],
-   "pronotum": [
-    "前胸背板如 Eutermes；"
-   ],
-   "wings": [
-    "翅暗色、被毛并具刺，脉序如 Eutermes；"
+   "measurements": [
+    "雌性有翅成虫量度（表 4）：头长至唇基端 0.763 mm，头宽 0.860 mm，复眼直径 0.260 mm，前胸背板长 0.473 mm。"
    ]
   },
   "worker": {
-   "antennae": [
-    "触角恒 14 节，第 3 节多短于相邻节；"
-   ],
-   "color": [
-    "头多色浅，囟不明显。"
-   ],
-   "fontanelle": [
-    "头多色浅，囟不明显。"
+   "measurements": [
+    "量度（表 4）：头长至唇基端 0.581–0.701 mm，头宽 0.587–0.695 mm，前胸背板宽约 0.340 mm。"
    ]
   }
  },
  "diagnosis": [
-  "兵蚁完全缺。",
-  "有翅成虫头很宽、通常密被毛，复眼小而突出，囟位于很后或头中部；",
-  "触角恒为 15 节，第 3 节短得多；",
-  "翅暗色、被毛并具刺；",
-  "胫节 2 端距。",
-  "工蚁似 Eutermes 工蚁，后唇基强隆起，触角恒为 14 节，头多色浅、囟不明显。"
+  "无兵蚁白蚁（Apicotermitinae）。",
+  "工蚁肠瓣（enteric valve armature）具极特殊的非对称骨化构造：共 6 个肠瓣垫，其中相邻的 3 个垫各具 1 根长刺，其余 3 个垫无此长刺。"
  ],
  "genus": "anoplotermes",
  "latin": "Anoplotermes janus",
  "source": {
-  "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-  "id": "S0033",
-  "locator": "pp. 73–74（Gattung Anoplotermes；Imago、Soldat、Arbeiter）"
+  "citation": "Bourguignon T., Scheffrahn R. H., Křeček J., Nagy Z. T., Sonet G. & Roisin Y. 2010. Towards a revision of the Neotropical soldierless termites (Isoptera: Termitidae): redescription of the genus Anoplotermes and description of Longustitermes, gen. nov. Invertebrate Systematics 24(4): 357–370. https://doi.org/10.1071/IS10012",
+  "id": "S0177",
+  "locator": "diagnosis & Table 4"
  },
  "status": "ok",
  "zh": "门神解甲白蚁"

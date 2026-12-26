@@ -27,7 +27,57 @@
  },
  "isTypeSpecies": false,
  "latin": "Glyptotermes verrucosus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体栗褐色，腹面色浅，口器、触角与足淡黄色；",
+     "翅狭长，长近为宽的 5 倍，黄褐色有漆光，前缘脉与基部暗褐色；"
+    ],
+    "eyes": [
+     "复眼圆形、小而微突；",
+     "单眼圆形较大，紧邻复眼。"
+    ],
+    "head": [
+     "头方形、长略大于宽、后缘圆、适度隆起，前缘具浅凹及两侧细刻痕。"
+    ],
+    "labrum": [
+     "上唇短、宽为长的 2 倍；",
+     "上颚伸出上唇约半长。"
+    ],
+    "legs": [
+     "足短粗，胫节端具 3 刺，爪细长弯曲、爪间具方形爪间垫。"
+    ],
+    "mandibles": [
+     "上颚伸出上唇约半长。"
+    ],
+    "measurements": [
+     "全长连翅 14 mm，体长 6 mm，翅展 23 mm。"
+    ],
+    "pronotum": [
+     "前胸背板几乎与头等宽，横长方形、宽为长的 2 倍、扁平，侧部强下弯，前缘深凹、后缘相应外凸，侧缘直、后角圆。"
+    ],
+    "wings": [
+     "前缘脉、亚前缘脉与中脉极紧密并行直达翅端，前翅亚前缘脉仅 1 条斜支入前缘脉前四分之一（后翅缺此支），后翅中脉于翅前三分之一处自亚前缘脉分出；",
+     "肘脉（亚中脉）居翅中央直达翅端，具 12 条多为单一的斜支，翅膜密布不规则粗大暗核疣点。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "以有翅成虫建种；",
+   "翅膜具漆光感且密布不规则粗大疣点（带暗核），前缘脉、亚前缘脉与中脉极紧密并行直达翅端，体型显著大于近缘的 C. pusillus（体连翅长 14 mm，翅展 23 mm）。"
+  ],
+  "genus": "glyptotermes",
+  "latin": "Glyptotermes verrucosus",
+  "source": {
+   "citation": "Hagen, H. A. 1858. Monographie der Termiten. Zweiter Theil. Linnaea Entomologica 12: 1–342, pls. 1–3.",
+   "id": "S0609",
+   "locator": "pp. 63–65, Tab. II fig. 7"
+  },
+  "status": "ok",
+  "zh": "疣多树白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/glyptotermes-verrucosus/",
  "rank": "species",
  "subspecies": [],

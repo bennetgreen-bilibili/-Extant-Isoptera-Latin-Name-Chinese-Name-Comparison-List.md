@@ -23,6 +23,7 @@ type_locality: "France: Isère: Domène"
 distribution_zh: "欧洲、克罗地亚、希腊、意大利、法国"
 distribution_en: "Europe, Croatia, Greece, Italy, France"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

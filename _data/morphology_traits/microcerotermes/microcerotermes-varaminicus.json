@@ -1,10 +1,66 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 13 节，第 3 节最短，第 4 节起渐长，末节细长且远长于前节。"
+   ],
+   "color": [
+    "头黄色、前部略深，上唇、前胸背板及触角较头浅，上颚深红褐色，足及体淡乳黄色；",
+    "具淡褐色眼点。",
+    "前唇基无毛、透明白色、薄而窄；"
+   ],
+   "head": [
+    "头壳近长方形、长约为宽的 1.37 倍，两侧平行而向前微收窄；"
+   ],
+   "legs": [
+    "足长而多毛，前足胫节微膨大，胫节端距式 3:2:2，跗节 4 节。"
+   ],
+   "mandibles": [
+    "上颚长（1.25 mm），略短于去上颚头长，外缘颇直、内缘具细锯齿、端尖内弯。"
+   ],
+   "measurements": [
+    "上颚长（1.25 mm），略短于去上颚头长，外缘颇直、内缘具细锯齿、端尖内弯。",
+    "正模全长 5.00 mm，头连上颚长 2.50 mm，头至上颚基长 1.37 mm，头最大宽 1.00 mm，前胸背板 0.25 × 0.75 mm，后颏最大宽 0.37 mm，L/M = 1.10、M/L = 0.91、L/W = 1.37、W/L = 0.73。"
+   ],
+   "postmentum": [
+    "后颏近长方形、中部下方微弱内凹，两侧自最宽处向前缘收窄。"
+   ],
+   "pronotum": [
+    "前胸背板弱鞍形，前缘具极不明显的缺刻；",
+    "中胸背板宽于前胸背板，后胸背板更宽。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 13 节，第 3 节最短；"
+   ],
+   "color": [
+    "头淡黄色，余体乳白色，腹部因肠道内容物呈灰色。",
+    "头壳近圆形，两侧向前略展，具淡褐色眼点；"
+   ],
+   "labrum": [
+    "上唇宽舌形；"
+   ],
+   "measurements": [
+    "正模全长 4.75 mm，头至上颚基长 0.87 mm，头最大宽 0.93 mm，前胸背板 0.25 × 0.67 mm。"
+   ],
+   "pronotum": [
+    "前胸背板、足及腹部似兵蚁。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "近缘于 M. gabrielis，但本种兵蚁左上颚长（1.25 mm）及头至上颚侧基长（1.37 mm）均大于 M. gabrielis；",
+  "又与伊朗种 M. shahroudiensis 近缘，但本种头壳色较浅且后唇基与额分界不锐利。"
+ ],
  "genus": "microcerotermes",
  "latin": "Microcerotermes varaminicus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ghayourfar, R. 1999. Three new termite species from Iran: Microcerotermes varaminicus sp. n., Amitermes iranicus sp. n. and Amitermes kharrazii sp. n. (Isoptera: Termitidae, Termitinae). Journal of Entomological Society of Iran 18(1–2): 16–31.",
+  "id": "S2130",
+  "locator": "pp. 16, 18–20, Tables 1–2"
+ },
+ "status": "ok",
  "zh": "瓦拉明锯白蚁"
 }

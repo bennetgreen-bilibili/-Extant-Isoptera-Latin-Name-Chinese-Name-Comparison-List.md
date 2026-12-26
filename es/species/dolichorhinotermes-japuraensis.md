@@ -23,6 +23,7 @@ type_locality: "Brasil: Amazonas: Maraã [ 1.848S 65.523W ]"
 distribution_zh: "巴西、圭亚那"
 distribution_en: "Brazil, Guyana"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

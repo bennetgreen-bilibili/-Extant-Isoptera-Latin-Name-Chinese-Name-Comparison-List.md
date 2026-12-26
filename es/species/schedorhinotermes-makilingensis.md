@@ -23,6 +23,7 @@ type_locality: "Philippines: Luzon: Laguna: Los Baños; Mt. Makiling"
 distribution_zh: "菲律宾"
 distribution_en: "Philippines"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

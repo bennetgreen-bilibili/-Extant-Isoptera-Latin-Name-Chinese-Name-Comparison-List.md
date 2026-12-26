@@ -1,32 +1,77 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
+  "alate": {
+   "antennae": [
+    "触角第 2 节近第 3 节 2 倍长，第 3 节狭短，第 4、5 节近等长。"
+   ],
+   "color": [
+    "体黄栗色，头栗色；"
+   ],
+   "eyes": [
+    "额窗大且后部发白，复眼大而显著突出，单眼距复眼小于其纵径，唇基微隆；"
+   ],
+   "measurements": [
+    "蚁后体长 18 mm，腹宽 2.8 mm，头长 0.97 mm，头宽 0.92 mm，复眼纵径 0.31 mm，后足胫节长 1.10 mm；",
+    "蚁王体长 6 mm，腹刺极小仅呈瘤状。"
+   ],
+   "pronotum": [
+    "前胸背板后缘微凹，中、后胸背板后部强烈收窄、后缘深角状凹入、后角细长尖锐。"
+   ]
+  },
   "soldier": {
-   "fontanelle": [
-    "囟孔开口圆形（Holmgren 1912 检索表 B 项，Taf. IV fig. 10–11）。"
+   "antennae": [
+    "触角 14 节；"
+   ],
+   "color": [
+    "体淡黄白色，头黄砖红色，上颚黑色。",
+    "头赭色至赭锈色。"
    ],
    "head": [
-    "上颚略长于头壳，作军刀状；"
+    "头略长于宽，后角收窄，背中线近直，额腺孔后方倾斜隆凸；",
+    "上颚略短于头宽，渐细且端部相当弯曲；"
    ],
    "labrum": [
-    "上唇前缘在两侧角尖之间呈凸圆的弧形；"
+    "上唇侧角伸长呈近圆锥形；"
+   ],
+   "legs": [
+    "前足胫节内侧具 4–5 根短粗端刺。"
    ],
    "mandibles": [
-    "上颚略长于头壳，作军刀状；"
+    "上颚略短于头宽，渐细且端部相当弯曲；"
+   ],
+   "measurements": [
+    "大兵蚁：体长 4 mm，头长 1.56 mm，头宽 1.25 mm，上颚长 1.15 mm，触角长 1.62 mm，后足胫节长 0.98 mm。",
+    "小兵蚁：体长 4 mm，头长 1.17–1.52 mm，头宽 1.04–1.14 mm，上颚长 1.17 mm（略长于头宽且较大兵蚁更细长），触角长 1.69 mm，后足胫节长 0.95 mm；"
+   ],
+   "pronotum": [
+    "前胸背板前叶中央略凹；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "唇基强隆，触角 14 节；"
+   ],
+   "color": [
+    "体草黄色，头浅乳白色。"
+   ],
+   "measurements": [
+    "体长 4 mm，头长 0.82 mm，头宽 0.90 mm，触角长 1.20 mm，后足胫节长 0.78 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前叶无缺刻。"
    ]
   }
  },
  "diagnosis": [
-  "兵蚁头前部不覆盖上颚基部；",
-  "Emerson（1928）的埃塞俄比亚兵蚁检索表即以此与 Fastigitermes 分开，后者头前部覆盖上颚基部。",
-  "本亚属已知地点很少，分布（Map 20）因而难以说明。"
+  "体型小于 B. aurivillii，兵蚁分大、小两型（大兵蚁上颚略短于头宽，小兵蚁上颚略长于头宽且更细长），触角 14 节，上唇两侧角伸长呈近圆锥形，亚颏极宽凸。"
  ],
  "genus": "basidentitermes",
  "latin": "Basidentitermes potens",
  "source": {
-  "citation": "Emerson, A. E. 1928. Termites of the Belgian Congo and the Cameroon. Bulletin of the American Museum of Natural History 57: 401–574.",
-  "id": "S0075",
-  "locator": "p. 419（兵蚁检索表）"
+  "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "pp. 117–119, Fig. LXIX"
  },
  "status": "ok",
  "zh": "强壮基齿白蚁"

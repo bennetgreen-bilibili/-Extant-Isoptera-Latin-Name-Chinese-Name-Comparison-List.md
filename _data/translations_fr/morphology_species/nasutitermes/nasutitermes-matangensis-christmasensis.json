@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Holmgren (1913) (originalement Eutermes matangensiformis f. obscurus ; nom de remplacement christmasensis établi par Krishna 2013).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Population de l'île Christmas ; ailé et ouvrier morphologiquement conformes à la forme typique (matangensiformis), le soldat se distinguant principalement par la couleur plus sombre de la tête (brun clair à brun au lieu de brun-jaunâtre)."
+    },
+    {
+      "label": "Ailé",
+      "text": "Tête brun-marron, yeux composés moyens entourés d'un anneau jaune pâle ; largeur céphalique 1.44—1.50 mm, largeur du pronotum 1.14—1.25 mm ; autres caractères conformes à la forme typique matangensiformis."
+    },
+    {
+      "label": "Soldat",
+      "text": "Tête brun clair à brune, sans constriction derrière les antennes, profil latéral frontal droit, nasus conique épais, taille moyenne (env. 1.71 mm de longueur céphalique dans le même groupe de clé) ; autres caractères identiques à la forme typique matangensiformis."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Morphologie identique à la forme typique matangensiformis."
+    }
+  ]
+}

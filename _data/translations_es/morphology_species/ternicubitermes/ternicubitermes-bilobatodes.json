@@ -1,0 +1,17 @@
+{
+  "note": "Recopilado según Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "En la agrupación morfológica de válvulas entéricas del antiguo género Cubitermes realizada por Josens & Deligne (2019), esta especie se asigna al grupo de válvula entérica bilobatodes (actualmente perteneciente al género Ternicubitermes). Este grupo presenta una válvula entérica básica (sin palas esclerotizadas); tanto obreros como soldados muestran un elevado índice de alternancia de cojinetes principales y simetría trirradial, con los cojinetes impares fusiformes, tratándose en su mayoría de especies pequeñas a medianas. Cabe señalar que la serie tipo original de Silvestri (1912) era mixta: solo el llamado soldado mayor (miles major) posee la válvula entérica de tipo bilobatodes de esta especie, mientras que el llamado soldado menor (miles minor) pertenece en realidad al grupo oculatus."
+    },
+    {
+      "label": "Soldado",
+      "text": "Caracteres de válvula entérica básica del grupo en el soldado: tamaño pequeño a mediano (longitud cefálica SHdL 1.62–2.66 mm, anchura cefálica SHdW 1.15–1.58 mm), cápsula cefálica rectangular y ligeramente alargada (SHdL/SHdW 1.08–1.46), lóbulos bifurcados del labro delgados y digitiformes; mandíbulas en forma de hoz, aprox. tan largas como la cabeza (SMlL/SHdL 0.84–1.11); todos los cojinetes principales de la válvula entérica son fusiformes (más anchos cerca de la parte media), con los cojinetes impares más largos que los pares en simetría trirradial y cojinetes secundarios anchos."
+    },
+    {
+      "label": "Obrero",
+      "text": "La válvula entérica del obrero es de tipo básico con simetría trirradial: 6 cojinetes principales fusiformes (más anchos entre el tercio proximal y la parte media), los impares más largos que los pares, compuestos por una zona proximal de espinas gruesas (27%–51% de la longitud total), una zona media de espinas finas (24%–47%, con 13–30 setas de soporte laterales por lado) y una zona distal de setas (22%–37%, con 35–75 setas rectas, curvadas o ganchudas); en las especies de África central y occidental los cojinetes secundarios son ligeramente pedunculados en la base, ensanchados cerca del tercio anterior y con distribución desigual de espinas tendiendo a una forma de punta de lanza."
+    }
+  ]
+}

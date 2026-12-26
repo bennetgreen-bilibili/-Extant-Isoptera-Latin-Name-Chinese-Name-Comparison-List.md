@@ -1,7 +1,7 @@
 {
  "apiVersion": "1",
  "baseUrl": "https://termite-extant-isoptera.org/api/v1/",
- "count": 1464,
+ "count": 1492,
  "dateModified": "2026-12-11",
  "entries": [
   {
@@ -347,6 +347,17 @@
    "s": "amitermes-conformis",
    "t": "上唇长大于宽，锥形，侧与端缓圆。",
    "z": "相似弓白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "amitermes",
+   "l": "Amitermes corpulentus",
+   "s": "amitermes-corpulentus",
+   "t": "上唇短而宽、舌形。",
+   "z": "肥胖弓白蚁"
   },
   {
    "b": "species",
@@ -883,18 +894,6 @@
     "alate"
    ],
    "g": "anacanthotermes",
-   "l": "Anacanthotermes ahngerianus",
-   "s": "anacanthotermes-ahngerianus",
-   "t": "上唇宽大于长，遍布毛，前部毛较长；上唇中部隆起（A. viarum）或平直（A. vagans）；",
-   "z": "安格无刺白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "anacanthotermes",
    "l": "Anacanthotermes baeckmannianus",
    "s": "anacanthotermes-baeckmannianus",
    "t": "上唇宽大于长，遍布毛，前部毛较长；上唇中部隆起（A. viarum）或平直（A. vagans）；",
@@ -910,18 +909,6 @@
    "s": "anacanthotermes-baluchistanicus",
    "t": "上唇宽大于长，遍生毛，前端的毛较长。",
    "z": "俾路支无刺白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "anacanthotermes",
-   "l": "Anacanthotermes esmailii",
-   "s": "anacanthotermes-esmailii",
-   "t": "上唇宽大于长，遍布毛，前部毛较长；上唇中部隆起（A. viarum）或平直（A. vagans）；",
-   "z": "艾斯梅尔无刺白蚁"
   },
   {
    "b": "genus",
@@ -991,46 +978,10 @@
     "alate"
    ],
    "g": "anacanthotermes",
-   "l": "Anacanthotermes sawensis",
-   "s": "anacanthotermes-sawensis",
-   "t": "上唇宽大于长，遍布毛，前部毛较长；上唇中部隆起（A. viarum）或平直（A. vagans）；",
-   "z": "塞瓦无刺白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "anacanthotermes",
    "l": "Anacanthotermes septentrionalis",
    "s": "anacanthotermes-septentrionalis",
    "t": "上唇宽大于长，遍布毛，前部毛较长；上唇中部隆起（A. viarum）或平直（A. vagans）；",
    "z": "北方无刺白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "anacanthotermes",
-   "l": "Anacanthotermes turkestanicus",
-   "s": "anacanthotermes-turkestanicus",
-   "t": "上唇宽大于长，遍布毛，前部毛较长；上唇中部隆起（A. viarum）或平直（A. vagans）；",
-   "z": "土耳其斯坦无刺白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "anacanthotermes",
-   "l": "Anacanthotermes ubachi",
-   "s": "anacanthotermes-ubachi",
-   "t": "上唇宽大于长，遍布毛，前部毛较长；上唇中部隆起（A. viarum）或平直（A. vagans）；",
-   "z": "乌巴齐无刺白蚁"
   },
   {
    "b": "species",
@@ -1235,17 +1186,6 @@
    "z": "珀格苏纳格角白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "angulitermes",
-   "l": "Angulitermes braunsi",
-   "s": "angulitermes-braunsi",
-   "t": "上唇前缘内弯，前侧角延伸成角状突；",
-   "z": "布劳恩斯角白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -1292,14 +1232,14 @@
    "z": "弗莱彻角白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "angulitermes",
    "l": "Angulitermes frontalis",
    "s": "angulitermes-frontalis",
-   "t": "上唇前缘内弯，前侧角延伸成角状突；",
+   "t": "上唇长约等于上颚基部三分之一，前缘宽而较深凹、两侧角尖；",
    "z": "显额角白蚁"
   },
   {
@@ -1469,36 +1409,14 @@
    "z": "小解甲白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes angustatus",
-   "s": "apicotermes-angustatus",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
-   "z": "狭窄尖白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes arquieri",
-   "s": "apicotermes-arquieri",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
-   "z": "阿奎尔尖白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "apicotermes",
    "l": "Apicotermes desneuxi",
    "s": "apicotermes-desneuxi",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
+   "t": "上唇端较宽；",
    "z": "德纳尖白蚁"
   },
   {
@@ -1524,25 +1442,14 @@
    "z": "格斯瓦尔德尖白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes kisantuensis",
-   "s": "apicotermes-kisantuensis",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
-   "z": "基桑图尖白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "apicotermes",
    "l": "Apicotermes lamani",
    "s": "apicotermes-lamani",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
+   "t": "上唇端略窄；",
    "z": "拉曼尖白蚁"
   },
   {
@@ -1555,39 +1462,6 @@
    "s": "apicotermes-occultus",
    "t": "上唇大部近三角形，长与基宽近等，端部增厚并具多数短毛；",
    "z": "隐蔽尖白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes porifex",
-   "s": "apicotermes-porifex",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
-   "z": "具孔尖白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes rimulifex",
-   "s": "apicotermes-rimulifex",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
-   "z": "裂缝尖白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "apicotermes",
-   "l": "Apicotermes tragardhi",
-   "s": "apicotermes-tragardhi",
-   "t": "上唇较宽、舌形，具一短、圆、白色、被毛的端部。",
-   "z": "特雷高尖白蚁"
   },
   {
    "b": "species",
@@ -1655,39 +1529,6 @@
    "s": "archotermopsis-kuznetsovi",
    "t": "上唇两侧平行，前缘微圆。上唇与触角黄褐，前唇基稍淡；上唇完全覆盖上颚，两侧微圆，前缘平缓圆，具一排刚毛。量度：头至上唇端 2.65–3.15、至上颚基 2.25–2.50；上唇长 0.50–0.60；",
    "z": "库兹涅佐夫古白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "armitermes",
-   "l": "Armitermes armiger",
-   "s": "armitermes-armiger",
-   "t": "上唇短而相对宽。",
-   "z": "具戟戟白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "armitermes",
-   "l": "Armitermes bidentatus",
-   "s": "armitermes-bidentatus",
-   "t": "上唇短而相对宽。",
-   "z": "双齿戟白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "armitermes",
-   "l": "Armitermes spininotus",
-   "s": "armitermes-spininotus",
-   "t": "上唇短而相对宽。",
-   "z": "刺背戟白蚁"
   },
   {
    "b": "species",
@@ -1789,14 +1630,14 @@
    "z": "易辨澳大利亚白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "basidentitermes",
    "l": "Basidentitermes amicus",
    "s": "basidentitermes-amicus",
-   "t": "上唇前缘在两侧角尖之间呈凸圆的弧形；",
+   "t": "上唇大，侧缘弯曲，前缘两侧角尖锐，中央具适度隆凸的中叶、其上着生 3 对细刚毛；",
    "z": "友善基齿白蚁"
   },
   {
@@ -1827,32 +1668,10 @@
     "soldier"
    ],
    "g": "basidentitermes",
-   "l": "Basidentitermes mactus",
-   "s": "basidentitermes-mactus",
-   "t": "上唇前缘在两侧角尖之间呈凸圆的弧形；",
-   "z": "荣耀基齿白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "basidentitermes",
    "l": "Basidentitermes mactus mactus",
    "s": "basidentitermes-mactus-mactus",
    "t": "上唇前缘在两侧角尖之间呈凸圆的弧形；",
    "z": "指名亚种"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "basidentitermes",
-   "l": "Basidentitermes mactus supera",
-   "s": "basidentitermes-mactus-supera",
-   "t": "上唇前缘在两侧角尖之间呈凸圆的弧形；",
-   "z": "上亚种"
   },
   {
    "b": "species",
@@ -1866,14 +1685,14 @@
    "z": "马雷拉基齿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "basidentitermes",
    "l": "Basidentitermes potens",
    "s": "basidentitermes-potens",
-   "t": "上唇前缘在两侧角尖之间呈凸圆的弧形；",
+   "t": "上唇侧角伸长呈近圆锥形；",
    "z": "强壮基齿白蚁"
   },
   {
@@ -2069,6 +1888,17 @@
    "s": "calcaritermes-nearcticus",
    "t": "额面有单一深纵沟，上唇之上最浅、额部最深。上唇与触角黄色。头长至上唇端 1.55、1.75、1.5、1.4、1.45；",
    "z": "新北距白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "calcaritermes",
+   "l": "Calcaritermes nigriceps",
+   "s": "calcaritermes-nigriceps",
+   "t": "上唇近与头部同色；",
+   "z": "黑头距白蚁"
   },
   {
    "b": "species",
@@ -2762,32 +2592,10 @@
     "soldier"
    ],
    "g": "crenetermes",
-   "l": "Crenetermes fruitus",
-   "s": "crenetermes-fruitus",
-   "t": "上唇近方形，向外略变宽，强烈具沟；",
-   "z": "可爱刻痕白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "crenetermes",
    "l": "Crenetermes mandibulatus",
    "s": "crenetermes-mandibulatus",
    "t": "上唇近方形，向外略变宽，强烈具沟；",
    "z": "大颚刻痕白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "crenetermes",
-   "l": "Crenetermes mixtus",
-   "s": "crenetermes-mixtus",
-   "t": "上唇近方形，向外略变宽，强烈具沟；",
-   "z": "混杂刻痕白蚁"
   },
   {
    "b": "species",
@@ -3281,30 +3089,6 @@
    "z": "凯撒方白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "cubitermes",
-   "l": "Cubitermes conjenii",
-   "s": "cubitermes-conjenii",
-   "t": "上唇总是或多或少深裂，长宽比多变，两侧平直、微凹或呈竖琴形，稀凸；上唇钟形，一般宽大于长。",
-   "z": "康杰尼方白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "cubitermes",
-   "l": "Cubitermes exiguus",
-   "s": "cubitermes-exiguus",
-   "t": "上唇总是或多或少深裂，长宽比多变，两侧平直、微凹或呈竖琴形，稀凸；上唇钟形，一般宽大于长。",
-   "z": "短小方白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -3314,18 +3098,6 @@
    "s": "cubitermes-pretorianus",
    "t": "上唇中部略宽而深凹，前角较宽，内侧圆形、外侧近尖。",
    "z": "比勒陀利亚方白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "cubitermes",
-   "l": "Cubitermes pretorianus heidelbergi",
-   "s": "cubitermes-pretorianus-heidelbergi",
-   "t": "上唇总是或多或少深裂，长宽比多变，两侧平直、微凹或呈竖琴形，稀凸；上唇钟形，一般宽大于长。",
-   "z": "海德堡亚种"
   },
   {
    "b": "species",
@@ -3339,18 +3111,6 @@
    "z": "指名亚种"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "cubitermes",
-   "l": "Cubitermes sanctaeluciae",
-   "s": "cubitermes-sanctaeluciae",
-   "t": "上唇总是或多或少深裂，长宽比多变，两侧平直、微凹或呈竖琴形，稀凸；上唇钟形，一般宽大于长。",
-   "z": "圣卢西亚方白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "worker"
@@ -3360,30 +3120,6 @@
    "s": "cubitermes-tenuiceps",
    "t": "上唇宽卵形、前端截，两侧各有一褐色点；",
    "z": "细头方白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "cubitermes",
-   "l": "Cubitermes transvaalensis",
-   "s": "cubitermes-transvaalensis",
-   "t": "上唇总是或多或少深裂，长宽比多变，两侧平直、微凹或呈竖琴形，稀凸；上唇钟形，一般宽大于长。",
-   "z": "德兰士瓦方白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "alate"
-   ],
-   "g": "cubitermes",
-   "l": "Cubitermes zulucola",
-   "s": "cubitermes-zulucola",
-   "t": "上唇总是或多或少深裂，长宽比多变，两侧平直、微凹或呈竖琴形，稀凸；上唇钟形，一般宽大于长。",
-   "z": "祖鲁兰方白蚁"
   },
   {
    "b": "species",
@@ -3485,6 +3221,17 @@
    "s": "cyranotermes-glaber",
    "t": "上唇短而宽。上唇有 8 根刚毛。",
    "z": "无毛巨鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "dentispicotermes",
+   "l": "Dentispicotermes brevicarinatus",
+   "s": "dentispicotermes-brevicarinatus",
+   "t": "上唇宽，前缘略呈三叶状。",
+   "z": "短脊齿尖白蚁"
   },
   {
    "b": "species",
@@ -3646,6 +3393,18 @@
     "soldier",
     "alate"
    ],
+   "g": "dicuspiditermes",
+   "l": "Dicuspiditermes spinitibialis",
+   "s": "dicuspiditermes-spinitibialis",
+   "t": "头疏生毛，上唇前半具 2 根短毛，前胸背板毛极稀。上唇细长，前缘深凹，基部窄圆，前侧角延伸为长针状突（基部无小附突）。上唇宽拱形；",
+   "z": "刺胫突扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
    "g": "dihoplotermes",
    "l": "Dihoplotermes inusitatus",
    "s": "dihoplotermes-inusitatus",
@@ -3653,16 +3412,14 @@
    "z": "非凡双戟白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker",
-    "alate"
+    "soldier"
    ],
    "g": "dihoplotermes",
    "l": "Dihoplotermes taurus",
    "s": "dihoplotermes-taurus",
-   "t": "上唇对称，具 7–8 枚长刚毛，通常排成 2 列，端部略弯、前缘尖。上唇刚毛密度与唇基相近。上唇多刚毛，最宽处约与后唇基同宽。",
+   "t": "上唇不对称；",
    "z": "公牛双戟白蚁"
   },
   {
@@ -3688,17 +3445,6 @@
    "z": "长简鼻歧白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "dolichorhinotermes",
-   "l": "Dolichorhinotermes japuraensis",
-   "s": "dolichorhinotermes-japuraensis",
-   "t": "上唇伸长，端部圆、无凹缺，背面具纵向浅凹；上唇窄长，端部分叉，两叉侧突相距较远。",
-   "z": "雅普拉狭鼻白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -3710,14 +3456,14 @@
    "z": "矛唇狭鼻白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "dolichorhinotermes",
    "l": "Dolichorhinotermes latilabrum",
    "s": "dolichorhinotermes-latilabrum",
-   "t": "上唇伸长，端部圆、无凹缺，背面具纵向浅凹；上唇窄长，端部分叉，两叉侧突相距较远。",
+   "t": "上唇伸长、基部最宽，端具长毛；上唇细长、端部最宽且分叉处密生短毛及 1 根长毛；上颚长直尖细，约为上唇长之半；量度（mm）：体长 2.90–3.15，头连上唇长 1.25，头不含上唇长 0.55，左上颚长 0.35，前胸背板长 0.32、宽 0.47，上唇基宽 0.13、端叉宽 0.13、中宽 0.07。",
    "z": "宽唇狭鼻白蚁"
   },
   {
@@ -4111,14 +3857,14 @@
    "z": "埃塞俄比亚上木白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "epicalotermes",
    "l": "Epicalotermes kempae",
    "s": "epicalotermes-kempae",
-   "t": "上唇近长方形，宽大于长，前缘凸，中央具小突；",
+   "t": "上唇浅褐、横宽，前缘中央具突起；",
    "z": "肯帕上木白蚁"
   },
   {
@@ -4245,15 +3991,15 @@
    "z": "奇异漠白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
-   "g": "eremotermes",
-   "l": "Eremotermes senegalensis",
-   "s": "eremotermes-senegalensis",
-   "t": "上唇三角形（不似 Mirotermes 的二裂）。",
-   "z": "塞内加尔漠白蚁"
+   "g": "ereymatermes",
+   "l": "Ereymatermes piquira",
+   "s": "ereymatermes-piquira",
+   "t": "上唇极度退化；",
+   "z": "短小无名白蚁"
   },
   {
    "b": "species",
@@ -4494,6 +4240,17 @@
    "s": "euhamitermes-retusus",
    "t": "上唇半圆形而端明显凹入；",
    "z": "凹唇亮白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "euhamitermes",
+   "l": "Euhamitermes shillongensis",
+   "s": "euhamitermes-shillongensis",
+   "t": "上唇略宽于长，中部最宽，前缘圆形。",
+   "z": "西隆亮白蚁"
   },
   {
    "b": "species",
@@ -5363,6 +5120,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes magsaysayi",
+   "s": "glyptotermes-magsaysayi",
+   "t": "上唇浅褐具毛；",
+   "z": "麦格赛赛树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "glyptotermes",
@@ -5619,6 +5387,17 @@
     "soldier"
    ],
    "g": "glyptotermes",
+   "l": "Glyptotermes suturis",
+   "s": "glyptotermes-suturis",
+   "t": "上唇浅黄、宽大于长、舌形。",
+   "z": "缝合树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "glyptotermes",
    "l": "Glyptotermes taruni",
    "s": "glyptotermes-taruni",
    "t": "上唇近方形，近端部具长毛，体上另有少数短毛。",
@@ -5708,6 +5487,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "glyptotermes",
+   "l": "Glyptotermes verrucosus",
+   "s": "glyptotermes-verrucosus",
+   "t": "上唇短、宽为长的 2 倍；上颚伸出上唇约半长。",
+   "z": "疣多树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "glyptotermes",
@@ -5737,6 +5527,17 @@
    "s": "glyptotermes-zhaoi",
    "t": "上唇短宽呈舌状。",
    "z": "赵氏树白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "gnathamitermes",
+   "l": "Gnathamitermes perplexus",
+   "s": "gnathamitermes-perplexus",
+   "t": "上唇三角形、端尖；",
+   "z": "复杂颚钩白蚁"
   },
   {
    "b": "species",
@@ -5784,17 +5585,6 @@
    "z": "孤儿络白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heimitermes",
-   "l": "Heimitermes laticeps",
-   "s": "heimitermes-laticeps",
-   "t": "上唇具白色端区，基部两侧近平行，通常下弯，明显短于后唇基，宽约为后唇基的 1/3。",
-   "z": "宽头埃姆白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -5806,14 +5596,14 @@
    "z": "罕见西澳白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "heterotermes",
    "l": "Heterotermes aethiopicus",
    "s": "heterotermes-aethiopicus",
-   "t": "上唇短至中等，约为上颚长的一半；上唇伸长、端部尖锐；",
+   "t": "上唇舌状、细长，端部收窄并呈透明状；",
    "z": "埃塞俄比亚异白蚁"
   },
   {
@@ -5828,14 +5618,14 @@
    "z": "大异白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "heterotermes",
    "l": "Heterotermes aureus",
    "s": "heterotermes-aureus",
-   "t": "上唇短至中等，约为上颚长的一半；上唇伸长、端部尖锐；",
+   "t": "上唇细长具尖端但无细针状突。",
    "z": "金黄异白蚁"
   },
   {
@@ -5911,17 +5701,6 @@
     "soldier"
    ],
    "g": "heterotermes",
-   "l": "Heterotermes lauralinearum",
-   "s": "heterotermes-lauralinearum",
-   "t": "上唇短至中等，约为上颚长的一半；上唇伸长、端部尖锐；",
-   "z": "劳拉利纳异白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "heterotermes",
    "l": "Heterotermes longicatena",
    "s": "heterotermes-longicatena",
    "t": "上唇短至中等，约为上颚长的一半；上唇伸长、端部尖锐；",
@@ -5961,25 +5740,25 @@
    "z": "马拉巴尔异白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "heterotermes",
    "l": "Heterotermes occiduus",
    "s": "heterotermes-occiduus",
-   "t": "上唇短至中等，约为上颚长的一半；上唇伸长、端部尖锐；",
+   "t": "上唇长圆锥形，长比宽多三分之一。",
    "z": "西部异白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "heterotermes",
    "l": "Heterotermes pamatatensis",
    "s": "heterotermes-pamatatensis",
-   "t": "上唇短至中等，约为上颚长的一半；上唇伸长、端部尖锐；",
+   "t": "上唇长而呈披针形，端部具 2 根长刚毛。",
    "z": "帕玛塔塔异白蚁"
   },
   {
@@ -6075,14 +5854,14 @@
    "z": "健壮异白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "heterotermes",
    "l": "Heterotermes wittmeri",
    "s": "heterotermes-wittmeri",
-   "t": "上唇短至中等，约为上颚长的一半；上唇伸长、端部尖锐；",
+   "t": "上唇短三角形，具细长透明端尖，前缘具 1 对短毛。",
    "z": "威特默异白蚁"
   },
   {
@@ -6106,17 +5885,6 @@
    "s": "hirtitermes-spinocephalus",
    "t": "上唇密被微毛。",
    "z": "刺头多毛白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "hodotermes",
-   "l": "Hodotermes mossambicus",
-   "s": "hodotermes-mossambicus",
-   "t": "上唇短而宽；",
-   "z": "莫桑比克草白蚁"
   },
   {
    "b": "species",
@@ -6680,6 +6448,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "inquilinitermes",
+   "l": "Inquilinitermes fur",
+   "s": "inquilinitermes-fur",
+   "t": "上唇较长、长方形，前侧角向外突出成叉角状。",
+   "z": "窃贼客白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "invasitermes",
@@ -6943,6 +6722,17 @@
   {
    "b": "species",
    "c": [
+    "worker"
+   ],
+   "g": "labidotermes",
+   "l": "Labidotermes celisi",
+   "s": "labidotermes-celisi",
+   "t": "上唇侧面观微弧。",
+   "z": "塞利斯钳白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "labiocapritermes",
@@ -6962,17 +6752,6 @@
    "s": "labiocapritermes-ghatensis",
    "t": "上唇强不对称、膨大、长大于宽（0.28–0.35 × 0.20–0.25 mm）、前缘内凹；上唇穹顶状被毛（0.12–0.17 × 0.24–0.30 mm）；",
    "z": "高止唇扭白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "labiocapritermes",
-   "l": "Labiocapritermes microcephalus",
-   "s": "labiocapritermes-microcephalus",
-   "t": "上唇不对称且强烈膨大，两侧缘凸出，前缘略内凹，前侧角具很小的尖（有时不明显）。",
-   "z": "小头唇扭白蚁"
   },
   {
    "b": "genus",
@@ -7090,6 +6869,28 @@
    "c": [
     "soldier"
    ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes pretoriensis",
+   "s": "lepidotermes-pretoriensis",
+   "t": "上唇短宽，前部加宽，前缘宽凹形成 2 个短叉突。",
+   "z": "比勒陀利亚鳞白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "lepidotermes",
+   "l": "Lepidotermes simplex",
+   "s": "lepidotermes-simplex",
+   "t": "上唇矩形，长大于宽，前角圆钝，前缘几乎不凹。",
+   "z": "简单鳞白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "lophotermes",
    "l": "Lophotermes leptognathus",
    "s": "lophotermes-leptognathus",
@@ -7106,17 +6907,6 @@
    "s": "lophotermes-septentrionalis",
    "t": "上唇很大，前部明显加宽，前侧角强烈发达。",
    "z": "北方小脊突白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "worker"
-   ],
-   "g": "machadotermes",
-   "l": "Machadotermes inflatus",
-   "s": "machadotermes-inflatus",
-   "t": "上唇长、圆，具少数长褐色刚毛。",
-   "z": "过高剑白蚁"
   },
   {
    "b": "genus",
@@ -7492,6 +7282,17 @@
     "soldier"
    ],
    "g": "macrotermes",
+   "l": "Macrotermes michaelseni",
+   "s": "macrotermes-michaelseni",
+   "t": "上唇透明端两侧凸至直；",
+   "z": "米夏埃尔森大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "macrotermes",
    "l": "Macrotermes natalensis",
    "s": "macrotermes-natalensis",
    "t": "上唇卵形，前部具一柔软白色三角形附属物；",
@@ -7556,6 +7357,18 @@
   {
    "b": "species",
    "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "macrotermes",
+   "l": "Macrotermes singaporensis",
+   "s": "macrotermes-singaporensis",
+   "t": "上唇披针形、具白色尖端，基宽端窄、不伸达上颚中部；上唇披针形、具白色尖端、伸过上颚中部；上唇长大于宽、前缘圆、伸达上颚端。",
+   "z": "新加坡大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier"
    ],
    "g": "macrotermes",
@@ -7602,6 +7415,17 @@
    "c": [
     "soldier"
    ],
+   "g": "macrotermes",
+   "l": "Macrotermes zhui",
+   "s": "macrotermes-zhui",
+   "t": "上唇舌形，长大于宽，尖端具白色半透明大小套叠三角块；上唇长大于宽、前端具白色半透明大圆舌块套小三角块；",
+   "z": "朱氏大白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
    "g": "macuxitermes",
    "l": "Macuxitermes colombicus",
    "s": "macuxitermes-colombicus",
@@ -7631,17 +7455,6 @@
    "z": "马里扎尔红懒白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "mapinguaritermes",
-   "l": "Mapinguaritermes peruanus",
-   "s": "mapinguaritermes-peruanus",
-   "t": "上唇近五边形，前缘透明而无明显的尖；",
-   "z": "秘鲁红懒白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -7651,6 +7464,17 @@
    "s": "megagnathotermes-notandus",
    "t": "上唇短而宽，向前渐略加宽，前缘极宽而浅凹，前侧角微收细；",
    "z": "标记大颚白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "megaprotermes",
+   "l": "Megaprotermes giffardii",
+   "s": "megaprotermes-giffardii",
+   "t": "上唇基宽于长、向前略收窄。",
+   "z": "吉法德大前白蚁"
   },
   {
    "b": "species",
@@ -7700,6 +7524,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes bequaertianus",
+   "s": "microcerotermes-bequaertianus",
+   "t": "上唇短舌形、向外收窄、两侧近直并具零星毛。",
+   "z": "贝奎特锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "microcerotermes",
@@ -7731,6 +7566,17 @@
    "s": "microcerotermes-boreus",
    "t": "上唇略长于其基部宽，自基部向相当尖的端部均匀收窄。头长（至上唇端）1.00—1.10；",
    "z": "北部锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes bouvieri",
+   "s": "microcerotermes-bouvieri",
+   "t": "上唇近卵形，不及上颚长的 1/3。",
+   "z": "布维尔锯白蚁"
   },
   {
    "b": "species",
@@ -7776,6 +7622,18 @@
    "s": "microcerotermes-chaudhryi",
    "t": "上唇近五边形，端部宽阔而圆。",
    "z": "乔德里锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes chhotanii",
+   "s": "microcerotermes-chhotanii",
+   "t": "上唇舌形、无长毛。上唇宽舌形；",
+   "z": "乔塔里锯白蚁"
   },
   {
    "b": "species",
@@ -7878,6 +7736,17 @@
    "s": "microcerotermes-edentatus",
    "t": "上唇相当长，圆，略呈三尖；",
    "z": "缺齿锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes eugnathus",
+   "s": "microcerotermes-eugnathus",
+   "t": "上唇宽短，前缘宽圆；",
+   "z": "真颚锯白蚁"
   },
   {
    "b": "species",
@@ -8157,6 +8026,17 @@
     "soldier"
    ],
    "g": "microcerotermes",
+   "l": "Microcerotermes palaearcticus",
+   "s": "microcerotermes-palaearcticus",
+   "t": "上唇宽舌形，外上部散生细毛。",
+   "z": "古北锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
    "l": "Microcerotermes palestinensis",
    "s": "microcerotermes-palestinensis",
    "t": "上唇近方形，前缘圆形。",
@@ -8315,6 +8195,17 @@
     "soldier"
    ],
    "g": "microcerotermes",
+   "l": "Microcerotermes sistaniensis",
+   "s": "microcerotermes-sistaniensis",
+   "t": "上唇舌形具毛；",
+   "z": "锡斯坦锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microcerotermes",
    "l": "Microcerotermes strunckii",
    "s": "microcerotermes-strunckii",
    "t": "上唇长达上颚的 1/3，前部近卵形。",
@@ -8376,6 +8267,17 @@
    "s": "microcerotermes-uncatus",
    "t": "上唇近矩形，前缘凸，具不明显尖。",
    "z": "钩颚锯白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "microcerotermes",
+   "l": "Microcerotermes varaminicus",
+   "s": "microcerotermes-varaminicus",
+   "t": "上唇宽舌形；",
+   "z": "瓦拉明锯白蚁"
   },
   {
    "b": "species",
@@ -8492,6 +8394,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes havilandi",
+   "s": "microtermes-havilandi",
+   "t": "上唇伸过上颚中部。",
+   "z": "哈维兰小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "microtermes",
@@ -8554,6 +8467,17 @@
    "s": "microtermes-kairoonae",
    "t": "上唇舌状，前三分之一有 3 对刚毛，端部一对长，后方各对很短、不足长对之半。",
    "z": "凯罗娜小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes kasaiensis",
+   "s": "microtermes-kasaiensis",
+   "t": "上唇短舌形、具少数毛；",
+   "z": "开赛小白蚁"
   },
   {
    "b": "species",
@@ -8775,6 +8699,17 @@
    "s": "microtermes-subhyalinus",
    "t": "上唇远长于宽，接近但未达上颚尖。",
    "z": "近明小白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "microtermes",
+   "l": "Microtermes tragardhi",
+   "s": "microtermes-tragardhi",
+   "t": "上唇伸过上颚中部。",
+   "z": "特雷高小白蚁"
   },
   {
    "b": "species",
@@ -9053,6 +8988,17 @@
    "s": "nasutitermes-dunensis",
    "t": "触角、上唇、后唇基与足乳白色；",
    "z": "德拉敦象白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "worker"
+   ],
+   "g": "nasutitermes",
+   "l": "Nasutitermes ecuadorianus",
+   "s": "nasutitermes-ecuadorianus",
+   "t": "上唇中部最宽；",
+   "z": "厄瓜多尔象白蚁"
   },
   {
    "b": "species",
@@ -9763,6 +9709,29 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes erythraeus",
+   "s": "neotermes-erythraeus",
+   "t": "上唇宽约为长的 1.25 倍，前角宽圆、中央微圆突。",
+   "z": "微红新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier",
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes europae",
+   "s": "neotermes-europae",
+   "t": "上唇宽略大于长、近半圆形、前端具黄色小毛簇。上唇大而强凸、宽大于长。",
+   "z": "欧罗巴新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "alate"
    ],
    "g": "neotermes",
@@ -9867,6 +9836,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes kanehirai",
+   "s": "neotermes-kanehirai",
+   "t": "上唇舌形、长大于宽；",
+   "z": "凯恩希拉新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -9911,6 +9891,17 @@
    "s": "neotermes-krishnai",
    "t": "后唇基与上唇略深；上唇宽舌形，端部宽圆，前缘附近与表面有少量长、短毛。上唇圆舌形。",
    "z": "克里希纳新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes lagunensis",
+   "s": "neotermes-lagunensis",
+   "t": "上唇舌形，长略大于宽，端部具数根长毛。",
+   "z": "内湖新白蚁"
   },
   {
    "b": "species",
@@ -10091,6 +10082,39 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes sanctaecrucis",
+   "s": "neotermes-sanctaecrucis",
+   "t": "上唇浅黄、宽大于长、端宽尖。",
+   "z": "圣克鲁斯新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes sarasini",
+   "s": "neotermes-sarasini",
+   "t": "上唇方形、短而宽。",
+   "z": "萨拉赞新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "alate"
+   ],
+   "g": "neotermes",
+   "l": "Neotermes setifer",
+   "s": "neotermes-setifer",
+   "t": "上唇黄褐被毛；",
+   "z": "刚毛新白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "worker"
    ],
    "g": "neotermes",
@@ -10182,10 +10206,54 @@
     "soldier"
    ],
    "g": "nitiditermes",
+   "l": "Nitiditermes aemulus",
+   "s": "nitiditermes-aemulus",
+   "t": "上唇宽大于长，前缘宽而深凹，前角尖锐；",
+   "z": "竞争净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nitiditermes",
    "l": "Nitiditermes berghei",
    "s": "nitiditermes-berghei",
    "t": "上唇端部宽 0.45／0.43—0.47；",
    "z": "伯格净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes curtatus",
+   "s": "nitiditermes-curtatus",
+   "t": "上唇前部宽大于长，前缘宽圆而深凹，前角略窄而尖；",
+   "z": "短缩净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes oculatus",
+   "s": "nitiditermes-oculatus",
+   "t": "上唇前缘宽而深凹，前角渐狭、端微尖；",
+   "z": "眼显净白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "nitiditermes",
+   "l": "Nitiditermes proximatus",
+   "s": "nitiditermes-proximatus",
+   "t": "上唇短、向前渐宽、前缘宽而较深凹、前角狭尖；",
+   "z": "近净白蚁"
   },
   {
    "b": "species",
@@ -10232,25 +10300,14 @@
    "z": "欢乐节白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "noditermes",
-   "l": "Noditermes indoensis",
-   "s": "noditermes-indoensis",
-   "t": "上唇顶端分叉；",
-   "z": "因多节白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "noditermes",
    "l": "Noditermes lamanianus",
    "s": "noditermes-lamanianus",
-   "t": "上唇顶端分叉；",
+   "t": "上唇深叉状，两支略斜伸。",
    "z": "拉曼节白蚁"
   },
   {
@@ -10391,6 +10448,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes boranicus",
+   "s": "odontotermes-boranicus",
+   "t": "上唇略长于宽，近三角形，基部略狭，具长刚毛。",
+   "z": "博拉娜土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes brunneus",
    "s": "odontotermes-brunneus",
    "t": "上唇舌状，前缘圆。",
@@ -10413,6 +10481,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes butteli",
+   "s": "odontotermes-butteli",
+   "t": "上唇舌形，略呈钝三角形尖削，伸逾伸展上颚前三分之一。",
+   "z": "巴特土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes celebensis",
    "s": "odontotermes-celebensis",
    "t": "上唇舌状，末端尖，不达上颚中部；",
@@ -10428,6 +10507,17 @@
    "s": "odontotermes-ceylonicus",
    "t": "上唇近三角形，端部略尖。",
    "z": "锡兰土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes classicus",
+   "s": "odontotermes-classicus",
+   "t": "上唇短舌形，具零星毛；",
+   "z": "无产土白蚁"
   },
   {
    "b": "species",
@@ -10485,6 +10575,17 @@
    "s": "odontotermes-flammifrons",
    "t": "上唇舌形，宽，端圆；",
    "z": "红额土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes fockianus",
+   "s": "odontotermes-fockianus",
+   "t": "上唇舌形，端部具数毛；",
+   "z": "福克土白蚁"
   },
   {
    "b": "species",
@@ -10681,6 +10782,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes karawajevi",
+   "s": "odontotermes-karawajevi",
+   "t": "上唇相对较长，恰盖过上颚中齿，端呈钝尖。",
+   "z": "卡拉瓦土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "worker"
    ],
@@ -10795,6 +10907,28 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes malaccensis",
+   "s": "odontotermes-malaccensis",
+   "t": "上唇舌形，端呈钝三角形，疏被毛。",
+   "z": "马六甲土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes maledictus",
+   "s": "odontotermes-maledictus",
+   "t": "上唇尖拱形，长约宽的1.5倍，基部不收狭，背面规则隆起并具长刚毛。",
+   "z": "可恨土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes malelaensis",
    "s": "odontotermes-malelaensis",
    "t": "上唇两侧圆，尖端远不如 T. sjostedti var. evansi 那样尖；",
@@ -10832,6 +10966,39 @@
    "s": "odontotermes-monodon",
    "t": "上唇舌形，疏生单毛。",
    "z": "单齿土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes monodon monodon",
+   "s": "odontotermes-monodon-monodon",
+   "t": "上唇舌形，具少数刚毛；",
+   "z": "指名亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes montanus",
+   "s": "odontotermes-montanus",
+   "t": "上唇圆尖，近长宽相等，具多数长刚毛；",
+   "z": "高山土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes mukimbunginis",
+   "s": "odontotermes-mukimbunginis",
+   "t": "上唇两侧平行。",
+   "z": "穆金本古土白蚁"
   },
   {
    "b": "species",
@@ -10916,10 +11083,32 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes patruus",
+   "s": "odontotermes-patruus",
+   "t": "上唇短舌形，具少数刚毛；",
+   "z": "伯伯土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes peshawarensis",
    "s": "odontotermes-peshawarensis",
    "t": "上唇舌形，前部圆尖，两侧各一行毛。",
    "z": "白沙瓦土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
+   "l": "Odontotermes praevalens",
+   "s": "odontotermes-praevalens",
+   "t": "上唇颇长，呈小尖三角形，恰遮盖左上颚中齿；",
+   "z": "首要土白蚁"
   },
   {
    "b": "species",
@@ -11062,6 +11251,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes stercorivorus",
+   "s": "odontotermes-stercorivorus",
+   "t": "上唇舌形，具少数刚毛；",
+   "z": "食粪土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes takensis",
    "s": "odontotermes-takensis",
    "t": "上唇与头同色；上唇两侧缘及端部有长刚毛；上唇长大于宽，穹顶状，两侧凸，最宽处在中部；",
@@ -11150,6 +11350,17 @@
     "soldier"
    ],
    "g": "odontotermes",
+   "l": "Odontotermes zambesiensis",
+   "s": "odontotermes-zambesiensis",
+   "t": "上唇狭舌形，向外收狭，侧缘略上卷，先端具少数长毛，伸达不及上颚齿；",
+   "z": "赞比西土白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "odontotermes",
    "l": "Odontotermes ziyangensis",
    "s": "odontotermes-ziyangensis",
    "t": "上唇舌状，伸达上颚中段，两侧弧形、中间高起，端毛与侧毛明显且等长，亚端毛之后两侧各五枚直毛，规则排列于唇侧。",
@@ -11168,17 +11379,6 @@
    "z": "遵义土白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "okavangotermes",
-   "l": "Okavangotermes giessi",
-   "s": "okavangotermes-giessi",
-   "t": "兵蚁上颚在平面和侧面均较直，上唇对称；",
-   "z": "吉斯奥卡万戈白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -11188,6 +11388,17 @@
    "s": "okavangotermes-guineensis",
    "t": "上唇近平、凸或宽凹，约与长等宽或长至宽的2倍，为颚长的0.33–0.2，对称，前缘中央凹、宽双叶状，外角圆尖；",
    "z": "几内亚奥卡万戈白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "onkotermes",
+   "l": "Onkotermes brevicorniger",
+   "s": "onkotermes-brevicorniger",
+   "t": "上唇短、亚方形，前角略圆。",
+   "z": "短角倒钩白蚁"
   },
   {
    "b": "species",
@@ -11210,6 +11421,17 @@
    "s": "ophiotermes-grandilabius",
    "t": "上唇大，双裂，裂片尖端比 M. tensus 或 M. quadriceps 的更尖。",
    "z": "大唇蛇白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ophiotermes",
+   "l": "Ophiotermes mandibularis",
+   "s": "ophiotermes-mandibularis",
+   "t": "上唇略长于宽、向外稍宽、前缘深凹，长度约为上颚的 1/3。",
+   "z": "显颚蛇白蚁"
   },
   {
    "b": "species",
@@ -11322,14 +11544,14 @@
    "z": "惠勒直颚白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "orthotermes",
    "l": "Orthotermes mansuetus",
    "s": "orthotermes-mansuetus",
-   "t": "上唇长大于宽、近长方形，前侧角收窄并略前突；",
+   "t": "上唇长大于宽，前角略突出；",
    "z": "顺从直白蚁"
   },
   {
@@ -11522,6 +11744,17 @@
     "soldier"
    ],
    "g": "pericapritermes",
+   "l": "Pericapritermes brachygnathus",
+   "s": "pericapritermes-brachygnathus",
+   "t": "上唇极短，前角不呈针状延伸，前缘不凹。",
+   "z": "短颚近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
    "l": "Pericapritermes buitenzorgi",
    "s": "pericapritermes-buitenzorgi",
    "t": "上唇最大长 0.19—0.20，最大宽 0.26—0.32；",
@@ -11537,6 +11770,17 @@
    "s": "pericapritermes-ceylonicus",
    "t": "上唇短而前方宽，前缘微凹，前侧角很小。",
    "z": "锡兰近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes dolichocephalus",
+   "s": "pericapritermes-dolichocephalus",
+   "t": "上唇极短，端部略宽，前缘无凹口，前角尖但不呈针状延伸。",
+   "z": "长头近扭白蚁"
   },
   {
    "b": "species",
@@ -11604,6 +11848,17 @@
    "s": "pericapritermes-hepuensis",
    "t": "上唇近似方形斜向右外，前缘微凹，中央平坦，两侧角前突。",
    "z": "合浦近扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pericapritermes",
+   "l": "Pericapritermes magnificus",
+   "s": "pericapritermes-magnificus",
+   "t": "上唇狭，前角短而尖；",
+   "z": "非凡近扭白蚁"
   },
   {
    "b": "species",
@@ -11769,6 +12024,17 @@
    "s": "planicapritermes-planiceps",
    "t": "上唇不对称，弯曲或包绕上颚基部，舌状，两侧向前收敛成钝尖。",
    "z": "平头平扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "polyspathotermes",
+   "l": "Polyspathotermes intercalatus",
+   "s": "polyspathotermes-intercalatus",
+   "t": "上唇深而宽凹，前侧角较窄并向前外方伸出；",
+   "z": "居间多铲白蚁"
   },
   {
    "b": "species",
@@ -12090,6 +12356,17 @@
   {
    "b": "species",
    "c": [
+    "soldier"
+   ],
+   "g": "procryptotermes",
+   "l": "Procryptotermes corniceps",
+   "s": "procryptotermes-corniceps",
+   "t": "上唇宽大于长，端缘宽圆。",
+   "z": "角头前砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -12098,6 +12375,17 @@
    "s": "procryptotermes-dhari",
    "t": "上唇淡黄、半透明；触角、上唇、下颚须深金黄色；",
    "z": "达尔前砂白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "procryptotermes",
+   "l": "Procryptotermes hesperus",
+   "s": "procryptotermes-hesperus",
+   "t": "上唇端部显著突出，长约等于宽。",
+   "z": "西部前砂白蚁"
   },
   {
    "b": "species",
@@ -12182,25 +12470,14 @@
    "z": "尼亚普原方白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "procubitermes",
-   "l": "Procubitermes sinuosus",
-   "s": "procubitermes-sinuosus",
-   "t": "上唇分叉（niapuensis 尖端间距不一；",
-   "z": "扭曲原方白蚁"
-  },
-  {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "procubitermes",
    "l": "Procubitermes sjostedti",
    "s": "procubitermes-sjostedti",
-   "t": "上唇分叉（niapuensis 尖端间距不一；",
+   "t": "上唇前部略宽于长，前缘深而宽凹入，前角渐窄近尖。",
    "z": "舍斯泰特原方白蚁"
   },
   {
@@ -12326,14 +12603,14 @@
    "z": "霍姆格伦前奇白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "promirotermes",
    "l": "Promirotermes holmgreni holmgreni",
    "s": "promirotermes-holmgreni-holmgreni",
-   "t": "上唇前缘凹、末端呈两尖；",
+   "t": "上唇短，前缘具不同程度凹入，前角尖锐；",
    "z": "指名亚种"
   },
   {
@@ -12381,25 +12658,25 @@
    "z": "短小前奇白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "promirotermes",
    "l": "Promirotermes redundans",
    "s": "promirotermes-redundans",
-   "t": "上唇前缘凹、末端呈两尖；",
+   "t": "上唇前缘深而宽凹，两侧微凸。",
    "z": "常见前奇白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "promirotermes",
    "l": "Promirotermes rotundifrons",
    "s": "promirotermes-rotundifrons",
-   "t": "上唇前缘凹、末端呈两尖；",
+   "t": "上唇长略超上颚长的 1/4，前缘深凹，两侧尖出。",
    "z": "圆额前奇白蚁"
   },
   {
@@ -12627,17 +12904,6 @@
    "z": "好斗伪刺白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "pseudacanthotermes",
-   "l": "Pseudacanthotermes militaris laticeps",
-   "s": "pseudacanthotermes-militaris-laticeps",
-   "t": "上唇宽、具透明端；",
-   "z": "宽头亚种"
-  },
-  {
    "b": "species",
    "c": [
     "soldier"
@@ -12672,14 +12938,14 @@
    "z": "高棉伪钩白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "pseudhamitermes",
    "l": "Pseudhamitermes longignathus",
    "s": "pseudhamitermes-longignathus",
-   "t": "上唇完整，长大于宽，全表面具刚毛。",
+   "t": "上唇长于宽，穹窿形，两侧直。",
    "z": "长颚伪钩白蚁"
   },
   {
@@ -12737,6 +13003,17 @@
    "s": "pseudocapritermes-minutus",
    "t": "上唇狭窄如条，长度胜过宽度，其前缘内凹，左右两角均呈针状。",
    "z": "小伪扭白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "pseudocapritermes",
+   "l": "Pseudocapritermes novus",
+   "s": "pseudocapritermes-novus",
+   "t": "上唇半透明带黄白色；上唇不对称，前侧角延伸为尖端细长突起，前缘微内凹。",
+   "z": "新伪扭白蚁"
   },
   {
    "b": "species",
@@ -12849,6 +13126,17 @@
    "s": "reticulitermes-altus",
    "t": "上唇近舌状，末端钝圆具端毛及亚端毛，侧端毛纤细短小。",
    "z": "高山散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes amamianus",
+   "s": "reticulitermes-amamianus",
+   "t": "上唇狭长，具长端侧毛（paraterminal setae），唇基毛长；",
+   "z": "奄美散白蚁"
   },
   {
    "b": "species",
@@ -13595,6 +13883,17 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes miyatakei",
+   "s": "reticulitermes-miyatakei",
+   "t": "上唇较宽，上唇指数 1.0–1.21，背面毛通常短，偶见较长；",
+   "z": "宫武散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes nanjiangensis",
    "s": "reticulitermes-nanjiangensis",
    "t": "上唇矛状，唇端钝圆，唇毛发达，端毛、亚端毛与侧端毛均较长。",
@@ -13610,6 +13909,17 @@
    "s": "reticulitermes-neochinensis",
    "t": "上唇矛状，唇端三角形，端毛、亚端毛与侧端毛均明显。",
    "z": "新中华散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes okinawanus",
+   "s": "reticulitermes-okinawanus",
+   "t": "上唇狭长，上唇指数 1.17–1.41，平均值大于 1.3，无端侧毛或端侧毛极微小，上唇侧缘在最宽处之前弱凹入；上唇背面毛与唇基毛均短。",
+   "z": "冲绳散白蚁"
   },
   {
    "b": "species",
@@ -13839,6 +14149,28 @@
     "soldier"
    ],
    "g": "reticulitermes",
+   "l": "Reticulitermes speratus kyushuensis",
+   "s": "reticulitermes-speratus-kyushuensis",
+   "t": "上唇较宽，呈亚五边形，在中部略后方的最宽处近呈钝角状，无端侧毛或端侧毛极微小；上唇指数 1.0–1.23，平均值小于 1.2。上唇背面毛与唇基毛均较长。",
+   "z": "九州亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes speratus leptolabralis",
+   "s": "reticulitermes-speratus-leptolabralis",
+   "t": "上唇狭长，无端侧毛或端侧毛极微小，两侧缘外凸，上唇指数 1.15–1.39，平均值大于 1.2；上唇背面毛与唇基毛极微小或缺失。",
+   "z": "细唇亚种"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
    "l": "Reticulitermes speratus speratus",
    "s": "reticulitermes-speratus-speratus",
    "t": "上唇舌状，唇端钝圆、少数狭圆，端毛 1 对，亚端毛几不可见，缺侧端毛；",
@@ -13999,6 +14331,17 @@
    "s": "reticulitermes-xingyiensis",
    "t": "上唇舌形，末端半透明而宽圆地伸出，端毛、侧端毛与亚端毛都较明显。",
    "z": "兴义散白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "reticulitermes",
+   "l": "Reticulitermes yaeyamanus",
+   "s": "reticulitermes-yaeyamanus",
+   "t": "上唇狭长，无端侧毛或端侧毛极微小，两侧缘外凸，上唇指数 1.14–1.42，平均值大于 1.2。",
+   "z": "八重山散白蚁"
   },
   {
    "b": "species",
@@ -14416,6 +14759,17 @@
   {
    "b": "species",
    "c": [
+    "alate"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes maximus",
+   "s": "schedorhinotermes-maximus",
+   "t": "上唇短而圆钝。",
+   "z": "最大长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
     "soldier",
     "alate"
    ],
@@ -14480,6 +14834,17 @@
    "s": "schedorhinotermes-reticulatus",
    "t": "头长（至上唇端）1.61—1.88（原文 OCR 作「1.6 l」）；",
    "z": "网状长鼻白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "schedorhinotermes",
+   "l": "Schedorhinotermes robustior",
+   "s": "schedorhinotermes-robustior",
+   "t": "上唇长于上颚之半，前缘近截直，两侧缘向基部微凸；上唇略超出弯曲的上颚；",
+   "z": "强壮长鼻白蚁"
   },
   {
    "b": "species",
@@ -14572,39 +14937,14 @@
    "z": "锯齿白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker"
-   ],
-   "g": "silvestritermes",
-   "l": "Silvestritermes almirsateri",
-   "s": "silvestritermes-almirsateri",
-   "t": "额管圆锥形，背视伸出上唇之外。后唇基与上唇同有翅成虫；",
-   "z": "阿尔米尔萨特尔西尔韦斯特里白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker"
-   ],
-   "g": "silvestritermes",
-   "l": "Silvestritermes duende",
-   "s": "silvestritermes-duende",
-   "t": "额管圆锥形，背视伸出上唇之外。后唇基与上唇同有翅成虫；",
-   "z": "精灵西尔韦斯特里白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker"
+    "soldier"
    ],
    "g": "silvestritermes",
    "l": "Silvestritermes gnomus",
    "s": "silvestritermes-gnomus",
-   "t": "额管圆锥形，背视伸出上唇之外。后唇基与上唇同有翅成虫；",
+   "t": "上唇短，背面不可见。",
    "z": "标记西尔韦斯特里白蚁"
   },
   {
@@ -14618,18 +14958,6 @@
    "s": "silvestritermes-heyeri",
    "t": "额管圆锥形，背视伸出上唇之外。后唇基与上唇同有翅成虫；",
    "z": "海耶尔西尔韦斯特里白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker"
-   ],
-   "g": "silvestritermes",
-   "l": "Silvestritermes lanei",
-   "s": "silvestritermes-lanei",
-   "t": "额管圆锥形，背视伸出上唇之外。后唇基与上唇同有翅成虫；",
-   "z": "莱恩西尔韦斯特里白蚁"
   },
   {
    "b": "species",
@@ -14914,14 +15242,14 @@
    "z": "圆胸圆球白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "spinitermes",
    "l": "Spinitermes brevicornutus",
    "s": "spinitermes-brevicornutus",
-   "t": "上唇宽大于长。同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。",
+   "t": "上唇黄色，长于宽，两侧透明尖角细长。",
    "z": "短角针刺白蚁"
   },
   {
@@ -14936,26 +15264,15 @@
    "z": "长头针刺白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "spinitermes",
    "l": "Spinitermes nigrostomus",
    "s": "spinitermes-nigrostomus",
-   "t": "上唇宽大于长。同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。",
+   "t": "额部具一大而宽的三角形突起，背观越过上唇中部，两侧各有一较小的毛生瘤突。上唇较宽，侧缘伸出 2 枚外展尖角。",
    "z": "黑嘴针刺白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "spinitermes",
-   "l": "Spinitermes robustus",
-   "s": "spinitermes-robustus",
-   "t": "上唇宽大于长。同表相邻的 Tuberculitermes 亚属则头后缘两侧各有一个近乎齿状的突起、上唇远长于宽、上颚与头等长而直、端部呈钩状反折，可与之区分。",
-   "z": "粗壮针刺白蚁"
   },
   {
    "b": "species",
@@ -15468,15 +15785,14 @@
    "z": "西昌杆白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker"
+    "soldier"
    ],
    "g": "synacanthotermes",
    "l": "Synacanthotermes heterodon",
    "s": "synacanthotermes-heterodon",
-   "t": "上唇大、宽，基部收窄，端部具三裂的透明尖。上唇长大于宽，具几丁质带。",
+   "t": "上唇大，侧缘圆，末端具白色柔软的三尖结构（中尖略大）。",
    "z": "异齿聚刺白蚁"
   },
   {
@@ -15850,19 +16166,6 @@
    "z": "大西洋白蚁"
   },
   {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes ayri",
-   "s": "termes-ayri",
-   "t": "上唇最宽处在中部或其前方，具发育良好的透明端部。上唇长大于宽，具几丁质横带。",
-   "z": "艾尔白蚁"
-  },
-  {
    "b": "species",
    "c": [
     "soldier",
@@ -15873,19 +16176,6 @@
    "s": "termes-baculi",
    "t": "上唇长方形，前角具小而尖的突起。上唇之后的额部白色；",
    "z": "巴舍尔白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes bolivianus",
-   "s": "termes-bolivianus",
-   "t": "上唇最宽处在中部或其前方，具发育良好的透明端部。上唇长大于宽，具几丁质横带。",
-   "z": "玻利维亚白蚁"
   },
   {
    "b": "genus",
@@ -16027,29 +16317,14 @@
    "z": "钳白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
-    "soldier",
-    "worker",
-    "alate"
-   ],
-   "g": "termes",
-   "l": "Termes medioculatus",
-   "s": "termes-medioculatus",
-   "t": "上唇最宽处在中部或其前方，具发育良好的透明端部。上唇长大于宽，具几丁质横带。",
-   "z": "中推白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier",
-    "worker",
-    "alate"
+    "soldier"
    ],
    "g": "termes",
    "l": "Termes melindae",
    "s": "termes-melindae",
-   "t": "上唇最宽处在中部或其前方，具发育良好的透明端部。上唇长大于宽，具几丁质横带。",
+   "t": "上唇舌形，端部具较长毛。",
    "z": "梅林达白蚁"
   },
   {
@@ -16144,6 +16419,39 @@
    "s": "termitogeton-umbilicatus",
    "t": "上唇叶形，向一短的透明端尖细；上唇穹顶形。",
    "z": "中凹寡脉白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ternicubitermes",
+   "l": "Ternicubitermes breviceps",
+   "s": "ternicubitermes-breviceps",
+   "t": "上唇宽叉状；",
+   "z": "短头三方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ternicubitermes",
+   "l": "Ternicubitermes pallidiceps",
+   "s": "ternicubitermes-pallidiceps",
+   "t": "上唇深叉状分裂；",
+   "z": "灰头三方白蚁"
+  },
+  {
+   "b": "species",
+   "c": [
+    "soldier"
+   ],
+   "g": "ternicubitermes",
+   "l": "Ternicubitermes subcrenulatus",
+   "s": "ternicubitermes-subcrenulatus",
+   "t": "上唇宽而深凹，前侧角狭窄；",
+   "z": "微齿三方白蚁"
   },
   {
    "b": "species",
@@ -16281,14 +16589,14 @@
    "z": "三脉三脉白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "tuberculitermes",
    "l": "Tuberculitermes bycanistes",
    "s": "tuberculitermes-bycanistes",
-   "t": "上唇远长于宽；",
+   "t": "上唇淡黄，窄长矩形，端角具小突。",
    "z": "噪犀鸟小瘤白蚁"
   },
   {
@@ -16301,17 +16609,6 @@
    "s": "tuberculitermes-flexuosus",
    "t": "上唇远长于宽；",
    "z": "弯曲小瘤白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "tuberculitermes",
-   "l": "Tuberculitermes guineensis",
-   "s": "tuberculitermes-guineensis",
-   "t": "上唇远长于宽；",
-   "z": "几内亚小瘤白蚁"
   },
   {
    "b": "species",
@@ -16348,25 +16645,25 @@
    "z": "阿尔梅里弯钩白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "unguitermes",
    "l": "Unguitermes acutifrons",
    "s": "unguitermes-acutifrons",
-   "t": "上唇顶端平直且宽于基部；",
+   "t": "上唇前部较宽，前缘宽而深凹，前角细长而尖锐。",
    "z": "尖额爪白蚁"
   },
   {
-   "b": "genus",
+   "b": "species",
    "c": [
     "soldier"
    ],
    "g": "unguitermes",
    "l": "Unguitermes bidentatus",
    "s": "unguitermes-bidentatus",
-   "t": "上唇顶端平直且宽于基部；",
+   "t": "上唇前部较宽，前缘宽而较浅的角状凹入，前角尖锐。",
    "z": "双齿爪白蚁"
   },
   {
@@ -16434,17 +16731,6 @@
    "s": "verrucositermes-hirtus",
    "t": "上唇前缘波状。",
    "z": "多毛疣白蚁"
-  },
-  {
-   "b": "genus",
-   "c": [
-    "soldier"
-   ],
-   "g": "verrucositermes",
-   "l": "Verrucositermes tuberosus",
-   "s": "verrucositermes-tuberosus",
-   "t": "上唇前缘波状。",
-   "z": "多疣疣白蚁"
   },
   {
    "b": "species",

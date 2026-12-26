@@ -32,35 +32,65 @@
  "isTypeSpecies": true,
  "latin": "Lepidotermes pretoriensis",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "soldier": {
     "antennae": [
-     "触角 14 节。"
+     "触角 13 节，第 1 节粗长、略长于第 2–3 节之和，第 3 节长于第 2、4 节，第 2 与第 4 节等长，端部节最长、约为宽的 3 倍。"
+    ],
+    "color": [
+     "头淡红黄色，短矩形近方形，两侧直，后角宽圆，后缘弧形；",
+     "上颚黑色、细窄，略内弯。",
+     "体与足白色。"
+    ],
+    "fontanelle": [
+     "额很高，背面观额缘锐利，额顶中央显著隆起覆盖囟；",
+     "囟具细刚毛环。"
     ],
     "head": [
-     "头背面观近方形；"
+     "头淡红黄色，短矩形近方形，两侧直，后角宽圆，后缘弧形；"
+    ],
+    "labrum": [
+     "上唇短宽，前部加宽，前缘宽凹形成 2 个短叉突。"
     ],
     "mandibles": [
-     "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；"
+     "上颚黑色、细窄，略内弯。"
     ],
     "measurements": [
-     "多哥未定种标本量度（mm）：头长 1.14，头宽 1.05，左上颚长 1.29，前胸背板宽 0.482，后颏宽 0.638，后足胫节长 0.741。"
+     "量度：体长 3 mm，头连上颚长 2–2.20 mm，上颚长 1 mm，头宽 0.85 mm。"
+    ],
+    "pilosity": [
+     "囟具细刚毛环。"
+    ],
+    "pronotum": [
+     "前胸背板前叶远小于后叶，前缘中央不凹或几乎不凹。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 1 节略长于第 2–3 节之和，第 2 节略大于第 3 节，第 4 节最小，第 5 节与第 2 节等大。"
+    ],
+    "color": [
+     "头白色，近正圆形；",
+     "体白色，腹部透过黑色肠内容物。"
+    ],
+    "measurements": [
+     "量度：体长 4 mm，头宽 0.80 mm。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前、后叶等大，前叶前缘中央无缺口。"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁头背面观近方形；",
-   "上颚基部较宽、向端部收窄，每枚上颚具 1 枚基齿；",
-   "触角 14 节。",
-   "上述特征仅据多哥的未定种标本，非完整属征。"
+   "原始文献指出本种当时是已知体型最小的 Cubitermes 广义类群成员（兵蚁头宽仅 0.85 mm，区别于 1.10–1.50 mm 的种）。"
   ],
   "genus": "lepidotermes",
   "latin": "Lepidotermes pretoriensis",
   "source": {
-   "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
-   "id": "S0845",
-   "locator": "p. 5, §3.2, Table 3"
+   "citation": "Sjöstedt Y. 1914. Isoptera. In: Michaelsen W. (ed.) Beiträge zur Kenntnis der Land- und Süßwasserfauna Deutsch-Südwestafrikas. Vol. 1: 71–92.",
+   "id": "S2109",
+   "locator": "pp. 84–85"
   },
   "status": "ok",
   "zh": "比勒陀利亚鳞白蚁"

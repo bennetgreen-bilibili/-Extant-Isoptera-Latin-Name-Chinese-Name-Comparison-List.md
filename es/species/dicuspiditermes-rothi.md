@@ -26,6 +26,7 @@ type_locality: "Malaysia: Sarawak: Mt. Lambir"
 distribution_zh: "马来西亚"
 distribution_en: "Malaysia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,0 +1,21 @@
+{
+  "note": "Nach der Wiederbeschreibung der Typusexemplare von Gerstäcker durch Sjöstedt (1900) sowie den Ergänzungen von Wasmann (1911) zusammengestellt; das geflügelte Imago ist unbekannt.",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Großer Soldat: Kopf gelbrot (bisweilen dunkler), rechteckig-eiförmig, nach vorn kaum verengt, dorsal flach gewölbt, glatt und glänzend; vordere Stirn leicht abgeflacht, mit 1 erhabenen, abgerundet stumpfen Längskiel, zwischen Längskiel und Antennengrube beiderseits je 1 deutlicher punktförmiger Eindruck; Mandibeln etwa halb so lang wie der Kopf, kräftig, Spitzen einwärts gebogen, im Profil leicht nach oben gebogen, Innenrand beider Mandibeln etwa in der Mitte mit je 1 deutlichen kleinen Zahn; Labrum zungenförmig, mit wenigen Borsten; Antennen 17-gliedrig, Basalglied am größten und wie das kleinere 2. Glied zylindrisch, 3. Glied kürzer als die benachbarten, mittlere Glieder etwas größer; Pronotum recht groß, etwas schmaler als der Kopf; Körper gelblichweiß, rötlich behaart, Beine blassgelb; Körperlänge 10–11 mm. Kleiner Soldat ähnlich dem kleinen Soldaten von Odontotermes badius."
+    },
+    {
+      "label": "Arbeiter",
+      "text": "Großer Arbeiter: Körper weiß, Kopf blass rötlichgelb; Antennen 18-gliedrig, 4. Glied deutlich kürzer als die benachbarten; Körperlänge 4 mm. Kleiner Arbeiter: Kopf kleiner, Antennen 17-gliedrig (bei jüngeren Tieren 16-gliedrig, wobei das 3. und 4. Glied noch nicht vollständig getrennt sind)."
+    },
+    {
+      "label": "Diagnostische Merkmale",
+      "text": "Großer Soldat mit deutlichem Stirnlängskiel, 17-gliedrigen Antennen und großer Arbeiter mit 18-gliedrigen Antennen (dadurch von O. monodon lujanus unterschieden, bei dem der große Soldat 18-gliedrige und der Arbeiter 19-gliedrige Antennen besitzt)."
+    },
+    {
+      "label": "Biologie und Nestbau",
+      "text": "In Quilimane (Mosambik) in lockeren, unregelmäßigen, großkammerigen Nestern unter Schutthaufen gefunden; in Sankuru (Demokratische Republik Kongo) auch in Erdgängen unter Baumrinde beobachtet."
+    }
+  ]
+}

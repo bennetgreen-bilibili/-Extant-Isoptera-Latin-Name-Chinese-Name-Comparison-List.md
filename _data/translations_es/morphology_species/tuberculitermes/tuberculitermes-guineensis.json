@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de la descripción original de Silvestri (1914) (como Tuberculitermes bycanistes var. guineensis).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Ligeramente más grande que la forma nominal T. bycanistes, y el soldado posee antenas de 14 artejos (la forma nominal tiene típicamente 13 artejos)."
+    },
+    {
+      "label": "Soldado",
+      "text": "Antenas de 14 artejos, 2.º artejo algo más largo que el 3.º, 3.º algo más largo que el 4.º, 5.º algo más largo que el 4.º. Longitud corporal 6 mm, longitud cefálica 1.56 mm, anchura cefálica 1.10 mm, longitud mandibular 1.62 mm, longitud antenal 2.08 mm, longitud de la tibia posterior 0.85 mm."
+    },
+    {
+      "label": "Obrero",
+      "text": "Antenas de 14 artejos, 2.º artejo más corto que el 3.º, 5.º claramente más largo que el 4.º. Longitud corporal 5 mm, longitud cefálica 0.86 mm, anchura cefálica 0.94 mm, longitud antenal 1.34 mm, longitud de la tibia posterior 0.78 mm."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Recolectada 2 veces en la base de montículos de Cubitermes; el nido consta de pequeñas cámaras comunicadas por galerías. Los soldados representan aproximadamente 1/100 del número de obreros."
+    }
+  ]
+}

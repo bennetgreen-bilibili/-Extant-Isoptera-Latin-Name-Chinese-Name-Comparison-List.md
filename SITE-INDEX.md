@@ -19,7 +19,7 @@ Registry check: `python _tools/build_ai_index.py --check` (`SITE-INDEX.md` + `_m
 | 物种页 `_species/*.md` | 3089 |
 | 科页 / 亚科页 / 属页（中文） | 13 / 18 / 326 |
 | `_data/` 顶层文件 | 38 |
-| `_data/` 分片目录（数据集 / 分片文件） | 16 / 14816 |
+| `_data/` 分片目录（数据集 / 分片文件） | 23 / 34217 |
 | `build_*.py` 脚本（`_tools/` + `.github/workflows/`） | 29 |
 | 说明文档（`_tools/*.md` / `_reports/**/*.md`） | 13 / 16 |
 

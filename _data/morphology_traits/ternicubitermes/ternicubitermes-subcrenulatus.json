@@ -1,18 +1,88 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "worker": {}
+  "alate": {
+   "antennae": [
+    "触角第 2 节近第 3 节 2 倍长，第 4 节略粗且微长于第 3 节，第 5 节明显长于第 4 节。"
+   ],
+   "color": [
+    "头与胸背黑褐色，唇基栗色，腹背板黑栗色，腹板红栗色具暗草黄色中斑。"
+   ],
+   "eyes": [
+    "头略长于宽，复眼微突，小单眼距复眼略小于其纵径，单眼处头壳微隆；"
+   ],
+   "measurements": [
+    "蚁后体长 27 mm，腹宽 6 mm，头长 1.48 mm，头宽 1.30 mm，后足胫节长 1.82 mm；",
+    "蚁王体长 9 mm，腹宽 2 mm。"
+   ],
+   "pronotum": [
+    "前胸背板后缘微凹，中胸背板后缘略凹，后胸背板后缘更收窄、凹入更深且后角近尖。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 15 节，第 4 节长于第 3 节约 1/3，第 5 节略短于第 4 节；"
+   ],
+   "color": [
+    "体淡褐草黄色，腹部因肠内容物呈灰斑状，头黄锈色至红锈色、前端暗栗色，上颚近黑色。"
+   ],
+   "head": [
+    "头长约为宽的 1.33 倍，背面强凸，额腺孔上方圆凸；"
+   ],
+   "labrum": [
+    "上唇宽而深凹，前侧角狭窄；"
+   ],
+   "legs": [
+    "中足胫节外侧两刺中第 1 刺略粗于第 2 刺；"
+   ],
+   "mandibles": [
+    "上颚略短于头，粗壮渐细且明显弯曲，内缘展宽并具细微不规则圆齿；"
+   ],
+   "measurements": [
+    "体长 8.5 mm，头长 2.47 mm，头宽 1.87 mm，上颚长 2.08 mm，后足胫节长 1.69 mm。",
+    "头长约为宽的 1.33 倍，背面强凸，额腺孔上方圆凸；"
+   ],
+   "pronotum": [
+    "前胸背板前叶中央微切；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节，第 2 节长于第 3 节，第 3 节与第 4 节分界不显且短于第 4 节约半，第 5 节微长于第 4 节；"
+   ],
+   "color": [
+    "体草黄色，头乳白色，腹灰斑状。"
+   ],
+   "head": [
+    "头略宽于长，具短毛，唇基强隆；"
+   ],
+   "legs": [
+    "前足基节与转节无刺。"
+   ],
+   "measurements": [
+    "体长 6 mm，头宽 1.24 mm，后足胫节长 1.32 mm。"
+   ],
+   "pilosity": [
+    "工蚁肠瓣为基本型、三辐射对称，6 枚主垫呈纺锤形（最宽处位于上游三分之一至中部），奇数主垫长于偶数主垫，由上游粗刺区（占总长 27%–51%）、中段细刺区（占 24%–47%，每侧具 13–30 根侧支撑刚毛）及下游刚毛区（占 22%–37%，具 35–75 根直、弯至钩状刚毛）组成；"
+   ],
+   "pronotum": [
+    "前胸背板前叶缘弧形无缺刻；"
+   ]
+  }
  },
  "diagnosis": [
-  "本属工蚁肠瓣为基本型（basic EVA），一级垫呈纺锤形或大致长方形。",
-  "原文将本属对应 clade V 及 Josens & Deligne (2019) 的 muneris 与 bilobatodes 两型。"
+  "兵蚁上颚较粗壮、渐细且相当弯曲，内缘不完整、明显扩展并具极细微的不规则圆齿（种加词 subcrenulatus 由此而来）；",
+  "上唇前侧叶较 C. fungifaber 更狭；",
+  "工蚁前足基节与转节无刺。",
+  "在 Josens & Deligne (2019) 对原 Cubitermes 属的肠瓣形态分组中，本种归入 bilobatodes 肠瓣型组（现隶属于三方白蚁属 Ternicubitermes）。",
+  "该组为基本型肠瓣（无硬化铲状突），工蚁与兵蚁均具较高的主垫交替指数与三辐射对称，奇数主垫呈纺锤形，多为中小型种类。"
  ],
  "genus": "ternicubitermes",
  "latin": "Ternicubitermes subcrenulatus",
  "source": {
-  "citation": "Hellemans, S.; Deligne, J.; Roisin, Y.; Josens, G. 2021. Phylogeny and revision of the “Cubitermes complex” termites (Termitidae: Cubitermitinae). Systematic Entomology 46(1): 224–238. DOI: 10.1111/syen.12458",
-  "id": "S0073",
-  "locator": "接受稿 p. 16–17，行 367–368，「Diagnosis」（正式版页码不同）；接受稿 p. 17，行 373–374，「Etymology」（正式版页码不同）；接受稿 p. 17，行 375–376，「Comments」（正式版页码不同）"
+  "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "pp. 96–98, Fig. LVI"
  },
  "status": "ok",
  "zh": "微齿三方白蚁"

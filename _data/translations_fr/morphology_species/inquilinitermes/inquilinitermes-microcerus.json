@@ -1,0 +1,21 @@
+{
+  "note": "Établi d'après Silvestri (1903) et Cristaldo et al. (2014).",
+  "sections": [
+    {
+      "label": "Ailé",
+      "text": "Tête et pronotum châtain noirâtre, dos abdominal châtain et face ventrale brun jaunâtre, ailes brun fumé. Tête avec fenêtre frontale étroite et longue ; antennes de 15 articles. Longueur avec ailes 11.7 mm, longueur du corps 6.5 mm, longueur antennaire 1.6 mm, largeur céphalique 1.2 mm, aile antérieure 9.5 mm, aile postérieure 9 mm. Reine de 8 mm de long et 2.2 mm de large au niveau de l'abdomen."
+    },
+    {
+      "label": "Soldat",
+      "text": "Tête ocre jaunâtre pâle, antennes de 14 articles ; le 3e légèrement plus court que le 2e, le 4e légèrement plus court que le 3e et le 5e presque égal au 3e. Longueur du corps 5 mm, longueur mandibulaire 2.3 mm."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Antennes de 14 articles ; le 3e plus court que la moitié du 2e (moins de deux fois plus long que large), le 4e environ la moitié du 3e. Longueur du corps 5 mm, largeur céphalique 1.05 mm, largeur abdominale 1.5 mm."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Mœurs semblables à celles d'I. fur : inquilin obligatoire dans les nids de Constrictotermes cyphergaster, généralement cantonné dans des galeries indépendantes près du cœur du nid et se nourrissant de matière organique très décomposée (comme le revêtement interne des parois). Des expériences comportementales montrent que ses ouvriers reconnaissent et suivent la phéromone de piste de l'hôte, mais évitent nettement la piste hétérospécifique lors de tests sans choix avec des extraits corporels totaux, traduisant une stratégie commensale d'évitement des conflits."
+    }
+  ]
+}

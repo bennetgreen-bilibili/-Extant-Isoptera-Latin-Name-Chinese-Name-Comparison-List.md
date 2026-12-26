@@ -1,10 +1,60 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "额前部略扁平，具 1 隆起而圆钝的纵脊，纵脊与触角窝之间两侧各具 1 明显点状凹陷；",
+    "触角 17 节，基节最大、与较小的第 2 节均呈圆柱形，第 3 节短于邻节，中部各节略大；"
+   ],
+   "color": [
+    "大型兵蚁：头黄红色（有时较暗），矩形-卵圆形，向前几乎不收狭，背面平隆、光滑发亮；",
+    "体黄白色、被带红毛，足淡黄色；"
+   ],
+   "head": [
+    "大型兵蚁：头黄红色（有时较暗），矩形-卵圆形，向前几乎不收狭，背面平隆、光滑发亮；"
+   ],
+   "labrum": [
+    "上唇舌形，具少数刚毛；"
+   ],
+   "mandibles": [
+    "上颚长约为头长之半，粗壮、先端内弯，侧面观略上翘，左右上颚内缘约中部均具 1 明显小齿；"
+   ],
+   "measurements": [
+    "体长 10–11 mm。"
+   ],
+   "pilosity": [
+    "上唇舌形，具少数刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板颇大，略窄于头；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 18 节，第 4 节明显短于邻节；",
+    "小型工蚁：头较小，触角 17 节（幼龄个体 16 节，第 3、4 节尚未完全分离）。"
+   ],
+   "color": [
+    "大型工蚁：体白色，头淡红黄色；"
+   ],
+   "head": [
+    "小型工蚁：头较小，触角 17 节（幼龄个体 16 节，第 3、4 节尚未完全分离）。"
+   ],
+   "measurements": [
+    "体长 4 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "大型兵蚁额部具显著纵脊，且触角 17 节、大型工蚁触角 18 节（与卢扬亚种 O. monodon lujanus 大型兵蚁触角 18 节、工蚁触角 19 节相区别）。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes monodon monodon",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1900. Monographie der Termiten Afrikas. Kongliga Svenska Vetenskaps-Akademiens Handlingar 34(4): 1–236.",
+  "id": "S0118",
+  "locator": "pp. 109–110, Taf. 3 Figs. 11–13"
+ },
+ "status": "ok",
  "zh": "指名亚种"
 }

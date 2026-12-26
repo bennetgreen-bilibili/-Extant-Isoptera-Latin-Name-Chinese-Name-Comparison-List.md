@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Inkisi-Kisantu"
 distribution_zh: "刚果民主共和国"
 distribution_en: "Democratic Republic of the Congo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

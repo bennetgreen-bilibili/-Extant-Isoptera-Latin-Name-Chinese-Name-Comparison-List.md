@@ -31,7 +31,37 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes mohandi",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "head": [
+     "头指数（最大头宽/至上颚侧基头长）较高，达 0.965；"
+    ],
+    "mandibles": [
+     "左上颚具大齿，齿前方内缘强烈钩曲。"
+    ],
+    "measurements": [
+     "头指数（最大头宽/至上颚侧基头长）较高，达 0.965；"
+    ],
+    "postmentum": [
+     "后颏长 0.67 mm，后颏指数（宽/长）0.82。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "在拉贾吉国家公园土白蚁属检索表中与 Odontotermes brunneus 对列，但本种头指数明显更高（0.965 vs. 0.75–0.87）、后颏更短而宽（长 0.67 mm、宽长比 0.82，而 O. brunneus 后颏长 0.95–1.2 mm、宽长比 0.5–0.58）。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes mohandi",
+  "source": {
+   "citation": "Verma S. C. 1995. Termites (Insecta: Isoptera). In: Fauna of Rajaji National Park, Fauna of Conservation Areas No. 5. Calcutta: Zoological Survey of India, pp. 211–236.",
+   "id": "S2123",
+   "locator": "pp. 227, 230, 233"
+  },
+  "status": "ok",
+  "zh": "莫汉德土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-mohandi/",
  "rank": "species",
  "subspecies": [],

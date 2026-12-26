@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Ghesini & Marini (2015).",
+  "sections": [
+    {
+      "label": "Alate",
+      "text": "Body dark brown to almost black, densely hairy; clypeus and postclypeus light yellowish-brown, with protruding postclypeus; tarsi and distal parts of tibiae light whitish-brown; wing membranes smoky grey; arolia absent. Compound eyes with 94–102 ommatidia, maximum diameter 0.21–0.24 mm and minimum diameter 0.16–0.20 mm; ocelli separated from the compound eye margin by approximately one ocellus diameter. Antennae usually 17- or 18-segmented (frequently 18), occasionally asymmetrical. Measurements: head length 0.97–1.06 mm (holotype 1.02 mm), head width 0.99–1.04 mm (holotype 1.00 mm); pronotum length 0.44–0.50 mm (holotype 0.47 mm), width 0.79–0.87 mm (holotype 0.87 mm); forewing length (from basal suture to tip) 7.27–8.11 mm, hindwing length 6.98–7.62 mm; third right tibia length 0.94–1.09 mm."
+    },
+    {
+      "label": "Soldier",
+      "text": "Head capsule ochre with a lighter postclypeus; mandibles ochre basally and darkening toward the apex; thorax and abdomen whitish; arolia absent. Antennae 13–17 segmented, frequently asymmetrical between sides, with the 3rd segment shortest and smallest. Postmentum length 0.91–1.15 mm, maximum width 0.43–0.47 mm, minimum width 0.15–0.19 mm."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "External morphology alone does not always allow reliable separation from closely related eastern Mediterranean Reticulitermes species, so molecular confirmation (e.g., mitochondrial COII and 16S markers) is required."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après Wasmann (1908).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "De taille extrêmement petite (longueur du corps du soldat de 3.3 mm seulement), tête épaisse et haute, subcubique (presque aussi longue que large en vue dorsale), saillie frontale fortement conique, antennes de 14 articles ; vit souvent en inquiline dans ou à proximité des nids du termite moissonneur Hodotermes viator."
+    },
+    {
+      "label": "Soldat",
+      "text": "Longueur du corps de 3.3 mm seulement, dont la tête avec mandibules 2 mm et les mandibules 1 mm. Tête épaisse et haute, subcubique, seulement légèrement plus longue que large en vue dorsale, en vue latérale longueur d'environ 1.5 fois la hauteur ; front muni d'une forte saillie conique (nettement plus longue que chez Mirotermes hospes) ; antennes de 14 articles ; lobe antérieur du pronotum étroit et à bord entier sans échancrure."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Longueur du corps de l'ouvrière 3 mm ; nymphe (nymphe d'ailé) 5 mm."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "En tant que termite inquilin, habite fréquemment dans les nids du termite moissonneur sud-africain Hodotermes viator, et se trouve également sous les pierres devant ces nids en compagnie de ses ouvrières."
+    }
+  ]
+}

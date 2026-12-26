@@ -23,6 +23,7 @@ type_locality: "Dominican Republic: La Altagracia Province, 2.6 km SW of Punta C
 distribution_zh: "多米尼加"
 distribution_en: "Dominican Republic"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

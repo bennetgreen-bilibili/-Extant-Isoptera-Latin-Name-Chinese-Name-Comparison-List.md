@@ -32,62 +32,55 @@
  "isTypeSpecies": false,
  "latin": "Anoplotermes meridianus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
     "antennae": [
-     "触角恒 15 节，第 3 节通常远短于相邻节；"
+     "触角 15 节。"
     ],
-    "eyes": [
-     "头很宽，通常密被毛，复眼小而突出；",
-     "单眼中等大，与复眼的距离不一；"
+    "color": [
+     "黄栗褐色，腹部腹板中央具浅色斑。"
     ],
     "fontanelle": [
-     "囟或很靠后，或位于头中部；"
+     "头囟极小、狭长；"
     ],
-    "legs": [
-     "胫节 2 端距；"
-    ],
-    "mandibles": [
-     "上颚具 1 枚大端齿，略延长；"
-    ],
-    "pilosity": [
-     "头很宽，通常密被毛，复眼小而突出；",
-     "翅暗色、被毛并具刺，脉序如 Eutermes；"
+    "measurements": [
+     "量度（Silvestri 1903）：连翅体长 14 mm，体长（无翅）8 mm，触角长 1.8 mm，头宽 0.9 mm，前胸背板长 0.6 mm、宽 1 mm，前翅长 12.6 mm，后翅长 12 mm。"
     ],
     "pronotum": [
-     "前胸背板如 Eutermes；"
+     "前胸背板宽略小于长的 2 倍，前角圆钝，两侧向后略收窄。"
     ],
     "wings": [
-     "翅暗色、被毛并具刺，脉序如 Eutermes；"
+     "翅面被极细小刺；",
+     "前翅中脉 1–3 支，亚中脉（肘脉）8–11 支。"
     ]
    },
    "worker": {
     "antennae": [
-     "触角恒 14 节，第 3 节多短于相邻节；"
+     "触角 14 节（PLOS ONE 2025 核验其第 3 节长约为第 2 节之 2 倍；"
     ],
     "color": [
-     "头多色浅，囟不明显。"
+     "头乳白色，体淡色，腹部因食土内容物呈较深灰色。"
     ],
-    "fontanelle": [
-     "头多色浅，囟不明显。"
+    "measurements": [
+     "量度（Silvestri 1903）：体长 4 mm，头宽 0.7 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前部半椭圆形。"
     ]
    }
   },
   "diagnosis": [
-   "兵蚁完全缺。",
-   "有翅成虫头很宽、通常密被毛，复眼小而突出，囟位于很后或头中部；",
-   "触角恒为 15 节，第 3 节短得多；",
-   "翅暗色、被毛并具刺；",
-   "胫节 2 端距。",
-   "工蚁似 Eutermes 工蚁，后唇基强隆起，触角恒为 14 节，头多色浅、囟不明显。"
+   "无兵蚁白蚁（Apicotermitinae）。",
+   "Emerson (1925) 为 Silvestri (1903) 误定为 Anoplotermes morio 的南美标本拟定新名 A. meridianus。",
+   "现代分类学鉴定依据工蚁无武装（unarmed）的肠瓣：具 6 个规则排列的垫，垫基部具圆滑的鳞片。"
   ],
   "genus": "anoplotermes",
   "latin": "Anoplotermes meridianus",
   "source": {
-   "citation": "Holmgren N. 1912. Termitenstudien. 3. Systematik der Termiten. Die Familie Metatermitidae. Kungliga Svenska Vetenskapsakademiens Handlingar 48(4): 1–166.",
-   "id": "S0033",
-   "locator": "pp. 73–74（Gattung Anoplotermes；Imago、Soldat、Arbeiter）"
+   "citation": "Silvestri F. 1903. Contribuzione alla conoscenza dei Termitidi e Termitofili dell’America meridionale. Redia 1: 1–234.",
+   "id": "S2207",
+   "locator": "pp. 99–100"
   },
   "status": "ok",
   "zh": "南方解甲白蚁"

@@ -27,6 +27,7 @@ parent_slug: "odontotermes-monodon"
 author_year: "Gerstäcker, 1891"
 type_locality: "Mozambique: Quilimane, Kikengo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

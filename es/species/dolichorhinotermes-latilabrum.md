@@ -23,6 +23,7 @@ type_locality: "Bolivia: El Beni: Rio Ivón [ 11.13S 66.13W ]"
 distribution_zh: "南美洲、巴西、法属圭亚那、玻利维亚"
 distribution_en: "South America, Brazil, French Guiana, Bolivia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "齿白蚁科（Serritermitidae）分属专业性状",
     "en": "Serritermitidae — Generic Diagnostic Characters",
-    "es": "Serritermitidae — Caracteres diagnósticos de géneros"
+    "es": "Serritermitidae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi họ Serritermitidae",
+    "fr": "Serritermitidae — Caractères diagnostiques génériques",
+    "pt": "Serritermitidae — Caracteres diagnósticos por gênero",
+    "de": "Serritermitidae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "ノコギリシロアリ科（Serritermitidae）属分類用専門形質",
+    "ar": "فصيلة Serritermitidae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Serritermitidae कुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -13,42 +20,84 @@
       "caste": "soldier",
       "zh-CN": "头壳与囟",
       "en": "Head capsule & fontanelle",
-      "es": "Cápsula cefálica y fontanela"
+      "es": "Cápsula cefálica y fontanela",
+      "vi": "Bao đầu và lỗ trán",
+      "fr": "Capsule céphalique et fontanelle",
+      "pt": "Cápsula cefálica e fontanela",
+      "de": "Kopfkapsel und Fontanelle",
+      "ja": "頭殻と泉孔",
+      "ar": "محفظة الرأس واليافوخ",
+      "hi": "सिर आवरण व फॉन्टेनेल"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "pronotum",
       "caste": "soldier",
       "zh-CN": "前胸背板",
       "en": "Pronotum",
-      "es": "Pronoto"
+      "es": "Pronoto",
+      "vi": "Mảnh lưng ngực trước",
+      "fr": "Pronotum",
+      "pt": "Pronoto",
+      "de": "Pronotum",
+      "ja": "前胸背板",
+      "ar": "ظهر الصدر الأمامي",
+      "hi": "प्रोनोटम"
     },
     {
       "id": "alate_core",
       "caste": "alate",
       "zh-CN": "有翅成虫特征",
       "en": "Alate characters",
-      "es": "Caracteres del alado"
+      "es": "Caracteres del alado",
+      "vi": "Đặc điểm mối cánh",
+      "fr": "Caractères de l'ailé",
+      "pt": "Caracteres do alado",
+      "de": "Merkmale des Geflügelten",
+      "ja": "有翅虫の特徴",
+      "ar": "صفات الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के लक्षण"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -61,20 +110,41 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head capsule shape",
-        "es": "Forma de la cabeza del soldado"
+        "es": "Forma de la cabeza del soldado",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "subquadrate_parallel",
           "zh-CN": "近方形略扁，两侧近平行",
           "en": "Subquadrate, slightly flat, sides subparallel",
-          "es": "Subcuadrada, lados subparalelos"
+          "es": "Subcuadrada, lados subparalelos",
+          "vi": "Gần vuông hơi dẹt, hai bên gần song song",
+          "fr": "Subcarrée et légèrement aplatie, bords latéraux subparallèles",
+          "pt": "Subquadrada levemente achatada, lados quase paralelos",
+          "de": "Nahezu quadratisch, leicht abgeflacht, Seiten nahezu parallel",
+          "ja": "ほぼ方形でやや扁平、両側はほぼ平行",
+          "ar": "شبه مربع ومسطّح قليلاً، الجانبان شبه متوازيين",
+          "hi": "लगभग चौकोर व हल्का चपटा, दोनों किनारे लगभग समांतर"
         },
         {
           "id": "narrowed_anteriorly_wider",
           "zh-CN": "向前收窄，头宽大于头长",
           "en": "Narrowing anteriorly, wider than long",
-          "es": "Estrechada hacia adelante, más ancha que larga"
+          "es": "Estrechada hacia adelante, más ancha que larga",
+          "vi": "Thu hẹp về phía trước, rộng đầu lớn hơn dài đầu",
+          "fr": "Rétrécie vers l'avant, tête plus large que longue",
+          "pt": "Afilando-se anteriormente, largura maior que o comprimento",
+          "de": "Nach vorn verjüngt, Kopf breiter als lang",
+          "ja": "前方に狭まり、頭幅が頭長より大きい",
+          "ar": "مستدق نحو الأمام، عرض الرأس أكبر من طوله",
+          "hi": "आगे की ओर संकरा, सिर की चौड़ाई लंबाई से अधिक"
         }
       ]
     },
@@ -87,20 +157,41 @@
       "label": {
         "zh-CN": "触角窝后方眼点",
         "en": "Eyespot behind antennal socket",
-        "es": "Mancha ocular tras la fosa antenal"
+        "es": "Mancha ocular tras la fosa antenal",
+        "vi": "Điểm mắt sau hốc râu",
+        "fr": "Tache oculaire derrière la fossette antennaire",
+        "pt": "Mancha ocular atrás da fosseta antenal",
+        "de": "Augenfleck hinter der Fühlergrube",
+        "ja": "触角窩後方の眼点",
+        "ar": "البقعة العينية خلف مغرز قرن الاستشعار",
+        "hi": "ऐन्टेना गड्ढे के पीछे नेत्र बिंदु"
       },
       "states": [
         {
           "id": "distinct",
           "zh-CN": "每侧具明显眼点",
           "en": "Distinct eyespot on each side",
-          "es": "Mancha ocular evidente a cada lado"
+          "es": "Mancha ocular evidente a cada lado",
+          "vi": "Mỗi bên có điểm mắt rõ rệt",
+          "fr": "Tache oculaire distincte de chaque côté",
+          "pt": "Mancha ocular distinta em cada lado",
+          "de": "Deutlicher Augenfleck auf jeder Seite",
+          "ja": "各側に明瞭な眼点がある",
+          "ar": "بقعة عينية واضحة على كل جانب",
+          "hi": "प्रत्येक ओर स्पष्ट नेत्र बिंदु उपस्थित"
         },
         {
           "id": "absent",
           "zh-CN": "无明显眼点",
           "en": "Absent",
-          "es": "Ausente"
+          "es": "Ausente",
+          "vi": "Không có điểm mắt rõ",
+          "fr": "Pas de tache oculaire distincte",
+          "pt": "Sem mancha ocular distinta",
+          "de": "Kein deutlicher Augenfleck",
+          "ja": "明瞭な眼点がない",
+          "ar": "بلا بقعة عينية واضحة",
+          "hi": "स्पष्ट नेत्र बिंदु अनुपस्थित"
         }
       ]
     },
@@ -113,20 +204,41 @@
       "label": {
         "zh-CN": "上唇比例与唇缘",
         "en": "Labrum proportion & apex",
-        "es": "Proporción y ápice del labro"
+        "es": "Proporción y ápice del labro",
+        "vi": "Tỷ lệ và viền môi trên",
+        "fr": "Proportions et apex du labre",
+        "pt": "Proporção e margem do labro",
+        "de": "Proportionen und Rand des Labrums",
+        "ja": "上唇の比率と唇縁",
+        "ar": "أبعاد الشفة العليا وحافتها",
+        "hi": "लेब्रम का अनुपात व किनारा"
       },
       "states": [
         {
           "id": "very_wide_hyaline",
           "zh-CN": "极宽、两侧圆、端具透明唇缘",
           "en": "Very broad, rounded sides, hyaline apical margin",
-          "es": "Muy ancho con borde hialino"
+          "es": "Muy ancho con borde hialino",
+          "vi": "Rất rộng, hai bên tròn, đỉnh có viền môi trong suốt",
+          "fr": "Très large, bords latéraux arrondis, marge apicale hyaline",
+          "pt": "Muito largo, lados arredondados, margem apical hialina",
+          "de": "Sehr breit, Seiten abgerundet, Spitze mit hyalinem Rand",
+          "ja": "極めて幅広く両側は丸く、先端に透明な唇縁をもつ",
+          "ar": "عريضة جداً مستديرة الجانبين وذات حافة طرفية شفافة",
+          "hi": "अत्यंत चौड़ा, दोनों किनारे गोल, सिरे पर पारदर्शी किनारा"
         },
         {
           "id": "longer_than_wide_blunt",
           "zh-CN": "长大于宽、端部钝尖",
           "en": "Longer than wide, bluntly pointed",
-          "es": "Más largo que ancho, ápice romo"
+          "es": "Más largo que ancho, ápice romo",
+          "vi": "Dài lớn hơn rộng, đỉnh nhọn tù",
+          "fr": "Plus long que large, apex obtusément pointu",
+          "pt": "Mais longo que largo, ápice rombudo-agudo",
+          "de": "Länger als breit, Spitze stumpf zugespitzt",
+          "ja": "長さは幅より大きく、先端は鈍く尖る",
+          "ar": "الطول أكبر من العرض، وطرفها مدبّب كليل",
+          "hi": "लंबाई चौड़ाई से अधिक, सिरा भोथरा-नुकीला"
         }
       ]
     },
@@ -139,20 +251,41 @@
       "label": {
         "zh-CN": "上颚锯齿与基沟",
         "en": "Mandible serration & basal groove",
-        "es": "Aserrado mandibular y surco basal"
+        "es": "Aserrado mandibular y surco basal",
+        "vi": "Răng cưa hàm trên và rãnh gốc",
+        "fr": "Dentelure mandibulaire et sillon basal",
+        "pt": "Serrilha e sulco basal das mandíbulas",
+        "de": "Sägung und basale Furche der Mandibeln",
+        "ja": "大顎の鋸歯と基部溝",
+        "ar": "تسنّن الفكوك العلوية والأخدود القاعدي",
+        "hi": "मैन्डिबल के आरी दांते व आधारी खाँच"
       },
       "states": [
         {
           "id": "coarse_apical_serrations",
           "zh-CN": "两颚端段 1/3 内缘具多数粗大锯齿，无基部大沟",
           "en": "Both mandibles coarsely serrate on distal 1/3",
-          "es": "Aserrado grueso en el tercio distal"
+          "es": "Aserrado grueso en el tercio distal",
+          "vi": "Bờ trong đoạn 1/3 đỉnh của cả hai hàm có nhiều răng cưa thô lớn, không có rãnh gốc lớn",
+          "fr": "Bord interne du tiers distal des deux mandibules muni de nombreuses grosses dents en scie, sans grand sillon basal",
+          "pt": "Ambas as mandíbulas com serrilha grosseira no terço distal da margem interna, sem sulco basal grande",
+          "de": "Beide Mandibeln im distalen Drittel des Innenrandes grob gesägt, ohne große basale Furche",
+          "ja": "両顎の先端側 1/3 の内縁に多数の粗い鋸歯があり、基部の大溝を欠く",
+          "ar": "الثلث الطرفي للحافة الداخلية لكلا الفكين ذو أسنان خشنة متعددة دون أخدود قاعدي كبير",
+          "hi": "दोनों मैन्डिबल के शीर्ष 1/3 भीतरी किनारे पर अनेक मोटे दांते, आधार पर बड़ी खाँच नहीं"
         },
         {
           "id": "fine_left_basal_groove",
           "zh-CN": "左颚细锯齿且基部具接纳右颚齿突的大沟",
           "en": "Left finely serrate with large basal groove",
-          "es": "Izquierda finamente aserrada con gran surco basal"
+          "es": "Izquierda finamente aserrada con gran surco basal",
+          "vi": "Hàm trái răng cưa nhỏ và gốc có rãnh lớn đón mấu răng hàm phải",
+          "fr": "Mandibule gauche finement dentelée avec un grand sillon basal recevant la saillie dentée de la mandibule droite",
+          "pt": "Esquerda finamente serrilhada com grande sulco basal para alojar o processo dentário da direita",
+          "de": "Linke Mandibel fein gesägt mit großer basaler Furche zur Aufnahme des Zahnfortsatzes der rechten Mandibel",
+          "ja": "左顎は細鋸歯状で、基部に右顎の歯突起を受け入れる大溝をもつ",
+          "ar": "الفك الأيسر مسنّن بدقة وبه أخدود قاعدي كبير يستقبل سن الفك الأيمن البارزة",
+          "hi": "बाएं मैन्डिबल पर बारीक दांते और आधार पर दाएं मैन्डिबल के दांत उभार को समाहित करने वाली बड़ी खाँच"
         }
       ]
     },
@@ -165,20 +298,41 @@
       "label": {
         "zh-CN": "前胸背板前后缘形态",
         "en": "Pronotum anterior & posterior margins",
-        "es": "Márgenes anterior y posterior del pronoto"
+        "es": "Márgenes anterior y posterior del pronoto",
+        "vi": "Hình dạng bờ trước – sau mảnh lưng ngực trước",
+        "fr": "Marges antérieure et postérieure du pronotum",
+        "pt": "Forma das margens anterior e posterior do pronoto",
+        "de": "Vorder- und Hinterrand des Pronotums",
+        "ja": "前胸背板の前・後縁の形態",
+        "ar": "شكل الحافتين الأمامية والخلفية لظهر الصدر الأمامي",
+        "hi": "प्रोनोटम के अग्र व पश्च किनारों का आकार"
       },
       "states": [
         {
           "id": "elongate_deeply_bilobed",
           "zh-CN": "窄长，前后缘均深凹成双叶",
           "en": "Elongate, both anterior & posterior margins deeply bilobed",
-          "es": "Alargado, ambos márgenes profundamente bilobulados"
+          "es": "Alargado, ambos márgenes profundamente bilobulados",
+          "vi": "Hẹp dài, cả bờ trước và bờ sau đều lõm sâu thành hai thùy",
+          "fr": "Étroit et allongé, marges antérieure et postérieure profondément échancrées en deux lobes",
+          "pt": "Estreito e longo, margens anterior e posterior profundamente côncavas em dois lobos",
+          "de": "Schmal und lang, Vorder- und Hinterrand jeweils tief zweilappig eingeschnitten",
+          "ja": "細長く、前後縁とも深く凹み二葉状",
+          "ar": "ضيق متطاول، الحافتان الأمامية والخلفية عميقتا التقعّر إلى فصين",
+          "hi": "संकरा-लंबा, अग्र व पश्च दोनों किनारे गहरे अवतल द्वि-पालीय"
         },
         {
           "id": "flat_arched_ant_emarginate",
           "zh-CN": "平拱，仅前缘明显凹缺",
           "en": "Flatly arched, anterior margin emarginate",
-          "es": "Ligeramente arqueado, margen anterior escotado"
+          "es": "Ligeramente arqueado, margen anterior escotado",
+          "vi": "Vòm phẳng, chỉ bờ trước lõm khía rõ",
+          "fr": "Plat et arqué, seule la marge antérieure nettement échancrée",
+          "pt": "Arqueado plano, apenas a margem anterior claramente emarginada",
+          "de": "Flach gewölbt, nur der Vorderrand deutlich eingekerbt",
+          "ja": "平たく弧状で、前縁のみ明瞭に凹む",
+          "ar": "مقوّس مسطّح، الحافة الأمامية فقط ذات ثلم واضح",
+          "hi": "समतल-उत्तल, केवल अग्र किनारे पर स्पष्ट खाँच"
         }
       ]
     },
@@ -192,7 +346,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -204,14 +365,28 @@
       "label": {
         "zh-CN": "有翅成虫上颚端齿与距式",
         "en": "Alate mandible apical tooth & spurs",
-        "es": "Diente apical y espolones del alado"
+        "es": "Diente apical y espolones del alado",
+        "vi": "Răng đỉnh hàm trên và công thức cựa đỉnh mối cánh",
+        "fr": "Dent apicale des mandibules et éperons tibiaux de l'ailé",
+        "pt": "Dente apical mandibular e esporões tibiais do alado",
+        "de": "Apikalzahn der Mandibel und Spornformel des Geflügelten",
+        "ja": "有翅虫の大顎端歯と端距式",
+        "ar": "السن الطرفي للفك العلوي وصيغة الأشواك الطرفية في المجنّح",
+        "hi": "पंखयुक्त वयस्क के मैन्डिबल का शीर्ष दांत व काँटा सूत्र"
       },
       "states": [
         {
           "id": "elongate_apical_1_tooth_222",
           "zh-CN": "上颚端齿极度伸长尖锐、缘齿减至 1 枚，端距式 2:2:2，触角 13–14 节",
           "en": "Extremely elongate apical tooth, 1 marginal tooth, 2:2:2 spurs, 13–14 ant. segs",
-          "es": "Diente apical muy alargado, 1 diente marginal, 2:2:2"
+          "es": "Diente apical muy alargado, 1 diente marginal, 2:2:2",
+          "vi": "Răng đỉnh hàm trên kéo dài cực sắc, răng biên giảm còn 1, cựa đỉnh 2:2:2, râu 13–14 đốt",
+          "fr": "Dent apicale extrêmement allongée et aiguë, dent marginale réduite à 1, formule des éperons 2:2:2, antennes de 13–14 articles",
+          "pt": "Dente apical extremamente alongado e agudo, dentes marginais reduzidos a 1, fórmula 2:2:2, antenas com 13–14 segmentos",
+          "de": "Apikalzahn extrem verlängert und spitz, Marginalzähne auf 1 reduziert, Tibienspornformel 2:2:2, Fühler 13–14-gliedrig",
+          "ja": "大顎の端歯は極度に伸びて鋭く縁歯は 1 枚に減少し、端距式 2:2:2、触角 13–14 節",
+          "ar": "السن الطرفي للفك العلوي شديد التطاول والحدة، الأسنان الهامشية مختزلة إلى سن واحدة، الأشواك الطرفية 2:2:2، قرون الاستشعار 13–14 عقلة",
+          "hi": "मैन्डिबल का शीर्ष दांत अत्यधिक लंबा व नुकीला, उपांत दांत घटकर 1, शीर्ष काँटा सूत्र 2:2:2, ऐन्टेना 13–14 खंड"
         }
       ]
     },
@@ -224,20 +399,41 @@
       "label": {
         "zh-CN": "工蚁上颚特化程度",
         "en": "Worker mandible specialization",
-        "es": "Especialización mandibular de la obrera"
+        "es": "Especialización mandibular de la obrera",
+        "vi": "Mức độ chuyên hóa hàm trên mối thợ",
+        "fr": "Spécialisation des mandibules de l'ouvrier",
+        "pt": "Grau de especialização mandibular do operário",
+        "de": "Spezialisierung der Arbeitermandibeln",
+        "ja": "職蟻の大顎の特化程度",
+        "ar": "درجة تخصّص الفكوك العلوية للعامل",
+        "hi": "श्रमिक के मैन्डिबल का विशिष्टीकरण"
       },
       "states": [
         {
           "id": "elongate_apical_1_tooth",
           "zh-CN": "上颚端齿极度伸长尖锐，缘齿减至 1 枚，触角 13 节",
           "en": "Apical tooth extremely elongated and sharp, marginal teeth reduced to 1",
-          "es": "Diente apical muy alargado, 1 diente marginal"
+          "es": "Diente apical muy alargado, 1 diente marginal",
+          "vi": "Răng đỉnh hàm trên kéo dài cực sắc, răng biên giảm còn 1, râu 13 đốt",
+          "fr": "Dent apicale extrêmement allongée et aiguë, dent marginale réduite à 1, antennes de 13 articles",
+          "pt": "Dente apical extremamente alongado e agudo, dentes marginais reduzidos a 1, antenas com 13 segmentos",
+          "de": "Apikalzahn extrem verlängert und spitz, Marginalzähne auf 1 reduziert, Fühler 13-gliedrig",
+          "ja": "大顎の端歯は極度に伸びて鋭く、縁歯は 1 枚に減少し、触角 13 節",
+          "ar": "السن الطرفي للفك العلوي شديد التطاول والحدة، الأسنان الهامشية مختزلة إلى سن واحدة، قرون الاستشعار 13 عقلة",
+          "hi": "मैन्डिबल का शीर्ष दांत अत्यधिक लंबा व नुकीला, उपांत दांत घटकर 1, ऐन्टेना 13 खंड"
         },
         {
           "id": "standard_rhino_type",
           "zh-CN": "常规多齿型工蚁上颚",
           "en": "Standard multi-toothed worker mandible",
-          "es": "Mandíbula estándar con varios dientes"
+          "es": "Mandíbula estándar con varios dientes",
+          "vi": "Hàm trên mối thợ nhiều răng thông thường",
+          "fr": "Mandibule d'ouvrier standard à dents multiples",
+          "pt": "Mandíbula multidentada convencional de operário",
+          "de": "Übliche mehrzähnige Arbeitermandibel",
+          "ja": "通常の多歯型職蟻大顎",
+          "ar": "فك علوي اعتيادي متعدد الأسنان للعامل",
+          "hi": "सामान्य बहुदंतीय श्रमिक मैन्डिबल"
         }
       ]
     }

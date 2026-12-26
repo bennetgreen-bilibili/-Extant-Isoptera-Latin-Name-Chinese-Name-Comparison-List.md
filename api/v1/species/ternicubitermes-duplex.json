@@ -53,20 +53,35 @@
  "isTypeSpecies": false,
  "latin": "Ternicubitermes duplex",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "worker": {}
+   "soldier": {
+    "head": [
+     "上颚镰刀状，长约等于头长（SMlL/SHdL 0.84–1.11）；"
+    ],
+    "mandibles": [
+     "上颚镰刀状，长约等于头长（SMlL/SHdL 0.84–1.11）；"
+    ],
+    "measurements": [
+     "兵蚁属组内基本型肠瓣特征：中小型（头长 SHdL 1.62–2.66 mm，头宽 SHdW 1.15–1.58 mm），头壳长方形、略拉长（SHdL/SHdW 1.08–1.46），上唇分叉叶细长呈指状；"
+    ]
+   },
+   "worker": {
+    "pilosity": [
+     "工蚁肠瓣为基本型、三辐射对称，6 枚主垫呈纺锤形（最宽处位于上游三分之一至中部），奇数主垫长于偶数主垫，由上游粗刺区（占总长 27%–51%）、中段细刺区（占 24%–47%，每侧具 13–30 根侧支撑刚毛）及下游刚毛区（占 22%–37%，具 35–75 根直、弯至钩状刚毛）组成；"
+    ]
+   }
   },
   "diagnosis": [
-   "本属工蚁肠瓣为基本型（basic EVA），一级垫呈纺锤形或大致长方形。",
-   "原文将本属对应 clade V 及 Josens & Deligne (2019) 的 muneris 与 bilobatodes 两型。"
+   "在 Josens & Deligne (2019) 对原 Cubitermes 属的肠瓣形态分组中，本种归入 bilobatodes 肠瓣型组（现隶属于三方白蚁属 Ternicubitermes）。",
+   "该组为基本型肠瓣（无硬化铲状突），工蚁与兵蚁均具较高的主垫交替指数与三辐射对称，奇数主垫呈纺锤形，多为中小型种类。"
   ],
   "genus": "ternicubitermes",
   "latin": "Ternicubitermes duplex",
   "source": {
-   "citation": "Hellemans, S.; Deligne, J.; Roisin, Y.; Josens, G. 2021. Phylogeny and revision of the “Cubitermes complex” termites (Termitidae: Cubitermitinae). Systematic Entomology 46(1): 224–238. DOI: 10.1111/syen.12458",
-   "id": "S0073",
-   "locator": "接受稿 p. 16–17，行 367–368，「Diagnosis」（正式版页码不同）；接受稿 p. 17，行 373–374，「Etymology」（正式版页码不同）；接受稿 p. 17，行 375–376，「Comments」（正式版页码不同）"
+   "citation": "Josens, G. & Deligne, J. 2019. Species groups in the genus Cubitermes (Isoptera: Termitidae) defined on the basis of enteric valve morphology. European Journal of Taxonomy 515: 1–72.",
+   "id": "S0024",
+   "locator": "pp. 35–36, 65–66"
   },
   "status": "ok",
   "zh": "含糊三方白蚁"

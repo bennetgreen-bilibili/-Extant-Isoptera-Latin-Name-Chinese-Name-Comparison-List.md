@@ -1,10 +1,27 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "measurements": [
+    "量度（mm）：体长 6.0，去上颚头长 2.08，头宽 1.07–1.12，左上颚长 1.55–1.62，触角长 2.08，后足胫节长 1.0。"
+   ]
+  },
+  "worker": {
+   "measurements": [
+    "量度（mm）：体长 4.0，头宽 0.91。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "原作为 Pericapritermes urgens 的尼日利亚变种发表，主要以体型较指名型显著更小（去上颚头长 2.08 mm、头宽 1.07–1.12 mm，指名型头长 2.50 mm、头宽 1.18 mm）相区分。"
+ ],
  "genus": "pericapritermes",
  "latin": "Pericapritermes nigerianus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici, 9: 1–146.",
+  "id": "S0534",
+  "locator": "p. 137"
+ },
+ "status": "ok",
  "zh": "尼日利亚近扭白蚁"
 }

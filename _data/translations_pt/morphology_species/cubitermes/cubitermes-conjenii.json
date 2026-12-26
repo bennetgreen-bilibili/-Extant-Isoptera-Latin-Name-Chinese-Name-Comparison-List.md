@@ -1,0 +1,17 @@
+{
+  "note": "Compilado a partir de Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Espécie pequena de Cubitermes, pertencente ao grupo de válvula entérica bilobatus (espécie válida, lectótipo um macho alado de KwaZulu-Natal). Distingue-se de outros grupos de válvula do gênero pela ausência de espátulas, pouquíssimas cerdas laterais de sustentação nas almofadas principais (≤ 6 por lado) e espinhos das almofadas secundárias majoritariamente dispersos de forma irregular."
+    },
+    {
+      "label": "Operário",
+      "text": "Operário com válvula entérica do tipo básico (grupo bilobatus, sem espátulas): 6 almofadas principais (PC) dispostas de modo semelhante, aproximadamente triangulares, mais largas perto da extremidade proximal, margens laterais estreitando-se gradualmente em direção distal e quase paralelas após a região setosa; válvula de simetria hexarradial a trirradial, almofadas principais ímpares frequentemente ligeiramente mais longas que as pares (em parte dos espécimes PC1 é mais longa que PC3 e PC5, tendendo à simetria bilateral). Almofadas principais ímpares compostas por 3 trechos: longa zona espinhosa proximal (38%–58% do comprimento total) com espinhos mais robustos; curta zona espinhosa média (8%–15% do comprimento total) com espinhos ligeiramente mais fracos e 3–6 cerdas laterais de sustentação fusiformes de cada lado apoiadas na membrana do funil; longa zona setosa distal (27%–49% do comprimento total) com 15–50 cerdas curtas retas ou curvas e poucas cerdas unciformes. Almofadas secundárias (SC) largas proximalmente e nitidamente mais estreitas distalmente, com espinhos mais fracos na porção proximal (na maioria das espécies dispersos irregularmente, com ausência local) e cerdas curtas na porção distal."
+    },
+    {
+      "label": "Soldado",
+      "text": "As almofadas principais da válvula entérica do soldado são quase sem contorno ou inconspícuas, com cerdas laterais de sustentação muito curtas ou ausentes e apenas poucas cerdas na extremidade distal; almofadas secundárias semelhantes às do operário, porém com espinhos mais fracamente desenvolvidos."
+    }
+  ]
+}

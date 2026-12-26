@@ -26,6 +26,7 @@ type_locality: "Brasil: Bahia: Ilhéus [14.7972S 39.073W]"
 distribution_zh: "南美洲、巴西、秘鲁"
 distribution_en: "South America, Brazil, Peru"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

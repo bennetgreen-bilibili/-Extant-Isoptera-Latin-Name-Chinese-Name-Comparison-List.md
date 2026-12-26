@@ -1,0 +1,17 @@
+{
+  "note": "Compilado a partir de Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Termita de pequeño tamaño (especie válida, lectotipo: soldado de De Wildt, provincia de Gauteng, Sudáfrica), perteneciente al grupo de válvula entérica bilobatus; la válvula carece de proyecciones en forma de cuchara y cada cojín primario presenta ≤ 6 setas de soporte por lado."
+    },
+    {
+      "label": "Obrero",
+      "text": "El obrero posee una válvula entérica de tipo básico (grupo bilobatus, sin proyecciones en forma de cuchara): los 6 cojines primarios (PC) están dispuestos de forma similar, son aproximadamente triangulares, más anchos cerca del extremo proximal y con ambos márgenes laterales estrechándose hacia el extremo distal hasta volverse casi paralelos en la zona de setas; la válvula presenta simetría hexarradial a trirradial, siendo los cojines primarios impares frecuentemente algo más largos que los pares (en algunos especímenes PC1 es más largo que PC3 y PC5, tendiendo hacia la simetría bilateral). Los cojines primarios impares constan de 3 segmentos: zona espinosa proximal larga (38%–58% de la longitud total) con espinas bastante robustas; zona espinosa media corta (8%–15%) con espinas ligeramente más débiles y 3–6 setas fusiformes de soporte lateral a cada lado apoyadas sobre la membrana del embudo; y zona distal de setas larga (27%–49%) con 15–50 setas cortas rectas o curvadas y unas pocas ganchudas. Los cojines secundarios (SC) son anchos proximalmente y se estrechan notablemente distalmente, con espinas relativamente débiles proximalmente (distribuidas de forma desigual en la mayoría de las especies, ausentes localmente) y setas cortas distalmente."
+    },
+    {
+      "label": "Soldado",
+      "text": "Los cojines primarios de la válvula entérica del soldado carecen casi de contorno o son inconspicuos, las setas de soporte lateral son muy cortas o están ausentes y el extremo distal presenta solo unas pocas setas; los cojines secundarios son similares a los del obrero pero con espinas menos desarrolladas."
+    }
+  ]
+}

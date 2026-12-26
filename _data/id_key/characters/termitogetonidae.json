@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "寡脉白蚁科（Termitogetonidae）科属确认性状",
     "en": "Termitogetonidae — Diagnostic Characters",
-    "es": "Termitogetonidae — Caracteres diagnósticos"
+    "es": "Termitogetonidae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận họ/chi họ Termitogetonidae",
+    "fr": "Termitogetonidae — Caractères diagnostiques",
+    "pt": "Termitogetonidae — Caracteres diagnósticos da família/gênero",
+    "de": "Termitogetonidae — Bestätigungsmerkmale auf Familien- und Gattungsebene",
+    "ja": "Termitogetonidae 科 科属確認形質",
+    "ar": "فصيلة Termitogetonidae — الصفات التشخيصية للفصيلة والجنس",
+    "hi": "Termitogetonidae कुल के कुल-वंश पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -13,42 +20,84 @@
       "caste": "soldier",
       "zh-CN": "头壳与囟",
       "en": "Head capsule & fontanelle",
-      "es": "Cápsula cefálica y fontanela"
+      "es": "Cápsula cefálica y fontanela",
+      "vi": "Bao đầu và lỗ trán",
+      "fr": "Capsule céphalique et fontanelle",
+      "pt": "Cápsula cefálica e fontanela",
+      "de": "Kopfkapsel und Fontanelle",
+      "ja": "頭殻と泉孔",
+      "ar": "محفظة الرأس واليافوخ",
+      "hi": "सिर आवरण व फॉन्टेनेल"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与上唇",
       "en": "Mandibles & labrum",
-      "es": "Mandíbulas y labro"
+      "es": "Mandíbulas y labro",
+      "vi": "Hàm trên và môi trên",
+      "fr": "Mandibules et labre",
+      "pt": "Mandíbulas e labro",
+      "de": "Mandibeln und Labrum",
+      "ja": "大顎と上唇",
+      "ar": "الفكوك العلوية والشفة العليا",
+      "hi": "मैन्डिबल व लेब्रम"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt",
+      "fr": "Antennes et yeux",
+      "pt": "Antenas e olhos",
+      "de": "Fühler und Augen",
+      "ja": "触角と眼",
+      "ar": "قرون الاستشعار والعيون",
+      "hi": "ऐन्टेना व नेत्र"
     },
     {
       "id": "wings",
       "caste": "alate",
       "zh-CN": "翅脉与翅膜",
       "en": "Wings & venation",
-      "es": "Alas y venación"
+      "es": "Alas y venación",
+      "vi": "Gân cánh và màng cánh",
+      "fr": "Nervation et membrane alaires",
+      "pt": "Venação e membrana alar",
+      "de": "Flügeläderung und Flügelmembran",
+      "ja": "翅脈と翅膜",
+      "ar": "الأجنحة وتعريقها",
+      "hi": "पंख शिराविन्यास व पंख झिल्ली"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "worker_core",
       "caste": "worker",
       "zh-CN": "工蚁特征",
       "en": "Worker characters",
-      "es": "Caracteres de la obrera"
+      "es": "Caracteres de la obrera",
+      "vi": "Đặc điểm mối thợ",
+      "fr": "Caractères de l'ouvrier",
+      "pt": "Caracteres do operário",
+      "de": "Merkmale des Arbeiters",
+      "ja": "職蟻の特徴",
+      "ar": "صفات العامل",
+      "hi": "श्रमिक के लक्षण"
     }
   ],
   "characters": [
@@ -61,14 +110,28 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head shape",
-        "es": "Forma de la cabeza del soldado"
+        "es": "Forma de la cabeza del soldado",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "cordate_flat_hairy",
           "zh-CN": "特征性心形、背腹扁平、全体密被毛",
           "en": "Diagnostic heart-shaped, dorsoventrally flat, densely hairy",
-          "es": "Cordiforme diagnóstica, aplanada, densamente pilosa"
+          "es": "Cordiforme diagnóstica, aplanada, densamente pilosa",
+          "vi": "Hình tim đặc trưng, dẹt lưng – bụng, toàn thân phủ lông dày",
+          "fr": "Cordiforme caractéristique, aplatie dorso-ventralement, entièrement et densément pileuse",
+          "pt": "Cordiforme característica, achatada dorsoventralmente e densamente pilosa",
+          "de": "Charakteristisch herzförmig, dorsoventral abgeflacht, insgesamt dicht behaart",
+          "ja": "特徴的な心臓形、背腹に扁平、全体に密毛",
+          "ar": "قلبي تشخيصي مميّز، مسطّح ظهرياً بطنياً، الجسم كله كثيف الشعر",
+          "hi": "विशिष्ट हृदयाकार, पृष्ठ-अधर दिशा में चपटा, पूरा शरीर घने रोमों से ढका"
         }
       ]
     },
@@ -81,14 +144,28 @@
       "label": {
         "zh-CN": "上颚与前胸背板",
         "en": "Mandibles & pronotum",
-        "es": "Mandíbulas y pronoto"
+        "es": "Mandíbulas y pronoto",
+        "vi": "Hàm trên và mảnh lưng ngực trước",
+        "fr": "Mandibules et pronotum",
+        "pt": "Mandíbulas e pronoto",
+        "de": "Mandibeln und Pronotum",
+        "ja": "大顎と前胸背板",
+        "ar": "الفكوك العلوية وظهر الصدر الأمامي",
+        "hi": "मैन्डिबल व प्रोनोटम"
       },
       "states": [
         {
           "id": "toothless_half_head_pronotum",
           "zh-CN": "上颚伸长无缘齿；前胸背板极小约为头宽之半",
           "en": "Elongate toothless mandibles; pronotum ~half head width",
-          "es": "Mandíbulas sin dientes; pronoto ~mitad del ancho cefálico"
+          "es": "Mandíbulas sin dientes; pronoto ~mitad del ancho cefálico",
+          "vi": "Hàm trên kéo dài không có răng biên; mảnh lưng ngực trước rất nhỏ, rộng bằng khoảng nửa chiều rộng đầu",
+          "fr": "Mandibules allongées sans dents marginales ; pronotum très petit, d'environ la moitié de la largeur de la tête",
+          "pt": "Mandíbulas alongadas sem dentes marginais; pronoto minúsculo (~metade da largura cefálica)",
+          "de": "Mandibeln verlängert ohne Marginalzähne; Pronotum sehr klein, etwa halb so breit wie der Kopf",
+          "ja": "大顎は伸長し縁歯を欠く；前胸背板は極めて小さく頭幅の約半分",
+          "ar": "الفكوك متطاولة عديمة الأسنان الهامشية؛ ظهر الصدر الأمامي صغير جداً قرابة نصف عرض الرأس",
+          "hi": "मैन्डिबल लंबे व उपांत दांत-रहित; प्रोनोटम अत्यंत छोटा व सिर की चौड़ाई का लगभग आधा"
         }
       ]
     },
@@ -102,7 +179,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -114,14 +198,28 @@
       "label": {
         "zh-CN": "有翅成虫翅脉简化",
         "en": "Alate wing venation reduction",
-        "es": "Reducción de venación alar"
+        "es": "Reducción de venación alar",
+        "vi": "Sự tiêu giảm gân cánh mối cánh",
+        "fr": "Réduction de la nervation alaire de l'ailé",
+        "pt": "Redução da venação alar do alado",
+        "de": "Reduzierte Flügeläderung des Geflügelten",
+        "ja": "有翅虫の翅脈単純化",
+        "ar": "اختزال تعريق أجنحة الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क में पंख शिराविन्यास का सरलीकरण"
       },
       "states": [
         {
           "id": "m_and_r_absent",
           "zh-CN": "翅缺中脉与径脉",
           "en": "Media (M) and radius (R) absent",
-          "es": "Venas M y R ausentes"
+          "es": "Venas M y R ausentes",
+          "vi": "Cánh thiếu gân giữa và gân quay",
+          "fr": "Ailes dépourvues des nervures médiane (M) et radiale (R)",
+          "pt": "Asas sem veia média (M) e sem veia radial (R)",
+          "de": "Media (M) und Radius (R) im Flügel fehlend",
+          "ja": "翅に中脈と径脈を欠く",
+          "ar": "الجناح يفتقر إلى العرق المتوسط (M) والعرق الكعبري (R)",
+          "hi": "पंखों में मध्य शिरा व रेडियल शिरा अनुपस्थित"
         }
       ]
     },
@@ -135,7 +233,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       }
     },
     {
@@ -147,14 +252,28 @@
       "label": {
         "zh-CN": "工蚁体毛与前胸背板",
         "en": "Worker pilosity & pronotum",
-        "es": "Pilosidad y pronoto de la obrera"
+        "es": "Pilosidad y pronoto de la obrera",
+        "vi": "Lông cơ thể và mảnh lưng ngực trước mối thợ",
+        "fr": "Pilosité et pronotum de l'ouvrier",
+        "pt": "Pilosidade e pronoto do operário",
+        "de": "Körperbehaarung und Pronotum des Arbeiters",
+        "ja": "職蟻の体毛と前胸背板",
+        "ar": "شعر الجسم وظهر الصدر الأمامي للعامل",
+        "hi": "श्रमिक के शरीर रोम व प्रोनोटम"
       },
       "states": [
         {
           "id": "dense_hair_narrow_pronotum",
           "zh-CN": "全体密被短毛，前胸背板极小（宽约头宽之半），跗节 4 节",
           "en": "Densely pubescent, very narrow pronotum (~half head width), 4-seg. tarsi",
-          "es": "Densamente pilosa, pronoto muy estrecho (~mitad de cabeza)"
+          "es": "Densamente pilosa, pronoto muy estrecho (~mitad de cabeza)",
+          "vi": "Toàn thân phủ lông ngắn dày, mảnh lưng ngực trước rất nhỏ (rộng khoảng nửa chiều rộng đầu), bàn chân 4 đốt",
+          "fr": "Entièrement et densément couvert de poils courts, pronotum très petit (largeur ≈ moitié de la largeur céphalique), tarses de 4 articles",
+          "pt": "Corpo inteiro densamente coberto de pelos curtos, pronoto minúsculo (~metade da largura cefálica), tarsos com 4 segmentos",
+          "de": "Gesamter Körper dicht kurz behaart, Pronotum sehr klein (ca. halbe Kopfbreite), Tarsen 4-gliedrig",
+          "ja": "全体に短毛が密生、前胸背板は極めて小さい（幅は頭幅の約半分）、跗節 4 節",
+          "ar": "الجسم كله كثيف الشعر القصير، ظهر الصدر الأمامي صغير جداً (عرضه نحو نصف عرض الرأس)، والرسغ من 4 عقل",
+          "hi": "पूरा शरीर घने छोटे रोमों से ढका, प्रोनोटम अत्यंत छोटा (चौड़ाई सिर का लगभग आधा), टार्सस 4-खंडीय"
         }
       ]
     }

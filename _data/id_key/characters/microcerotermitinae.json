@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "锯白蚁亚科（Microcerotermitinae）分属专业性状",
     "en": "Microcerotermitinae — Generic Diagnostic Characters",
-    "es": "Microcerotermitinae — Caracteres diagnósticos de géneros"
+    "es": "Microcerotermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Microcerotermitinae",
+    "fr": "Microcerotermitinae — Caractères diagnostiques génériques",
+    "pt": "Microcerotermitinae — Caracteres diagnósticos por gênero",
+    "de": "Microcerotermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "Microcerotermitinae 亜科 属分類用専門形質",
+    "ar": "أسرة Microcerotermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Microcerotermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,42 +21,84 @@
       "caste": "soldier",
       "zh-CN": "兵蚁头壳",
       "en": "Soldier head",
-      "es": "Cabeza del soldado"
+      "es": "Cabeza del soldado",
+      "vi": "Bao đầu mối lính",
+      "fr": "Tête du soldat",
+      "pt": "Cápsula cefálica do soldado",
+      "de": "Kopfkapsel des Soldaten",
+      "ja": "兵蟻の頭殻",
+      "ar": "محفظة رأس الجندي",
+      "hi": "सैनिक का सिर आवरण"
     },
     {
       "id": "s_mandibles",
       "caste": "soldier",
       "zh-CN": "兵蚁上颚",
       "en": "Soldier mandibles",
-      "es": "Mandíbulas del soldado"
+      "es": "Mandíbulas del soldado",
+      "vi": "Hàm trên mối lính",
+      "fr": "Mandibules du soldat",
+      "pt": "Mandíbulas do soldado",
+      "de": "Mandibeln des Soldaten",
+      "ja": "兵蟻の大顎",
+      "ar": "الفكوك العلوية للجندي",
+      "hi": "सैनिक के मैन्डिबल"
     },
     {
       "id": "s_antennae",
       "caste": "soldier",
       "zh-CN": "兵蚁触角",
       "en": "Soldier antennae",
-      "es": "Antenas del soldado"
+      "es": "Antenas del soldado",
+      "vi": "Râu mối lính",
+      "fr": "Antennes du soldat",
+      "pt": "Antenas do soldado",
+      "de": "Fühler des Soldaten",
+      "ja": "兵蟻の触角",
+      "ar": "قرون استشعار الجندي",
+      "hi": "सैनिक के ऐन्टेना"
     },
     {
       "id": "a_ocellus",
       "caste": "alate",
       "zh-CN": "有翅成虫单眼与复眼",
       "en": "Alate ocelli & eyes",
-      "es": "Ocelos y ojos del alado"
+      "es": "Ocelos y ojos del alado",
+      "vi": "Mắt đơn và mắt kép mối cánh",
+      "fr": "Ocelles et yeux composés de l'ailé",
+      "pt": "Ocelos e olhos compostos do alado",
+      "de": "Ocellen und Komplexaugen des Geflügelten",
+      "ja": "有翅虫の単眼と複眼",
+      "ar": "العيون البسيطة والمركبة في الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के नेत्रक व संयुक्त नेत्र"
     },
     {
       "id": "a_legs",
       "caste": "alate",
       "zh-CN": "有翅成虫足与距式",
       "en": "Alate legs & spurs",
-      "es": "Patas y espolones del alado"
+      "es": "Patas y espolones del alado",
+      "vi": "Chân và công thức cựa mối cánh",
+      "fr": "Pattes et éperons de l'ailé",
+      "pt": "Pernas e esporões do alado",
+      "de": "Beine und Spornformel des Geflügelten",
+      "ja": "有翅虫の脚と端距式",
+      "ar": "الأرجل وأشواك الساق في الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के पैर व काँटा सूत्र"
     },
     {
       "id": "w_gut",
       "caste": "worker",
       "zh-CN": "工蚁消化道",
       "en": "Worker gut",
-      "es": "Tubo digestivo de la obrera"
+      "es": "Tubo digestivo de la obrera",
+      "vi": "Ống tiêu hóa mối thợ",
+      "fr": "Tube digestif de l'ouvrier",
+      "pt": "Trato digestivo do operário",
+      "de": "Verdauungstrakt des Arbeiters",
+      "ja": "職蟻の消化管",
+      "ar": "القناة الهضمية للعامل",
+      "hi": "श्रमिक की आहार नाल"
     }
   ],
   "characters": [
@@ -62,20 +111,41 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head shape",
-        "es": "Contorno de la cabeza"
+        "es": "Contorno de la cabeza",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "rectangular_thick",
           "zh-CN": "长方形、厚实",
           "en": "Rectangular, thick",
-          "es": "Rectangular, gruesa"
+          "es": "Rectangular, gruesa",
+          "vi": "Hình chữ nhật, dày chắc",
+          "fr": "Rectangulaire et épaisse",
+          "pt": "Retangular, espessa",
+          "de": "Rechteckig, kräftig",
+          "ja": "長方形・厚みがある",
+          "ar": "مستطيل، سميك",
+          "hi": "आयताकार व सुदृढ़"
         },
         {
           "id": "ovoid_rounded",
           "zh-CN": "卵圆形",
           "en": "Ovoid",
-          "es": "Ovoide"
+          "es": "Ovoide",
+          "vi": "Hình bầu dục",
+          "fr": "Ovoïde",
+          "pt": "Ovoide",
+          "de": "Eiförmig (ovoid)",
+          "ja": "卵円形",
+          "ar": "بيضاوي",
+          "hi": "अंडाकार"
         }
       ]
     },
@@ -88,20 +158,41 @@
       "label": {
         "zh-CN": "兵蚁上颚形态",
         "en": "Soldier mandible form",
-        "es": "Forma de las mandíbulas"
+        "es": "Forma de las mandíbulas",
+        "vi": "Hình dạng hàm trên mối lính",
+        "fr": "Forme des mandibules du soldat",
+        "pt": "Forma das mandíbulas do soldado",
+        "de": "Mandibelform des Soldaten",
+        "ja": "兵蟻の大顎の形態",
+        "ar": "شكل الفكوك العلوية للجندي",
+        "hi": "सैनिक के मैन्डिबल का आकार"
       },
       "states": [
         {
           "id": "sickle_serrate",
           "zh-CN": "长镰刀状，内缘锯齿",
           "en": "Long sickle, serrate inner edge",
-          "es": "Falciforme larga, borde interno aserrado"
+          "es": "Falciforme larga, borde interno aserrado",
+          "vi": "Hình lưỡi liềm dài, bờ trong có răng cưa",
+          "fr": "Longues en faucille, bord interne dentelé",
+          "pt": "Falciforme longa, margem interna serrilhada",
+          "de": "Lang sichelförmig, Innenrand gesägt",
+          "ja": "長い鎌状、内縁は鋸歯状",
+          "ar": "منجلي طويل، حافته الداخلية مسنّنة",
+          "hi": "लंबा हँसियाकार, भीतरी किनारा दाँतेदार"
         },
         {
           "id": "rod_curved",
           "zh-CN": "杆状，刃部微弯至强弯",
           "en": "Rod-like, weakly to strongly curved",
-          "es": "En vara, curvada"
+          "es": "En vara, curvada",
+          "vi": "Hình que, phần lưỡi hơi cong đến cong mạnh",
+          "fr": "En baguette, tranchant faiblement à fortement courbé",
+          "pt": "Em bastão, lâmina fraca a fortemente curva",
+          "de": "Stabförmig, Schneide schwach bis stark gebogen",
+          "ja": "棒状、刃部が微湾曲から強湾曲",
+          "ar": "قضيبي الشكل، نصله منحنٍ قليلاً إلى شديد الانحناء",
+          "hi": "छड़नुमा, धार हल्की से प्रबल मुड़ी हुई"
         }
       ]
     },
@@ -114,7 +205,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -127,20 +225,41 @@
       "label": {
         "zh-CN": "有翅成虫单眼与复眼位置",
         "en": "Alate ocellus–eye position",
-        "es": "Posición ocelo–ojo"
+        "es": "Posición ocelo–ojo",
+        "vi": "Vị trí mắt đơn và mắt kép mối cánh",
+        "fr": "Position des ocelles par rapport aux yeux composés chez l'ailé",
+        "pt": "Posição dos ocelos em relação aos olhos compostos do alado",
+        "de": "Lage von Ocellus und Komplexauge beim Geflügelten",
+        "ja": "有翅虫の単眼と複眼の位置",
+        "ar": "موضع العين البسيطة بالنسبة للعين المركبة في المجنّح",
+        "hi": "पंखयुक्त वयस्क में नेत्रक व संयुक्त नेत्र की स्थिति"
       },
       "states": [
         {
           "id": "separated",
           "zh-CN": "单眼与复眼有距离",
           "en": "Separated from eye",
-          "es": "Separado del ojo"
+          "es": "Separado del ojo",
+          "vi": "Mắt đơn cách mắt kép một khoảng",
+          "fr": "Ocelles séparés de l'œil composé",
+          "pt": "Ocelos separados dos olhos compostos",
+          "de": "Ocellus mit Abstand zum Komplexauge",
+          "ja": "単眼と複眼が離れている",
+          "ar": "العين البسيطة مفصولة بمسافة عن العين المركبة",
+          "hi": "नेत्रक व संयुक्त नेत्र में दूरी है"
         },
         {
           "id": "touching_close",
           "zh-CN": "相接或极近",
           "en": "Touching / very close",
-          "es": "Contiguo o muy próximo"
+          "es": "Contiguo o muy próximo",
+          "vi": "Chạm hoặc rất gần",
+          "fr": "Contigus ou très proches",
+          "pt": "Em contato ou muito próximos",
+          "de": "Das Komplexauge berührend oder sehr nahe daran",
+          "ja": "接するか極めて近い",
+          "ar": "متلامسة أو قريبة جداً",
+          "hi": "सटे हुए या अत्यंत निकट"
         }
       ]
     },
@@ -153,20 +272,41 @@
       "label": {
         "zh-CN": "有翅成虫胫节端距式",
         "en": "Alate tibial spur formula",
-        "es": "Fórmula de espolones"
+        "es": "Fórmula de espolones",
+        "vi": "Công thức cựa đỉnh ống chân mối cánh",
+        "fr": "Formule des éperons tibiaux de l'ailé",
+        "pt": "Fórmula de esporões tibiais do alado",
+        "de": "Tibienspornformel des Geflügelten",
+        "ja": "有翅虫の脛節端距式",
+        "ar": "صيغة الأشواك الطرفية لساق الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क का टिबिया शीर्ष काँटा सूत्र"
       },
       "states": [
         {
           "id": "2_2_2",
           "zh-CN": "2:2:2",
           "en": "2:2:2",
-          "es": "2:2:2"
+          "es": "2:2:2",
+          "vi": "2:2:2",
+          "fr": "2:2:2",
+          "pt": "2:2:2",
+          "de": "2:2:2",
+          "ja": "2:2:2",
+          "ar": "2:2:2",
+          "hi": "2:2:2"
         },
         {
           "id": "3_2_2",
           "zh-CN": "3:2:2",
           "en": "3:2:2",
-          "es": "3:2:2"
+          "es": "3:2:2",
+          "vi": "3:2:2",
+          "fr": "3:2:2",
+          "pt": "3:2:2",
+          "de": "3:2:2",
+          "ja": "3:2:2",
+          "ar": "3:2:2",
+          "hi": "3:2:2"
         }
       ]
     },
@@ -179,20 +319,41 @@
       "label": {
         "zh-CN": "工蚁中肠—后肠接合（混合段）",
         "en": "Worker mesenteron–proctodeum junction",
-        "es": "Unión mesenterio–proctodeo"
+        "es": "Unión mesenterio–proctodeo",
+        "vi": "Chỗ nối ruột giữa – ruột sau mối thợ (đoạn hỗn hợp)",
+        "fr": "Jonction mésentéron–proctodéum (segment mixte) de l'ouvrier",
+        "pt": "Junção intestino médio–posterior (segmento misto) do operário",
+        "de": "Übergang Mitteldarm–Enddarm (gemischtes Segment) des Arbeiters",
+        "ja": "職蟻の中腸—後腸接合部（混合節）",
+        "ar": "اتصال المعي المتوسط بالمعي الخلفي للعامل (القطعة المختلطة)",
+        "hi": "श्रमिक का मध्यांत्र–पश्चांत्र जोड़ (मिश्रित खंड)"
       },
       "states": [
         {
           "id": "simple_transverse",
           "zh-CN": "简单横直 / 无重叠（缺混合段）",
           "en": "Simple transverse / no overlap",
-          "es": "Simple transversal sin solapamiento"
+          "es": "Simple transversal sin solapamiento",
+          "vi": "Ngang thẳng đơn giản / không chồng lấn (thiếu đoạn hỗn hợp)",
+          "fr": "Simple et transversale / sans chevauchement (sans segment mixte)",
+          "pt": "Simples transversal / sem sobreposição (sem segmento misto)",
+          "de": "Einfach quer / ohne Überlappung (kein gemischtes Segment)",
+          "ja": "単純な横直 / 重なりなし（混合節を欠く）",
+          "ar": "بسيط مستعرض / دون تداخل (غياب القطعة المختلطة)",
+          "hi": "सरल अनुप्रस्थ-सीधा / बिना आच्छादन (मिश्रित खंड अनुपस्थित)"
         },
         {
           "id": "mixed_or_overlapping",
           "zh-CN": "具混合段或明显重叠",
           "en": "Mixed segment / overlap present",
-          "es": "Con segmento mixto o solapamiento"
+          "es": "Con segmento mixto o solapamiento",
+          "vi": "Có đoạn hỗn hợp hoặc chồng lấn rõ rệt",
+          "fr": "Segment mixte ou chevauchement net présent",
+          "pt": "Com segmento misto ou sobreposição distinta",
+          "de": "Gemischtes Segment oder deutliche Überlappung vorhanden",
+          "ja": "混合節または明瞭な重なりをもつ",
+          "ar": "توجد قطعة مختلطة أو تداخل واضح",
+          "hi": "मिश्रित खंड या स्पष्ट आच्छादन युक्त"
         }
       ]
     }

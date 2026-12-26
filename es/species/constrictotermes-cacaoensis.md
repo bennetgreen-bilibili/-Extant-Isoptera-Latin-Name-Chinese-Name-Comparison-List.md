@@ -26,6 +26,7 @@ type_locality: "French Guiana: Montagne Guadelope [4.539N 52.44W]"
 distribution_zh: "法属圭亚那"
 distribution_en: "French Guiana"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

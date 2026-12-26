@@ -31,7 +31,67 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes fockianus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角17节、通体等粗，第3节略短于邻节，中部各节近球形；"
+    ],
+    "color": [
+     "大兵蚁头深或稍浅红褐色、喉部暗色，卵形略呈矩形侧扁，两侧微弯并向前略收狭，后角宽圆，后缘缓弧形，背面平缓隆起而光滑发亮；",
+     "足淡黄色，体与足疏被毛；",
+     "小兵蚁头深栗褐色，构造与大兵蚁相似，触角17节，但上颚相对较细长，额凹较浅，后胸背板后缘近直；"
+    ],
+    "labrum": [
+     "上唇舌形，端部具数毛；"
+    ],
+    "mandibles": [
+     "上颚亮黑色、粗壮，以明显沟纹与较宽的暗红基部相界，短而略呈剪刀状弯曲、端部内弯更强，左右上颚内缘各具一明显齿，侧面观上颚略向上翘；"
+    ],
+    "measurements": [
+     "体长12 mm，头连上颚长5.7 mm，头宽3.5 mm。",
+     "头连上颚长4 mm，头宽2.2 mm。"
+    ],
+    "postmentum": [
+     "后颏极宽带状，前部明显收狭、前缘宽直；"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶中线宽心形深凹，后缘缓弧形且中部宽而明显凹陷，宽逾长之两倍；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角淡黄、向外渐暗，19节，第3节最小，第4节微大且与第5节等长，第2节等于第3、4节之和（第3、4节分界不甚清晰）；"
+    ],
+    "color": [
+     "大工蚁头单色浅褐、额略淡，近圆形而两侧微扁，中央凹陷具环形小窝；",
+     "触角淡黄、向外渐暗，19节，第3节最小，第4节微大且与第5节等长，第2节等于第3、4节之和（第3、4节分界不甚清晰）；"
+    ],
+    "mandibles": [
+     "上颚前两齿等大；"
+    ],
+    "measurements": [
+     "体长5 mm，头宽1.95 mm。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶略呈三角形、中线明显凹切；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "大型兵蚁形态介于 O. fidens 与 O. monodon 之间，体型显著大于 O. badius。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes fockianus",
+  "source": {
+   "citation": "Sjöstedt Y. 1914. Isoptera. In: Michaelsen W. (ed.), Beiträge zur Kenntnis der Land- und Süsswasserfauna Deutsch-Südwestafrikas, Band 1: 71–92.",
+   "id": "S2109",
+   "locator": "pp. 81–82"
+  },
+  "status": "ok",
+  "zh": "福克土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-fockianus/",
  "rank": "species",
  "subspecies": [],

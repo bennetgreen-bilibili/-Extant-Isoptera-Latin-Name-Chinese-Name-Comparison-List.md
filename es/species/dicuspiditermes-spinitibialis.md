@@ -26,6 +26,7 @@ type_locality: "Thailand: Tung Sa-Lang Luang"
 distribution_zh: "东亚、中国、泰国"
 distribution_en: "East Asia, China, Thailand"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,0 +1,13 @@
+{
+  "note": "Adapted from the Indian subcontinent soldier key in Sengupta et al. (2026), modified from Ipe et al. (2020).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "In the soldier key to Indian subcontinent Pseudocapritermes, shares a strongly twisted left mandible much shorter than the head with P. fletcheri, but is distinguished by its distinctly smaller head capsule: head length to base of mandibles 1.11–1.32 mm and maximum head width 0.76–0.84 mm (versus 1.40–1.80 mm and 0.90–1.03 mm in P. fletcheri), with a head-mandibular index of 0.73–0.83. Mitochondrial 16S rRNA phylogenetic analysis places it as sister to P. novus (5.3% K2P genetic distance)."
+    },
+    {
+      "label": "Soldier",
+      "text": "Head capsule small, length to base of mandibles 1.11–1.32 mm, maximum width 0.76–0.84 mm; left mandible strongly twisted and much shorter than head, head-mandibular index 0.73–0.83."
+    }
+  ]
+}

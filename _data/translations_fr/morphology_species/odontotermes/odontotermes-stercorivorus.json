@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Sjöstedt (1907) et les données écologiques de Kemp (1955) ; seuls les soldats et ouvrières étaient connus dans la description originale, l'ailé étant inconnu.",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Tête presque lisse, avec seulement quelques soies éparses, jaune rougeâtre ou rouge jaunâtre, longuement rectangulaire, bord postérieur légèrement arqué, angles postérieurs arrondis, côtés droits, dos très faiblement convexe, front aplati portant 1 dépression ponctiforme de chaque côté approximativement à hauteur des antennes ; postmentum de largeur égale d'avant en arrière, légèrement plus large que les parties latérales adjacentes de la tête, bord antérieur tronqué droit ; labre linguiforme, portant peu de soies ; mandibules courtes et robustes, assez droites avec apex incurvés, noires à base rougeâtre, bord interne de chaque mandibule armé d'1 dent nette, celle de la mandibule gauche située plus antérieurement ; antennes de 16 articles, article 2 approximativement égal à la somme des articles 3 et 4, article 4 légèrement plus petit que le 3, articles distaux grossissant progressivement et subsphériques, article terminal ovale légèrement plus grand que le pénultième ; pronotum en forme de selle, bord antérieur profondément échancré, bord postérieur concave ; thorax, abdomen et pattes blancs, à pilosité assez dense et longue. Mensurations (mm) : longueur du corps 5–6, longueur de la tête avec mandibules 2.7–3, largeur de la tête 1.2–1.3."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Tête subcirculaire, côtés légèrement comprimés, jaune brunâtre pâle, brillante, faiblement couverte de poils courts ; front orné d'une tache triangulaire blanche translucide, suivie d'1 dépression ponctiforme nette et d'une fine ligne superficielle se prolongeant vers l'arrière ; postclypéus ovale, de la même couleur que la tête, avec 1 tache brune de chaque côté ; antennes de 17 articles, article 3 très petit, article basal approximativement égal à la somme des 3 suivants, article 2 égal à la somme des articles 3 et 4, articles 4 et 5 égaux ; pronotum en forme de selle, lobe antérieur beaucoup plus étroit que le postérieur, triangulaire et profondément échancré au milieu ; corps et pattes à pilosité assez dense. Mensurations (mm) : longueur du corps 4, largeur de la tête 1–1.3."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "La plus proche d'Odontotermes transvaalensis, mais beaucoup plus petite et à tête plus rectangulaire ; c'était la plus petite espèce alors connue dans le groupe africain badius."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Construit de petits monticules de terre ; dans les forêts mixtes du Kilimandjaro, elle a été trouvée en abondance sous des bouses d'éléphant. Lors de prospections par tranchées dans les sols rouges du nord-est de la Tanzanie, des soldats et des ouvrières ont aussi été occasionnellement observés dans de petites galeries souterraines à 20–60 cm de profondeur."
+    }
+  ]
+}

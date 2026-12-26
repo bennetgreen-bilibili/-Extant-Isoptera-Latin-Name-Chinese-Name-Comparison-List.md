@@ -23,6 +23,7 @@ type_locality: "Australia: Western Australia: Kununurra"
 distribution_zh: "澳大利亚西部"
 distribution_en: "western Australia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

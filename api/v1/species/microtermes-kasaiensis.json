@@ -31,7 +31,77 @@
  },
  "isTypeSpecies": false,
  "latin": "Microtermes kasaiensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角第 3 节最小，第 4、5 节仅略大；"
+    ],
+    "color": [
+     "蚁后：头与前胸背板较浅褐色；"
+    ],
+    "eyes": [
+     "复眼圆形，单眼近圆形、距复眼小于单眼径；"
+    ],
+    "measurements": [
+     "腹部约长 18 mm、宽 3.5 mm，黄白色。"
+    ],
+    "pronotum": [
+     "前胸背板半圆形，前叶窄且中央无缺刻；"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "头浅红黄色、矩形、后头圆、疏生单毛，宽约等于长的三分之二；",
+     "触角淡黄色、长约等于头宽，12 节（有时第 3 节基部缢缩而显 13 节），第 2 节圆筒形且与第 3 节等长，第 4 节起近球形并向外渐大，端节最大、卵形；",
+     "上颚长为头长之半，黑色、基部转红至淡黄，细直而尖端内弯、内缘无齿；",
+     "躯干细窄，与足同为白色。"
+    ],
+    "fontanelle": [
+     "额无囟，前缘微弧、两侧各具一褐斑；"
+    ],
+    "head": [
+     "头浅红黄色、矩形、后头圆、疏生单毛，宽约等于长的三分之二；"
+    ],
+    "labrum": [
+     "上唇短舌形、具少数毛；"
+    ],
+    "measurements": [
+     "量度：体长 3.5 mm，头连上颚长 1.45–1.50 mm，头不连上颚长 1.0 mm，头宽 0.65 mm。"
+    ],
+    "postmentum": [
+     "后颏带状、中部略前最宽；"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前叶明显短窄于后叶且前缘明显凹刻，前后叶中央均具纵沟；"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节，第 3 节最小，第 2 节略短于第 3、4 节之和，第 8–10 节起呈球形，端节最大、卵形；"
+    ],
+    "color": [
+     "头褐色、额部白色，两侧强烈侧扁、无囟；"
+    ],
+    "pronotum": [
+     "前胸背板鞍形。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "兵蚁与 E. sikorae 近缘，但前胸背板前缘中央凹刻较深且体型显著更小（头连上颚长 1.45–1.50 mm，相较 E. sikorae 为 2.2–2.6 mm）。"
+  ],
+  "genus": "microtermes",
+  "latin": "Microtermes kasaiensis",
+  "source": {
+   "citation": "Sjöstedt, Y. 1913. Über Termiten aus dem inneren Kongo, Rhodesia und Deutsch-Ostafrika. Revue Zoologique Africaine 2(3): 354–391.",
+   "id": "S0543",
+   "locator": "pp. 389–390"
+  },
+  "status": "ok",
+  "zh": "开赛小白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microtermes-kasaiensis/",
  "rank": "species",
  "subspecies": [],

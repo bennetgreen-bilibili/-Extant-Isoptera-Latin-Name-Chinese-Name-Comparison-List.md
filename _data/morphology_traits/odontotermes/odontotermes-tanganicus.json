@@ -1,10 +1,17 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "兵蚁体型大于高山土白蚁（Odontotermes montanus）和阿肯土白蚁（O. akengeensis），与穆金本古土白蚁（O. mukimbunginis）体型相当但头两侧较为平直而不呈圆弧；",
+  "相较高山土白蚁，本种头侧略更拱、上颚相对较短粗，右上颚中齿不如后者呈圆锥形。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes tanganicus",
- "source": {},
+ "source": {
+  "citation": "Harris W. V. 1960. Further records of East African termites—III. Proceedings of the Royal Entomological Society of London (B) 29(1–2): 17–21.",
+  "id": "S2114",
+  "locator": "p. 17"
+ },
  "status": "no_source",
  "zh": "坦噶土白蚁"
 }

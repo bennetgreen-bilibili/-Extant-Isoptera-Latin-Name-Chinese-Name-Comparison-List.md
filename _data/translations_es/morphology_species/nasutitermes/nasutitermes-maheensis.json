@@ -1,0 +1,17 @@
+{
+  "note": "Compilado según la descripción original de Holmgren (1910) (original en alemán, originalmente Eutermes nigrita subsp. maheensis).",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Cercano a N. nigrita, distinguible principalmente por coloración: soldado con cabeza pardo-rojiza, naso más claro y cuerpo amarillo-ferrugíneo a pardo-ferrugíneo (en lugar de negro oscuro), cabeza a menudo ligeramente mayor y relativamente más ancha, pronoto sin escotadura mediana anterior."
+    },
+    {
+      "label": "Soldado",
+      "text": "Cabeza pardo-rojiza con naso más claro, cuerpo amarillo-ferrugíneo a pardo-ferrugíneo; cabeza a menudo algo mayor y proporcionalmente más ancha que en N. nigrita; borde anterior del pronoto sin escotadura mediana."
+    },
+    {
+      "label": "Obrero",
+      "text": "Coloración general similar a la del soldado, cabeza pardo-rojiza, cuerpo amarillo-ferrugíneo a pardo-ferrugíneo; cabeza posiblemente algo más ancha que en N. nigrita, antenas similares pero quizá ligeramente más cortas."
+    }
+  ]
+}

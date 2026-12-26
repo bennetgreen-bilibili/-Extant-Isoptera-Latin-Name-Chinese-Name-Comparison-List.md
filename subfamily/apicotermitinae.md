@@ -51,6 +51,7 @@ breadcrumb:
 <h2>亚科级介绍</h2>
 <p>尖白蚁亚科由 Grassé 与 Noirot 于 1955 年在研究 Apicotermes arquieri 的著作中建立(41)，模式属为尖白蚁属 Apicotermes Holmgren, 1911，亚科名取自模式属。本名录收录 68 属 241 种。</p>
 <p>本亚科是高等白蚁中无兵蚁品级类群的主要归属：绝大多数种类在演化中独立丢失了兵蚁品级（至少两次独立发生），仅较基部的少数属保留兵蚁。保留兵蚁的少数属均限于旧热带界与东洋界：旧热带界有 Machadotermes、Jugositermes、Phoxotermes、Rostrotermes、Coxotermes、Eburnitermes 等，东洋界有印白蚁属 Indotermes 与 Eurytermes；已知的新热带界种类则全部无兵蚁。此类保留兵蚁的类群，兵蚁上颚短壮、属穿刺—切割型，其中 Machadotermes 兵蚁上颚为全亚科最短者；Eburnitermes、Indotermes、Eurytermes 兵蚁腹部因纯由工蚁唾液饲喂而呈乳白色（白肠型兵蚁）。工蚁左上颚端齿与第一缘齿长大、明显突出于第三缘齿与臼突连线之上，臼突上方并可见一副（第四）缘齿；右上颚端齿长于第一缘齿——此为本亚科工蚁上颚的共同轮廓，属间鉴定则仍靠肠瓣细节。食性以食土（腐殖质）为主，但并非全部种类均为食土性，如腹爆白蚁属的 Ruptitermes arboreus 与印白蚁属 Indotermes取食更广泛的底物（包括落叶）；本亚科营弥散的地下巢，生活隐蔽，分类鉴定长期依赖工蚁肠瓣形态与分子序列。三大区系分明：旧热带界（西非、中非、东非及南部非洲）种类最多，东洋界次之，新热带界亦有代表。线粒体系统发育与生物地理学研究确认本亚科为单系群，起源于旧热带界，尔后分别扩散至东洋界与新热带界(21)。经济上，本亚科新热带的 Anoplotermes 属有危害记录：巴西旱稻根际的 Anoplotermes被首次鉴定为旱稻害虫(42)，米纳斯吉拉斯州 Anoplotermes pacificus 危害桉树苗木(43)，Aparatermes abbreviatus 危害牧草与桉树根系(44)。</p>
+<p>在食性功能群上，本亚科以第 III 食性群（表层富有机质腐殖土）与第 IV 食性群（典型矿质真食土类群）为主（Donovan et al., 2001），是热带森林与稀树草原土壤生物扰动、腐殖质周转和团聚体形成的重要驱动者。由于绝大多数类群（如无兵白蚁属群 Anoplotermes-group、腹爆白蚁属 Ruptitermes 及细土白蚁属 Anenteotermes 等）失去了兵蚁品级，防御职能完全由工蚁承担：遇敌时，工蚁通过剧烈收缩腹肌使腹壁破裂（腹部自爆/自体爆裂，abdominal dehiscence / autothysis），释放黏稠的肠内容物或特化破裂器官分泌物，借牺牲个体以缠缚并驱离蚂蚁等天敌（Sands, 1982；Šobotník et al., 2010）。在筑巢行为上，非洲模式属尖白蚁属 Apicotermes 构筑结构高度规整的多层地下黏土巢，内部具螺旋形斜坡通道与壁面通气微孔，是昆虫建筑学中著名的地下巢结构范例。</p>
 <div class="taxon-refs">
 <h3>参考文献</h3>
 <ol>

@@ -1,14 +1,29 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
+   "fontanelle": [
+    "头壳侧面观在囟后具一小隆突，自囟至后头呈圆弧形外凸。"
+   ],
    "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "头壳侧面观在囟后具一小隆突，自囟至后头呈圆弧形外凸。"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "上颚镰刀状，缘齿直立于内弧约中点处，缘齿以远的内缘平直或仅微呈波状。"
+   ],
+   "measurements": [
+    "量度（mm）：头长（至上颚展肌侧着生处）1.09–1.22，最大头宽 0.90–0.99，上颚展肌侧着生处头宽 0.70–0.84，连后颏头高 0.78–0.86，左上颚长 0.79–0.88。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "头壳黄色，触角鞭节黄白色；"
+   ],
+   "legs": [
+    "前足基节扁平且两侧具脊缘，前缘脊具 3 根或更多成行或成群排列的明显刺状刚毛。"
+   ],
+   "pilosity": [
+    "前足基节扁平且两侧具脊缘，前缘脊具 3 根或更多成行或成群排列的明显刺状刚毛。"
    ]
   }
  },
@@ -16,9 +31,9 @@
  "genus": "amitermes",
  "latin": "Amitermes mitchelli",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Sands W. A. 1992. The termite genus Amitermes in Africa and the Middle East. Natural Resources Institute Bulletin 51.",
+  "id": "S2189",
+  "locator": "Amitermes mitchelli original description"
  },
  "status": "ok",
  "zh": "米切尔弓白蚁"

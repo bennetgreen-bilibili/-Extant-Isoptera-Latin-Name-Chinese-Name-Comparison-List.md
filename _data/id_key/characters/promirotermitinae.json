@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "前奇白蚁亚科（Promirotermitinae）分属专业性状",
     "en": "Promirotermitinae — Generic Diagnostic Characters",
-    "es": "Promirotermitinae — Caracteres diagnósticos de géneros"
+    "es": "Promirotermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Promirotermitinae",
+    "fr": "Promirotermitinae — Caractères diagnostiques génériques",
+    "pt": "Promirotermitinae — Caracteres diagnósticos por gênero",
+    "de": "Promirotermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "Promirotermitinae 亜科 属分類用専門形質",
+    "ar": "أسرة Promirotermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Promirotermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,56 +21,112 @@
       "caste": "soldier",
       "zh-CN": "兵蚁头壳",
       "en": "Soldier head",
-      "es": "Cabeza del soldado"
+      "es": "Cabeza del soldado",
+      "vi": "Bao đầu mối lính",
+      "fr": "Tête du soldat",
+      "pt": "Cápsula cefálica do soldado",
+      "de": "Kopfkapsel des Soldaten",
+      "ja": "兵蟻の頭殻",
+      "ar": "محفظة رأس الجندي",
+      "hi": "सैनिक का सिर आवरण"
     },
     {
       "id": "s_mandibles",
       "caste": "soldier",
       "zh-CN": "兵蚁上颚",
       "en": "Soldier mandibles",
-      "es": "Mandíbulas del soldado"
+      "es": "Mandíbulas del soldado",
+      "vi": "Hàm trên mối lính",
+      "fr": "Mandibules du soldat",
+      "pt": "Mandíbulas do soldado",
+      "de": "Mandibeln des Soldaten",
+      "ja": "兵蟻の大顎",
+      "ar": "الفكوك العلوية للجندي",
+      "hi": "सैनिक के मैन्डिबल"
     },
     {
       "id": "s_labrum",
       "caste": "soldier",
       "zh-CN": "兵蚁上唇",
       "en": "Soldier labrum",
-      "es": "Labro del soldado"
+      "es": "Labro del soldado",
+      "vi": "Môi trên mối lính",
+      "fr": "Labre du soldat",
+      "pt": "Labro do soldado",
+      "de": "Labrum des Soldaten",
+      "ja": "兵蟻の上唇",
+      "ar": "الشفة العليا للجندي",
+      "hi": "सैनिक का लेब्रम"
     },
     {
       "id": "s_antennae",
       "caste": "soldier",
       "zh-CN": "兵蚁触角",
       "en": "Soldier antennae",
-      "es": "Antenas del soldado"
+      "es": "Antenas del soldado",
+      "vi": "Râu mối lính",
+      "fr": "Antennes du soldat",
+      "pt": "Antenas do soldado",
+      "de": "Fühler des Soldaten",
+      "ja": "兵蟻の触角",
+      "ar": "قرون استشعار الجندي",
+      "hi": "सैनिक के ऐन्टेना"
     },
     {
       "id": "w_head",
       "caste": "worker",
       "zh-CN": "工蚁头壳",
       "en": "Worker head",
-      "es": "Cabeza de la obrera"
+      "es": "Cabeza de la obrera",
+      "vi": "Bao đầu mối thợ",
+      "fr": "Tête de l'ouvrier",
+      "pt": "Cápsula cefálica do operário",
+      "de": "Kopfkapsel des Arbeiters",
+      "ja": "職蟻の頭殻",
+      "ar": "محفظة رأس العامل",
+      "hi": "श्रमिक का सिर आवरण"
     },
     {
       "id": "w_legs",
       "caste": "worker",
       "zh-CN": "工蚁足与距式",
       "en": "Worker legs & spurs",
-      "es": "Patas y espolones de la obrera"
+      "es": "Patas y espolones de la obrera",
+      "vi": "Chân và công thức cựa mối thợ",
+      "fr": "Pattes et éperons de l'ouvrier",
+      "pt": "Pernas e esporões do operário",
+      "de": "Beine und Spornformel des Arbeiters",
+      "ja": "職蟻の脚と端距式",
+      "ar": "أرجل العامل وأشواكها",
+      "hi": "श्रमिक के पैर व काँटा सूत्र"
     },
     {
       "id": "a_antennae",
       "caste": "alate",
       "zh-CN": "有翅成虫触角",
       "en": "Alate antennae",
-      "es": "Antenas del alado"
+      "es": "Antenas del alado",
+      "vi": "Râu mối cánh",
+      "fr": "Antennes de l'ailé",
+      "pt": "Antenas do alado",
+      "de": "Fühler des Geflügelten",
+      "ja": "有翅虫の触角",
+      "ar": "قرون استشعار الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के ऐन्टेना"
     },
     {
       "id": "a_ocellus",
       "caste": "alate",
       "zh-CN": "有翅成虫单眼与复眼",
       "en": "Alate ocelli & eyes",
-      "es": "Ocelos y ojos del alado"
+      "es": "Ocelos y ojos del alado",
+      "vi": "Mắt đơn và mắt kép mối cánh",
+      "fr": "Ocelles et yeux composés de l'ailé",
+      "pt": "Ocelos e olhos compostos do alado",
+      "de": "Ocellen und Komplexaugen des Geflügelten",
+      "ja": "有翅虫の単眼と複眼",
+      "ar": "العيون البسيطة والمركبة في الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के नेत्रक व संयुक्त नेत्र"
     }
   ],
   "characters": [
@@ -76,20 +139,41 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head shape",
-        "es": "Contorno de la cabeza"
+        "es": "Contorno de la cabeza",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "rectangular_frons",
           "zh-CN": "近长方形，具额突",
           "en": "Subrectangular with frontal prominence",
-          "es": "Subrectangular con prominencia frontal"
+          "es": "Subrectangular con prominencia frontal",
+          "vi": "Gần chữ nhật, có mấu trán",
+          "fr": "Subrectangulaire avec saillie frontale",
+          "pt": "Sub-retangular, com projeção frontal",
+          "de": "Nahezu rechteckig, mit Stirnfortsatz",
+          "ja": "ほぼ長方形、額突起をもつ",
+          "ar": "شبه مستطيل ذو بروز جبهي",
+          "hi": "लगभग आयताकार, ललाट उभार युक्त"
         },
         {
           "id": "tapered_forward",
           "zh-CN": "向前强烈收窄、两侧近直",
           "en": "Strongly narrowed forward, sides nearly straight",
-          "es": "Estrechada hacia delante, lados casi rectos"
+          "es": "Estrechada hacia delante, lados casi rectos",
+          "vi": "Thu hẹp mạnh về phía trước, hai bên gần thẳng",
+          "fr": "Fortement rétrécie vers l'avant, bords latéraux presque droits",
+          "pt": "Fortemente estreitada anteriormente, lados quase retos",
+          "de": "Nach vorn stark verjüngt, Seiten nahezu gerade",
+          "ja": "前方へ強く狭まり、両側はほぼ直",
+          "ar": "مستدق بشدة نحو الأمام، الجانبان شبه مستقيمين",
+          "hi": "आगे की ओर तेजी से संकरा, दोनों किनारे लगभग सीधे"
         }
       ]
     },
@@ -102,14 +186,28 @@
       "label": {
         "zh-CN": "兵蚁上颚形态",
         "en": "Soldier mandible form",
-        "es": "Forma de las mandíbulas"
+        "es": "Forma de las mandíbulas",
+        "vi": "Hình dạng hàm trên mối lính",
+        "fr": "Forme des mandibules du soldat",
+        "pt": "Forma das mandíbulas do soldado",
+        "de": "Mandibelform des Soldaten",
+        "ja": "兵蟻の大顎の形態",
+        "ar": "شكل الفكوك العلوية للجندي",
+        "hi": "सैनिक के मैन्डिबल का आकार"
       },
       "states": [
         {
           "id": "rod_snapping",
           "zh-CN": "细长杆状、端部内弯（弹击型）",
           "en": "Long rod, apex incurved (snapping)",
-          "es": "Vara larga, ápice incurvado (de chasquido)"
+          "es": "Vara larga, ápice incurvado (de chasquido)",
+          "vi": "Dạng que mảnh dài, đỉnh cong vào trong (kiểu hàm bật)",
+          "fr": "En fine baguette allongée, apex incurvé vers l'intérieur (à percussion)",
+          "pt": "Delgadas em bastão, ápice encurvado para dentro (tipo de disparo)",
+          "de": "Schlank stabförmig, Spitze einwärts gebogen (Schnapptyp)",
+          "ja": "細長い棒状、先端が内側に湾曲（弾顎型）",
+          "ar": "قضيبي نحيل طويل، طرفه منحنٍ للداخل (نمط مطقطق)",
+          "hi": "पतले-लंबे छड़नुमा, सिरा अंदर मुड़ा (स्नैपिंग प्रकार)"
         }
       ]
     },
@@ -122,20 +220,41 @@
       "label": {
         "zh-CN": "兵蚁上唇前缘",
         "en": "Soldier labrum apex",
-        "es": "Ápice del labro"
+        "es": "Ápice del labro",
+        "vi": "Bờ trước môi trên mối lính",
+        "fr": "Marge antérieure du labre du soldat",
+        "pt": "Margem anterior do labro do soldado",
+        "de": "Vorderrand des Labrums des Soldaten",
+        "ja": "兵蟻の上唇前縁",
+        "ar": "الحافة الأمامية للشفة العليا للجندي",
+        "hi": "सैनिक के लेब्रम का अग्र किनारा"
       },
       "states": [
         {
           "id": "angular_lobes",
           "zh-CN": "前缘内弯，前侧角成角状突",
           "en": "Incurved with angular lateral lobes",
-          "es": "Incurvado con lóbulos angulares"
+          "es": "Incurvado con lóbulos angulares",
+          "vi": "Bờ trước cong vào trong, góc trước bên nhô thành góc nhọn",
+          "fr": "Marge antérieure incurvée, angles antéro-latéraux anguleux",
+          "pt": "Margem anterior côncava, ângulos ântero-laterais angulosos",
+          "de": "Vorderrand einwärts gebogen, Vorderecken winkelig vorspringend",
+          "ja": "前縁は内側に湾曲、前側角が角状突起となる",
+          "ar": "الحافة الأمامية منحنية للداخل، والزاويتان الأماميتان الجانبيتان بارزتان كالقرون",
+          "hi": "अग्र किनारा अंदर मुड़ा, अग्र-पार्श्व कोण कोणीय उभार वाले"
         },
         {
           "id": "bifid",
           "zh-CN": "前缘凹，末端呈两尖",
           "en": "Emarginate, bidentate apex",
-          "es": "Emarginado, ápice bidentado"
+          "es": "Emarginado, ápice bidentado",
+          "vi": "Bờ trước lõm, mút chẻ thành hai mũi nhọn",
+          "fr": "Marge antérieure échancrée, apex bidenté",
+          "pt": "Margem anterior emarginada, ápice com duas pontas",
+          "de": "Vorderrand konkav, Spitze zweizähnig",
+          "ja": "前縁は凹み、先端が 2 つの尖端をなす",
+          "ar": "الحافة الأمامية مقعّرة، وطرفها ذو نتوءين مدبّبين",
+          "hi": "अग्र किनारा अवतल, सिरा दो नोकों वाला"
         }
       ]
     },
@@ -148,7 +267,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -161,7 +287,14 @@
       "label": {
         "zh-CN": "工蚁触角节数",
         "en": "Worker antennal segments",
-        "es": "Segmentos antenales de la obrera"
+        "es": "Segmentos antenales de la obrera",
+        "vi": "Số đốt râu mối thợ",
+        "fr": "Nombre d'articles antennaires de l'ouvrier",
+        "pt": "Número de segmentos antenais do operário",
+        "de": "Fühlergliederzahl des Arbeiters",
+        "ja": "職蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار العامل",
+        "hi": "श्रमिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -174,14 +307,28 @@
       "label": {
         "zh-CN": "工蚁胫节端距式",
         "en": "Worker tibial spur formula",
-        "es": "Fórmula de espolones de la obrera"
+        "es": "Fórmula de espolones de la obrera",
+        "vi": "Công thức cựa đỉnh ống chân mối thợ",
+        "fr": "Formule des éperons tibiaux de l'ouvrier",
+        "pt": "Fórmula de esporões tibiais do operário",
+        "de": "Tibienspornformel des Arbeiters",
+        "ja": "職蟻の脛節端距式",
+        "ar": "صيغة الأشواك الطرفية لساق العامل",
+        "hi": "श्रमिक का टिबिया शीर्ष काँटा सूत्र"
       },
       "states": [
         {
           "id": "3_2_2",
           "zh-CN": "3:2:2",
           "en": "3:2:2",
-          "es": "3:2:2"
+          "es": "3:2:2",
+          "vi": "3:2:2",
+          "fr": "3:2:2",
+          "pt": "3:2:2",
+          "de": "3:2:2",
+          "ja": "3:2:2",
+          "ar": "3:2:2",
+          "hi": "3:2:2"
         }
       ]
     },
@@ -194,7 +341,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -207,14 +361,28 @@
       "label": {
         "zh-CN": "有翅成虫单眼与复眼位置",
         "en": "Alate ocellus–eye position",
-        "es": "Posición ocelo–ojo"
+        "es": "Posición ocelo–ojo",
+        "vi": "Vị trí mắt đơn và mắt kép mối cánh",
+        "fr": "Position des ocelles par rapport aux yeux composés chez l'ailé",
+        "pt": "Posição dos ocelos em relação aos olhos compostos do alado",
+        "de": "Lage von Ocellus und Komplexauge beim Geflügelten",
+        "ja": "有翅虫の単眼と複眼の位置",
+        "ar": "موضع العين البسيطة بالنسبة للعين المركبة في المجنّح",
+        "hi": "पंखयुक्त वयस्क में नेत्रक व संयुक्त नेत्र की स्थिति"
       },
       "states": [
         {
           "id": "separated",
           "zh-CN": "单眼与复眼远离",
           "en": "Well separated from eye",
-          "es": "Bien separado del ojo"
+          "es": "Bien separado del ojo",
+          "vi": "Mắt đơn cách xa mắt kép",
+          "fr": "Ocelles bien séparés de l'œil composé",
+          "pt": "Ocelos afastados dos olhos compostos",
+          "de": "Ocellus deutlich vom Komplexauge entfernt",
+          "ja": "単眼は複眼から遠く離れる",
+          "ar": "العين البسيطة بعيدة عن العين المركبة",
+          "hi": "नेत्रक संयुक्त नेत्र से दूर स्थित"
         }
       ]
     }

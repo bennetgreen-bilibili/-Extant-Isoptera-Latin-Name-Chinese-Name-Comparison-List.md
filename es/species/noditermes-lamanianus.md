@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Mukimbungu"
 distribution_zh: "中非、刚果共和国、安哥拉、喀麦隆、刚果民主共和国"
 distribution_en: "Central Africa, Republic of the Congo, Angola, Cameroon, Democratic Republic of the Congo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir da descrição original de Sjöstedt (1907).",
+  "sections": [
+    {
+      "label": "Alado",
+      "text": "Dorso e cabeça castanho-escuros (não amarelo-avermelhados); ocelos pequenos, largo-ovais, distando dos olhos compostos exatamente o seu diâmetro maior; margem anterior do pronoto com entalhe mediano muito evidente; pilosidade da cabeça e antenas menos densa que em Odontotermes aurora. Medidas (mm): envergadura alar 46–50, comprimento com asas 26–28, comprimento da asa anterior 21.5–23, largura 5.5–6, comprimento do corpo com cabeça 11."
+    },
+    {
+      "label": "Soldado",
+      "text": "Aspecto externo muito semelhante ao soldado de Odontotermes stercorivorus, porém menor; 3.º e 4.º artículos antenais de igual tamanho (ao contrário deste último, em que o 4.º é ligeiramente menor que o 3.º). Medidas (mm): comprimento do corpo 4.5, comprimento da cabeça com mandíbulas 2.5, largura da cabeça 1."
+    },
+    {
+      "label": "Operário",
+      "text": "Semelhante ao operário de Odontotermes stercorivorus, porém ligeiramente menor; antenas com 17 artículos, 3.º o menor, 4.º e 5.º iguais; margem anterior do pronoto com entalhe mediano profundo."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Imago alado muito próximo de Odontotermes aurora de Zanzibar, mas com dorso e cabeça castanho-escuros, cabeça ligeiramente menor e mais estreita entre os olhos (65:70), entalhe mediano anterior do pronoto mais profundo e pilosidade cefálica mais esparsa; soldado muito próximo de O. stercorivorus, porém menor e com 3.º e 4.º artículos antenais iguais."
+    }
+  ]
+}

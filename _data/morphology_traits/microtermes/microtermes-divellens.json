@@ -1,10 +1,30 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节（有时 16 节），第 3 节明显小于第 2 节；"
+   ],
+   "measurements": [
+    "两复眼尖端间头宽 1.42 mm；",
+    "翅宽 3.8–4 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央具浅凹刻（较近缘种 E. fenerivensis 浅）；"
+   ],
+   "wings": [
+    "翅宽 3.8–4 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "microtermes",
  "latin": "Microtermes divellens",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt, Y. 1914. Termiten aus Madagaskar eingesammelt von Herrn Dr. W. Kaudern 1911–1912. Arkiv för Zoologi 8(27): 1–18.",
+  "id": "S0821",
+  "locator": "p. 13"
+ },
+ "status": "ok",
  "zh": "撕裂小白蚁"
 }

@@ -28,6 +28,7 @@ distribution_en: "Old World tropics (East Africa), southern Africa"
 synonym_count: 2
 synonyms: "Termes infundibuli Sjöstedt, 1913: 363-366; Allodontermes morogorensis Harris, 1936: 364-366"
 synonym_localities: "Democratic Republic of the Congo: Katanga: Sankisia; Tanzania: Morogoro"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

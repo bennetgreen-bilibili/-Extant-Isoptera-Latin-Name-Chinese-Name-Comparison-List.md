@@ -1,10 +1,62 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 15 节，第 1 节圆筒形极大，第 2 节短于第 3 节，第 4 节与第 2 节等长。"
+   ],
+   "color": [
+    "头红褐色，前唇基黄白色，上唇黄色，触角琥珀色，上颚黑褐色（基部色较浅），前胸背板淡黄，腹部乳白色；"
+   ],
+   "fontanelle": [
+    "无退化眼与囟；"
+   ],
+   "head": [
+    "头圆筒形，两侧近直且平行，后缘圆，额向前缓斜；"
+   ],
+   "labrum": [
+    "上唇舌形，长略大于宽，端部具数根长毛。"
+   ],
+   "mandibles": [
+    "上颚较粗壮、端尖内弯；",
+    "右上颚具 2 枚近等大三角形齿，左上颚具 6 齿（端 2 齿近等大而尖锐，第 3 齿极低，第 4 齿臼齿状且切面凹，第 5 齿宽低，末齿三角形尖锐）。"
+   ],
+   "measurements": [
+    "体长 9.00–11.00 mm；",
+    "头长连上颚 3.93–4.58 mm，不含上颚 2.67–3.20 mm，头宽 2.13–2.40 mm。",
+    "前胸背板与头等宽（宽 2.13–2.40 mm，长 1.00–1.13 mm），近肾形，前缘近直，后缘隐约二叶状，两侧向后收狭。"
+   ],
+   "pilosity": [
+    "头稀疏生毛，腹背板与腹板粗生刺毛。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节，第 2 节与第 3 节近等长，第 4 节环状、约短至第 3 节之半。"
+   ],
+   "color": [
+    "拟工蚁（原文称工蚁）头淡黄色，胸腹部乳白色；",
+    "头球形，后唇基前侧角褐色；"
+   ],
+   "measurements": [
+    "体长 10.00 mm，头宽 2.00 mm，前胸背板宽 2.06 mm。"
+   ],
+   "pilosity": [
+    "头与腹板稀疏生毛，腹背板具 2 横排刺毛。"
+   ],
+   "pronotum": [
+    "前胸背板近与头等宽，四边形，前、后缘近直，侧缘微凸不向后收狭，后侧角宽圆。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes lagunensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Oshima, M. 1920. Philippine termites collected by R. C. McGregor, with descriptions of one new genus and nine new species. Philippine Journal of Science 17(5): 489–512, pls. 1–4.",
+  "id": "S2144",
+  "locator": "pp. 490–491, pl. 1 fig. 2, pl. 3 figs. 1–2, pl. 4 fig. 1"
+ },
+ "status": "ok",
  "zh": "内湖新白蚁"
 }

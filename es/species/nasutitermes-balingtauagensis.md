@@ -26,6 +26,7 @@ type_locality: "Philippines: Luzon: Balintauac, near Manila"
 distribution_zh: "菲律宾"
 distribution_en: "Philippines"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

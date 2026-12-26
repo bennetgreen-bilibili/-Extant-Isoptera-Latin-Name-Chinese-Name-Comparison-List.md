@@ -23,6 +23,7 @@ type_locality: "Japan: Amami-Oshima; Ohara; Santaro-toge; Tokunoshima"
 distribution_zh: "日本"
 distribution_en: "Japan"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

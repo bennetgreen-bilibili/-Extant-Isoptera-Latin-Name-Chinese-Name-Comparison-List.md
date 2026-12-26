@@ -1,10 +1,61 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角16节，第3节长于第4节，第4节短于第5节，第5、6节近等长。"
+   ],
+   "color": [
+    "大兵蚁体赭色，头铁锈色，上颚黑褐色。"
+   ],
+   "head": [
+    "头卵形，后缘规则圆弧形，两侧向前收狭；"
+   ],
+   "labrum": [
+    "上唇尖拱形，长约宽的1.5倍，基部不收狭，背面规则隆起并具长刚毛。"
+   ],
+   "mandibles": [
+    "上颚较强烈向上弯曲，规则弧曲；",
+    "左上颚内缘约于中部形成一尖齿；",
+    "右上颚内缘凹陷极小，具一更靠近中部的极小钝齿。"
+   ],
+   "measurements": [
+    "头连上颚长1.91 mm，头至上唇基长1.69 mm。"
+   ],
+   "pilosity": [
+    "上唇尖拱形，长约宽的1.5倍，基部不收狭，背面规则隆起并具长刚毛。"
+   ],
+   "pronotum": [
+    "前胸背板前缘中部凹切。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角17节，第2节约为第3节的2倍长，第3节短于第4节，第4节短于第5节；",
+    "触角亦为17节，第2节与第3、4节之和等长；"
+   ],
+   "color": [
+    "大工蚁体稻草色，头铁锈色，上颚黑褐色；"
+   ],
+   "head": [
+    "头后缘规则圆形；"
+   ],
+   "measurements": [
+    "头长1.00 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前缘宽凹切。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes maledictus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ghidini G. M. 1941. Missione Sagan-Omo (A.O.I.) diretta dal Prof. Edoardo Zavattari. Nuove specie di Termitidi (Diagnosi preventive). Bollettino della Società Entomologica Italiana 73: 30–34.",
+  "id": "S2112",
+  "locator": "pp. 30–31"
+ },
+ "status": "ok",
  "zh": "可恨土白蚁"
 }

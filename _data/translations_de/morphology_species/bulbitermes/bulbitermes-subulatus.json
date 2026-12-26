@@ -1,0 +1,21 @@
+{
+  "note": "Nach der Originalbeschreibung von Holmgren (1914, ursprünglich als Eutermes subulatus) und den Nestaufzeichnungen von John (1925) zusammengestellt.",
+  "sections": [
+    {
+      "label": "Diagnostische Merkmale",
+      "text": "Größter Soldat der constrictus-Artengruppe. Kopf dick, Stirnprofil in der Mitte stark eingesenkt; Nase relativ kurz und dick, kegelförmig; Mandibeln mit recht langer kegelförmiger Spitze."
+    },
+    {
+      "label": "Soldat",
+      "text": "Kopf dick, Stirnprofil in der Mitte mit starker Einsenkung. Nase relativ kurz und dick, kegelförmig. Antennen 14-gliedrig, 3. Glied etwas länger als das 2., 4. Glied etwas länger als das 3. Mandibeln mit relativ langem, pfriemenförmigem Spitzenteil. Vorderrand des Pronotums fast ohne oder nur mit sehr schwacher Einbuchtung. Maße (mm): Körperlänge 4–4.5; Kopflänge mit Nase 1.82, Kopflänge ohne Nase 1.14, Kopfbreite 1.22; Pronotumbreite 0.65."
+    },
+    {
+      "label": "Arbeiter",
+      "text": "Großer Arbeiter: Antennen 15-gliedrig, 2., 3. und 4. Glied fast gleich lang, Vorderrand des Pronotums eingebuchtet; Körperlänge 5–5.5 mm, Kopfbreite 1.52 mm, Pronotumbreite 0.95 mm. Kleiner Arbeiter: Antennen 14-gliedrig, 3. Glied etwas länger als das 2., 4. Glied etwas kürzer als das 2., Vorderrand des Pronotums leicht konkav; Körperlänge 5 mm, Kopfbreite 1.33 mm, Pronotumbreite 0.72 mm."
+    },
+    {
+      "label": "Biologie und Nestbau",
+      "text": "Das Typusexemplar wurde in einer sehr feuchten Primärwaldschlucht bei Bandar Baroe in Zentral-Sumatra in einer breiten, feuchten, moosbedeckten Baumstammgalerie gesammelt. John (1925) verzeichnete in Fort de Kock (West-Sumatra) ein Nest in einer Baumwurzelhöhle, teilweise in morsches Holz eingebettet, überwiegend aus lockerem Holzmaterial und stellenweise hartem Karton, mit verzweigten und lokal verbreiterten Galerien, die am Stamm emporführten."
+    }
+  ]
+}

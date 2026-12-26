@@ -5,7 +5,14 @@
   "title": {
     "zh-CN": "木白蚁科（Kalotermitidae）分属专业性状",
     "en": "Kalotermitidae — Generic Diagnostic Characters",
-    "es": "Kalotermitidae — Caracteres diagnósticos de géneros"
+    "es": "Kalotermitidae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi họ Kalotermitidae",
+    "fr": "Kalotermitidae — Caractères diagnostiques génériques",
+    "pt": "Kalotermitidae — Caracteres diagnósticos por gênero",
+    "de": "Kalotermitidae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "レイビシロアリ科（Kalotermitidae）属分類用専門形質",
+    "ar": "فصيلة Kalotermitidae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Kalotermitidae कुल के वंश-स्तरीय पहचान लक्षण"
   },
   "characters": [
     {
@@ -16,25 +23,53 @@
       "label": {
         "zh-CN": "中足胫节外侧附加刺（除端距外）",
         "en": "Outer spine on middle tibia (besides apical spurs)",
-        "es": "Espina externa en la tibia media (además de los espolones apicales)"
+        "es": "Espina externa en la tibia media (además de los espolones apicales)",
+        "vi": "Gai phụ mặt ngoài ống chân giữa (ngoài cựa đỉnh)",
+        "fr": "Épine externe supplémentaire sur le tibia médian (outre les éperons apicaux)",
+        "pt": "Espinho externo adicional na tíbia média (além dos esporões apicais)",
+        "de": "Äußerer Zusatzdorn der Mitteltibie (neben den Apikalspornen)",
+        "ja": "中脚脛節外側の付加刺（端距を除く）",
+        "ar": "الشوكة الخارجية الإضافية على الساق الوسطى (عدا الأشواك الطرفية)",
+        "hi": "मध्य टिबिया के बाहरी ओर अतिरिक्त काँटा (शीर्ष काँटों के अलावा)"
       },
       "help": {
         "zh-CN": "检查中足胫节外缘近端距处是否具 1 枚明显外刺。",
         "en": "Check outer margin of middle tibia near apical spurs for an extra spine.",
-        "es": "Revise el margen externo de la tibia media cerca de los espolones apicales."
+        "es": "Revise el margen externo de la tibia media cerca de los espolones apicales.",
+        "vi": "Kiểm tra bờ ngoài ống chân giữa gần cựa đỉnh xem có 1 gai ngoài rõ rệt không.",
+        "fr": "Vérifier le bord externe du tibia médian près des éperons apicaux pour la présence d'1 épine externe distincte.",
+        "pt": "Verifique se a margem externa da tíbia média próxima aos esporões apicais apresenta 1 espinho externo distinto.",
+        "de": "Prüfen, ob am Außenrand der Mitteltibie nahe den Apikalspornen 1 deutlicher Außendorn vorhanden ist.",
+        "ja": "中脚脛節の外縁、端距付近に明瞭な外刺が 1 本あるか確認する。",
+        "ar": "افحص الحافة الخارجية للساق الوسطى قرب الأشواك الطرفية للتأكد من وجود شوكة خارجية واضحة واحدة.",
+        "hi": "जाँचें कि मध्य टिबिया के बाहरी किनारे पर शीर्ष काँटों के पास 1 स्पष्ट बाहरी काँटा उपस्थित है या नहीं।"
       },
       "states": [
         {
           "id": "absent",
           "zh-CN": "无外刺",
           "en": "Absent",
-          "es": "Ausente"
+          "es": "Ausente",
+          "vi": "Không có gai ngoài",
+          "fr": "Sans épine externe",
+          "pt": "Sem espinho externo",
+          "de": "Kein Außendorn",
+          "ja": "外刺なし",
+          "ar": "بلا شوكة خارجية",
+          "hi": "बाहरी काँटा अनुपस्थित"
         },
         {
           "id": "present",
           "zh-CN": "具 1 枚外刺",
           "en": "1 outer spine present",
-          "es": "1 espina externa presente"
+          "es": "1 espina externa presente",
+          "vi": "Có 1 gai ngoài",
+          "fr": "Avec 1 épine externe",
+          "pt": "Com 1 espinho externo",
+          "de": "1 Außendorn vorhanden",
+          "ja": "外刺 1 本をもつ",
+          "ar": "توجد شوكة خارجية واحدة",
+          "hi": "1 बाहरी काँटा उपस्थित"
         }
       ],
       "group": "legs"
@@ -47,25 +82,53 @@
       "label": {
         "zh-CN": "前足胫节外侧近端距刺",
         "en": "Outer subapical spur on fore tibia",
-        "es": "Espolón subapical externo en la tibia anterior"
+        "es": "Espolón subapical externo en la tibia anterior",
+        "vi": "Gai cận đỉnh mặt ngoài ống chân trước",
+        "fr": "Éperon subapical externe du tibia antérieur",
+        "pt": "Esporão subapical externo da tíbia anterior",
+        "de": "Äußerer subapikaler Sporn der Vordertibie",
+        "ja": "前脚脛節外側の端距付近の刺",
+        "ar": "الشوكة الخارجية قرب الطرفية على الساق الأمامية",
+        "hi": "अग्र टिबिया के बाहरी ओर शीर्ष के निकट काँटा"
       },
       "help": {
         "zh-CN": "前足胫节外侧近端部是否具 1 枚远大于其余 2 枚端距的粗大距刺。",
         "en": "Whether fore tibia bears one greatly enlarged outer spur near apex.",
-        "es": "Si la tibia anterior posee un espolón externo muy engrosado cerca del ápice."
+        "es": "Si la tibia anterior posee un espolón externo muy engrosado cerca del ápice.",
+        "vi": "Ống chân trước phía ngoài gần đỉnh có 1 cựa to khỏe vượt trội so với 2 cựa đỉnh còn lại hay không.",
+        "fr": "Vérifier si le tibia antérieur porte 1 éperon externe nettement plus grand et robuste que les 2 autres éperons apicaux.",
+        "pt": "Verifique se há 1 esporão externo muito maior que os outros 2 perto do ápice da tíbia anterior.",
+        "de": "Ob die Vordertibie außen nahe der Spitze 1 stark vergrößerten Sporn besitzt, der deutlich größer als die übrigen 2 Apikalsporne ist.",
+        "ja": "前脚脛節の外側先端付近に、他の 2 端距よりはるかに太く大きな距刺が 1 本あるか。",
+        "ar": "ما إذا كانت الساق الأمامية تحمل شوكة خارجية واحدة قرب الطرف أكبر بكثير من الشوكتين الطرفيتين الأخريين.",
+        "hi": "क्या अग्र टिबिया के बाहरी किनारे पर सिरे के पास 1 मोटा काँटा है जो अन्य 2 शीर्ष काँटों से कहीं बड़ा है।"
       },
       "states": [
         {
           "id": "normal",
           "zh-CN": "端距正常、不显著增大",
           "en": "Normal, not enlarged",
-          "es": "Normal, no engrosado"
+          "es": "Normal, no engrosado",
+          "vi": "Cựa đỉnh bình thường, không phình to rõ",
+          "fr": "Normal, non nettement agrandi",
+          "pt": "Esporões normais, não aumentados",
+          "de": "Apikalsporne normal, nicht deutlich vergrößert",
+          "ja": "端距は正常で顕著には大きくならない",
+          "ar": "الأشواك الطرفية طبيعية غير متضخّمة بوضوح",
+          "hi": "शीर्ष काँटे सामान्य, उल्लेखनीय रूप से बड़े नहीं"
         },
         {
           "id": "enlarged",
           "zh-CN": "外侧 1 枚粗大显著（远大于其余端距）",
           "en": "1 greatly enlarged outer spur",
-          "es": "1 espolón externo muy engrosado"
+          "es": "1 espolón externo muy engrosado",
+          "vi": "1 cựa ngoài to khỏe nổi bật (lớn hơn hẳn các cựa khác)",
+          "fr": "1 éperon externe très robuste et proéminent (bien plus grand que les autres)",
+          "pt": "1 esporão externo acentuadamente aumentado",
+          "de": "1 äußerer Sporn stark vergrößert (deutlich größer als die übrigen Sporne)",
+          "ja": "外側 1 本が太く顕著（他の端距よりはるかに大きい）",
+          "ar": "شوكة خارجية واحدة غليظة وبارزة (أكبر بكثير من بقية الأشواك الطرفية)",
+          "hi": "बाहरी 1 काँटा मोटा व सुस्पष्ट (शेष शीर्ष काँटों से कहीं बड़ा)"
         }
       ],
       "group": "legs"
@@ -78,25 +141,53 @@
       "label": {
         "zh-CN": "头壳截断／堵口型（Phragmotic）",
         "en": "Phragmotic (plug-like) head truncation",
-        "es": "Cabeza fragmótica (truncada en tapón)"
+        "es": "Cabeza fragmótica (truncada en tapón)",
+        "vi": "Đầu cụt / kiểu nút lỗ (Phragmotic)",
+        "fr": "Troncature céphalique / type phragmotique (obturateur)",
+        "pt": "Truncamento cefálico / tipo fragmótico (Phragmotic)",
+        "de": "Phragmotische Kopfabstutzung (Stöpselkopf)",
+        "ja": "頭殻の截断／栓状（Phragmotic）",
+        "ar": "تقطّع / انسداد مقدّمة الرأس (النمط السدادي Phragmotic)",
+        "hi": "सिर आवरण कटा हुआ / द्वार-अवरोधक (Phragmotic)"
       },
       "help": {
         "zh-CN": "强堵口型：头短厚，额前部垂直平截或凹入呈盾状；非堵口型：头长或中等，前部以 20°–45° 下倾。",
         "en": "Phragmotic: short thick head with steep/truncated frons; non-phragmotic: frons sloping 20°–45°.",
-        "es": "Fragmótica: cabeza corta con frente truncada; no fragmótica: frente inclinada 20°–45°."
+        "es": "Fragmótica: cabeza corta con frente truncada; no fragmótica: frente inclinada 20°–45°.",
+        "vi": "Kiểu nút lỗ mạnh: đầu ngắn dày, trước trán cắt thẳng đứng hoặc lõm như khiên; kiểu không nút lỗ: đầu dài hoặc vừa, phía trước nghiêng xuống 20°–45°.",
+        "fr": "Fortement phragmotique : tête courte et épaisse, front verticalement tronqué ou concave en bouclier ; non phragmotique : tête longue ou moyenne, partie antérieure inclinée à 20°–45°.",
+        "pt": "Forte tipo fragmótico: cabeça curta e espessa, fronte vertical truncada ou côncava em escudo; não fragmótico: fronte inclinada a 20°–45°.",
+        "de": "Stark phragmotisch: Kopf kurz und dick, Stirnvorderteil senkrecht abgestutzt oder schildförmig eingesenkt; nicht phragmotisch: Kopf lang oder mäßig lang, Vorderteil um 20°–45° abfallend.",
+        "ja": "強栓状型：頭部は短く厚く、額前部は垂直に裁断されるか盾状に凹む。非栓状型：頭部は長いか中程度で、前部は 20°–45° で下方に傾く。",
+        "ar": "النمط السدادي القوي: الرأس قصير سميك ومقدّمة الجبهة مقطوعة رأسياً أو مقعّرة كالدرع؛ غير السدادي: الرأس طويل أو متوسط ومقدّمته منحدرة بزاوية 20°–45°.",
+        "hi": "प्रबल द्वार-अवरोधक: सिर छोटा-मोटा, ललाट का अग्र भाग लंबवत कटा या ढाल जैसा अवतल; अ-अवरोधक: सिर लंबा या मध्यम, अग्र भाग 20°–45° झुका हुआ।"
       },
       "states": [
         {
           "id": "non_phragmotic",
           "zh-CN": "非堵口型（前部约 20°–45° 倾斜）",
           "en": "Non-phragmotic (sloping 20°–45°)",
-          "es": "No fragmótica (inclinada 20°–45°)"
+          "es": "No fragmótica (inclinada 20°–45°)",
+          "vi": "Không phải kiểu nút lỗ (phía trước nghiêng khoảng 20°–45°)",
+          "fr": "Non phragmotique (partie antérieure inclinée d'environ 20°–45°)",
+          "pt": "Não fragmótico (inclinação anterior de cerca de 20°–45°)",
+          "de": "Nicht phragmotisch (Vorderteil um ca. 20°–45° geneigt)",
+          "ja": "非栓状型（前部は約 20°–45° 傾斜）",
+          "ar": "غير سدادي (مقدّمة الرأس مائلة بزاوية نحو 20°–45°)",
+          "hi": "अ-अवरोधक (अग्र भाग लगभग 20°–45° झुका हुआ)"
         },
         {
           "id": "phragmotic",
           "zh-CN": "强堵口型／额盾状（前部平截或陡立）",
           "en": "Phragmotic (steeply truncated)",
-          "es": "Fragmótica (abruptamente truncada)"
+          "es": "Fragmótica (abruptamente truncada)",
+          "vi": "Kiểu nút lỗ mạnh / trán dạng khiên (phía trước cắt cụt hoặc dựng đứng)",
+          "fr": "Fortement phragmotique / en bouclier frontal (partie antérieure tronquée ou abrupte)",
+          "pt": "Forte fragmótico / fronte em escudo (truncada ou vertical)",
+          "de": "Stark phragmotisch / stirnschildartig (Vorderteil abgestutzt oder steil)",
+          "ja": "強栓状型／額盾状（前部は裁断または急峻）",
+          "ar": "سدادي قوي / جبهة درعية (مقدّمة مقطوعة أو شديدة الانحدار)",
+          "hi": "प्रबल द्वार-अवरोधक / ललाट ढाल जैसा (अग्र भाग सीधा कटा या खड़ी ढलान वाला)"
         }
       ],
       "group": "head"
@@ -109,26 +200,54 @@
       "label": {
         "zh-CN": "前胸背板前缘形态",
         "en": "Anterior margin of pronotum",
-        "es": "Margen anterior del pronoto"
+        "es": "Margen anterior del pronoto",
+        "vi": "Hình dạng bờ trước mảnh lưng ngực trước",
+        "fr": "Marge antérieure du pronotum",
+        "pt": "Forma da margem anterior do pronoto",
+        "de": "Form des Vorderrands des Pronotums",
+        "ja": "前胸背板前縁の形態",
+        "ar": "شكل الحافة الأمامية لظهر الصدر الأمامي",
+        "hi": "प्रोनोटम के अग्र किनारे का आकार"
       },
       "states": [
         {
           "id": "shallow_or_smooth",
           "zh-CN": "平整或宽浅凹、无锯齿",
           "en": "Smooth or shallowly concave",
-          "es": "Liso o levemente cóncavo"
+          "es": "Liso o levemente cóncavo",
+          "vi": "Phẳng hoặc lõm rộng nông, không có răng cưa",
+          "fr": "Lisse ou largement et faiblement concave, sans dentelures",
+          "pt": "Lisa ou amplamente pouco côncava, sem serrilha",
+          "de": "Gerade oder breit flach konkav, ohne Sägung",
+          "ja": "平坦または幅広く浅く凹み、鋸歯なし",
+          "ar": "مستوية أو ذات تقعّر عريض ضحل دون تسنّن",
+          "hi": "समतल या चौड़ा-उथला अवतल, दाँते-रहित"
         },
         {
           "id": "deep_emarginate",
           "zh-CN": "深凹或深角状缺刻（无锯齿）",
           "en": "Deeply emarginate / notched (smooth)",
-          "es": "Profundamente escotado (liso)"
+          "es": "Profundamente escotado (liso)",
+          "vi": "Lõm sâu hoặc khía góc sâu (không răng cưa)",
+          "fr": "Profondément concave ou échancrée en angle (sans dentelures)",
+          "pt": "Profundamente côncava ou em entalhe angular profundo (sem serrilha)",
+          "de": "Tief konkav oder tief winkelig eingeschnitten (ohne Sägung)",
+          "ja": "深く凹むまたは深い角状の切れ込み（鋸歯なし）",
+          "ar": "عميقة التقعّر أو ذات ثلم زاوي عميق (دون تسنّن)",
+          "hi": "गहरा अवतल या गहरा कोणीय खाँच (दाँते-रहित)"
         },
         {
           "id": "serrate_wavy",
           "zh-CN": "波状或具锯齿",
           "en": "Wavy or serrate",
-          "es": "Ondulado o aserrado"
+          "es": "Ondulado o aserrado",
+          "vi": "Gợn sóng hoặc có răng cưa",
+          "fr": "Ondulée ou dentelée",
+          "pt": "Ondulada ou serrilhada",
+          "de": "Wellig oder gesägt",
+          "ja": "波状または鋸歯をもつ",
+          "ar": "متموّجة أو مسنّنة",
+          "hi": "लहरदार या दाँतेदार"
         }
       ],
       "group": "pronotum"
@@ -141,20 +260,41 @@
       "label": {
         "zh-CN": "上颚功能型与侧视轮廓",
         "en": "Mandible functional type",
-        "es": "Tipo funcional de mandíbulas"
+        "es": "Tipo funcional de mandíbulas",
+        "vi": "Kiểu chức năng và đường nét nhìn nghiêng của hàm trên",
+        "fr": "Type fonctionnel des mandibules et profil latéral",
+        "pt": "Tipo funcional e perfil lateral das mandíbulas",
+        "de": "Funktionstyp und Seitenprofil der Mandibeln",
+        "ja": "大顎の機能型と側面輪郭",
+        "ar": "النمط الوظيفي للفكوك العلوية وشكلها الجانبي",
+        "hi": "मैन्डिबल का कार्यप्रकार व पार्श्व रूपरेखा"
       },
       "states": [
         {
           "id": "biting_normal",
           "zh-CN": "常规咬切型",
           "en": "Standard biting type",
-          "es": "Tipo mordedor estándar"
+          "es": "Tipo mordedor estándar",
+          "vi": "Kiểu cắn – cắt thông thường",
+          "fr": "Type broyeur standard",
+          "pt": "Tipo mordedor-cortador convencional",
+          "de": "Üblicher Beißtyp",
+          "ja": "通常の咬切型",
+          "ar": "نمط قارض اعتيادي",
+          "hi": "सामान्य काटने-चीरने वाला प्रकार"
         },
         {
           "id": "snapping_rod",
           "zh-CN": "细棒状弹击型（侧视向下弯、齿极弱）",
           "en": "Rod-like snapping type (decurved in profile)",
-          "es": "Tipo chasqueador en varilla (curvado hacia abajo)"
+          "es": "Tipo chasqueador en varilla (curvado hacia abajo)",
+          "vi": "Kiểu bật dạng que mảnh (nhìn nghiêng cong xuống, răng rất yếu)",
+          "fr": "En baguette fine à percussion (incurvées vers le bas de profil, dents très faibles)",
+          "pt": "Tipo de disparo em bastão (curva para baixo em vista lateral, dentes muito fracos)",
+          "de": "Schlank-stabförmiger Schnapptyp (im Profil abwärts gebogen, Zähne sehr schwach)",
+          "ja": "細棒状の弾顎型（側面観で下方に湾曲、歯は極めて弱い）",
+          "ar": "نمط قضيبي نحيل مطقطق (منحنٍ للأسفل جانبياً، أسنانه ضعيفة جداً)",
+          "hi": "पतली छड़ी जैसा स्नैपिंग प्रकार (पार्श्व दृश्य में नीचे मुड़ा, दांत अत्यंत क्षीण)"
         }
       ],
       "group": "mandibles"
@@ -167,20 +307,41 @@
       "label": {
         "zh-CN": "头壳厚薄（背腹向）",
         "en": "Head capsule depth (dorsoventral)",
-        "es": "Grosor dorsoventral de la cabeza"
+        "es": "Grosor dorsoventral de la cabeza",
+        "vi": "Độ dày bao đầu (theo chiều lưng – bụng)",
+        "fr": "Épaisseur de la capsule céphalique (dorso-ventrale)",
+        "pt": "Espessura dorsoventral da cápsula cefálica",
+        "de": "Kopfhöhe (dorsoventral)",
+        "ja": "頭殻の厚み（背腹方向）",
+        "ar": "سُمك محفظة الرأس (ظهرياً بطنياً)",
+        "hi": "सिर आवरण की मोटाई (पृष्ठ-अधर दिशा में)"
       },
       "states": [
         {
           "id": "thick",
           "zh-CN": "头厚／半圆柱形",
           "en": "Thick / subcylindrical",
-          "es": "Gruesa / subcilíndrica"
+          "es": "Gruesa / subcilíndrica",
+          "vi": "Đầu dày / bán trụ",
+          "fr": "Tête épaisse / subcylindrique",
+          "pt": "Cabeça espessa / semicilíndrica",
+          "de": "Kopf dick / halbzylindrisch",
+          "ja": "厚い／半円筒形",
+          "ar": "سميك / شبه أسطواني",
+          "hi": "मोटा सिर / अर्ध-बेलनाकार"
         },
         {
           "id": "dorsoventrally_flat",
           "zh-CN": "背腹扁平",
           "en": "Dorsoventrally flattened",
-          "es": "Aplanada dorsoventralmente"
+          "es": "Aplanada dorsoventralmente",
+          "vi": "Dẹt lưng – bụng",
+          "fr": "Aplatie dorso-ventralement",
+          "pt": "Achatada dorsoventralmente",
+          "de": "Dorsoventral abgeflacht",
+          "ja": "背腹に扁平",
+          "ar": "مسطّح ظهرياً بطنياً",
+          "hi": "पृष्ठ-अधर दिशा में चपटा"
         }
       ],
       "group": "head"
@@ -193,20 +354,41 @@
       "label": {
         "zh-CN": "头壳两侧缘轮廓",
         "en": "Lateral margins of head",
-        "es": "Márgenes laterales de la cabeza"
+        "es": "Márgenes laterales de la cabeza",
+        "vi": "Hình dạng hai bờ bên bao đầu",
+        "fr": "Contour des bords latéraux de la tête",
+        "pt": "Contorno das margens laterais da cabeça",
+        "de": "Verlauf der Kopfseitenränder",
+        "ja": "頭殻両側縁の輪郭",
+        "ar": "شكل الحافتين الجانبيتين لمحفظة الرأس",
+        "hi": "सिर आवरण के दोनों पार्श्व किनारों की रूपरेखा"
       },
       "states": [
         {
           "id": "parallel_straight",
           "zh-CN": "几乎平直或平行",
           "en": "Nearly straight / parallel",
-          "es": "Casi rectos / paralelos"
+          "es": "Casi rectos / paralelos",
+          "vi": "Gần như thẳng hoặc song song",
+          "fr": "Presque droits ou parallèles",
+          "pt": "Quase retas ou paralelas",
+          "de": "Nahezu gerade oder parallel",
+          "ja": "ほぼ平直または平行",
+          "ar": "شبه مستقيمتين أو متوازيتين",
+          "hi": "लगभग सीधे या समांतर"
         },
         {
           "id": "rounded_convex",
           "zh-CN": "明显圆弧外凸",
           "en": "Distinctly rounded / convex",
-          "es": "Claramente redondeados / convexos"
+          "es": "Claramente redondeados / convexos",
+          "vi": "Lồi cong hình cung rõ rệt",
+          "fr": "Nettement convexes et arrondis",
+          "pt": "Nitidamente arqueadas para fora",
+          "de": "Deutlich bogenförmig konvex",
+          "ja": "明瞭に円弧状に外凸",
+          "ar": "محدّبتين مقوّستين بوضوح نحو الخارج",
+          "hi": "स्पष्ट रूप से गोल चापाकार बाहर उभरे"
         }
       ],
       "group": "head"
@@ -219,32 +401,67 @@
       "label": {
         "zh-CN": "头顶与额之间脊／前额脊",
         "en": "Frontal ridge (between vertex and frons)",
-        "es": "Cresta frontal (entre vértex y frente)"
+        "es": "Cresta frontal (entre vértex y frente)",
+        "vi": "Gờ giữa đỉnh đầu và trán / gờ trán trước",
+        "fr": "Crête frontale (entre le vertex et le front)",
+        "pt": "Crista entre o vértice e a fronte / crista frontal",
+        "de": "Leiste zwischen Vertex und Stirn / Stirnleiste",
+        "ja": "頭頂と額の間の隆起／前額隆起",
+        "ar": "العُرف بين قمة الرأس والجبهة / العُرف الجبهي الأمامي",
+        "hi": "शीर्ष (vertex) व ललाट के बीच धार / पूर्व-ललाट धार"
       },
       "states": [
         {
           "id": "absent",
           "zh-CN": "无脊",
           "en": "Absent",
-          "es": "Ausente"
+          "es": "Ausente",
+          "vi": "Không có gờ",
+          "fr": "Absente",
+          "pt": "Sem crista",
+          "de": "Keine Leiste",
+          "ja": "隆起なし",
+          "ar": "غائب",
+          "hi": "कोई धार नहीं"
         },
         {
           "id": "weak",
           "zh-CN": "弱脊",
           "en": "Weak ridge",
-          "es": "Cresta débil"
+          "es": "Cresta débil",
+          "vi": "Gờ yếu",
+          "fr": "Crête faible",
+          "pt": "Crista fraca",
+          "de": "Schwache Leiste",
+          "ja": "弱い隆起",
+          "ar": "عُرف ضعيف",
+          "hi": "क्षीण धार"
         },
         {
           "id": "prominent_transverse",
           "zh-CN": "显著横脊或环状脊",
           "en": "Prominent transverse / annular ridge",
-          "es": "Cresta transversal / anular prominente"
+          "es": "Cresta transversal / anular prominente",
+          "vi": "Gờ ngang hoặc gờ vòng nổi bật",
+          "fr": "Crête transversale ou annulaire proéminente",
+          "pt": "Crista transversal ou anelar proeminente",
+          "de": "Deutliche Quer- oder Ringleiste",
+          "ja": "顕著な横隆起または環状隆起",
+          "ar": "عُرف مستعرض أو حلقي بارز",
+          "hi": "सुस्पष्ट अनुप्रस्थ या वलयाकार धार"
         },
         {
           "id": "antennal_median_ridge",
           "zh-CN": "由触角背缘向中央延伸的显著脊",
           "en": "Prominent ridge extending medially from antennal carinae",
-          "es": "Cresta prominente desde las carinas antenales hacia el centro"
+          "es": "Cresta prominente desde las carinas antenales hacia el centro",
+          "vi": "Gờ nổi bật kéo dài từ bờ lưng râu về phía giữa",
+          "fr": "Crête proéminente s'étendant vers le centre depuis le bord dorsal des antennes",
+          "pt": "Crista proeminente estendendo-se da margem dorsal antenal até o centro",
+          "de": "Vom dorsalen Rand der Fühlergrube zur Mitte ziehende deutliche Leiste",
+          "ja": "触角背縁から中央へ伸びる顕著な隆起",
+          "ar": "عُرف بارز يمتد من الحافة الظهرية لقرن الاستشعار نحو المنتصف",
+          "hi": "ऐन्टेना के पृष्ठ किनारे से मध्य की ओर बढ़ती सुस्पष्ट धार"
         }
       ],
       "group": "head"
@@ -257,32 +474,67 @@
       "label": {
         "zh-CN": "额面轮廓与凹陷",
         "en": "Frons profile & concavity",
-        "es": "Perfil y concavidad de la frente"
+        "es": "Perfil y concavidad de la frente",
+        "vi": "Đường nét và vết lõm mặt trán",
+        "fr": "Profil et concavité du front",
+        "pt": "Perfil e depressão da fronte",
+        "de": "Stirnprofil und Einsenkung",
+        "ja": "額面の輪郭と凹み",
+        "ar": "شكل سطح الجبهة وتقعّرها",
+        "hi": "ललाट सतह की रूपरेखा व गड्ढा"
       },
       "states": [
         {
           "id": "sloping_flat",
           "zh-CN": "斜坡状（平坦或微凹）",
           "en": "Sloping (flat or weakly concave)",
-          "es": "Inclinada (plana o levemente cóncava)"
+          "es": "Inclinada (plana o levemente cóncava)",
+          "vi": "Dạng dốc nghiêng (phẳng hoặc hơi lõm)",
+          "fr": "En pente (plat ou légèrement concave)",
+          "pt": "Em rampa inclinada (plana ou levemente côncava)",
+          "de": "Abfallend (flach oder leicht konkav)",
+          "ja": "斜面状（平坦またはわずかに凹む）",
+          "ar": "منحدرة (مسطّحة أو مقعّرة قليلاً)",
+          "hi": "ढलानदार (समतल या हल्की अवतल)"
         },
         {
           "id": "vertical_flat",
           "zh-CN": "垂直陡立（非强勺状凹）",
           "en": "Vertical (not deeply scooped)",
-          "es": "Vertical (sin concavidad en cuchara)"
+          "es": "Vertical (sin concavidad en cuchara)",
+          "vi": "Dựng đứng thẳng (không lõm sâu dạng thìa)",
+          "fr": "Vertical et abrupt (non fortement creusé en cuillère)",
+          "pt": "Vertical e íngreme (não escavada em colher)",
+          "de": "Senkrecht steil (nicht stark löffelförmig vertieft)",
+          "ja": "垂直・急峻（強いスプーン状の凹みではない）",
+          "ar": "رأسية شديدة الانحدار (ليست مغرفية التقعّر)",
+          "hi": "लंबवत खड़ी (अत्यधिक चम्मच जैसी अवतल नहीं)"
         },
         {
           "id": "strongly_concave_scoop",
           "zh-CN": "强烈凹入呈勺状（触角窝距前缘 1/3–1/2 头长）",
           "en": "Strongly concave / scoop-like",
-          "es": "Fuertemente cóncava en cuchara"
+          "es": "Fuertemente cóncava en cuchara",
+          "vi": "Lõm mạnh dạng thìa (hốc râu cách bờ trước 1/3–1/2 chiều dài đầu)",
+          "fr": "Fortement concave en cuillère (fossette antennaire à 1/3–1/2 de la longueur céphalique depuis le bord antérieur)",
+          "pt": "Fortemente côncava em colher (fossetas antenais a 1/3–1/2 do comprimento da cabeça)",
+          "de": "Stark löffelförmig konkav (Fühlergruben in 1/3–1/2 Kopflänge vom Vorderrand)",
+          "ja": "強く凹んでスプーン状（触角窩は前縁から頭長の 1/3–1/2）",
+          "ar": "مقعّرة بشدة كالمغرفة (مغرز قرن الاستشعار على بُعد 1/3–1/2 طول الرأس من الأمام)",
+          "hi": "चम्मच की तरह अत्यधिक अवतल (ऐन्टेना गड्ढा अग्र किनारे से सिर की लंबाई का 1/3–1/2 दूर)"
         },
         {
           "id": "bilobed_grooved",
           "zh-CN": "显著双叶／双峰（叶间凹陷）",
           "en": "Distinctly bilobed with median depression",
-          "es": "Claramente bilobulada con depresión media"
+          "es": "Claramente bilobulada con depresión media",
+          "vi": "Rõ rệt hai thùy / hai đỉnh (lõm giữa hai thùy)",
+          "fr": "Nettement bilobé / bicuspide (dépression entre les lobes)",
+          "pt": "Nitidamente bilobada / bicúspide (depressão entre os lobos)",
+          "de": "Deutlich zweilappig / zweihöckrig (zwischen den Lappen eingesenkt)",
+          "ja": "顕著な二葉状／双峰状（葉間に凹み）",
+          "ar": "ثنائية الفصوص / ثنائية القمة بوضوح مع انخفاض بين الفصين",
+          "hi": "सुस्पष्ट द्वि-पालीय / द्वि-शिखरीय (पालियों के बीच गड्ढा)"
         }
       ],
       "group": "head"
@@ -295,20 +547,41 @@
       "label": {
         "zh-CN": "额角（触角窝前上方突起）",
         "en": "Frontal horns (above antennal sockets)",
-        "es": "Cuernos frontales (sobre las fosas antenales)"
+        "es": "Cuernos frontales (sobre las fosas antenales)",
+        "vi": "Sừng trán (mấu lồi phía trước – trên hốc râu)",
+        "fr": "Cornes frontales (saillies au-dessus des fossettes antennaires)",
+        "pt": "Chifres frontais (projeções ântero-superiores às fossetas antenais)",
+        "de": "Stirnhörner (Fortsätze oberhalb-vor den Fühlergruben)",
+        "ja": "額角（触角窩の前上方の突起）",
+        "ar": "القرون الجبهية (بروزات أمام أعلى مغرز قرن الاستشعار)",
+        "hi": "ललाट सींग (ऐन्टेना गड्ढे के आगे-ऊपर उभार)"
       },
       "states": [
         {
           "id": "absent",
           "zh-CN": "无",
           "en": "Absent",
-          "es": "Ausentes"
+          "es": "Ausentes",
+          "vi": "Không có",
+          "fr": "Absentes",
+          "pt": "Ausentes",
+          "de": "Fehlend",
+          "ja": "なし",
+          "ar": "غائبة",
+          "hi": "अनुपस्थित"
         },
         {
           "id": "present",
           "zh-CN": "具额角或角状前伸脊",
           "en": "Present",
-          "es": "Presentes"
+          "es": "Presentes",
+          "vi": "Có sừng trán hoặc gờ nhô dạng sừng về phía trước",
+          "fr": "Présentes (cornes frontales ou crête cornue dirigée vers l'avant)",
+          "pt": "Com chifres frontais ou cristas anteriores angulares",
+          "de": "Stirnhörner oder hornartig vorgestreckte Leisten vorhanden",
+          "ja": "額角または角状の前伸隆起をもつ",
+          "ar": "موجودة (قرون جبهية أو عُرف أمامي قرني)",
+          "hi": "ललाट सींग या सींग जैसी आगे फैली धार उपस्थित"
         }
       ],
       "group": "head"
@@ -321,26 +594,54 @@
       "label": {
         "zh-CN": "颊角（触角窝前下方角状突）",
         "en": "Genal horns (below antennal sockets)",
-        "es": "Cuernos genales (bajo las fosas antenales)"
+        "es": "Cuernos genales (bajo las fosas antenales)",
+        "vi": "Sừng má (mấu góc phía trước – dưới hốc râu)",
+        "fr": "Cornes génales (saillies anguleuses sous les fossettes antennaires)",
+        "pt": "Chifres genais (projeções ântero-inferiores às fossetas antenais)",
+        "de": "Wangenhörner (winklige Fortsätze unterhalb-vor den Fühlergruben)",
+        "ja": "頬角（触角窩の前下方の角状突起）",
+        "ar": "قرون الخد (بروز زاوي أمام أسفل مغرز قرن الاستشعار)",
+        "hi": "गाल सींग (ऐन्टेना गड्ढे के आगे-नीचे कोणीय उभार)"
       },
       "states": [
         {
           "id": "absent",
           "zh-CN": "无",
           "en": "Absent",
-          "es": "Ausentes"
+          "es": "Ausentes",
+          "vi": "Không có",
+          "fr": "Absentes",
+          "pt": "Ausentes",
+          "de": "Fehlend",
+          "ja": "なし",
+          "ar": "غائبة",
+          "hi": "अनुपस्थित"
         },
         {
           "id": "weak",
           "zh-CN": "微弱角状突",
           "en": "Weak horn-like projection",
-          "es": "Proyección débil"
+          "es": "Proyección débil",
+          "vi": "Mấu góc yếu",
+          "fr": "Faible saillie anguleuse",
+          "pt": "Projeção angular fraca",
+          "de": "Schwacher winkliger Fortsatz",
+          "ja": "わずかな角状突起",
+          "ar": "بروز زاوي ضعيف",
+          "hi": "क्षीण कोणीय उभार"
         },
         {
           "id": "prominent",
           "zh-CN": "明显颊角",
           "en": "Prominent genal horns",
-          "es": "Cuernos genales prominentes"
+          "es": "Cuernos genales prominentes",
+          "vi": "Sừng má rõ rệt",
+          "fr": "Cornes génales distinctes",
+          "pt": "Chifres genais distintos",
+          "de": "Deutliche Wangenhörner",
+          "ja": "明瞭な頬角",
+          "ar": "قرون خد واضحة",
+          "hi": "सुस्पष्ट गाल सींग"
         }
       ],
       "group": "head"
@@ -353,20 +654,41 @@
       "label": {
         "zh-CN": "头前侧突（额背侧隆起）",
         "en": "Anterolateral prominences of head",
-        "es": "Prominencias anterolaterales de la cabeza"
+        "es": "Prominencias anterolaterales de la cabeza",
+        "vi": "Mấu trước bên đầu (phồng lưng – bên trán)",
+        "fr": "Proéminences antéro-latérales de la tête (renflements dorso-latéraux du front)",
+        "pt": "Proeminências ântero-laterais da cabeça",
+        "de": "Anterolaterale Kopfvorwölbungen (dorsolaterale Stirnwülste)",
+        "ja": "頭部前側突起（額背側の隆起）",
+        "ar": "البروزات الأمامية الجانبية للرأس (انتفاخات جانبية ظهرية بالجبهة)",
+        "hi": "सिर का अग्र-पार्श्व उभार (ललाट पृष्ठ-पार्श्व उभार)"
       },
       "states": [
         {
           "id": "absent_weak",
           "zh-CN": "无或不明显",
           "en": "Absent or weak",
-          "es": "Ausentes o débiles"
+          "es": "Ausentes o débiles",
+          "vi": "Không có hoặc không rõ",
+          "fr": "Absentes ou indistinctes",
+          "pt": "Ausentes ou inconspícuas",
+          "de": "Fehlend oder undeutlich",
+          "ja": "なしまたは不明瞭",
+          "ar": "غائبة أو غير واضحة",
+          "hi": "अनुपस्थित या अस्पष्ट"
         },
         {
           "id": "prominent",
           "zh-CN": "明显前侧突／双隆起",
           "en": "Prominent",
-          "es": "Prominentes"
+          "es": "Prominentes",
+          "vi": "Mấu trước bên / đôi chỗ phồng rõ rệt",
+          "fr": "Proéminences antéro-latérales / doubles renflements nets",
+          "pt": "Distintas / elevação dupla",
+          "de": "Deutliche anterolaterale Vorwölbungen / Doppelwülste",
+          "ja": "明瞭な前側突起／二重隆起",
+          "ar": "بروزات أمامية جانبية / انتفاخان واضحان",
+          "hi": "सुस्पष्ट अग्र-पार्श्व उभार / दोहरा उभार"
         }
       ],
       "group": "head"
@@ -379,26 +701,54 @@
       "label": {
         "zh-CN": "触角第 3 节特化程度",
         "en": "3rd antennal article specialization",
-        "es": "Especialización del 3.er artejo antenal"
+        "es": "Especialización del 3.er artejo antenal",
+        "vi": "Mức độ chuyên hóa đốt râu thứ 3",
+        "fr": "Spécialisation du 3e article antennaire",
+        "pt": "Especialização do 3º segmento antenal",
+        "de": "Spezialisierung des 3. Fühlerglieds",
+        "ja": "触角第 3 節の特化程度",
+        "ar": "درجة تخصّص العقلة الثالثة لقرن الاستشعار",
+        "hi": "ऐन्टेना के तीसरे खंड का विशिष्टीकरण"
       },
       "states": [
         {
           "id": "unspecialized",
           "zh-CN": "不特化（与第 2/4 节近等或较短）",
           "en": "Unspecialized (subequal to 2nd/4th)",
-          "es": "No especializado (subigual al 2.º/4.º)"
+          "es": "No especializado (subigual al 2.º/4.º)",
+          "vi": "Không chuyên hóa (gần bằng hoặc ngắn hơn đốt 2/4)",
+          "fr": "Non spécialisé (subégal aux 2e/4e articles ou plus court)",
+          "pt": "Não especializado (subigual ao 2º/4º ou mais curto)",
+          "de": "Nicht spezialisiert (etwa so lang wie 2./4. Glied oder kürzer)",
+          "ja": "非特化（第 2/4 節とほぼ等長または短い）",
+          "ar": "غير متخصّصة (مقاربة للعقلة 2/4 أو أقصر)",
+          "hi": "अविशिष्ट (दूसरे/चौथे खंड के लगभग बराबर या छोटा)"
         },
         {
           "id": "enlarged_clavate",
           "zh-CN": "显著增大／深色棒状（短于其后 5–7 节之和）",
           "en": "Enlarged / clavate (< next 5–7 combined)",
-          "es": "Agrandado / claviforme (< 5–7 siguientes juntos)"
+          "es": "Agrandado / claviforme (< 5–7 siguientes juntos)",
+          "vi": "Phình rõ / hình chùy sẫm màu (ngắn hơn tổng 5–7 đốt sau)",
+          "fr": "Nettement agrandi / claviforme foncé (plus court que la somme des 5–7 articles suivants)",
+          "pt": "Nitidamente aumentado / clavado escuro (mais curto que os 5–7 segmentos seguintes somados)",
+          "de": "Deutlich vergrößert / dunkel keulenförmig (kürzer als die folgenden 5–7 Glieder zusammen)",
+          "ja": "顕著に増大／暗色の棍棒状（その後ろの 5–7 節の合計より短い）",
+          "ar": "متضخّمة بوضوح / صولجانية داكنة (أقصر من مجموع الـ 5–7 عقل التالية)",
+          "hi": "सुस्पष्ट बड़ा / गहरे रंग का मुगदरनुमा (उसके बाद के 5–7 खंडों के योग से छोटा)"
         },
         {
           "id": "extreme_long",
           "zh-CN": "极长棒状（约等于其后 5–7 节之和）",
           "en": "Extremely long (~ next 5–7 combined)",
-          "es": "Extremadamente largo (~ 5–7 siguientes juntos)"
+          "es": "Extremadamente largo (~ 5–7 siguientes juntos)",
+          "vi": "Hình chùy rất dài (gần bằng tổng 5–7 đốt sau)",
+          "fr": "Extrêmement long et claviforme (environ égal à la somme des 5–7 articles suivants)",
+          "pt": "Extremamente longo e clavado (quase igual aos 5–7 segmentos seguintes somados)",
+          "de": "Extrem lang keulenförmig (etwa so lang wie die folgenden 5–7 Glieder zusammen)",
+          "ja": "極めて長い棍棒状（その後ろの 5–7 節の合計とほぼ等長）",
+          "ar": "صولجانية شديدة الطول (تعادل تقريباً مجموع الـ 5–7 عقل التالية)",
+          "hi": "अत्यंत लंबा मुगदरनुमा (उसके बाद के 5–7 खंडों के योग के लगभग बराबर)"
         }
       ],
       "group": "antennae_eyes"
@@ -411,7 +761,14 @@
       "unit": {
         "zh-CN": "节",
         "en": "articles",
-        "es": "artejos"
+        "es": "artejos",
+        "vi": "đốt",
+        "fr": "articles",
+        "pt": "artículos",
+        "de": "Glieder",
+        "ja": "節",
+        "ar": "عقل",
+        "hi": "खंड"
       },
       "min": 8,
       "max": 22,
@@ -420,7 +777,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal articles",
-        "es": "Artejos antenales del soldado"
+        "es": "Artejos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       },
       "group": "antennae_eyes"
     },
@@ -432,20 +796,41 @@
       "label": {
         "zh-CN": "上颚相对头壳长度",
         "en": "Mandible length relative to head",
-        "es": "Longitud mandibular relativa a la cabeza"
+        "es": "Longitud mandibular relativa a la cabeza",
+        "vi": "Chiều dài hàm trên tương đối so với bao đầu",
+        "fr": "Longueur des mandibules par rapport à la tête",
+        "pt": "Comprimento das mandíbulas em relação à cabeça",
+        "de": "Mandibellänge im Verhältnis zur Kopfkapsel",
+        "ja": "頭殻に対する大顎の相対長",
+        "ar": "طول الفكوك العلوية نسبة إلى محفظة الرأس",
+        "hi": "सिर आवरण की अपेक्षा मैन्डिबल की लंबाई"
       },
       "states": [
         {
           "id": "short_stout",
           "zh-CN": "相对较短粗",
           "en": "Relatively short and stout",
-          "es": "Relativamente cortas y robustas"
+          "es": "Relativamente cortas y robustas",
+          "vi": "Tương đối ngắn và khỏe",
+          "fr": "Relativement courtes et robustes",
+          "pt": "Relativamente curtas e robustas",
+          "de": "Relativ kurz und kräftig",
+          "ja": "比較的短く太い",
+          "ar": "قصيرة وغليظة نسبياً",
+          "hi": "अपेक्षाकृत छोटे व मजबूत"
         },
         {
           "id": "long",
           "zh-CN": "相对较长",
           "en": "Relatively long",
-          "es": "Relativamente largas"
+          "es": "Relativamente largas",
+          "vi": "Tương đối dài",
+          "fr": "Relativement longues",
+          "pt": "Relativamente longas",
+          "de": "Relativ lang",
+          "ja": "比較的長い",
+          "ar": "طويلة نسبياً",
+          "hi": "अपेक्षाकृत लंबे"
         }
       ],
       "group": "mandibles"
@@ -458,26 +843,54 @@
       "label": {
         "zh-CN": "后颏形态（基部肿胀／前部宽度）",
         "en": "Postmentum shape (basal swelling / anterior width)",
-        "es": "Forma del postmentón"
+        "es": "Forma del postmentón",
+        "vi": "Hình dạng tấm sau cằm (phồng gốc / rộng phía trước)",
+        "fr": "Forme du postmentum (renflement basal / largeur antérieure)",
+        "pt": "Forma do pós-mento (intumescimento basal / largura anterior)",
+        "de": "Form des Postmentums (basale Schwellung / vordere Breite)",
+        "ja": "後頭下面（後咽頭）の形態（基部の膨らみ／前部幅）",
+        "ar": "شكل ما بعد الذقن (الانتفاخ القاعدي / العرض الأمامي)",
+        "hi": "पोस्टमेंटम (postmentum) का आकार (आधारी सूजन / अग्र चौड़ाई)"
       },
       "states": [
         {
           "id": "normal",
           "zh-CN": "常规（基部无骨化肿胀）",
           "en": "Normal (no basal swelling)",
-          "es": "Normal (sin abultamiento basal)"
+          "es": "Normal (sin abultamiento basal)",
+          "vi": "Bình thường (gốc không phồng kitin hóa)",
+          "fr": "Normal (sans renflement basal sclérifié)",
+          "pt": "Normal (sem intumescimento esclerotinizado basal)",
+          "de": "Normal (keine sklerotisierte Basalschwellung)",
+          "ja": "通常（基部に硬化した膨らみなし）",
+          "ar": "اعتيادي (بلا انتفاخ قاعدي متصلّب)",
+          "hi": "सामान्य (आधार पर दृढ़ीकृत सूजन नहीं)"
         },
         {
           "id": "basal_swelling",
           "zh-CN": "基部具骨化隆起／肿胀",
           "en": "Sclerotized basal swelling",
-          "es": "Abultamiento basal esclerotizado"
+          "es": "Abultamiento basal esclerotizado",
+          "vi": "Gốc có gờ / phồng kitin hóa",
+          "fr": "Renflement / bosse basale sclérifiée",
+          "pt": "Com elevação / intumescimento esclerotinizado na base",
+          "de": "Mit sklerotisierter Erhebung / Schwellung an der Basis",
+          "ja": "基部に硬化した隆起／膨らみをもつ",
+          "ar": "ذو بروز / انتفاخ قاعدي متصلّب",
+          "hi": "आधार पर दृढ़ीकृत उभार / सूजन"
         },
         {
           "id": "anterior_very_wide",
           "zh-CN": "前部很宽、基部无肿胀",
           "en": "Anteriorly very broad",
-          "es": "Muy ancho anteriormente"
+          "es": "Muy ancho anteriormente",
+          "vi": "Phần trước rất rộng, gốc không phồng",
+          "fr": "Très large antérieurement, sans renflement basal",
+          "pt": "Muito largo anteriormente, sem intumescimento basal",
+          "de": "Vorderteil sehr breit, Basis ohne Schwellung",
+          "ja": "前部が非常に広く、基部に膨らみなし",
+          "ar": "عريض جداً من الأمام دون انتفاخ قاعدي",
+          "hi": "अग्र भाग बहुत चौड़ा, आधार पर सूजन नहीं"
         }
       ],
       "group": "mandibles"
@@ -490,20 +903,41 @@
       "label": {
         "zh-CN": "腿节膨大程度",
         "en": "Femora enlargement",
-        "es": "Engrosamiento de los fémures"
+        "es": "Engrosamiento de los fémures",
+        "vi": "Mức độ phình to của đùi",
+        "fr": "Degré de renflement des fémurs",
+        "pt": "Grau de intumescimento dos fêmures",
+        "de": "Verdickung der Femora",
+        "ja": "腿節の膨大程度",
+        "ar": "درجة تضخّم الأفخاذ",
+        "hi": "फीमर के फूलने की सीमा"
       },
       "states": [
         {
           "id": "slender_normal",
           "zh-CN": "不膨大／正常",
           "en": "Not swollen / normal",
-          "es": "No engrosados / normales"
+          "es": "No engrosados / normales",
+          "vi": "Không phình / bình thường",
+          "fr": "Non renflés / normaux",
+          "pt": "Não dilatados / normais",
+          "de": "Nicht verdickt / normal",
+          "ja": "膨大しない／正常",
+          "ar": "غير متضخّمة / طبيعية",
+          "hi": "नहीं फूला / सामान्य"
         },
         {
           "id": "swollen",
           "zh-CN": "明显膨大／粗厚",
           "en": "Distinctly swollen / stout",
-          "es": "Claramente engrosados / robustos"
+          "es": "Claramente engrosados / robustos",
+          "vi": "Phình rõ / dày khỏe",
+          "fr": "Nettement renflés / épais",
+          "pt": "Nitidamente dilatados / espessos",
+          "de": "Deutlich verdickt / kräftig",
+          "ja": "明瞭に膨大／太厚",
+          "ar": "متضخّمة وغليظة بوضوح",
+          "hi": "स्पष्ट रूप से फूला हुआ / मोटा"
         }
       ],
       "group": "legs"
@@ -516,20 +950,41 @@
       "label": {
         "zh-CN": "兵蚁复眼着色",
         "en": "Soldier eye pigmentation",
-        "es": "Pigmentación ocular del soldado"
+        "es": "Pigmentación ocular del soldado",
+        "vi": "Màu sắc mắt kép mối lính",
+        "fr": "Pigmentation des yeux composés du soldat",
+        "pt": "Pigmentação dos olhos compostos do soldado",
+        "de": "Pigmentierung der Komplexaugen des Soldaten",
+        "ja": "兵蟻の複眼着色",
+        "ar": "تصبّغ العيون المركبة للجندي",
+        "hi": "सैनिक के संयुक्त नेत्र का रंजन"
       },
       "states": [
         {
           "id": "unpigmented",
           "zh-CN": "无色／淡色",
           "en": "Unpigmented / pale",
-          "es": "Sin pigmento / pálidos"
+          "es": "Sin pigmento / pálidos",
+          "vi": "Không màu / màu nhạt",
+          "fr": "Non pigmentés / pâles",
+          "pt": "Incolores / pálidos",
+          "de": "Farblos / blass",
+          "ja": "無色／淡色",
+          "ar": "عديمة اللون / باهتة",
+          "hi": "रंगहीन / हल्का रंग"
         },
         {
           "id": "pigmented",
           "zh-CN": "明显着色（褐至黑）",
           "en": "Distinctly pigmented",
-          "es": "Claramente pigmentados"
+          "es": "Claramente pigmentados",
+          "vi": "Có sắc tố rõ (nâu đến đen)",
+          "fr": "Nettement pigmentés (brun à noir)",
+          "pt": "Nitidamente pigmentados (castanho a negro)",
+          "de": "Deutlich pigmentiert (braun bis schwarz)",
+          "ja": "明瞭に着色（褐色から黒色）",
+          "ar": "مصبوغة بوضوح (بنّي إلى أسود)",
+          "hi": "स्पष्ट रंजित (भूरे से काला)"
         }
       ],
       "group": "antennae_eyes"
@@ -542,20 +997,41 @@
       "label": {
         "zh-CN": "前翅中脉（M）与肘脉（Cu）起始位置",
         "en": "Origin of forewing Media (M) and Cubitus (Cu)",
-        "es": "Origen de las venas Media (M) y Cubital (Cu) del ala anterior"
+        "es": "Origen de las venas Media (M) y Cubital (Cu) del ala anterior",
+        "vi": "Vị trí xuất phát của gân giữa (M) và gân khuỷu (Cu) cánh trước",
+        "fr": "Origine des nervures médiane (M) et cubitus (Cu) de l'aile antérieure",
+        "pt": "Origem da veia média (M) e cubital (Cu) na asa anterior",
+        "de": "Ursprung von Media (M) und Cubitus (Cu) im Vorderflügel",
+        "ja": "前翅の中脈（M）と肘脈（Cu）の起始位置",
+        "ar": "موضع منشأ العرق المتوسط (M) والزندي (Cu) في الجناح الأمامي",
+        "hi": "अग्रपंख की मध्य शिरा (M) व क्युबिटल शिरा (Cu) का उद्गम स्थान"
       },
       "states": [
         {
           "id": "within_scale",
           "zh-CN": "在翅鳞之内各自起始",
           "en": "Separate within wing scale",
-          "es": "Separadas dentro de la escama alar"
+          "es": "Separadas dentro de la escama alar",
+          "vi": "Xuất phát riêng rẽ bên trong vảy cánh",
+          "fr": "Séparées à l'intérieur de l'écaille alaire",
+          "pt": "Originam-se separadamente dentro da escama alar",
+          "de": "Getrennt innerhalb der Flügelschuppe entspringend",
+          "ja": "翅鱗の内側で別々に起始する",
+          "ar": "ينشآن منفصلين داخل حرشفة الجناح",
+          "hi": "पंख शल्क के भीतर अलग-अलग प्रारंभ होती हैं"
         },
         {
           "id": "beyond_scale_stalked",
           "zh-CN": "在翅鳞之外共柄起始",
           "en": "Common stem beyond scale suture",
-          "es": "Tallo común más allá de la sutura"
+          "es": "Tallo común más allá de la sutura",
+          "vi": "Xuất phát chung thân ngoài vảy cánh",
+          "fr": "Tronc commun au-delà de l'écaille alaire",
+          "pt": "Originam-se em tronco comum fora da escama alar",
+          "de": "Mit gemeinsamem Stamm außerhalb der Flügelschuppe entspringend",
+          "ja": "翅鱗の外側で共通の柄から起始する",
+          "ar": "ينشآن بسويقة مشتركة خارج حرشفة الجناح",
+          "hi": "पंख शल्क के बाहर साझा डंठल से प्रारंभ होती हैं"
         }
       ],
       "group": "wings"
@@ -568,20 +1044,41 @@
       "label": {
         "zh-CN": "中足胫节外侧附加刺",
         "en": "Outer spine on middle tibia",
-        "es": "Espina externa en la tibia media"
+        "es": "Espina externa en la tibia media",
+        "vi": "Gai phụ mặt ngoài ống chân giữa",
+        "fr": "Épine externe supplémentaire sur le tibia médian",
+        "pt": "Espinho externo adicional na tíbia média",
+        "de": "Äußerer Zusatzdorn der Mitteltibie",
+        "ja": "中脚脛節外側の付加刺",
+        "ar": "الشوكة الخارجية الإضافية على الساق الوسطى",
+        "hi": "मध्य टिबिया के बाहरी ओर अतिरिक्त काँटा"
       },
       "states": [
         {
           "id": "absent",
           "zh-CN": "仅具 3 枚端距，无附加刺",
           "en": "Absent (3 apical spurs only)",
-          "es": "Ausente (solo 3 espolones apicales)"
+          "es": "Ausente (solo 3 espolones apicales)",
+          "vi": "Chỉ có 3 cựa đỉnh, không có gai phụ",
+          "fr": "Uniquement 3 éperons apicaux, sans épine supplémentaire",
+          "pt": "Apenas 3 esporões apicais, sem espinho adicional",
+          "de": "Nur 3 Apikalsporne, kein Zusatzdorn",
+          "ja": "端距 3 本のみ、付加刺なし",
+          "ar": "3 أشواك طرفية فقط دون شوكة إضافية",
+          "hi": "केवल 3 शीर्ष काँटे, कोई अतिरिक्त काँटा नहीं"
         },
         {
           "id": "present",
           "zh-CN": "具 1 枚外刺",
           "en": "1 outer spine present",
-          "es": "1 espina externa presente"
+          "es": "1 espina externa presente",
+          "vi": "Có 1 gai ngoài",
+          "fr": "Avec 1 épine externe",
+          "pt": "Com 1 espinho externo",
+          "de": "1 Außendorn vorhanden",
+          "ja": "外刺 1 本をもつ",
+          "ar": "توجد شوكة خارجية واحدة",
+          "hi": "1 बाहरी काँटा उपस्थित"
         }
       ],
       "group": "legs_a"
@@ -594,38 +1091,80 @@
       "label": {
         "zh-CN": "前翅中脉（M）骨化强度与走向",
         "en": "Forewing Media (M) sclerotization & course",
-        "es": "Esclerotización y recorrido de la vena Media (M)"
+        "es": "Esclerotización y recorrido de la vena Media (M)",
+        "vi": "Mức độ kitin hóa và hướng đi gân giữa (M) cánh trước",
+        "fr": "Sclérification et trajet de la médiane (M) de l'aile antérieure",
+        "pt": "Grau de esclerotinização e trajeto da veia média (M) na asa anterior",
+        "de": "Sklerotisierung und Verlauf der Media (M) im Vorderflügel",
+        "ja": "前翅中脈（M）の硬化強度と走向",
+        "ar": "تصلّب ومسار العرق المتوسط (M) في الجناح الأمامي",
+        "hi": "अग्रपंख की मध्य शिरा (M) के दृढ़ीकरण की प्रबलता व दिशा"
       },
       "states": [
         {
           "id": "strong_parallel_rs",
           "zh-CN": "强骨化（同 Rs），紧靠并平行于 Rs 直达翅端",
           "en": "Strongly sclerotized (like Rs), close & parallel to Rs to apex",
-          "es": "Fuertemente esclerotizada, paralela y cercana a Rs hasta el ápice"
+          "es": "Fuertemente esclerotizada, paralela y cercana a Rs hasta el ápice",
+          "vi": "Kitin hóa mạnh (như Rs), sát và song song Rs tới tận đỉnh cánh",
+          "fr": "Fortement sclérifiée (comme Rs), proche et parallèle à Rs jusqu'à l'apex",
+          "pt": "Fortemente esclerotinizada (como Rs), próxima e paralela a Rs até o ápice",
+          "de": "Stark sklerotisiert (wie Rs), dicht und parallel zu Rs bis zur Flügelspitze",
+          "ja": "強く硬化（Rs と同様）、Rs に近接し平行して翅端に達する",
+          "ar": "شديد التصلّب (مثل Rs)، قريب وموازٍ لـ Rs حتى طرف الجناح",
+          "hi": "प्रबल दृढ़ीकृत (Rs के समान), Rs के निकट व समांतर पंख के सिरे तक"
         },
         {
           "id": "strong_short_joins_rs",
           "zh-CN": "强骨化但极短，近翅缝处即汇入 Rs",
           "en": "Strongly sclerotized, very short, joining Rs near suture",
-          "es": "Fuertemente esclerotizada, muy corta, uniéndose a Rs cerca de la sutura"
+          "es": "Fuertemente esclerotizada, muy corta, uniéndose a Rs cerca de la sutura",
+          "vi": "Kitin hóa mạnh nhưng rất ngắn, nhập vào Rs ngay gần đường khâu cánh",
+          "fr": "Fortement sclérifiée mais très courte, rejoignant Rs près de la suture humérale",
+          "pt": "Fortemente esclerotinizada mas muito curta, unindo-se a Rs perto da sutura",
+          "de": "Stark sklerotisiert, aber sehr kurz, nahe der Naht in Rs mündend",
+          "ja": "強く硬化するが極めて短く、翅縫付近で Rs に合流する",
+          "ar": "شديد التصلّب لكنه قصير جداً، يندمج مع Rs قرب درز الجناح",
+          "hi": "प्रबल दृढ़ीकृत किंतु अत्यंत छोटी, पंख सीवन के पास ही Rs में मिल जाती है"
         },
         {
           "id": "weak_near_rs",
           "zh-CN": "骨化弱于 Rs，位置较靠近 Rs",
           "en": "Less sclerotized than Rs, running closer to Rs than Cu",
-          "es": "Menos esclerotizada que Rs, más cerca de Rs que de Cu"
+          "es": "Menos esclerotizada que Rs, más cerca de Rs que de Cu",
+          "vi": "Kitin hóa yếu hơn Rs, nằm gần Rs hơn",
+          "fr": "Moins sclérifiée que Rs, courant plus près de Rs que de Cu",
+          "pt": "Esclerotinização mais fraca que Rs, mais próxima de Rs",
+          "de": "Schwächer sklerotisiert als Rs, näher an Rs verlaufend",
+          "ja": "硬化が Rs より弱く、比較的 Rs 寄りに位置する",
+          "ar": "أضعف تصلّباً من Rs، وأقرب موضعاً إلى Rs",
+          "hi": "Rs से कम दृढ़ीकृत, स्थिति Rs के अपेक्षाकृत निकट"
         },
         {
           "id": "unsclerotized_mid_straight",
           "zh-CN": "未骨化细弱，大致居中于 Rs 与 Cu 之间直达翅端",
           "en": "Unsclerotized, midway between Rs and Cu to apex",
-          "es": "No esclerotizada, intermedia entre Rs y Cu hasta el ápice"
+          "es": "No esclerotizada, intermedia entre Rs y Cu hasta el ápice",
+          "vi": "Không kitin hóa yếu mảnh, đại khái nằm giữa Rs và Cu tới đỉnh cánh",
+          "fr": "Non sclérifiée et fine, à peu près à mi-chemin entre Rs et Cu jusqu'à l'apex",
+          "pt": "Não esclerotinizada e fina, aproximadamente equidistante entre Rs e Cu até o ápice",
+          "de": "Nicht sklerotisiert, fein, etwa mittig zwischen Rs und Cu bis zur Flügelspitze",
+          "ja": "未硬化で細弱、およそ Rs と Cu の中央を通って翅端に達する",
+          "ar": "غير متصلّب ونحيل، يسير تقريباً في المنتصف بين Rs وCu حتى طرف الجناح",
+          "hi": "अदृढ़ीकृत व पतली, लगभग Rs और Cu के मध्य से पंख सिरे तक"
         },
         {
           "id": "unsclerotized_bends_to_rs",
           "zh-CN": "未骨化，在翅中部或中部之后弯向并汇入 Rs",
           "en": "Unsclerotized, curving up to join Rs at or beyond middle",
-          "es": "No esclerotizada, curvándose hacia Rs en la mitad o más allá"
+          "es": "No esclerotizada, curvándose hacia Rs en la mitad o más allá",
+          "vi": "Không kitin hóa, ở giữa hoặc sau giữa cánh cong lên nhập vào Rs",
+          "fr": "Non sclérifiée, se courbant vers Rs et la rejoignant au milieu de l'aile ou au-delà",
+          "pt": "Não esclerotinizada, curvando-se para unir-se a Rs no meio ou após o meio da asa",
+          "de": "Nicht sklerotisiert, in oder hinter der Flügelmitte zu Rs aufbiegend und mündend",
+          "ja": "未硬化、翅の中央またはそれより先で曲がり Rs に合流する",
+          "ar": "غير متصلّب، ينحني في منتصف الجناح أو بعده ليندمج مع Rs",
+          "hi": "अदृढ़ीकृत, पंख के मध्य या उसके बाद मुड़कर Rs में मिल जाती है"
         }
       ],
       "group": "wings"
@@ -638,20 +1177,41 @@
       "label": {
         "zh-CN": "爪间突（Arolium）",
         "en": "Arolium",
-        "es": "Arolio"
+        "es": "Arolio",
+        "vi": "Miếng đệm giữa hai móng (Arolium)",
+        "fr": "Arolium",
+        "pt": "Arólio (Arolium)",
+        "de": "Arolium",
+        "ja": "爪間盤（Arolium）",
+        "ar": "الوسادة بين المخالب (Arolium)",
+        "hi": "एरोलियम (Arolium)"
       },
       "states": [
         {
           "id": "present",
           "zh-CN": "具爪间突",
           "en": "Present",
-          "es": "Presente"
+          "es": "Presente",
+          "vi": "Có miếng đệm giữa hai móng",
+          "fr": "Présent",
+          "pt": "Presente",
+          "de": "Arolium vorhanden",
+          "ja": "爪間盤あり",
+          "ar": "موجودة",
+          "hi": "एरोलियम उपस्थित"
         },
         {
           "id": "absent",
           "zh-CN": "缺爪间突",
           "en": "Absent",
-          "es": "Ausente"
+          "es": "Ausente",
+          "vi": "Thiếu miếng đệm giữa hai móng",
+          "fr": "Absent",
+          "pt": "Ausente",
+          "de": "Arolium fehlend",
+          "ja": "爪間盤なし",
+          "ar": "غائبة",
+          "hi": "एरोलियम अनुपस्थित"
         }
       ],
       "group": "legs_a"
@@ -664,20 +1224,41 @@
       "label": {
         "zh-CN": "前翅径分脉（Rs）是否分枝",
         "en": "Forewing Radial sector (Rs) branching",
-        "es": "Ramificación del sector radial (Rs)"
+        "es": "Ramificación del sector radial (Rs)",
+        "vi": "Gân nhánh quay (Rs) cánh trước có phân nhánh không",
+        "fr": "Ramification du secteur radial (Rs) de l'aile antérieure",
+        "pt": "Ramificação do setor radial (Rs) na asa anterior",
+        "de": "Verzweigung des Radialsektors (Rs) im Vorderflügel",
+        "ja": "前翅径分脈（Rs）の分枝の有無",
+        "ar": "تفرّع القطاع الكعبري (Rs) في الجناح الأمامي",
+        "hi": "क्या अग्रपंख की रेडियल सेक्टर शिरा (Rs) शाखित है"
       },
       "states": [
         {
           "id": "unbranched",
           "zh-CN": "不分枝",
           "en": "Unbranched",
-          "es": "Sin ramas"
+          "es": "Sin ramas",
+          "vi": "Không phân nhánh",
+          "fr": "Non ramifié",
+          "pt": "Não ramificado",
+          "de": "Unverzweigt",
+          "ja": "分枝しない",
+          "ar": "غير متفرّع",
+          "hi": "अशाखित"
         },
         {
           "id": "branched",
           "zh-CN": "具前分枝",
           "en": "Branched",
-          "es": "Ramificado"
+          "es": "Ramificado",
+          "vi": "Có nhánh trước",
+          "fr": "Ramifié antérieurement",
+          "pt": "Com ramificações anteriores",
+          "de": "Mit vorderen Verzweigungen",
+          "ja": "前分枝をもつ",
+          "ar": "متفرّع نحو الأمام",
+          "hi": "अग्र शाखाओं युक्त"
         }
       ],
       "group": "wings"
@@ -690,32 +1271,67 @@
       "label": {
         "zh-CN": "左上颚第 3 缘齿前缘 vs 第 1+2 缘齿后缘长度",
         "en": "Left mandible: anterior margin of M3 vs posterior margin of M1+2",
-        "es": "Mandíbula izquierda: margen anterior de M3 vs posterior de M1+2"
+        "es": "Mandíbula izquierda: margen anterior de M3 vs posterior de M1+2",
+        "vi": "Hàm trên trái: chiều dài bờ trước M3 so với bờ sau M1+2",
+        "fr": "Mandibule gauche : marge antérieure de M3 vs marge postérieure de M1+2",
+        "pt": "Mandíbula esquerda: margem anterior do 3º dente marginal vs posterior do 1º+2º",
+        "de": "Linke Mandibel: Vorderrand des 3. Marginalzahns vs. Hinterrand des 1.+2. Marginalzahns",
+        "ja": "左上顎第 3 縁歯前縁 vs 第 1+2 縁歯後縁の長さ",
+        "ar": "الفك العلوي الأيسر: طول الحافة الأمامية للسن M3 مقابل الحافة الخلفية للسن M1+2",
+        "hi": "बाएं मैन्डिबल के तीसरे उपांत दांत का अग्र किनारा बनाम पहले+दूसरे उपांत दांत के पश्च किनारे की लंबाई"
       },
       "states": [
         {
           "id": "equal",
           "zh-CN": "近等长",
           "en": "Subequal",
-          "es": "Subiguales"
+          "es": "Subiguales",
+          "vi": "Gần bằng nhau",
+          "fr": "Subégales",
+          "pt": "Subiguais",
+          "de": "Nahezu gleich lang",
+          "ja": "ほぼ等長",
+          "ar": "شبه متساويين في الطول",
+          "hi": "लगभग बराबर लंबाई"
         },
         {
           "id": "m3_longer_upto_1_5x",
           "zh-CN": "第 3 缘齿前缘较长（≤ 1.5 倍）",
           "en": "M3 anterior margin longer (≤ 1.5×)",
-          "es": "Margen anterior de M3 más largo (≤ 1,5×)"
+          "es": "Margen anterior de M3 más largo (≤ 1,5×)",
+          "vi": "Bờ trước M3 dài hơn (≤ 1.5 lần)",
+          "fr": "Marge antérieure de M3 plus longue (≤ 1,5×)",
+          "pt": "Margem anterior do 3º dente mais longa (≤ 1.5 vezes)",
+          "de": "Vorderrand des 3. Marginalzahns länger (≤ 1,5-fach)",
+          "ja": "第 3 縁歯前縁がやや長い（≤ 1.5 倍）",
+          "ar": "الحافة الأمامية للسن M3 أطول (≤ 1.5 مرة)",
+          "hi": "तीसरे उपांत दांत का अग्र किनारा अपेक्षाकृत लंबा (≤ 1.5 गुना)"
         },
         {
           "id": "m3_longer_over_1_5x",
           "zh-CN": "第 3 缘齿前缘显著长（> 1.5 倍）",
           "en": "M3 anterior margin > 1.5× longer",
-          "es": "Margen anterior de M3 > 1,5× más largo"
+          "es": "Margen anterior de M3 > 1,5× más largo",
+          "vi": "Bờ trước M3 dài hơn rõ (> 1.5 lần)",
+          "fr": "Marge antérieure de M3 nettement plus longue (> 1,5×)",
+          "pt": "Margem anterior do 3º dente nitidamente mais longa (> 1.5 vezes)",
+          "de": "Vorderrand des 3. Marginalzahns deutlich länger (> 1,5-fach)",
+          "ja": "第 3 縁歯前縁が著しく長い（> 1.5 倍）",
+          "ar": "الحافة الأمامية للسن M3 أطول بوضوح (> 1.5 مرة)",
+          "hi": "तीसरे उपांत दांत का अग्र किनारा स्पष्टतः लंबा (> 1.5 गुना)"
         },
         {
           "id": "m12_longer_angled",
           "zh-CN": "第 1+2 缘齿后缘略长或具钝角折",
           "en": "M1+2 posterior margin slightly longer / angled",
-          "es": "Margen posterior de M1+2 algo más largo / anguloso"
+          "es": "Margen posterior de M1+2 algo más largo / anguloso",
+          "vi": "Bờ sau M1+2 hơi dài hơn hoặc có nếp góc tù",
+          "fr": "Marge postérieure de M1+2 légèrement plus longue ou formant un angle obtus",
+          "pt": "Margem posterior do 1º+2º ligeiramente mais longa ou em ângulo obtuso",
+          "de": "Hinterrand des 1.+2. Marginalzahns etwas länger oder stumpfwinklig geknickt",
+          "ja": "第 1+2 縁歯後縁がやや長いか鈍角に折れる",
+          "ar": "الحافة الخلفية للسن M1+2 أطول قليلاً أو ذات انثناء زاوي منفرج",
+          "hi": "पहले+दूसरे उपांत दांत का पश्च किनारा थोड़ा लंबा या भोथरे कोण पर मुड़ा"
         }
       ],
       "group": "mandibles_a"
@@ -728,20 +1344,41 @@
       "label": {
         "zh-CN": "左上颚第 1+2 与第 3 缘齿交界处角状缺刻",
         "en": "Angular notch between M1+2 and M3 on left mandible",
-        "es": "Escotadura angular entre M1+2 y M3 (mandíbula izq.)"
+        "es": "Escotadura angular entre M1+2 y M3 (mandíbula izq.)",
+        "vi": "Khía góc tại giao điểm răng biên thứ 1+2 và thứ 3 hàm trên trái",
+        "fr": "Échancrure anguleuse entre M1+2 et M3 sur la mandibule gauche",
+        "pt": "Entalhe angular na junção do 1º+2º e 3º dentes marginais da mandíbula esquerda",
+        "de": "Winkelige Kerbe zwischen dem 1.+2. und 3. Marginalzahn der linken Mandibel",
+        "ja": "左上顎第 1+2 と第 3 縁歯境界の角状切れ込み",
+        "ar": "الثلم الزاوي بين السنّين الهامشيين M1+2 وM3 في الفك الأيسر",
+        "hi": "बाएं मैन्डिबल के पहले+दूसरे व तीसरे उपांत दांत के जोड़ पर कोणीय खाँच"
       },
       "states": [
         {
           "id": "present",
           "zh-CN": "具明显角状缺刻",
           "en": "Distinct angular notch",
-          "es": "Escotadura angular marcada"
+          "es": "Escotadura angular marcada",
+          "vi": "Có khía góc rõ rệt",
+          "fr": "Échancrure anguleuse distincte",
+          "pt": "Com entalhe angular distinto",
+          "de": "Mit deutlicher winkeliger Kerbe",
+          "ja": "明瞭な角状切れ込みがある",
+          "ar": "ثلم زاوي واضح",
+          "hi": "स्पष्ट कोणीय खाँच उपस्थित"
         },
         {
           "id": "absent_concave",
           "zh-CN": "缺刻消失（呈凹切缘）",
           "en": "Notch absent (concave cutting edge)",
-          "es": "Sin escotadura (borde cóncavo)"
+          "es": "Sin escotadura (borde cóncavo)",
+          "vi": "Mất khía góc (tạo thành bờ cắt lõm)",
+          "fr": "Échancrure absente (bord tranchant concave)",
+          "pt": "Entalhe ausente (margem cortante côncava)",
+          "de": "Kerbe fehlend (konkave Schneidekante)",
+          "ja": "切れ込みが消失（凹んだ切縁となる）",
+          "ar": "الثلم غائب (حافة قاطعة مقعّرة)",
+          "hi": "खाँच अनुपस्थित (अवतल कटे किनारे के रूप में)"
         }
       ],
       "group": "mandibles_a"
@@ -754,26 +1391,54 @@
       "label": {
         "zh-CN": "单眼有无及与复眼位置",
         "en": "Ocelli presence & relation to compound eyes",
-        "es": "Presencia de ocelos y relación con el ojo"
+        "es": "Presencia de ocelos y relación con el ojo",
+        "vi": "Sự hiện diện và vị trí mắt đơn so với mắt kép",
+        "fr": "Présence des ocelles et position par rapport aux yeux composés",
+        "pt": "Presença dos ocelos e posição em relação aos olhos compostos",
+        "de": "Vorhandensein und Lage der Ocellen zum Komplexauge",
+        "ja": "単眼の有無および複眼との位置関係",
+        "ar": "وجود العيون البسيطة وموضعها من العيون المركبة",
+        "hi": "नेत्रक की उपस्थिति व संयुक्त नेत्र से स्थिति"
       },
       "states": [
         {
           "id": "touching_eye",
           "zh-CN": "存在且接触复眼",
           "en": "Present, touching eye",
-          "es": "Presentes, tocando el ojo"
+          "es": "Presentes, tocando el ojo",
+          "vi": "Có và chạm vào mắt kép",
+          "fr": "Présents et contigus à l'œil",
+          "pt": "Presentes e em contato com os olhos compostos",
+          "de": "Vorhanden und das Komplexauge berührend",
+          "ja": "存在し複眼に接する",
+          "ar": "موجودة وتلامس العين المركبة",
+          "hi": "उपस्थित और संयुक्त नेत्र को स्पर्श करता हुआ"
         },
         {
           "id": "separated_from_eye",
           "zh-CN": "存在但与复眼分离",
           "en": "Present, separated from eye",
-          "es": "Presentes, separados del ojo"
+          "es": "Presentes, separados del ojo",
+          "vi": "Có nhưng tách khỏi mắt kép",
+          "fr": "Présents mais séparés de l'œil",
+          "pt": "Presentes mas separados dos olhos compostos",
+          "de": "Vorhanden, aber vom Komplexauge getrennt",
+          "ja": "存在するが複眼から離れる",
+          "ar": "موجودة ولكنها مفصولة عن العين المركبة",
+          "hi": "उपस्थित किंतु संयुक्त नेत्र से पृथक"
         },
         {
           "id": "absent",
           "zh-CN": "完全不可见（无单眼）",
           "en": "Absent / invisible",
-          "es": "Ausentes / invisibles"
+          "es": "Ausentes / invisibles",
+          "vi": "Hoàn toàn không thấy (không có mắt đơn)",
+          "fr": "Totalement invisibles (ocelles absents)",
+          "pt": "Completamente invisíveis (sem ocelos)",
+          "de": "Völlig unsichtbar (keine Ocellen)",
+          "ja": "完全に不可視（単眼なし）",
+          "ar": "غير مرئية إطلاقاً (بلا عيون بسيطة)",
+          "hi": "पूर्णतः अदृश्य (नेत्रक अनुपस्थित)"
         }
       ],
       "group": "head_eyes_a"
@@ -786,20 +1451,41 @@
       "label": {
         "zh-CN": "头与前胸背板毛被",
         "en": "Pilosity of head & pronotum",
-        "es": "Pilosidad de cabeza y pronoto"
+        "es": "Pilosidad de cabeza y pronoto",
+        "vi": "Lông phủ đầu và mảnh lưng ngực trước",
+        "fr": "Pilosité de la tête et du pronotum",
+        "pt": "Pilosidade da cabeça e do pronoto",
+        "de": "Behaarung von Kopf und Pronotum",
+        "ja": "頭部と前胸背板の毛被",
+        "ar": "كساء شعر الرأس وظهر الصدر الأمامي",
+        "hi": "सिर व प्रोनोटम का रोम-आवरण"
       },
       "states": [
         {
           "id": "short_normal",
           "zh-CN": "常规短刚毛／稀疏毛",
           "en": "Short bristles / sparse hairs",
-          "es": "Cerdas cortas / pilosidad normal"
+          "es": "Cerdas cortas / pilosidad normal",
+          "vi": "Lông cứng ngắn thông thường / lông thưa",
+          "fr": "Soies courtes normales / poils épars",
+          "pt": "Cerdas curtas comuns / pelos esparsos",
+          "de": "Übliche kurze Borsten / spärliche Haare",
+          "ja": "通常の短剛毛／疎毛",
+          "ar": "شُعيرات قصيرة اعتيادية / شعر متفرّق",
+          "hi": "सामान्य छोटे शूक / विरल रोम"
         },
         {
           "id": "long_wavy",
           "zh-CN": "密被极长而波状的细毛",
           "en": "Dense, very long wavy hairs",
-          "es": "Pelos muy largos y ondulados"
+          "es": "Pelos muy largos y ondulados",
+          "vi": "Phủ dày lông mảnh rất dài và gợn sóng",
+          "fr": "Densément couverts de très longs poils fins et ondulés",
+          "pt": "Densamente coberto de pelos finos muito longos e ondulados",
+          "de": "Dicht mit sehr langen, gewellten feinen Haaren besetzt",
+          "ja": "極めて長く波状の細毛を密生する",
+          "ar": "مغطّى بكثافة بشعر دقيق طويل جداً ومتموّج",
+          "hi": "अत्यंत लंबे व लहरदार महीन रोमों से घना ढका"
         }
       ],
       "group": "head_eyes_a"
@@ -812,20 +1498,41 @@
       "label": {
         "zh-CN": "翅膜结瘤／色素乳突",
         "en": "Wing membrane pigmented papillae / nodules",
-        "es": "Papilas pigmentadas / nódulos en el ala"
+        "es": "Papilas pigmentadas / nódulos en el ala",
+        "vi": "Nốt sần / nhú sắc tố trên màng cánh",
+        "fr": "Nodules / papilles pigmentées sur la membrane alaire",
+        "pt": "Nódulos / papilas pigmentadas na membrana alar",
+        "de": "Knoten / pigmentierte Papillen der Flügelmembran",
+        "ja": "翅膜の結節／色素乳頭",
+        "ar": "العقيدات / الحليمات المصبوغة في غشاء الجناح",
+        "hi": "पंख झिल्ली की गांठें / वर्णक पैपिला"
       },
       "states": [
         {
           "id": "smooth_or_clear",
           "zh-CN": "透明无瘤突或仅无色小乳突",
           "en": "Hyaline / unpigmented papillae",
-          "es": "Hialina / sin papilas pigmentadas"
+          "es": "Hialina / sin papilas pigmentadas",
+          "vi": "Trong suốt không có nốt sần hoặc chỉ có nhú nhỏ không màu",
+          "fr": "Hyaline sans nodules ou seulement petites papilles incolores",
+          "pt": "Transparente sem nódulos ou apenas pequenas papilas incolores",
+          "de": "Hyalin ohne Knoten oder nur mit farblosen kleinen Papillen",
+          "ja": "透明で瘤状突起なし、または無色の小乳頭のみ",
+          "ar": "شفاف بلا عقيدات أو حليمات صغيرة عديمة اللون فقط",
+          "hi": "पारदर्शी व गांठ-रहित या केवल रंगहीन छोटे पैपिला"
         },
         {
           "id": "pigmented_papillae",
           "zh-CN": "具明显深色瘤状／疣状突起",
           "en": "Distinctly pigmented nodules / papillae",
-          "es": "Nódulos / papilas pigmentadas"
+          "es": "Nódulos / papilas pigmentadas",
+          "vi": "Có nốt / nhú dạng mụn sẫm màu rõ rệt",
+          "fr": "Nodules / verrues sombres nettement pigmentés",
+          "pt": "Com nódulos / verrugas escuras distintas",
+          "de": "Mit deutlichen dunklen knotigen / warzigen Erhebungen",
+          "ja": "明瞭な暗色の瘤状／疣状突起をもつ",
+          "ar": "ذو بروزات عقدية أو ثؤلولية داكنة واضحة",
+          "hi": "स्पष्ट गहरे रंग के गांठनुमा / मस्से जैसे उभार"
         }
       ],
       "group": "wings"
@@ -838,20 +1545,41 @@
       "label": {
         "zh-CN": "前翅鳞前缘轮廓",
         "en": "Anterior margin of forewing scale",
-        "es": "Margen anterior de la escama del ala anterior"
+        "es": "Margen anterior de la escama del ala anterior",
+        "vi": "Hình dạng bờ trước vảy cánh trước",
+        "fr": "Marge antérieure de l'écaille de l'aile antérieure",
+        "pt": "Contorno da margem anterior da escama da asa anterior",
+        "de": "Vorderrandverlauf der Vorderflügelschuppe",
+        "ja": "前翅鱗前縁の輪郭",
+        "ar": "شكل الحافة الأمامية لحرشفة الجناح الأمامي",
+        "hi": "अग्रपंख शल्क के अग्र किनारे की रूपरेखा"
       },
       "states": [
         {
           "id": "straight_slightly_convex",
           "zh-CN": "近直或微凸",
           "en": "Nearly straight or slightly convex",
-          "es": "Casi recto o levemente convexo"
+          "es": "Casi recto o levemente convexo",
+          "vi": "Gần thẳng hoặc hơi lồi",
+          "fr": "Presque droite ou légèrement convexe",
+          "pt": "Quase reta ou levemente convexa",
+          "de": "Nahezu gerade oder leicht konvex",
+          "ja": "ほぼ直またはわずかに凸",
+          "ar": "شبه مستقيمة أو محدّبة قليلاً",
+          "hi": "लगभग सीधा या हल्का उत्तल"
         },
         {
           "id": "strongly_convex",
           "zh-CN": "明显突出／外凸",
           "en": "Distinctly convex",
-          "es": "Claramente convexo"
+          "es": "Claramente convexo",
+          "vi": "Nhô / lồi ra ngoài rõ rệt",
+          "fr": "Nettement saillante / convexe",
+          "pt": "Nitidamente saliente / convexa",
+          "de": "Deutlich vorspringend / konvex",
+          "ja": "明瞭に突出／外凸",
+          "ar": "بارزة / محدّبة للخارج بوضوح",
+          "hi": "स्पष्ट रूप से उभरा / बाहर की ओर उत्तल"
         }
       ],
       "group": "wings"
@@ -864,7 +1592,14 @@
       "unit": {
         "zh-CN": "mm",
         "en": "mm",
-        "es": "mm"
+        "es": "mm",
+        "vi": "mm",
+        "fr": "mm",
+        "pt": "mm",
+        "de": "mm",
+        "ja": "mm",
+        "ar": "mm",
+        "hi": "mm"
       },
       "min": 0.15,
       "max": 1.0,
@@ -873,7 +1608,14 @@
       "label": {
         "zh-CN": "有翅成虫复眼直径",
         "en": "Alate compound eye diameter",
-        "es": "Diámetro del ojo compuesto (alado)"
+        "es": "Diámetro del ojo compuesto (alado)",
+        "vi": "Đường kính mắt kép mối cánh",
+        "fr": "Diamètre de l'œil composé de l'ailé",
+        "pt": "Diâmetro do olho composto do alado",
+        "de": "Komplexaugendurchmesser des Geflügelten",
+        "ja": "有翅虫の複眼直径",
+        "ar": "قطر العين المركبة في الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के संयुक्त नेत्र का व्यास"
       },
       "group": "head_eyes_a"
     },
@@ -885,7 +1627,14 @@
       "unit": {
         "zh-CN": "节",
         "en": "articles",
-        "es": "artejos"
+        "es": "artejos",
+        "vi": "đốt",
+        "fr": "articles",
+        "pt": "artículos",
+        "de": "Glieder",
+        "ja": "節",
+        "ar": "عقل",
+        "hi": "खंड"
       },
       "min": 10,
       "max": 24,
@@ -894,7 +1643,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal articles",
-        "es": "Artejos antenales del alado"
+        "es": "Artejos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       },
       "group": "antennae_a"
     },
@@ -907,26 +1663,54 @@
       "label": {
         "zh-CN": "拟工蚁左上颚缘齿比例（与有翅成虫一致）",
         "en": "Pseudergate left mandible M1+2 vs M3 ratio",
-        "es": "Proporción M1+2 vs M3 (mandíbula izq.)"
+        "es": "Proporción M1+2 vs M3 (mandíbula izq.)",
+        "vi": "Tỷ lệ răng biên hàm trên trái giả mối thợ (giống mối cánh)",
+        "fr": "Proportion des dents marginales de la mandibule gauche du pseudergate (identique à l'ailé)",
+        "pt": "Proporção dos dentes marginais da mandíbula esquerda do pseudergate (igual ao alado)",
+        "de": "Verhältnis der Marginalzähne der linken Mandibel beim Pseudergaten (wie beim Geflügelten)",
+        "ja": "擬職蟻の左上顎縁歯比率（有翅虫と一致）",
+        "ar": "نسبة الأسنان الهامشية للفك العلوي الأيسر للعامل الكاذب (مطابقة للمجنّح)",
+        "hi": "छद्मश्रमिक के बाएं मैन्डिबल के उपांत दांतों का अनुपात (पंखयुक्त वयस्क के समान)"
       },
       "states": [
         {
           "id": "m12_gt_m3",
           "zh-CN": "第 1+2 缘齿后缘明显长于第 3 缘齿前缘",
           "en": "Posterior margin of M1+2 longer than anterior margin of M3",
-          "es": "Margen posterior de M1+2 más largo que el anterior de M3"
+          "es": "Margen posterior de M1+2 más largo que el anterior de M3",
+          "vi": "Bờ sau M1+2 dài hơn rõ so với bờ trước M3",
+          "fr": "Marge postérieure de M1+2 nettement plus longue que la marge antérieure de M3",
+          "pt": "Margem posterior do 1º+2º nitidamente maior que a anterior do 3º",
+          "de": "Hinterrand des 1.+2. Marginalzahns deutlich länger als Vorderrand des 3.",
+          "ja": "第 1+2 縁歯後縁が第 3 縁歯前縁より明瞭に長い",
+          "ar": "الحافة الخلفية للسن M1+2 أطول بوضوح من الحافة الأمامية للسن M3",
+          "hi": "पहले+दूसरे उपांत दांत का पश्च किनारा तीसरे के अग्र किनारे से स्पष्ट लंबा"
         },
         {
           "id": "m12_eq_m3",
           "zh-CN": "第 1+2 缘齿后缘与第 3 缘齿前缘近等长",
           "en": "Posterior margin of M1+2 subequal to anterior margin of M3",
-          "es": "M1+2 subigual a M3"
+          "es": "M1+2 subigual a M3",
+          "vi": "Bờ sau M1+2 gần bằng bờ trước M3",
+          "fr": "Marge postérieure de M1+2 subégale à la marge antérieure de M3",
+          "pt": "Margem posterior do 1º+2º subigual à anterior do 3º",
+          "de": "Hinterrand des 1.+2. Marginalzahns etwa so lang wie Vorderrand des 3.",
+          "ja": "第 1+2 縁歯後縁と第 3 縁歯前縁がほぼ等長",
+          "ar": "الحافة الخلفية للسن M1+2 شبه مساوية للحافة الأمامية للسن M3",
+          "hi": "पहले+दूसरे उपांत दांत का पश्च किनारा व तीसरे का अग्र किनारा लगभग बराबर"
         },
         {
           "id": "m12_lt_m3",
           "zh-CN": "第 1+2 缘齿后缘短于第 3 缘齿前缘",
           "en": "Posterior margin of M1+2 shorter than anterior margin of M3",
-          "es": "Margen posterior de M1+2 más corto que M3"
+          "es": "Margen posterior de M1+2 más corto que M3",
+          "vi": "Bờ sau M1+2 ngắn hơn bờ trước M3",
+          "fr": "Marge postérieure de M1+2 plus courte que la marge antérieure de M3",
+          "pt": "Margem posterior do 1º+2º menor que a anterior do 3º",
+          "de": "Hinterrand des 1.+2. Marginalzahns kürzer als Vorderrand des 3.",
+          "ja": "第 1+2 縁歯後縁が第 3 縁歯前縁より短い",
+          "ar": "الحافة الخلفية للسن M1+2 أقصر من الحافة الأمامية للسن M3",
+          "hi": "पहले+दूसरे उपांत दांत का पश्च किनारा तीसरे के अग्र किनारे से छोटा"
         }
       ]
     },
@@ -939,14 +1723,28 @@
       "label": {
         "zh-CN": "拟工蚁基本特征",
         "en": "Pseudergate general characters",
-        "es": "Caracteres generales del pseudergado"
+        "es": "Caracteres generales del pseudergado",
+        "vi": "Đặc điểm cơ bản của giả mối thợ",
+        "fr": "Caractères généraux du pseudergate",
+        "pt": "Caracteres básicos do pseudergate",
+        "de": "Grundmerkmale des Pseudergaten",
+        "ja": "擬職蟻の基本特徴",
+        "ar": "الصفات الأساسية للعامل الكاذب",
+        "hi": "छद्मश्रमिक के मूलभूत लक्षण"
       },
       "states": [
         {
           "id": "kalotermitid_pseudergate",
           "zh-CN": "无真工蚁（拟工蚁），端距式 3:3:3，跗节 4 节，前胸背板扁平",
           "en": "Pseudergate (no true worker), 3:3:3 spurs, 4-seg. tarsi, flat pronotum",
-          "es": "Pseudergado, 3:3:3, tarsos de 4 seg., pronoto plano"
+          "es": "Pseudergado, 3:3:3, tarsos de 4 seg., pronoto plano",
+          "vi": "Không có mối thợ thực sự (giả mối thợ), công thức cựa đỉnh 3:3:3, bàn chân 4 đốt, mảnh lưng ngực trước dẹt",
+          "fr": "Sans vrai ouvrier (pseudergate), formule des éperons 3:3:3, tarses de 4 articles, pronotum plat",
+          "pt": "Sem operários verdadeiros (pseudergate), fórmula 3:3:3, tarsos com 4 segmentos, pronoto plano",
+          "de": "Kein echter Arbeiter (Pseudergat), Tibienspornformel 3:3:3, Tarsen 4-gliedrig, Pronotum flach",
+          "ja": "真の職蟻なし（擬職蟻）、端距式 3:3:3、跗節 4 節、前胸背板は扁平",
+          "ar": "بلا عمال حقيقيين (عامل كاذب)، صيغة الأشواك 3:3:3، الرسغ 4 عقل، ظهر الصدر الأمامي مسطّح",
+          "hi": "वास्तविक श्रमिक नहीं (छद्मश्रमिक), शीर्ष काँटा सूत्र 3:3:3, टार्सस 4-खंडीय, प्रोनोटम चपटा"
         }
       ]
     }
@@ -957,77 +1755,154 @@
       "caste": "soldier",
       "zh-CN": "头壳与额部",
       "en": "Head capsule & frons",
-      "es": "Cápsula cefálica y frente"
+      "es": "Cápsula cefálica y frente",
+      "vi": "Bao đầu và vùng trán",
+      "fr": "Capsule céphalique et front",
+      "pt": "Cápsula cefálica e fronte",
+      "de": "Kopfkapsel und Stirn",
+      "ja": "頭殻と額部",
+      "ar": "محفظة الرأس والجبهة",
+      "hi": "सिर आवरण व ललाट"
     },
     {
       "id": "mandibles",
       "caste": "soldier",
       "zh-CN": "上颚与后颏",
       "en": "Mandibles & postmentum",
-      "es": "Mandíbulas y postmentón"
+      "es": "Mandíbulas y postmentón",
+      "vi": "Hàm trên và tấm sau cằm",
+      "fr": "Mandibules et postmentum",
+      "pt": "Mandíbulas e pós-mento",
+      "de": "Mandibeln und Postmentum",
+      "ja": "大顎と後咽頭",
+      "ar": "الفكوك العلوية وما بعد الذقن",
+      "hi": "मैन्डिबल व पोस्टमेंटम"
     },
     {
       "id": "antennae_eyes",
       "caste": "soldier",
       "zh-CN": "触角与复眼",
       "en": "Antennae & eyes",
-      "es": "Antenas y ojos"
+      "es": "Antenas y ojos",
+      "vi": "Râu và mắt kép",
+      "fr": "Antennes et yeux composés",
+      "pt": "Antenas e olhos compostos",
+      "de": "Fühler und Komplexaugen",
+      "ja": "触角と複眼",
+      "ar": "قرون الاستشعار والعيون المركبة",
+      "hi": "ऐन्टेना व संयुक्त नेत्र"
     },
     {
       "id": "pronotum",
       "caste": "soldier",
       "zh-CN": "前胸背板",
       "en": "Pronotum",
-      "es": "Pronoto"
+      "es": "Pronoto",
+      "vi": "Mảnh lưng ngực trước",
+      "fr": "Pronotum",
+      "pt": "Pronoto",
+      "de": "Pronotum",
+      "ja": "前胸背板",
+      "ar": "ظهر الصدر الأمامي",
+      "hi": "प्रोनोटम"
     },
     {
       "id": "legs",
       "caste": "soldier",
       "zh-CN": "足与胫节距",
       "en": "Legs & tibial spurs",
-      "es": "Patas y espolones tibiales"
+      "es": "Patas y espolones tibiales",
+      "vi": "Chân và cựa ống chân",
+      "fr": "Pattes et éperons tibiaux",
+      "pt": "Pernas e esporões tibiais",
+      "de": "Beine und Tibiensporne",
+      "ja": "脚と脛節端距",
+      "ar": "الأرجل وأشواك الساق",
+      "hi": "पैर व टिबिया काँटे"
     },
     {
       "id": "wings",
       "caste": "alate",
       "zh-CN": "翅脉与翅膜",
       "en": "Wing venation & membrane",
-      "es": "Venación y membrana alar"
+      "es": "Venación y membrana alar",
+      "vi": "Gân cánh và màng cánh",
+      "fr": "Nervation et membrane alaires",
+      "pt": "Venação e membrana alar",
+      "de": "Flügeläderung und Flügelmembran",
+      "ja": "翅脈と翅膜",
+      "ar": "تعريق الأجنحة وغشاؤها",
+      "hi": "पंख शिराविन्यास व पंख झिल्ली"
     },
     {
       "id": "mandibles_a",
       "caste": "alate",
       "zh-CN": "上颚齿式",
       "en": "Mandibular dentition",
-      "es": "Dentición mandibular"
+      "es": "Dentición mandibular",
+      "vi": "Công thức răng hàm trên",
+      "fr": "Dentition mandibulaire",
+      "pt": "Dentição mandibular",
+      "de": "Mandibelbezahnung",
+      "ja": "大顎歯式",
+      "ar": "تسّنن الفكوك العلوية",
+      "hi": "मैन्डिबल दंत सूत्र"
     },
     {
       "id": "head_eyes_a",
       "caste": "alate",
       "zh-CN": "头毛、眼与单眼",
       "en": "Head pilosity, eyes & ocelli",
-      "es": "Pilosidad, ojos y ocelos"
+      "es": "Pilosidad, ojos y ocelos",
+      "vi": "Lông đầu, mắt và mắt đơn",
+      "fr": "Pilosité céphalique, yeux et ocelles",
+      "pt": "Pilosidade cefálica, olhos e ocelos",
+      "de": "Kopfbehaarung, Augen und Ocellen",
+      "ja": "頭毛・眼および単眼",
+      "ar": "شعر الرأس والعيون المركبة والبسيطة",
+      "hi": "सिर के रोम, नेत्र व नेत्रक"
     },
     {
       "id": "antennae_a",
       "caste": "alate",
       "zh-CN": "触角节数",
       "en": "Antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Số đốt râu",
+      "fr": "Nombre d'articles antennaires",
+      "pt": "Número de segmentos antenais",
+      "de": "Fühlergliederzahl",
+      "ja": "触角節数",
+      "ar": "عدد عقل قرون الاستشعار",
+      "hi": "ऐन्टेना खंडों की संख्या"
     },
     {
       "id": "legs_a",
       "caste": "alate",
       "zh-CN": "足、胫刺与爪间突",
       "en": "Legs, tibial spines & arolium",
-      "es": "Patas, espinas y arolio"
+      "es": "Patas, espinas y arolio",
+      "vi": "Chân, gai ống chân và miếng đệm móng",
+      "fr": "Pattes, épines tibiales et arolium",
+      "pt": "Pernas, espinhos tibiais e arólio",
+      "de": "Beine, Tibiendornen und Arolium",
+      "ja": "脚・脛節刺および爪間盤",
+      "ar": "الأرجل وأشواك الساق والوسادة بين المخالب",
+      "hi": "पैर, टिबिया काँटे व एरोलियम"
     },
     {
       "id": "worker_pseudergate",
       "caste": "worker",
       "zh-CN": "拟工蚁（无真工蚁）",
       "en": "Pseudergate (no true worker)",
-      "es": "Pseudergado (sin obrera verdadera)"
+      "es": "Pseudergado (sin obrera verdadera)",
+      "vi": "Giả mối thợ (không có mối thợ thực sự)",
+      "fr": "Pseudergate (sans vrai ouvrier)",
+      "pt": "Pseudergate (sem operário verdadeiro)",
+      "de": "Pseudergat (kein echter Arbeiter)",
+      "ja": "擬職蟻（真の職蟻なし）",
+      "ar": "العامل الكاذب (بلا عمال حقيقيين)",
+      "hi": "छद्मश्रमिक (वास्तविक श्रमिक नहीं)"
     }
   ]
 }

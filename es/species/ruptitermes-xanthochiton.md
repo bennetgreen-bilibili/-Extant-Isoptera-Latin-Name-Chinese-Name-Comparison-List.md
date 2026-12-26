@@ -26,6 +26,7 @@ type_locality: "Brasil: Mato Grosso: Ribeirão Cascalheira, Base Camp, Xavantina
 distribution_zh: "南美洲、巴西、巴拉圭、法属圭亚那、玻利维亚"
 distribution_en: "South America, Brazil, Paraguay, French Guiana, Bolivia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

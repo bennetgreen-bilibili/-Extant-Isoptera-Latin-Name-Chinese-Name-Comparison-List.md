@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Holmgren (1914), originally described as Eutermes subulatus, and John (1925).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Largest soldier of the constrictus group. Characterized by a thick head with a strong depression in the middle of the frontal profile, a relatively short, thick, conical nasus, and mandibles with a relatively long awl-shaped apical point."
+    },
+    {
+      "label": "Soldier",
+      "text": "Head thick with strong median depression in frontal profile. Nasus relatively short, thick, conical. Antennae 14-segmented; segment III slightly longer than II, IV somewhat longer than III. Mandibles with relatively long, awl-shaped apical portion. Pronotum anteriorly scarcely or very weakly emarginate. Measurements (mm): body length 4–4.5; head length with nasus 1.82, without nasus 1.14; head width 1.22; pronotum width 0.65."
+    },
+    {
+      "label": "Worker",
+      "text": "Major worker with 15-segmented antennae (segments II, III, and IV subequal); pronotum anteriorly emarginate; body length 5–5.5 mm, head width 1.52 mm, pronotum width 0.95 mm. Minor worker with 14-segmented antennae (III slightly longer than II, IV slightly shorter than II); pronotum very slightly notched anteriorly; body length 5 mm, head width 1.33 mm, pronotum width 0.72 mm."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Type series taken in a very humid primary-forest gorge at Bandar Baroe, central Sumatra, inside dripping wet, moss-covered broad arboreal galleries. John (1925) recorded a nest at Fort de Kock (West Sumatra) situated in a hollow in the root zone of a tree, partly built into rotten wood, composed mainly of loose woody material with patches of firm carton, with branching, locally widened galleries ascending the trunk."
+    }
+  ]
+}

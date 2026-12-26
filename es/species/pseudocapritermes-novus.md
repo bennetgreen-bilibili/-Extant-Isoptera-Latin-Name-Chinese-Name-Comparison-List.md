@@ -26,6 +26,7 @@ type_locality: "India: West Bengal"
 distribution_zh: "印度（西孟加拉）"
 distribution_en: "India (West Bengal)"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

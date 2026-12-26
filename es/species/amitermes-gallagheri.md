@@ -26,6 +26,7 @@ type_locality: "Oman: Jabal Hamar, west of Rayzut"
 distribution_zh: "阿曼、沙特阿拉伯、也门"
 distribution_en: "Oman, Saudi Arabia, Yemen"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

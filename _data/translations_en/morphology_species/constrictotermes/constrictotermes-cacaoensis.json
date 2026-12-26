@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Ensaf et al. (2002).",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head brown, posterior part forming a raised, voluminous, convex bulb; distinct median constriction; head widened at the antennal bases. Three dorsal setae at the base of the nasus and several scattered setae on the head. Nasus pointed and upturned, darker basally and pale yellow distally, with 3 or 4 apical setae. Antennae 15-segmented, with the third article longest."
+    },
+    {
+      "label": "Worker",
+      "text": "Right mandible with a 90° angle between the apical tooth and the first marginal tooth, and the third marginal tooth markedly smaller than the others."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Distinguished from other Neotropical Constrictotermes by its pronotum shape, head setation, nasus shape, 15-segmented antennae (third article longest), relatively small soldier size, and worker mandible dentition."
+    }
+  ]
+}

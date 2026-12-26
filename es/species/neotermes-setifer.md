@@ -23,6 +23,7 @@ type_locality: "Panama: Almirante"
 distribution_zh: "巴拿马"
 distribution_en: "Panama"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

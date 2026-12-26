@@ -31,7 +31,31 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes rothschildianus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "measurements": [
+     "量度（mm）：翅展 72，连翅长 37，前翅长 33、宽 9，体连头长 15。"
+    ],
+    "wings": [
+     "大型有翅成虫，翅较长、较宽而略淡，头较窄，触角第 3 节远小于第 4 节。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与帕姆奎斯特土白蚁（Odontotermes palmquisti）最为近缘，但体型更大（翅展 72 mm、前翅 33×9 mm），翅更长、更宽且略淡，头更窄，且触角第 3 节远小于第 4 节。"
+  ],
+  "genus": "odontotermes",
+  "latin": "Odontotermes rothschildianus",
+  "source": {
+   "citation": "Sjöstedt Y. 1911. Termitidae novae a Cl. Dom. Maurice de Rothschild ex Aethiopia reportatae quas descripsit Yngve Sjöstedt. (Vorläufige Mitteilung.) Entomologisk Tidskrift 32(3–4): 171–172.",
+   "id": "S2110",
+   "locator": "p. 171"
+  },
+  "status": "ok",
+  "zh": "罗思柴尔德土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-rothschildianus/",
  "rank": "species",
  "subspecies": [],

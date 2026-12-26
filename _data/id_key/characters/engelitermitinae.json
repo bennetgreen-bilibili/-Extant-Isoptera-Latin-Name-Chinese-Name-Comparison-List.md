@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "恩格尔白蚁亚科（Engelitermitinae）属级确认性状",
     "en": "Engelitermitinae — Diagnostic Characters",
-    "es": "Engelitermitinae — Caracteres diagnósticos"
+    "es": "Engelitermitinae — Caracteres diagnósticos",
+    "vi": "Các đặc điểm xác nhận cấp chi phân họ Engelitermitinae",
+    "fr": "Engelitermitinae — Caractères diagnostiques",
+    "pt": "Engelitermitinae — Caracteres diagnósticos do gênero",
+    "de": "Engelitermitinae — Bestätigungsmerkmale auf Gattungsebene",
+    "ja": "Engelitermitinae 亜科 属級確認形質",
+    "ar": "أسرة Engelitermitinae — الصفات التشخيصية للجنس",
+    "hi": "Engelitermitinae उपकुल के वंश-पुष्टि लक्षण"
   },
   "groups": [
     {
@@ -14,21 +21,42 @@
       "caste": "soldier",
       "zh-CN": "触角与足",
       "en": "Antennae & legs",
-      "es": "Antenas y patas"
+      "es": "Antenas y patas",
+      "vi": "Râu và chân",
+      "fr": "Antennes et pattes",
+      "pt": "Antenas e pernas",
+      "de": "Fühler und Beine",
+      "ja": "触角と脚",
+      "ar": "قرون الاستشعار والأرجل",
+      "hi": "ऐन्टेना व पैर"
     },
     {
       "id": "worker_m",
       "caste": "worker",
       "zh-CN": "工蚁上颚与消化道",
       "en": "Worker mandibles & gut",
-      "es": "Mandíbulas e intestino de obrera"
+      "es": "Mandíbulas e intestino de obrera",
+      "vi": "Hàm trên và ống tiêu hóa mối thợ",
+      "fr": "Mandibules et tube digestif de l'ouvrier",
+      "pt": "Mandíbulas e trato digestivo do operário",
+      "de": "Mandibeln und Verdauungstrakt des Arbeiters",
+      "ja": "職蟻の大顎と消化管",
+      "ar": "الفكوك العلوية والقناة الهضمية للعامل",
+      "hi": "श्रमिक के मैन्डिबल व आहार नाल"
     },
     {
       "id": "alate_core",
       "caste": "alate",
       "zh-CN": "有翅成虫特征",
       "en": "Alate characters",
-      "es": "Caracteres del alado"
+      "es": "Caracteres del alado",
+      "vi": "Đặc điểm mối cánh",
+      "fr": "Caractères de l'ailé",
+      "pt": "Caracteres do alado",
+      "de": "Merkmale des Geflügelten",
+      "ja": "有翅虫の特徴",
+      "ar": "صفات الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के लक्षण"
     }
   ],
   "characters": [
@@ -41,14 +69,28 @@
       "label": {
         "zh-CN": "消化道食渣与胫距式",
         "en": "White-gutted abdomen & tibial spurs",
-        "es": "Abdomen sin residuos y espolones"
+        "es": "Abdomen sin residuos y espolones",
+        "vi": "Cặn thức ăn trong ống tiêu hóa và công thức cựa đỉnh",
+        "fr": "Contenu intestinal et éperons tibiaux",
+        "pt": "Conteúdo intestinal e esporões tibiais",
+        "de": "Darminhalt und Tibienspornformel",
+        "ja": "消化管内容物と脛節端距式",
+        "ar": "محتوى القناة الهضمية وصيغة أشواك الساق",
+        "hi": "आहार नाल का खाद्य अवशेष व टिबिया काँटा सूत्र"
       },
       "states": [
         {
           "id": "white_gut_2_2_2",
           "zh-CN": "消化道无固体食渣（white-gutted），端距 2:2:2，触角 12 节",
           "en": "White-gutted abdomen, tibial spurs 2:2:2, 12 antennal seg.",
-          "es": "Sin residuos sólidos en intestino, espolones 2:2:2, 12 seg."
+          "es": "Sin residuos sólidos en intestino, espolones 2:2:2, 12 seg.",
+          "vi": "Ống tiêu hóa không có cặn rắn (white-gutted), cựa đỉnh 2:2:2, râu 12 đốt",
+          "fr": "Tube digestif sans résidus solides (abdomen clair), éperons tibiaux 2:2:2, antennes de 12 articles",
+          "pt": "Trato digestivo sem partículas sólidas (white-gutted), esporões 2:2:2, antenas com 12 segmentos",
+          "de": "Verdauungstrakt ohne feste Nahrungsreste („white-gutted“), Tibienspornformel 2:2:2, Fühler 12-gliedrig",
+          "ja": "消化管に固形食渣なし（white-gutted）、端距式 2:2:2、触角 12 節",
+          "ar": "القناة الهضمية خالية من البقايا الصلبة (white-gutted)، الأشواك الطرفية 2:2:2، قرون الاستشعار 12 عقلة",
+          "hi": "आहार नाल ठोस खाद्य अवशेष-रहित (white-gutted), शीर्ष काँटा सूत्र 2:2:2, ऐन्टेना 12 खंड"
         }
       ]
     },
@@ -61,14 +103,28 @@
       "label": {
         "zh-CN": "工蚁食土上颚与肠瓣",
         "en": "Worker soil-feeding mandibles & enteric valve",
-        "es": "Mandíbulas geófagas y válvula entérica"
+        "es": "Mandíbulas geófagas y válvula entérica",
+        "vi": "Hàm trên ăn đất và van ruột mối thợ",
+        "fr": "Mandibules géophages et valvule entérique de l'ouvrier",
+        "pt": "Mandíbulas humívoras e válvula entérica do operário",
+        "de": "Bodenfresser-Mandibeln und Darmventil des Arbeiters",
+        "ja": "職蟻の土壌食大顎と腸弁",
+        "ar": "فكوك العامل الآكلة للتربة والصمام المعوي",
+        "hi": "श्रमिक के मृदाभक्षी मैन्डिबल व आंत्र कपाट"
       },
       "states": [
         {
           "id": "wide_gap_single_spine",
           "zh-CN": "端齿宽、与第一缘齿远隔、磨区无脊；肠瓣 6 光滑瓣垫各具 1 小刺",
           "en": "Wide apical-M1 gap, smooth molar; 6 smooth valve cushions with 1 spine each",
-          "es": "Amplia brecha apical-M1, válvula con 6 cojines con 1 espina"
+          "es": "Amplia brecha apical-M1, válvula con 6 cojines con 1 espina",
+          "vi": "Răng đỉnh rộng, cách xa răng biên thứ 1, vùng nhai không gờ; van ruột có 6 đệm nhẵn mỗi đệm 1 gai nhỏ",
+          "fr": "Dent apicale large, très éloignée de la 1re dent marginale, région molaire sans crêtes ; valvule entérique à 6 coussinets lisses munis chacun d'1 petite épine",
+          "pt": "Dente apical largo, afastado do 1º marginal, área molar sem cristas; válvula entérica com 6 almofadas lisas cada uma com 1 espinho",
+          "de": "Apikalzahn breit, weit vom ersten Marginalzahn getrennt, Molarfläche ohne Leisten; Darmventil mit 6 glatten Polstern mit je 1 kleinen Dorn",
+          "ja": "端歯は幅広く第 1 縁歯から大きく離れ、臼歯域に隆線なし；腸弁は平滑な 6 クッションに各 1 小棘",
+          "ar": "السن الطرفي عريض ومفصول بمسافة واسعة عن السن الهامشي الأول، ومنطقة الطحن ملساء بلا حواف؛ الصمام المعوي ذو 6 وسائد ملساء بكل منها شوكة صغيرة واحدة",
+          "hi": "शीर्ष दांत चौड़ा व पहले उपांत दांत से दूर, मोलर क्षेत्र धारी-रहित; आंत्र कपाट की 6 चिकनी गद्दियों में प्रत्येक पर 1 छोटा काँटा"
         }
       ]
     },
@@ -81,14 +137,28 @@
       "label": {
         "zh-CN": "有翅成虫囟与后唇基",
         "en": "Alate fontanelle & postclypeus",
-        "es": "Fontanela y postclípeo del alado"
+        "es": "Fontanela y postclípeo del alado",
+        "vi": "Lỗ trán và môi sau mối cánh",
+        "fr": "Fontanelle et postclypéus de l'ailé",
+        "pt": "Fontanela e pós-clípeo do alado",
+        "de": "Fontanelle und Postclypeus des Geflügelten",
+        "ja": "有翅虫の泉孔と後頭楯",
+        "ar": "اليافوخ والدرقة الخلفية للفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क का फॉन्टेनेल व पोस्टक्लाइपियस"
       },
       "states": [
         {
           "id": "small_round_flat_clypeus",
           "zh-CN": "囟小圆形位于两单眼间，囟前具两片新月形斑，后唇基不膨隆，第 3 节短于第 2 节",
           "en": "Small round fontanelle between ocelli with two crescent spots, flat postclypeus",
-          "es": "Fontanela pequeña redonda, postclípeo plano"
+          "es": "Fontanela pequeña redonda, postclípeo plano",
+          "vi": "Lỗ trán nhỏ tròn giữa hai mắt đơn, trước lỗ trán có hai đốm lưỡi liềm, môi sau không phồng, đốt thứ 3 ngắn hơn đốt thứ 2",
+          "fr": "Fontanelle petite et ronde entre les ocelles avec deux taches en croissant à l'avant ; postclypéus non renflé ; 3e article plus court que le 2e",
+          "pt": "Fontanela pequena circular entre os ocelos com duas manchas em crescente anterior, pós-clípeo não entumecido, 3º segmento antenal mais curto que o 2º",
+          "de": "Fontanelle klein und rund zwischen den Ocellen, davor zwei sichelförmige Flecken, Postclypeus flach, 3. Fühlerglied kürzer als das 2.",
+          "ja": "泉孔は小円形で両単眼間に位置し、その前方に 2 つの三日月斑、後頭楯は膨隆せず、第 3 節は第 2 節より短い",
+          "ar": "اليافوخ صغير دائري يقع بين العينين البسيطتين وأمامه بقعتان هلاليتان، الدرقة الخلفية غير منتفخة، والعقلة الثالثة أقصر من الثانية",
+          "hi": "दोनों नेत्रकों के बीच छोटा गोलाकार फॉन्टेनेल, फॉन्टेनेल के आगे दो अर्धचंद्राकार धब्बे, पोस्टक्लाइपियस नहीं फूला, तीसरा खंड दूसरे से छोटा"
         }
       ]
     }

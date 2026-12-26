@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from the original description by Silvestri (1914) as Pericapritermes urgens var. confinis.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Differs from the nominate subspecies Pericapritermes urgens in the slightly larger size of the soldier and worker (nominate soldier head length without mandibles 2.50 mm, head width 1.18 mm, mandible length 1.65 mm; worker head width 0.94 mm). Specimens from Kindia, Guinea are slightly smaller."
+    },
+    {
+      "label": "Soldier",
+      "text": "Structurally similar to the nominate form but slightly larger. Measurements (mm): body length 6.5, head length without mandibles 2.60, head width 1.32, left mandible length 1.82."
+    },
+    {
+      "label": "Worker",
+      "text": "Measurements (mm): body length 4.2, head width 0.97."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "At Camayenne, Guinea, a nest was found at the base of a tree in thick humus, composed of small chambers and galleries intersecting with those of Procubitermes acutifrons and Mimeutermes giffardii; at Kindia, specimens were collected in galleries beneath a stone embedded in soil."
+    }
+  ]
+}

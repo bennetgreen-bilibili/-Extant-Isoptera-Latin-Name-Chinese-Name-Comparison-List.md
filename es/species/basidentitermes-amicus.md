@@ -26,6 +26,7 @@ type_locality: "Tanzania: Songea"
 distribution_zh: "旧热带界、坦桑尼亚"
 distribution_en: "Old World tropics, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

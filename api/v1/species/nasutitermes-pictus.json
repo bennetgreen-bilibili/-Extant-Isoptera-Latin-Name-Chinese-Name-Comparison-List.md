@@ -31,7 +31,30 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes pictus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "measurements": [
+     "头宽 1.65 mm。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "仅据有翅成虫描述，兵蚁与工蚁均未知。",
+   "有翅成虫体型较大，头宽 1.65 mm；",
+   "Scheffrahn 等（2025）认为其并非典型象白蚁属成员，可能隶属 Cahuallitermes、Tenuirostritermes 或未描述的无兵白蚁亚科类群，并将其列为疑名（nomen dubium）。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes pictus",
+  "source": {
+   "citation": "Scheffrahn, R. H., Wang, M., Bourguignon, T., Rocha, M. M., Cancello, E. M., Roisin, Y., & Hellemans, S. 2025. Nasutitermes aurantius (Isoptera, Termitidae, Nasutitermitinae), a new nasutiform termite species from Panama and a key to soldiers of Central American Nasutitermes Dudley, 1890. ZooKeys 1256: 163–177.",
+   "id": "S0511",
+   "locator": "Taxonomic note, ZooKeys 1256"
+  },
+  "status": "ok",
+  "zh": "着色象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-pictus/",
  "rank": "species",
  "subspecies": [],

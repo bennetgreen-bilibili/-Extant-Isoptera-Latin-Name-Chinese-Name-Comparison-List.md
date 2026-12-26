@@ -1,10 +1,16 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
- "diagnosis": [],
+ "diagnosis": [
+  "与同域分布的多数非洲小白蚁属种类不同，本种兵蚁上颚内缘具明显缘齿，借此易于与其他兵蚁上颚无齿或仅具微弱齿迹的近缘种相区分。"
+ ],
  "genus": "microtermes",
  "latin": "Microtermes aethiopicus",
- "source": {},
+ "source": {
+  "citation": "Barnett, E. A., Cowie, R. H. & Wood, T. G. 1988. Microtermes aethiopicus sp. n., a fungus-growing termite (Isoptera: Termitidae: Macrotermitinae) from Ethiopia. Systematic Entomology 13(2): 133–141.",
+  "id": "S1786",
+  "locator": "pp. 133–141"
+ },
  "status": "no_source",
  "zh": "埃塞俄比亚小白蚁"
 }

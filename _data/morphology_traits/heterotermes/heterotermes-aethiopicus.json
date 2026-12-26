@@ -1,66 +1,39 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "alate": {
-   "antennae": [
-    "触角一般 15–19 节；",
-    "触角一般 18 节（偶 17）；"
-   ],
-   "eyes": [
-    "复眼小而平；",
-    "单眼位于头前方、眼前；",
-    "复眼平，眼前方有小单眼。"
-   ],
-   "head": [
-    "头近卵形，前部窄于后部；",
-    "单眼位于头前方、眼前；",
-    "种级（H. paradoxus）：头略伸长、具数百根毛；"
-   ],
-   "pronotum": [
-    "前胸背板伸长、窄于头。",
-    "前胸背板伸长、中等宽；"
-   ]
-  },
   "soldier": {
    "antennae": [
-    "触角 13–18 节。",
-    "触角一般 13 节；"
+    "触角 14 节；"
    ],
    "head": [
-    "头长而窄、呈矩形；"
+    "头长方形，后缘圆形；",
+    "前胸背板近卵形，后部宽平，前叶极短且中央具凹口，宽度较头宽窄四分之一。"
    ],
    "labrum": [
-    "上唇短至中等，约为上颚长的一半；",
-    "上唇伸长、端部尖锐；"
+    "上唇舌状、细长，端部收窄并呈透明状；"
    ],
    "mandibles": [
-    "上唇短至中等，约为上颚长的一半；",
-    "上颚剑形，端部微弯；",
-    "左上颚基部具一齿及若干锯齿；",
-    "右上颚基部无齿与锯齿；",
-    "上颚端部微弯。"
+    "上颚狭窄、近直，向前渐细，无缘齿；"
    ],
    "measurements": [
-    "头长而窄、呈矩形；"
-   ],
-   "postmentum": [
-    "后颏略窄、无毛；"
+    "头长方形，后缘圆形；",
+    "量度（mm）：连上颚头长 2.0，头宽 0.75，上颚长 0.75。"
    ],
    "pronotum": [
-    "前胸背板短而窄，约具 50 根毛；"
+    "前胸背板近卵形，后部宽平，前叶极短且中央具凹口，宽度较头宽窄四分之一。"
    ]
   }
  },
  "diagnosis": [
-  "本属以如下组合与其他鼻白蚁亚科成员相区别：兵蚁头长而窄、呈矩形，上颚剑形、端部微弯，左上颚基部具一齿及若干锯齿，右上颚基部无齿也无锯齿；",
-  "有翅成虫头近卵形、前部窄于后部，单眼位于头前方、复眼之前，触角一般 15–19 节，前胸背板伸长而窄于头。"
+  "原描述基于埃塞俄比亚 Kottouki Dagaga 的兵蚁标本，与 Eutermes sikorae 近缘。",
+  "兵蚁头长方形、后缘圆形，上唇长舌状且端部收窄透明，上颚狭长近直、向前渐细且无齿，触角 14 节，前胸背板近卵形、前叶极短且具中凹口。"
  ],
  "genus": "heterotermes",
  "latin": "Heterotermes aethiopicus",
  "source": {
-  "citation": "Roisin, Y.; Bourguignon, T. 2011. Revision of the termite family Rhinotermitidae (Isoptera) in New Guinea. ZooKeys 148: 55–103. https://doi.org/10.3897/zookeys.148.1826",
-  "id": "S0038",
-  "locator": "Genus Heterotermes: Diagnosis; species accounts of H. vagus and H. paradoxus"
+  "citation": "Sjöstedt, Y. 1911. Termitidae novae a Cl. Dom. Maurice de Rothschild ex Aethiopia reportatae quas descripsit. Entomologisk Tidskrift, 32(3–4): 171–172.",
+  "id": "S2110",
+  "locator": "pp. 171–172"
  },
  "status": "ok",
  "zh": "埃塞俄比亚异白蚁"

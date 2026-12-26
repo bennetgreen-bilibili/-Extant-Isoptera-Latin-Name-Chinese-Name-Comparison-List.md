@@ -27,6 +27,7 @@ parent_slug: "pericapritermes-appellans"
 author_year: "Silvestri, 1914"
 type_locality: "Guinea: Camayenne; Kakoulima; Kindia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

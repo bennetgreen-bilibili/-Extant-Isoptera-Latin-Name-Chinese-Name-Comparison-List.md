@@ -25,6 +25,7 @@ distribution_en: "western North America, western United States, northern Mexico"
 synonym_count: 2
 synonyms: "Reticulitermes humilis Banks, 1920: 51-53; Reticulitermes tumiceps Banks, 1920: 53"
 synonym_localities: "United States: Arizona: Sabino Canyon, Santa Catalina Mountains; United States: Arizona: Santa Catalina Mountains: Stratton"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

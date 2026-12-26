@@ -1,22 +1,77 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
-  "worker": {
+  "alate": {
+   "antennae": [
+    "触角 16 节，第 2 节等长于第 3–4 节之和，第 3 节略短于第 4 节。"
+   ],
    "color": [
-    "硬化铲状片或仅见于 PC3、PC4、PC5 末端，或六片主垫末端均具，铲状片黄色至褐色。"
+    "栗褐色，前胸背板及头黑褐色，翅烟褐色。"
+   ],
+   "eyes": [
+    "头长略大于眼间宽，复眼突出；"
+   ],
+   "head": [
+    "头长略大于眼间宽，复眼突出；"
+   ],
+   "measurements": [
+    "量度：连翅体长 19 mm，无翅体长 10 mm，头长 1.48 mm，头宽 1.36 mm，眼纵径 0.46 mm，前翅长 16 mm、宽 4.5 mm，后足胫节长 2.14 mm。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 15 节，第 2 节较第 3 节长约 1/2，第 3、4 节近等长。"
+   ],
+   "color": [
+    "体淡赭黄色，腹部因肠内容物呈灰斑；",
+    "头赭黄色，上颚黑褐色。"
+   ],
+   "fontanelle": [
+    "头长较宽约多 1/4，显著隆凸，额部在囟上方圆隆；"
+   ],
+   "head": [
+    "头长较宽约多 1/4，显著隆凸，额部在囟上方圆隆；",
+    "上颚粗壮，略短于头长，端部宽弧弯曲。"
+   ],
+   "labrum": [
+    "上唇深而宽凹，前侧角较窄并向前外方伸出；"
+   ],
+   "mandibles": [
+    "上颚粗壮，略短于头长，端部宽弧弯曲。"
+   ],
+   "measurements": [
+    "量度：体长 10 mm，头长 3.2 mm，头宽 2.5 mm，上颚长 2.9 mm，后足胫节长 1.95 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前叶前缘中央微凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 15 节，第 2 节近等长于第 3–4 节之和，第 3 节短于第 4 节。"
+   ],
+   "color": [
+    "体草黄色，头乳黄色。"
+   ],
+   "head": [
+    "头宽略大于长，唇基显著膨隆；"
+   ],
+   "measurements": [
+    "头宽略大于长，唇基显著膨隆；",
+    "量度：体长 6.5 mm，头长 1.32 mm，头宽 1.40 mm，后足胫节长 1.48 mm。"
    ]
   }
  },
  "diagnosis": [
-  "本属工蚁肠瓣有两种型式：或仅三片主垫（PC3、PC4、PC5）末端具黄色至褐色的硬化铲状片，或六片主垫全部末端硬化成铲状片。",
-  "原文将本属对应 clade IV 及 Josens & Deligne (2019) 的 oblectatus 与 sulcifrons 两型，并纳入原 Megagnathotermes katangensis。"
+  "隶属 sulcifrons 肠瓣型种团，工蚁与兵蚁肠瓣具 6 个对称骨化匙状突。",
+  "原始文献记述其兵蚁体型较大（体长 10 mm，头长 3.2 mm，头宽 2.5 mm）。"
  ],
  "genus": "polyspathotermes",
  "latin": "Polyspathotermes intercalatus",
  "source": {
-  "citation": "Hellemans, S.; Deligne, J.; Roisin, Y.; Josens, G. 2021. Phylogeny and revision of the “Cubitermes complex” termites (Termitidae: Cubitermitinae). Systematic Entomology 46(1): 224–238. DOI: 10.1111/syen.12458",
-  "id": "S0073",
-  "locator": "接受稿 p. 15–16，行 350–353，「Diagnosis」（正式版页码不同）；接受稿 p. 16，行 357–358，「Etymology」（正式版页码不同）；接受稿 p. 16，行 360–362，「Comments」（正式版页码不同）"
+  "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "pp. 101–102"
  },
  "status": "ok",
  "zh": "居间多铲白蚁"

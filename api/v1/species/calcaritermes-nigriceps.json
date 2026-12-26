@@ -28,62 +28,66 @@
  "isTypeSpecies": false,
  "latin": "Calcaritermes nigriceps",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
-    "antennae": [
-     "触角 13–14 节；"
+    "color": [
+     "头部深褐色，宽卵形而厚，具多数刚毛；",
+     "触角黄褐色，13 节。",
+     "前胸背板深褐色，与头等宽。",
+     "翅暗色，翅膜密布褐色斑点，前缘具纤毛而内缘无。"
     ],
     "eyes": [
-     "眼小，径 0.29–0.34 mm，多数种单眼接触复眼；"
+     "复眼较大，距头下缘 0.17 mm；",
+     "单眼近复眼。"
     ],
-    "legs": [
-     "爪间突存在。"
-    ],
-    "mandibles": [
-     "左上颚第一、二缘齿后缘与第三缘齿前缘等长，多数种两者间缺刻消失，形成凹的切缘；",
-     "右上颚第二缘齿后缘略长于臼板；"
-    ],
-    "pronotum": [
-     "前胸背板略窄于头；"
+    "measurements": [
+     "复眼较大，距头下缘 0.17 mm；",
+     "含翅长 6.82–8.00 mm，不含翅长 4.35–5.20 mm，头长 1.10–1.16 mm，头宽 0.94–1.01 mm，前翅长 5.18–5.30 mm。"
     ],
     "wings": [
-     "翅脉似 Glyptotermes；"
+     "翅暗色，翅膜密布褐色斑点，前缘具纤毛而内缘无。"
     ]
    },
    "soldier": {
     "antennae": [
-     "部分种颏下侧在颚基与触角窝下方之间形成角状突；",
-     "触角 10–12 节，第三节短而不特化；"
+     "触角 11 节，第 3 节极短，第 2 节远长于第 4 节。"
     ],
     "color": [
-     "头深色、厚、半圆柱形，明显双叶，叶间呈 V 形或 U 形凹；",
-     "眼明显或不清楚、无色；"
+     "头部全黑，或后部黄褐色而前部黑色；",
+     "上颚黑色、短而具强齿。",
+     "前胸背板黄褐色，具多数刚毛，前缘深凹，后缘宽凹刻。"
     ],
     "head": [
-     "头深色、厚、半圆柱形，明显双叶，叶间呈 V 形或 U 形凹；"
+     "上唇近与头部同色；"
+    ],
+    "labrum": [
+     "上唇近与头部同色；"
     ],
     "legs": [
-     "前足胫节近端外侧有一粗大距刺，远大于其余两个端距。"
+     "足短，前足胫节 3 枚端刺中 1 枚显著大于其余 2 枚；"
     ],
     "mandibles": [
-     "上颚通常短宽，具或不具基瘤；"
+     "上颚黑色、短而具强齿。"
     ],
-    "pronotum": [
-     "前胸背板窄于、等于或宽于头，前缘浅角状或明显凹；"
+    "measurements": [
+     "体长 3.80–4.40 mm，头长 1.60–1.93 mm，头宽 1.15–1.24 mm，左上颚长 0.61 mm，后足胫节长 0.64–0.67 mm。"
+    ],
+    "pilosity": [
+     "头短，侧缘直且近平行，具少数刚毛，无明显刻纹；"
     ]
    }
   },
   "diagnosis": [
-   "有翅成虫与 Glyptotermes 相似；",
-   "兵蚁可据前足胫节端部外侧一根粗大距刺区别于其他属，该刺远大于其余两个端距。"
+   "兵蚁额沟浅而无刻纹，额叶光滑，两叶夹角呈钝角约 145°，据此可与佛罗里达大学馆藏的其他距白蚁属物种区分。",
+   "Scheffrahn (2011) 确认 Calcaritermes recessifrons 为本种次异名。"
   ],
   "genus": "calcaritermes",
   "latin": "Calcaritermes nigriceps",
   "source": {
-   "citation": "Krishna K. 1961. A generic revision and phylogenetic study of the family Kalotermitidae (Isoptera). Bulletin of the American Museum of Natural History 122: 303–408.",
-   "id": "S0021",
-   "locator": "p. 349"
+   "citation": "Emerson A.E. 1925. The termites of Kartabo, Bartica District, British Guiana. Zoologica 6(4): 291-459.",
+   "id": "S0749",
+   "locator": "pp. 338-339"
   },
   "status": "ok",
   "zh": "黑头距白蚁"

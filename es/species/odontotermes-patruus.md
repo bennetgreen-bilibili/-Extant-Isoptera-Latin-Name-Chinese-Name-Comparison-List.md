@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Katanga: Mufungwa; Katanga: Sa
 distribution_zh: "中非刚果民主共和国、肯尼亚、卢旺达、乌干达"
 distribution_en: "Central Africa, Democratic Republic of the Congo, Kenya, Rwanda, Uganda"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

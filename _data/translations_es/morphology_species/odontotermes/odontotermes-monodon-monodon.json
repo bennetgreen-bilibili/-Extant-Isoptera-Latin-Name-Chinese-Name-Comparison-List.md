@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de la redescripción de Sjöstedt (1900) de los especímenes tipo de Gerstäcker y las notas complementarias de Wasmann (1911); alado desconocido.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Soldado mayor: cabeza amarillo rojiza (a veces más oscura), rectangular-ovalada, casi sin estrechamiento hacia delante, dorso suavemente convexo, liso y brillante; parte anterior de la frente ligeramente aplanada, con 1 cresta longitudinal elevada y romamente redondeada, y 1 depresión punteada conspicua a cada lado entre la cresta y el alvéolo antenal; mandíbulas de aproximadamente la mitad de la longitud cefálica, robustas, incurvadas en el ápice, ligeramente curvadas hacia arriba en vista lateral, con 1 diente pequeño pero conspicuo aproximadamente en el punto medio del borde interno de cada mandíbula; labro linguiforme, con pocas setas; antenas de 17 artejos, artejo basal el más grande, junto con el artejo 2 más pequeño ambos cilíndricos, artejo 3 más corto que los artejos adyacentes, artejos medios ligeramente mayores; pronoto bastante grande, ligeramente más estrecho que la cabeza; cuerpo blanco amarillento, con pilosidad rojiza, patas amarillo pálidas; longitud del cuerpo 10–11 mm. Soldado menor similar al soldado menor de Odontotermes badius."
+    },
+    {
+      "label": "Obrero",
+      "text": "Obrera mayor: cuerpo blanco, cabeza amarillo rojizo pálida; antenas de 18 artejos, artejo 4 notablemente más corto que los artejos adyacentes; longitud del cuerpo 4 mm. Obrera menor: cabeza más pequeña, antenas de 17 artejos (16 artejos en individuos jóvenes, donde los artejos 3 y 4 aún no están completamente separados)."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "El soldado mayor presenta una cresta longitudinal conspicua en la frente, antenas de 17 artejos y la obrera mayor antenas de 18 artejos (diferenciándose de O. monodon lujanus, cuyo soldado mayor tiene antenas de 18 artejos y la obrera de 19 artejos)."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "En Quilimane, Mozambique, se halló en un nido laxo e irregular de grandes cámaras bajo un montón de escombros; en Sankuru, República Democrática del Congo, también se encontró en galerías de barro bajo la corteza."
+    }
+  ]
+}

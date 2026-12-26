@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Parc National de l’ Upemba: 
 distribution_zh: "刚果民主共和国、马拉维、坦桑尼亚、赞比亚"
 distribution_en: "Democratic Republic of the Congo, Malawi, Tanzania, Zambia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

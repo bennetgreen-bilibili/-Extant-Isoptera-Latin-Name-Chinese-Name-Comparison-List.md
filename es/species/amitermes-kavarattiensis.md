@@ -26,6 +26,7 @@ type_locality: "India: Lakshadweep: Kavaratti island [ 10.5544N 72.6325E ]"
 distribution_zh: "印度"
 distribution_en: "India"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

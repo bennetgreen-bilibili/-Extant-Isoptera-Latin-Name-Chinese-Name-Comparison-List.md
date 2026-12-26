@@ -1,14 +1,43 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
+   "antennae": [
+    "触角 15 节、被毛，基节最大，第 3 节明显最短，末 3 节延长，端节圆锥形。"
+   ],
+   "color": [
+    "唇基具 2 个明显的淡白色叶；",
+    "上颚褐色、基部黄色，镰刀状、明显弯曲而细长、端尖锐，长约为头长的 3/5，左右上颚内缘约中点处各具 1 枚向下的尖齿。",
+    "中后胸背板及足淡黄色；"
+   ],
+   "eyes": [
+    "头壳铬黄色，近长方形，后缘有时均匀圆弧形，两侧向额区微收敛，表面疏被毛，无复眼与单眼；"
+   ],
+   "fontanelle": [
+    "囟位于额突正下方。"
+   ],
    "head": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "前胸背板鞍形、淡赭色，宽大于头宽之半；"
+   ],
+   "labrum": [
+    "上唇短而宽、舌形。"
+   ],
+   "legs": [
+    "胫节端距式 3:2:2。"
    ],
    "mandibles": [
-    "上颚弯曲、通常短于头长；",
-    "上颚基部起于头部前侧角附近、内缘光滑。"
+    "上颚褐色、基部黄色，镰刀状、明显弯曲而细长、端尖锐，长约为头长的 3/5，左右上颚内缘约中点处各具 1 枚向下的尖齿。",
+    "量度（mm）：头连上颚长 2.30–2.60（均值 2.48），头至上颚侧基长 1.50–1.75（均值 1.61），头宽 1.45–1.55（均值 1.50），左上颚长 0.80–1.00（均值 0.88），后颏长 0.85–1.10（均值 0.98）。"
+   ],
+   "measurements": [
+    "量度（mm）：头连上颚长 2.30–2.60（均值 2.48），头至上颚侧基长 1.50–1.75（均值 1.61），头宽 1.45–1.55（均值 1.50），左上颚长 0.80–1.00（均值 0.88），后颏长 0.85–1.10（均值 0.98）。"
+   ],
+   "pilosity": [
+    "触角 15 节、被毛，基节最大，第 3 节明显最短，末 3 节延长，端节圆锥形。",
+    "体密被毛，腹部透明可见肠内容物；"
+   ],
+   "pronotum": [
+    "前胸背板鞍形、淡赭色，宽大于头宽之半；"
    ]
   }
  },
@@ -16,9 +45,9 @@
  "genus": "amitermes",
  "latin": "Amitermes corpulentus",
  "source": {
-  "citation": "De Luna, M., Scheffrahn, R. H., García-Barrios, R. & Cuéllar-Rodríguez, C. 2023. Termites (Blattodea: Isoptera) of Canada, continental USA, and Mexico: an identification key to families and genera, checklist of species, and new records for Mexico. Acta Zoológica Mexicana (nueva serie) 39: 1–30. doi:10.21829/azm.2023.3912484",
-  "id": "S0101",
-  "locator": "couplets 23 & 25, pp. 10–11"
+  "citation": "Al-Alawy S. A., Abdul-Rassoul M. S. & Al-Azawi A. F. 1990. Description of new species of termites (Insecta, Isoptera) from Iraq. Bulletin of the Iraq Natural History Museum 8(3): 25–33.",
+  "id": "S2188",
+  "locator": "pp. 25–33"
  },
  "status": "ok",
  "zh": "肥胖弓白蚁"

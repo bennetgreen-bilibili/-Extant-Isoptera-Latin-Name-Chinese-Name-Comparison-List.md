@@ -1,10 +1,18 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {}
+ },
+ "diagnosis": [
+  "加那利群岛特有干木白蚁复合群，线粒体基因分析揭示两个深度分化的隐存支系（Clade A 与 Clade B），但两者在兵蚁与有翅成虫的外部形态及形态测量上均无显著可分差异。"
+ ],
  "genus": "kalotermes",
  "latin": "Kalotermes dispar",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Hernández-Teixidor D., Pérez-Delgado A.J., Suárez D., Reyes-López J. 2024. Molecular analyses of the Kalotermes dispar-complex (Blattodea: Kalotermitidae) from the Canary Islands reveal cryptic intraspecific divergence and a connection to a lone Nearctic congener. Journal of Insect Science 24(4): 6.",
+  "id": "S2176",
+  "locator": "PMC11237993 (Results & Discussion)"
+ },
+ "status": "ok",
  "zh": "不同木白蚁"
 }

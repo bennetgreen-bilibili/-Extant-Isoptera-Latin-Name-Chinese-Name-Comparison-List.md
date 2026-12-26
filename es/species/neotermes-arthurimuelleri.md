@@ -23,6 +23,7 @@ type_locality: "Brasil: Rio de Janeiro: Rio de Janeiro (Corcovado) [ 22.9523S 43
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

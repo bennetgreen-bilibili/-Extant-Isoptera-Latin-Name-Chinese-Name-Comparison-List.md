@@ -1,41 +1,57 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "soldier": {
    "antennae": [
-    "触角 14 节。"
+    "触角 15 节，第 2 节较第 3 节长约 1/2，第 3 节较第 4 节长约 1/2，第 5 节近等长于第 3 节。"
    ],
    "color": [
-    "头背面观近方形、黄橙色；"
+    "体乳白色，头赭黄色、前部赭锈色，上颚除基部外黑色。"
+   ],
+   "fontanelle": [
+    "头长略大于宽、较高，后部宽圆，前部垂直截平，额前中央在囟上方形成窄而短、向上翘的近圆锥形突起。"
    ],
    "head": [
-    "头背面观近方形、黄橙色；",
-    "上颚长于头长；"
+    "头长略大于宽、较高，后部宽圆，前部垂直截平，额前中央在囟上方形成窄而短、向上翘的近圆锥形突起。"
    ],
    "labrum": [
-    "上唇顶端平直且宽于基部；"
+    "上唇前部较宽，前缘宽而深凹，前角细长而尖锐。"
    ],
    "mandibles": [
-    "上颚长于头长；"
+    "上颚渐细、略长于头壳，具小亚基齿，端部略弯尖锐，左上颚具 1 枚基齿。"
    ],
    "measurements": [
-    "多哥未定种标本量度（mm）：头长 1.16–1.2（1.18 ± 0.028），头宽 0.986–1.02（1.003 ± 0.024），左上颚长 1.21–1.28（1.245 ± 0.045），前胸背板宽 0.54–0.6（0.57 ± 0.04），后颏宽 0.301–0.32（0.31 ± 0.013），后足胫节长 0.772–0.793（0.782 ± 0.014）。"
+    "量度：头长 1.32 mm，头宽 1.13 mm，上颚长 1.40 mm，触角长 1.82 mm，后足胫节长 0.70 mm。"
+   ],
+   "postmentum": [
+    "后颏腹面无突起。"
+   ],
+   "pronotum": [
+    "前胸背板前叶前缘中央微凹。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 2 节长近为第 3 节的 2 倍，第 3 节略长于第 4 节，第 5 节明显长于第 4 节。"
+   ],
+   "color": [
+    "体草黄色，头乳白色，腹部因食物呈灰色。"
+   ],
+   "measurements": [
+    "量度：体长 4 mm，头长 0.74 mm，头宽 0.88 mm，触角长 1.30 mm，后足胫节长 0.72 mm。"
    ]
   }
  },
  "diagnosis": [
-  "兵蚁头背面观近方形、黄橙色；",
-  "上唇顶端平直且宽于基部；",
-  "上颚长于头长；",
-  "触角 14 节。",
-  "上述特征仅据多哥的未定种标本，非完整属征。"
+  "最初以 Procubitermes acutifrons 描述。",
+  "兵蚁额前部中央在囟上方强烈向前上方延伸成窄、短、近圆锥形的突起，结合上唇与后颏形态易与近缘种区分。"
  ],
  "genus": "unguitermes",
  "latin": "Unguitermes acutifrons",
  "source": {
-  "citation": "Effowe, T. Q.; Kasseney, B. D.; Ndiaye, A. B.; Glitho, A. I. 2022. Record of New Termite (Blattodea, Termitidae) Species in Togo West Africa. Insects 13(9): 841. https://doi.org/10.3390/insects13090841",
-  "id": "S0845",
-  "locator": "p. 8, §3.4, Table 7"
+  "citation": "Silvestri F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+  "id": "S0534",
+  "locator": "pp. 115–117"
  },
  "status": "ok",
  "zh": "尖额爪白蚁"

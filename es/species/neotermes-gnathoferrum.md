@@ -23,6 +23,7 @@ type_locality: "Fiji: Colo-i-Suva, near Suva"
 distribution_zh: "斐济"
 distribution_en: "Fiji"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

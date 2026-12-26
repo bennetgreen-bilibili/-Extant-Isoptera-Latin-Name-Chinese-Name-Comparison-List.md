@@ -1,26 +1,16 @@
 {
- "basis": "genus",
- "castes": {
-  "soldier": {
-   "fontanelle": [
-    "囟横宽，囟腺大；"
-   ],
-   "pilosity": [
-    "头被毛稀疏，额面缓倾。"
-   ]
-  }
- },
+ "basis": "species",
+ "castes": {},
  "diagnosis": [
-  "以“囟横宽、囟腺大”与囟小而圆的 Pericapritermes、Oriencapritermes、Syncapritermes 分开（第 11 对）；",
-  "头被毛稀疏、额面缓倾（上位特征）。"
+  "分布于印度喀拉拉邦西高止山脉高海拔山区，与迪内尚克里希纳扭白蚁（K. dineshan）一并发表，原始文献提供了包括兵蚁上唇侧突变异评述在内的本属 4 种二歧检索表。"
  ],
  "genus": "krishnacapritermes",
  "latin": "Krishnacapritermes manikandan",
  "source": {
-  "citation": "Amina P. P.; Poovoli A.; Rajmohana K.; Dinesh K. P.; Asha G. 2022. Integrative taxonomic studies on Rinacapritermes Amina & Rajmohana, n. gen. (Blattodea: Isoptera: Termitidae) with two new species from India. Zoosystema 44 (3): 109-124. https://doi.org/10.5252/zoosystema2022v44a3",
-  "id": "S0029",
-  "locator": "Key to the soldiers of genera under Pericapritermes-group found in the Oriental region, couplet 11 (Krishnacapritermes 分支)；Key to the soldiers of genera under Pericapritermes-group found in the Oriental region, couplet 9（本属落在该分支）"
+  "citation": "Amina P. et al. 2020. Oriental Insects 54(4): 496–513.",
+  "id": "S0323",
+  "locator": "Abstract"
  },
- "status": "ok",
+ "status": "no_source",
  "zh": "马尼坎丹克里希纳扭白蚁"
 }

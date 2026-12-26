@@ -1,10 +1,75 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "蚁后体红栗色，头淡栗色，唇基黄锈色，腹板红褐色且第 1–5 腹板中央大部淡赭黄色。"
+   ],
+   "eyes": [
+    "头具大型近椭圆形淡色囟窗，唇基微隆，复眼大而显著突出，单眼与复眼间距小于单眼纵径，触角第 2 节长度几为第 3 节的 2 倍，第 4 节略长于第 3 节。"
+   ],
+   "measurements": [
+    "量度（mm，蚁后）：体长 27，腹宽 5，头长 0.92，头宽 0.84，复眼纵径 0.33，后足胫节长 1.15。"
+   ],
+   "pronotum": [
+    "前胸背板后缘微凹；"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 2 节长于第 3 节，第 3 节长于第 4 节，第 5 节与第 3 节近等长；",
+    "小兵蚁：头较小，触角 14 节，第 2 节略长于第 3 节，第 3 节与第 5 节约为第 4 节的 2 倍；"
+   ],
+   "color": [
+    "大兵蚁：体淡赭黄色，头赭黄色，上颚黑色。"
+   ],
+   "fontanelle": [
+    "头长约为宽的 2 倍，两侧平行、后角圆、背面微凸，囟点状；"
+   ],
+   "head": [
+    "头长约为宽的 2 倍，两侧平行、后角圆、背面微凸，囟点状；",
+    "小兵蚁：头较小，触角 14 节，第 2 节略长于第 3 节，第 3 节与第 5 节约为第 4 节的 2 倍；"
+   ],
+   "legs": [
+    "中足胫节具粗壮外端刺。"
+   ],
+   "measurements": [
+    "量度（mm，大兵蚁）：体长 5.2，去上颚头长 2.44，头宽 1.17，左上颚长 1.54，触角长 2.10。",
+    "体长 4.6，去上颚头长 1.88，头宽 0.97，左上颚长 1.35，触角长 1.82，后足胫节长 0.84。"
+   ],
+   "pilosity": [
+    "前胸背板前叶缘宽圆且具 6 根长刚毛；"
+   ],
+   "pronotum": [
+    "前胸背板前叶缘宽圆且具 6 根长刚毛；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "唇基略隆，触角 14 节，第 2 节长于第 3 节、第 3 节长于第 4 节、第 5 节与第 3 节近等长；"
+   ],
+   "color": [
+    "体乳白色，头淡赭黄色，腹部因肠内食料呈灰色；"
+   ],
+   "measurements": [
+    "量度（mm）：体长 4.0，头长 0.78，头宽 0.85，触角长 1.30，后足胫节长 0.70。"
+   ],
+   "pronotum": [
+    "前胸背板前叶中缘不凹。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与急迫近扭白蚁（Pericapritermes urgens）相比，至少以有翅成虫（蚁后）体型更小（头长 0.92 mm、头宽 0.84 mm，后者头长 1.04 mm、头宽 0.91 mm）相区分；",
+  "兵蚁具大兵蚁与小兵蚁两型，触角均为 14 节。"
+ ],
  "genus": "pericapritermes",
  "latin": "Pericapritermes appellans",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici, 9: 1–146.",
+  "id": "S0534",
+  "locator": "pp. 139–141 (Fig. LXXXIII)"
+ },
+ "status": "ok",
  "zh": "定名近扭白蚁"
 }

@@ -1,10 +1,52 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "单眼小而暗褐色、显著突出；",
+    "复眼黑色近圆形，小于同属近缘种。",
+    "翅鳞深栗褐色（深于所比较的其他新白蚁种）；",
+    "前翅较狭（宽约 1.87 mm），翅膜栗褐色、基缝暗色；"
+   ],
+   "eyes": [
+    "复眼黑色近圆形，小于同属近缘种。"
+   ],
+   "wings": [
+    "径脉约达翅长之半，径分脉直达翅端并具 5–6 条上支，肘脉分支较少（前翅 12–14 下支，后翅 11–14 下支）。"
+   ]
+  },
+  "soldier": {
+   "color": [
+    "头壳橙褐至褐色，体乳白色，前胸背板周缘黄橙褐色；",
+    "上颚暗褐至近黑、粗壮，齿刻较深，最基部 2 齿不外突。"
+   ],
+   "head": [
+    "头壳较宽（头宽/长指数 0.96，头高/长指数 0.70），具明显暗色额斑与显著蜕裂线（前缘黄白色）。"
+   ],
+   "legs": [
+    "足胫节距式 3:3:3，具爪间垫。"
+   ],
+   "mandibles": [
+    "上颚暗褐至近黑、粗壮，齿刻较深，最基部 2 齿不外突。"
+   ],
+   "measurements": [
+    "模式兵蚁量度：头长至上颚侧基 3.35 mm，头宽 3.22 mm，头高 2.35 mm，左上颚长 2.01 mm，后颏长 2.75 mm、最大宽 0.938 mm、最小宽 0.335 mm，前胸背板长 1.61 mm、最大宽 2.61 mm，后足胫节长 1.809 mm。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "斐济特有种，危害桃花心木（Swietenia mahagoni）及本土乔木。",
+  "有翅成虫单眼小而暗褐、显著突出，黑色近圆形复眼小于同属对比种，翅鳞呈深栗褐色。",
+  "兵蚁头壳较宽、卵形程度低于 N. sjoestedti 与 N. sanctaecrucis（头宽/长指数约 0.95–0.96），具明显暗色额斑与前缘黄白的蜕裂线；",
+  "上颚粗壮、齿刻深于 N. connexus 与 N. rainbowi，最基部 2 齿不向外突出。"
+ ],
  "genus": "neotermes",
  "latin": "Neotermes gnathoferrum",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Ware, J. L., Lal, S. & Grimaldi, D. A. 2010. Neotermes gnathoferrum (Isoptera: Kalotermitidae), a new species from Fiji that infests mahogany. Entomologica Americana 116(1/2): 64–72.",
+  "id": "S2151",
+  "locator": "pp. 65–71"
+ },
+ "status": "ok",
  "zh": "铁颚新白蚁"
 }

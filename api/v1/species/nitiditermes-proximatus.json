@@ -32,44 +32,80 @@
  "isTypeSpecies": false,
  "latin": "Nitiditermes proximatus",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
    "alate": {
+    "antennae": [
+     "触角第 2 节等于近等长的第 3、4 节之和，第 5 节近第 4 节 2 倍长。"
+    ],
+    "color": [
+     "体黄栗色，唇基浅红褐色，第 1–5 腹板中央宽带及第 6 腹板前部淡黄白色。"
+    ],
     "eyes": [
-     "头顶在单眼之间平缓均匀地凸起；",
-     "复眼较平、中等大小，距头下缘略小于其直径的三分之一。"
+     "额窗长卵形且色较周围淡，复眼极突出，单眼距复眼略小于其纵径，唇基微凸；"
     ],
-    "fontanelle": [
-     "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-     "囟孔长形，位于头面短窄的凹窝内；"
+    "measurements": [
+     "蚁后体长 20 mm，腹宽 4 mm，头长 1.10 mm，头宽 1.04 mm，复眼纵径 0.56 mm，后足胫节长 1.62 mm；",
+     "蚁王体长 7 mm。"
     ],
-    "head": [
-     "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-     "头顶在单眼之间平缓均匀地凸起；"
+    "pronotum": [
+     "前胸背板后缘略凹，中、后胸背板向后渐狭、后缘深而较窄切入、后角圆钝。"
     ]
    },
    "soldier": {
-    "fontanelle": [
-     "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+    "antennae": [
+     "触角 15 节，第 3、4 节近等长；"
+    ],
+    "color": [
+     "体乳黄白色，头赭锈色，上颚近黑色，腹具灰斑。"
+    ],
+    "head": [
+     "上颚略长于头宽，渐细，端部略弯、端尖；"
+    ],
+    "labrum": [
+     "上唇短、向前渐宽、前缘宽而较深凹、前角狭尖；"
     ],
     "mandibles": [
-     "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+     "上颚略长于头宽，渐细，端部略弯、端尖；"
+    ],
+    "measurements": [
+     "体长 7.5 mm，头长 2.25 mm，头宽 1.69 mm，上颚长 1.82 mm，触角长 2.47 mm，后足胫节长 1.36 mm。"
+    ],
+    "pronotum": [
+     "前胸背板前叶中央较深凹；"
     ]
    },
    "worker": {
-    "mandibles": [
-     "上颚与 Cubitermes、Procubitermes、Noditermes、Lepidotermes、Mucrotermes 相似；",
-     "左上颚端部到第一缘齿末端的距离大于第一缘齿末端到第三缘齿末端的距离。"
+    "antennae": [
+     "触角 14 节，第 2 节近等于第 3 节，第 3 节具隐约基部分节，第 4 节略短于第 3 节；"
+    ],
+    "color": [
+     "体草黄色，头乳黄白色，腹鼠灰色。",
+     "工蚁肠瓣 PC3 与 PC4 下游端各具 1 枚黄至褐色不对称硬化铲状突（占主垫全长 15%–33%，圆弧侧具少量短弯刚毛，近直侧具密集短齿状刺，原位两铲状突齿面相对伸出瓣外）；"
+    ],
+    "head": [
+     "头近圆形，唇基强隆；"
+    ],
+    "pilosity": [
+     "工蚁肠瓣 PC3 与 PC4 下游端各具 1 枚黄至褐色不对称硬化铲状突（占主垫全长 15%–33%，圆弧侧具少量短弯刚毛，近直侧具密集短齿状刺，原位两铲状突齿面相对伸出瓣外）；"
+    ],
+    "pronotum": [
+     "前胸背板前叶圆钝无缺刻。"
     ]
    }
   },
-  "diagnosis": [],
+  "diagnosis": [
+   "兵蚁触角 15 节（第 3、4 节近等长），上唇短、向前渐宽、前缘宽而较深凹、前角尖狭，前胸背板前叶中央较深凹；",
+   "工蚁肠瓣具 2 枚相对的颚状硬化铲状突。",
+   "在 Josens & Deligne (2019) 对原 Cubitermes 属的肠瓣形态分组中，本种归入 sankurensis 肠瓣型组（现隶属于净白蚁属 Nitiditermes）。",
+   "该组以工蚁与兵蚁肠瓣具 2 枚颚状硬化铲状突（通常位于 PC3 与 PC4 下游端）及工蚁细长的次垫为显著鉴别特征，多为小型至中型种类。"
+  ],
   "genus": "nitiditermes",
   "latin": "Nitiditermes proximatus",
   "source": {
-   "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
-   "id": "S0100",
-   "locator": "pp. 3–4（Nitiditermes 有翅成虫）"
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici 9: 1–146.",
+   "id": "S0534",
+   "locator": "pp. 98–99, Fig. LVII"
   },
   "status": "ok",
   "zh": "近净白蚁"

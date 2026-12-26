@@ -1,10 +1,46 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "背面黑色或褐黑色，腹板略浅于背板，前部腹板中央无白斑；",
+    "足深黄褐色。",
+    "后唇基较小、微膨，与额同色，中线具细沟；",
+    "触角19节，深褐色具淡色节环；",
+    "翅不透明，强烈暗褐色烟熏；"
+   ],
+   "eyes": [
+    "复眼不大、近圆形；",
+    "单眼宽卵形，距复眼略大于其直径（约大十分之一）。"
+   ],
+   "fontanelle": [
+    "头卵形、向前收狭，长较连眼宽多约四分之一（连眼宽2.95 mm），无隆起的囟点；"
+   ],
+   "head": [
+    "头卵形、向前收狭，长较连眼宽多约四分之一（连眼宽2.95 mm），无隆起的囟点；",
+    "前胸背板狭半圆形，宽略小于连眼头宽（15:17），前缘微弯、中部明显凹切，后缘略平且微凹；"
+   ],
+   "measurements": [
+    "翅展65 mm，连翅体长33 mm，前翅长30 mm、宽7 mm，去翅体长11 mm。"
+   ],
+   "pronotum": [
+    "前胸背板狭半圆形，宽略小于连眼头宽（15:17），前缘微弯、中部明显凹切，后缘略平且微凹；"
+   ],
+   "wings": [
+    "前翅中脉与亚中脉于翅基部合并，共柄具2–4分支。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "有翅成虫最接近 O. angustatus，但后唇基非黄色而与头同为近黑色，头显著更大（连眼宽2.95 mm），单眼距复眼略近，且前部腹板中央无白斑。"
+ ],
  "genus": "odontotermes",
  "latin": "Odontotermes bottegoanus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1912. Neue Termiten aus Tripolis, Ober-Ägypten, Abessinien, Erithrea, dem Galla- und Somalilande. Arkiv för Zoologi 7(27): 1–17.",
+  "id": "S0540",
+  "locator": "pp. 6–7"
+ },
+ "status": "ok",
  "zh": "博泰戈土白蚁"
 }

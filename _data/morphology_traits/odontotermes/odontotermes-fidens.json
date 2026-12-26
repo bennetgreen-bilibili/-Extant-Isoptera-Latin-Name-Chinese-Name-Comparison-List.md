@@ -1,10 +1,43 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "head": [
+    "小兵蚁甚似 O. monodon 的大兵蚁，但头略小、更呈圆角方形且相对略长，向前几不收狭；",
+    "后颏及前胸背板亦随头形相对较窄。"
+   ],
+   "measurements": [
+    "小兵蚁体长12 mm，头连上颚长5.3 mm，头宽2.8 mm。"
+   ],
+   "postmentum": [
+    "后颏及前胸背板亦随头形相对较窄。"
+   ]
+  },
+  "worker": {
+   "color": [
+    "小工蚁整体较小，头浅单色淡褐黄色、卵形，近上颚处仅微收狭，后方具一环形凹陷；",
+    "触角淡黄色、18节，基节等于第2–4节之和，第2节等于第3、4节之和，第4节最小，第5节较邻节略粗，向外各节渐大；"
+   ],
+   "mandibles": [
+    "上颚前两齿等大、粗壮且略下弯；"
+   ],
+   "measurements": [
+    "大工蚁触角向外渐呈褐色，头宽可达2 mm。",
+    "体长6 mm，头宽1.6 mm（形态最接近 O. monodon 大工蚁）。"
+   ],
+   "pronotum": [
+    "前胸背板前叶向上圆三角形收狭，中部明显凹切；"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes fidens",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1905. Über eine Termitensammlung aus Kongo und anderen Teilen von Afrika. Arkiv för Zoologi 2(16): 1–20.",
+  "id": "S2113",
+  "locator": "pp. 8–9"
+ },
+ "status": "ok",
  "zh": "纤齿土白蚁"
 }

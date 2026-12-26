@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après le récit de Wasmann (1911) sur des spécimens de la localité type de Morumballe, au Mozambique.",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Soldat majeur : longueur du corps 9 mm, longueur de la tête avec mandibules 5.5 mm ; antennes de 18 articles ; possède la même crête longitudinale frontale que la sous-espèce nominative et est également dépourvu de taches oculaires pigmentées. Soldat mineur identique à la sous-espèce nominative."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Longueur du corps 5 mm, antennes de 19 articles ; autres caractères identiques à la sous-espèce nominative."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Se distingue de la sous-espèce nominative (soldat majeur à antennes de 17 articles, ouvrière majeure à antennes de 18 articles) par des antennes de 18 articles chez le soldat majeur et de 19 articles chez l'ouvrière."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Récoltée à Morumballe, bassin du Zambèze, à 1900 m d'altitude. Deux colonies ont été observées : l'une nichait sous un morceau de bois (à proximité de la fourmi Strumigenys lujae) ; l'autre construisait des galeries à travers un sol en briques pour envahir des nattes à l'intérieur et se nourrir, émettant occasionnellement un bruit de tapotement caractéristique lors de son activité ; le staphylin termitophile Paederus termitophilus vivait dans le nid."
+    }
+  ]
+}

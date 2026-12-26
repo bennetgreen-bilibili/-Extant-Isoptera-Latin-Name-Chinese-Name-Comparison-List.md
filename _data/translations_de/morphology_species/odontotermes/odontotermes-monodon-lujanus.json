@@ -1,0 +1,21 @@
+{
+  "note": "Nach der Beschreibung von Wasmann (1911) anhand von Exemplaren aus dem Typusgebiet Morumballe in Mosambik zusammengestellt.",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Großer Soldat: Körperlänge 9 mm, Kopflänge mit Mandibeln 5.5 mm; Antennen 18-gliedrig; mit demselben Stirnlängskiel wie die Nominatunterart und ebenfalls ohne pigmentierte Augenpunkte. Kleiner Soldat wie bei der Nominatunterart."
+    },
+    {
+      "label": "Arbeiter",
+      "text": "Körperlänge 5 mm, Antennen 19-gliedrig, übrige Merkmale wie bei der Nominatunterart."
+    },
+    {
+      "label": "Diagnostische Merkmale",
+      "text": "Unterscheidet sich von der Nominatunterart (großer Soldat mit 17-gliedrigen, großer Arbeiter mit 18-gliedrigen Antennen) durch die 18-gliedrigen Antennen des großen Soldaten und die 19-gliedrigen Antennen des Arbeiters."
+    },
+    {
+      "label": "Biologie und Nestbau",
+      "text": "Gesammelt in Morumballe im Sambesi-Gebiet in 1900 m Höhe. Zwei Kolonien wurden beobachtet: die eine nistete unter einem Holzblock (daneben lebte die Ameise Strumigenys lujae); die andere baute Gänge durch Mauerwerk und drang in ein Gebäude ein, um Grasmatten zu befressen, wobei sie zeitweise charakteristische Klopfgeräusche erzeugte; im Nest lebte der termitophile Kurzflügler Paederus termitophilus."
+    }
+  ]
+}

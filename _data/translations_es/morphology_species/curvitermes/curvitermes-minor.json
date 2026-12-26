@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de Silvestri (1903) y Fontes (1985); Curvitermes planioculus Mathews, 1977 es un sinónimo más moderno de esta especie.",
+  "sections": [
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "El diente del margen interno de la mandíbula del soldado apunta hacia atrás; longitud cefálica hasta la punta del naso 1.05–1.22 mm (menor que los 1.40–1.54 mm de C. odontognathus); mandíbulas más largas que la mitad de la cápsula cefálica y sobrepasando la punta del naso, con el diente marginal situado en la mitad de la hoja mandibular (Fontes 1985)."
+    },
+    {
+      "label": "Soldado",
+      "text": "Cabeza color herrumbre pálido, naso casi negro, resto del cuerpo amarillo paja, abdomen moteado debido al alimento. Mandíbulas en forma de hoz con dientes relativamente delgados; antenas de 14 artejos, el 3.º casi la mitad de largo que el 2.º, el 4.º ligeramente más corto que el 3.º, el 5.º casi igual al 3.º. Medidas (mm, Silvestri 1903): longitud corporal 3.7, longitud mandibular 0.4, longitud cefálica 1.25, anchura cefálica 0.85, longitud del naso 0.55."
+    },
+    {
+      "label": "Obrero",
+      "text": "Amarillo paja, abdomen grisáceo por el contenido intestinal. Antenas de 14 artejos, el 3.º casi la mitad de largo que el 2.º, el 4.º ligeramente más corto que el 3.º (Silvestri 1903)."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Los especímenes tipo (obreros y soldados) fueron recolectados en túneles subterráneos excavados a lo largo de taludes de cárcavas (Silvestri 1903)."
+    }
+  ]
+}

@@ -1,10 +1,28 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "体色中褐至深栗褐色，翅略带淡褐色调。"
+   ]
+  },
+  "soldier": {
+   "head": [
+    "头壳具明显的脊突与皱纹（呈中度截头型），用于遭遇捕食者时堵塞坑道口；"
+   ],
+   "mandibles": [
+    "上颚相对较长而粗壮，具清晰边齿。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "cryptotermes",
  "latin": "Cryptotermes austrinus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Perry D.H., Watson J.A.L., Bunn S.E., Black R. 1985. Guide to the termites (Isoptera) from the extreme south-west of Western Australia. Journal of the Royal Society of Western Australia 67(2): 66–78.",
+  "id": "S2172",
+  "locator": "pp. 70–72"
+ },
+ "status": "ok",
  "zh": "澳大利亚堆砂白蚁"
 }

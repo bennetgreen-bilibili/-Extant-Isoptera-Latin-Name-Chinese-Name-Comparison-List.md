@@ -1,10 +1,14 @@
 {
- "basis": "none",
+ "basis": "species",
  "castes": {},
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes rectanguloides",
- "source": {},
+ "source": {
+  "citation": "Harris W. V. 1951. Further records of East African termites. Proceedings of the Royal Entomological Society of London (B) 20(1–2): 25–28.",
+  "id": "S2125",
+  "locator": "p. 25"
+ },
  "status": "no_source",
  "zh": "似直角土白蚁"
 }

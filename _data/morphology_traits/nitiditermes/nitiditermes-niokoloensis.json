@@ -1,42 +1,35 @@
 {
- "basis": "genus",
+ "basis": "species",
  "castes": {
   "alate": {
-   "eyes": [
-    "头顶在单眼之间平缓均匀地凸起；",
-    "复眼较平、中等大小，距头下缘略小于其直径的三分之一。"
-   ],
-   "fontanelle": [
-    "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-    "囟孔长形，位于头面短窄的凹窝内；"
-   ],
-   "head": [
-    "头宽卵形、平滑而少起伏，囟孔周围有细微刻纹；",
-    "头顶在单眼之间平缓均匀地凸起；"
+   "measurements": [
+    "有翅成虫属组内特征：小型（头长 IHdL 0.97–1.05 mm，头宽 IHdW 1.30–1.48 mm），复眼强烈突出（IEyW 0.14–0.23 mm，IEyW/IHdW 0.095–0.13），眼—单眼最小距离指数低（IEyOcD/IOcD 0.24–0.35），左上颚端—缘齿距离指数小（IMlAmD/IMlmmD 0.91–1.01）。"
    ]
   },
   "soldier": {
-   "fontanelle": [
-    "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
-   ],
-   "mandibles": [
-    "侧面观额部在凹陷的囟孔开口之上呈球状隆起，前部不伸到上颚基部之上。"
+   "measurements": [
+    "兵蚁属组内特征：小型、头短（头长 SHdL 1.57–2.05 mm，SHdL/SHdW 1.09–1.28）；"
    ]
   },
   "worker": {
-   "mandibles": [
-    "上颚与 Cubitermes、Procubitermes、Noditermes、Lepidotermes、Mucrotermes 相似；",
-    "左上颚端部到第一缘齿末端的距离大于第一缘齿末端到第三缘齿末端的距离。"
+   "measurements": [
+    "工蚁属组内特征：小型（头宽 WHdW 0.93–1.17 mm，后足胫节长 WT3L 0.93–1.16 mm）；"
+   ],
+   "pilosity": [
+    "肠瓣基本型、具双侧对称，主垫大致呈三角形（最宽处近上游端，向下游渐收窄），PC1 远长且常宽于其余主垫（WVP1-Pre > 1.30），由上游粗刺区（40%–66%）、中段细刺区（10%–27%，每侧 5–8 根侧支撑刚毛）及下游刚毛区（22%–38%，具 30–50 根刚毛）组成；"
    ]
   }
  },
- "diagnosis": [],
+ "diagnosis": [
+  "在 Josens & Deligne (2019) 对原 Cubitermes 属的肠瓣形态分组中，本种归入 oculatus 肠瓣型组（现隶属于净白蚁属 Nitiditermes）。",
+  "该组为基本型肠瓣（次生缺失铲状突），以极长的第一主垫（PC1）带来显著的双侧对称与高 PC1 优势指数、以及工蚁细长的次垫为鉴别要点，为西非稀树草原的小型种类。"
+ ],
  "genus": "nitiditermes",
  "latin": "Nitiditermes niokoloensis",
  "source": {
-  "citation": "Emerson, A. E. 1960. Six new genera of Termitinae from the Belgian Congo (Isoptera, Termitidae). American Museum Novitates 1988: 1–24.",
-  "id": "S0100",
-  "locator": "pp. 3–4（Nitiditermes 有翅成虫）"
+  "citation": "Josens, G. & Deligne, J. 2019. Species groups in the genus Cubitermes (Isoptera: Termitidae) defined on the basis of enteric valve morphology. European Journal of Taxonomy 515: 1–72.",
+  "id": "S0024",
+  "locator": "pp. 46–47, 63–66"
  },
  "status": "ok",
  "zh": "尼奥科洛净白蚁"

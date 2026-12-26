@@ -23,6 +23,7 @@ type_locality: "Ethiopia: Kottouki Dagaga"
 distribution_zh: "埃塞俄比亚、阿曼、沙特阿拉伯、苏丹、阿联酋、也门"
 distribution_en: "Ethiopia, Oman, Saudi Arabia, Sudan, United Arab Emirates, Yemen"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

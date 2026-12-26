@@ -26,6 +26,7 @@ type_locality: "Iraq: Al Amarah (Amara)"
 distribution_zh: "中东、伊拉克、伊朗、沙特阿拉伯、阿曼、科威特、也门"
 distribution_en: "Middle East, Iraq, Iran, Saudi Arabia, Oman, Kuwait, Yemen"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

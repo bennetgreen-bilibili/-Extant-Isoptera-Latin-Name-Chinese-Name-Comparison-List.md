@@ -26,6 +26,7 @@ type_locality: "Peru: La Libertad: Huaca de la Luna, near Trujillo [ 8.135S 78.9
 distribution_zh: "秘鲁、厄瓜多尔"
 distribution_en: "Peru, Ecuador"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

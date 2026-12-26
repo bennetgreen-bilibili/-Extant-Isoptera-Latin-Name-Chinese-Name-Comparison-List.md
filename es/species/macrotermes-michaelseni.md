@@ -28,6 +28,7 @@ distribution_en: "Old World tropics, East Africa, southern Africa, Angola, Botsw
 synonym_count: 4
 synonyms: "Termes ( Termes ) bellicosus mossambica Hagen, 1858: 118-121; Macrotermes bellicosus limpopoensis Fuller, 1922: 73; Macrotermes bellicosus kunenensis Fuller, 1922: 73; Macrotermes bellicosus tonga Fuller, 1927: 137"
 synonym_localities: "Mozambique: ?; South Africa: Transvaal: Messina; Namibia: Ovamboland: Onganga; South Africa: Natal: Upper Mkuzi Drift below Tshanana Peak"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

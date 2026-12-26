@@ -31,7 +31,26 @@
  },
  "isTypeSpecies": false,
  "latin": "Macrotermes latignathus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "wings": [
+     "雌性有翅成虫第 6、第 7 腹片上具后腹板腺，参与分飞配对期的信息素分泌。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "macrotermes",
+  "latin": "Macrotermes latignathus",
+  "source": {
+   "citation": "莫建初等. 白蚁学 (转引 Peppuy 1999).",
+   "id": "S2162",
+   "locator": "第 5 章, p. 54 (001-200.txt)"
+  },
+  "status": "ok",
+  "zh": "宽颚大白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/macrotermes-latignathus/",
  "rank": "species",
  "subspecies": [],

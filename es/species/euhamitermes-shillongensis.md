@@ -26,6 +26,7 @@ type_locality: "India: Assam: Shillong"
 distribution_zh: "南亚、印度梅加拉亚"
 distribution_en: "South Asia, Meghalaya, India"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -28,6 +28,7 @@ distribution_en: "South America, Brazil, Colombia, French Guiana, Suriname, Peru
 synonym_count: 2
 synonyms: "Cyrilliotermes cashassa Fontes, 1985: 15-16; Cyrilliotermes jaci Fontes, 1985: 14-15"
 synonym_localities: "Suriname: Para: Jodensavanne [5.418N 54.969W]; Suriname: Para: Jodensavanne [5.418N 54.969W]"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

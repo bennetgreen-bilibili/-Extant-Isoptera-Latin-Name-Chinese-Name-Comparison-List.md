@@ -23,6 +23,7 @@ type_locality: "New Caledonia (French): Prony, 100 m, Loyalty Islands: Lifou"
 distribution_zh: "新喀里多尼亚、萨摩亚"
 distribution_en: "New Caledonia, Samoa"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

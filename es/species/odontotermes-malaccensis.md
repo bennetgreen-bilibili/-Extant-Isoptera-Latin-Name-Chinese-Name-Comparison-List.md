@@ -26,6 +26,7 @@ type_locality: "Malaysia: Perak: Maxwell’s Hill (Bukit Larut); Selangor: Gap, 
 distribution_zh: "东南亚马来西亚"
 distribution_en: "Southeast Asia, Malaysia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

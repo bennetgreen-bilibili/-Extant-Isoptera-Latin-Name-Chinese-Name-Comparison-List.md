@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Das & Choudhury (2020).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Distinguished from nominate M. labioangulatus by the soldier mandible length being less than half the head length without mandibles (more than half in the nominate subspecies) and by antennal segment proportions: in soldiers, segment 2 is slightly longer than segment 4, and segment 4 is subequal to or slightly longer than segment 5 (distinctly longer in typical M. labioangulatus); in workers, segment 5 is longer than or subequal to segment 4."
+    },
+    {
+      "label": "Soldier",
+      "text": "Antennae 13-segmented, 2nd segment slightly longer than 4th, 4th subequal to or slightly longer than 5th; mandibles shorter than half head length without mandibles; postmentum club-shaped with slight waist constriction behind middle; pronotum saddle-shaped. Measurements: head length 1.90–2.15 mm, head width 1.10–1.20 mm, mandible length 0.95–1.05 mm, pronotum length 0.55–0.60 mm, pronotum width 0.90–0.95 mm, postmentum length 1.45–1.60 mm, postmentum width 0.45–0.50 mm."
+    },
+    {
+      "label": "Worker",
+      "text": "Antennae 13-segmented, segment 5 longer than or subequal to segment 4; pronotum saddle-shaped with a distinct notch on the anterior margin and weakly emarginate posterior margin."
+    }
+  ]
+}

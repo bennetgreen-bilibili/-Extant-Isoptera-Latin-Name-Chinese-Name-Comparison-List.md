@@ -29,6 +29,7 @@ type_locality: "Guinea Bissau: Bolama"
 synonym_count: 1
 synonyms: "Promirotermes gracilipes minor Sjöstedt, 1926: 244"
 synonym_localities: "Ghana: Accra"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

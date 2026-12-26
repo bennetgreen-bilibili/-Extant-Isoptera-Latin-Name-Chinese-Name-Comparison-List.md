@@ -28,6 +28,7 @@ distribution_en: "South Africa, Namibia, Democratic Republic of the Congo (Kinsh
 synonym_count: 10
 synonyms: "Eutermes (Trinervitermes) auriceps Holmgren, 1913: 338-339; Eutermes (Trinervitermes) trinerviformis Holmgren, 1913: 336-337; Eutermes (Trinervitermes) dubius Holmgren, 1913: 339-340; Eutermes hentschelianus Sjöstedt, 1914: 88-91; Trinervitermes kurumanensis Fuller, 1922: 113; Trinervitermes gemellus thomseni Fuller, 1922: 111; Trinervitermes havilandi Fuller, 1922: 113; Trinervitermes fuscus Fuller, 1922: 113; Eutermes (Trinervitermes) messor Sjöstedt, 1924: 257; Trinervitermes hilli Snyder, 1949: 327"
 synonym_localities: "South Africa: Natal: Lake Sibayi; Natal: Pietermaritzburg, Lake Sibayi; Natal: Pinetown; South Africa: Natal: Pietermaritzburg; Natal: Pinetown; Zululand: Mfolozi Junction; South Africa: Natal: Avoca; Namibia: \"Otjosondyombo am Eiab\" [probably Otjosongombe]; South Africa: Cape Province: Kuruman; South Africa: Somerset West, Pearston; South Africa: Natal: Haviland Rail; South Africa: Transvaal: De Wildt; South Africa: Natal: Haviland Rail; South Africa: Natal: Pinetown"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

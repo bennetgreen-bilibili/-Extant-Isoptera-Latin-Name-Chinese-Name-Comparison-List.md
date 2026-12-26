@@ -1,0 +1,8 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/foraminitermitinae.jpg\" alt=\"Labritermes sp. クチビルシロアリの一種\" loading=\"lazy\">\n  <figcaption><i>Labritermes</i> sp. クチビルシロアリの一種 · 撮影者による著作権放棄（<a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.zh\">CC0 1.0</a>）· <a href=\"https://www.inaturalist.org/photos/461877787\">iNaturalist</a></figcaption>\n</figure>",
+  "paragraphs": [
+    "Foraminitermitinae 亜科は Holmgren により 1912 年に設立され、模式属は Foraminitermes Holmgren, 1912、亜科名は模式属（ラテン語 foramen、その囟構造を指す）から取られた。本目録には 3 属 10 種を収録する。",
+    "分布は旧熱帯区（西アフリカ、中アフリカ〜東アフリカ）と東洋区（マレー半島および東南アジア）にまたがる。食性は食土（腐植質）が主で、地下に生息し、しばしば他のシロアリの古い土塚基部で活動し、極めて稀少である。形態上、兵蟻の頭部はほぼ長方形で背腹にわずかに扁平、額域に 1 個の明瞭でわずかに凹んだ囟を具える。大顎は大顎型で頑丈、緩やかに湾曲し縁歯は明瞭で、弾き顎ではなく咀嚼を行う。職蟻の大顎は食土型で、腸弁は棘状の装飾構造を具え、本亜科の近縁種識別の重要な根拠である。分類・進化上の位置づけは特殊で、一部のトランスクリプトームおよびミトコンドリア系統発生解析はいずれも本亜科を本科の最基部の分化位置の 1 つに置いており(21)、Sphaerotermitinae および培菌性の Macrotermitinae と近縁な早期分枝を構成し、本科の初期進化（特に食性転換と腸内共生微生物叢の起源）を研究する上で重要な狭域遺存系統である。",
+    "本亜科に含まれる 3 属は典型的な旧世界熱帯の不連続分布を示す：Foraminitermes 属と Pseudomicrotermes 属はアフリカ熱帯（旧熱帯区）に分布し、Labritermes 属は東南アジア（東洋区）に産する。摂食機能群上、本亜科は第 III–IV 摂食群の腐植質・土壌食性群に属する（Donovan et al., 2001）。トランスクリプトームおよび系統発生ゲノミクス研究は、Foraminitermitinae 亜科が Macrotermitinae 亜科および Sphaerotermitinae 亜科とともに Termitidae 科の最基部の早期分化系統に位置することを示しており（Buček et al., 2019; Hellemans et al., 2024）、高等シロアリが祖先的に腸内セルロース分解原生動物を喪失した後、最も早期に独立進化した食土群の 1 つを代表する。その地下隠蔽的な生活習性、特化した後腸および原核共生菌群は、Termitidae 科の初期食性進化を再構築する上でかけがえのない参照価値を持つ。"
+  ]
+}

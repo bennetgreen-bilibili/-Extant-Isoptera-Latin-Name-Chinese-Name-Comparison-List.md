@@ -23,6 +23,7 @@ type_locality: "Cyprus: Kakopetria"
 distribution_zh: "东地中海、克罗地亚、希腊、土耳其、塞浦路斯"
 distribution_en: "eastern Mediterranean, Croatia, Greece, Turkey, Cyprus"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

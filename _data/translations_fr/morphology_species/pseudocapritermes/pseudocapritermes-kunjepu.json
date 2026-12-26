@@ -1,0 +1,13 @@
+{
+  "note": "Compilé d'après la clé des soldats du sous-continent indien de Sengupta et al. (2026), révisée à partir d'Ipe et al. (2020).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Dans la clé des soldats de Pseudocapritermes du sous-continent indien, cette espèce partage avec Pseudocapritermes fletcheri une mandibule gauche fortement tordue et nettement plus courte que la tête, mais sa capsule céphalique est clairement plus petite : longueur céphalique jusqu'à la base mandibulaire 1.11–1.32 mm et largeur céphalique maximale 0.76–0.84 mm (chez P. fletcheri, longueur céphalique 1.40–1.80 mm et largeur céphalique 0.90–1.03 mm), avec un indice céphalo-mandibulaire (longueur mandibulaire/longueur céphalique) de 0.73–0.83. L'analyse phylogénétique mitochondriale de l'ARNr 16S indique qu'elle est groupe frère de P. novus (distance génétique K2P de 5.3%)."
+    },
+    {
+      "label": "Soldat",
+      "text": "Capsule céphalique petite ; longueur céphalique jusqu'à la base mandibulaire 1.11–1.32 mm, largeur céphalique maximale 0.76–0.84 mm ; mandibule gauche fortement tordue, bien plus courte que la tête, indice céphalo-mandibulaire 0.73–0.83."
+    }
+  ]
+}

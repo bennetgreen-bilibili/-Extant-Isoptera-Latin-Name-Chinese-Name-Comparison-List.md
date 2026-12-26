@@ -1,0 +1,21 @@
+{
+  "note": "Établi d'après Ghesini & Marini (2013).",
+  "sections": [
+    {
+      "label": "Ailé",
+      "text": "Tête, thorax et sclérites abdominaux brun foncé, pronotum brun foncé à presque noir ; fémurs bruns, antennes, clypéus, labre et tibias brun jaunâtre pâle. Ailes dépourvues de pigmentation, paraissant blanchâtres repliées sur le dos, nervation très variable et souvent asymétrique entre la gauche et la droite. Antennes de 14–16 articles avec asymétrie bilatérale fréquente (77.1% des individus). Yeux composés de 216–249 ommatidies (moyenne 237.4 ± 10.43), diamètre oculaire maximal 0.2–0.3 mm. Petit arolium présent, plus petit que chez K. flavicollis. Mesures : longueur céphalique 1.1–1.5 mm (moyenne 1.3 mm), largeur céphalique 1.2–1.4 mm (moyenne 1.3 mm) ; longueur du pronotum 0.7–0.8 mm, largeur 1.3–1.6 mm ; tibia postérieur 1.0–1.1 mm ; longueur de l'aile antérieure chez la femelle 6.5–7.5 mm, chez le mâle 6.8–7.9 mm, largeur chez la femelle 1.9–2.3 mm, chez le mâle 2.0–2.4 mm."
+    },
+    {
+      "label": "Soldat",
+      "text": "Arrière de la tête brun clair, fonçant vers l'avant jusqu'au clypéus ; longueur céphalique d'environ 1.4–1.5 fois la largeur (longueur 1.9–2.4 mm, moyenne 2.1 mm ; largeur 1.4–1.6 mm, moyenne 1.5 mm). Mandibules brun foncé à presque noires de 1.2–1.4 mm avec tubercules basaux externes. Taches oculaires présentes, nettement plus petites que chez les soldats de K. flavicollis. Antennes de 13–14 articles. Longueur du pronotum 0.6–0.8 mm, largeur 1.2–1.5 mm ; tibia postérieur 1.0–1.2 mm."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "L'ailé se distingue de K. flavicollis par son pronotum brun foncé à presque noir, ses ailes sans pigmentation et son arolium plus petit ; la présence d'un arolium le sépare de K. sinaicus (dépourvu d'arolium). Le soldat porte des petites taches oculaires et des tubercules basaux mandibulaires externes, ce qui le distingue de K. sinaicus (sans taches oculaires ni tubercules basaux et tête environ deux fois plus longue que large) et de K. monticola (sans tubercules basaux) ; sa largeur céphalique supérieure à la longueur mandibulaire et ses antennes de 13–14 articles le séparent de K. maroccoensis."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Termite de bois sec à colonies généralement petites (ne dépassant habituellement pas quelques milliers d'individus), le plus souvent limitées à un seul fragment de bois mort ou tronc tombé."
+    }
+  ]
+}

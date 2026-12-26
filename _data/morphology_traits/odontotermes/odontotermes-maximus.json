@@ -1,10 +1,32 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角17节，第3节短，第4节显著更长且更粗，第5节短于第4节但明显长于第3节。"
+   ],
+   "color": [
+    "色泽与体形极似 O. longignathus，但体型更为巨大。"
+   ],
+   "mandibles": [
+    "上颚甚大而粗厚，左上颚于中部之前具一大齿。"
+   ],
+   "measurements": [
+    "体长8.20–10.50 mm，头连上颚长4.52–4.71 mm，头长（不含上颚）2.93–3.17 mm，头宽2.54–2.60 mm，前胸背板宽1.77–1.92 mm。"
+   ],
+   "pronotum": [
+    "前胸背板前、后缘仅微凹。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes maximus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Kemner N. A. 1930. Fauna Sumatrensis (Bijdrage No. 66). Termitidae. Tijdschrift voor Entomologie 73: 298–324.",
+  "id": "S0568",
+  "locator": "p. 309"
+ },
+ "status": "ok",
  "zh": "最大土白蚁"
 }

@@ -28,6 +28,7 @@ distribution_en: "Algeria, Egypt, Libya, Tunisia"
 synonym_count: 1
 synonyms: "Hamitermes santschi Silvestri, 1911: 105-106"
 synonym_localities: "Tunisia: Kairouan"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

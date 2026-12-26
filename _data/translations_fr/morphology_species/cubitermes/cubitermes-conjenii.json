@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Petite espèce appartenant au groupe de valve entérique bilobatus (espèce valide ; lectotype : mâle ailé du KwaZulu-Natal). La valve entérique est dépourvue de spatules, les coussins principaux portent très peu de soies de soutien latérales (≤ 6 par côté) et les épines des coussins secondaires sont généralement dispersées de façon irrégulière, permettant de la distinguer des autres groupes de valve entérique du genre."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "L'ouvrière possède une valve entérique de type basique (groupe bilobatus, sans spatules) : 6 coussins principaux (PC) disposés de manière similaire, approximativement triangulaires, plus larges près de l'extrémité amont, à bords latéraux se rétrécissant progressivement vers l'aval jusqu'à devenir presque parallèles dans la zone sétifère ; valve entérique de symétrie hexaradiale à triradiale, les coussins principaux impairs étant souvent légèrement plus longs que les pairs (chez certains spécimens PC1 est plus long que PC3 et PC5, tendant vers la symétrie bilatérale). Les coussins principaux impairs comportent 3 segments : longue zone épineuse amont (38%–58% de la longueur totale), à épines relativement robustes ; courte zone épineuse médiane (8%–15% de la longueur totale), à épines légèrement plus faibles et 3–6 soies de soutien latérales fusiformes par côté appuyées contre la membrane en entonnoir ; longue zone sétifère aval (27%–49% de la longueur totale), portant 15–50 soies courtes droites ou courbées et quelques soies crochues. Coussins secondaires (SC) larges en amont et nettement rétrécis en aval, portant des épines plus faibles en amont (dispersées de façon irrégulière et localement absentes chez la majorité des espèces) et des soies courtes en aval."
+    },
+    {
+      "label": "Soldat",
+      "text": "Les coussins principaux de la valve entérique du soldat sont presque sans contour ou indistincts, à soies de soutien latérales très courtes ou absentes et seulement quelques soies à l'extrémité aval ; les coussins secondaires ressemblent à ceux de l'ouvrière mais avec des épines plus faiblement développées."
+    }
+  ]
+}

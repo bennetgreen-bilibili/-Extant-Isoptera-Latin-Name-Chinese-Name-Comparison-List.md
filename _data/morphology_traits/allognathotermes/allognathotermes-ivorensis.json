@@ -1,35 +1,19 @@
 {
- "basis": "genus",
- "castes": {
-  "alate": {
-   "mandibles": [
-    "右上颚第二缘齿退化为一小丘，与 Duplidentitermes 相同。"
-   ]
-  },
-  "soldier": {
-   "legs": [
-    "前足基节纵脊很似 Duplidentitermes，仅因有一微弯的内向延伸而略更明显。",
-    "前足腿节短粗，与 Duplidentitermes 同；"
-   ],
-   "mandibles": [
-    "上颚的齿较 Hoplognathotermes 与 Duplidentitermes 不显著，但左颚具 2 枚分离较开的齿，似与 Duplidentitermes 左颚的双尖齿同源。"
-   ]
-  }
- },
+ "basis": "species",
+ "castes": {},
  "diagnosis": [
-  "与 Hoplognathotermes、Duplidentitermes 近缘。",
-  "兵蚁上颚的齿较二者不显著，但左颚具 2 枚分离较开的齿，似与 Duplidentitermes 的双尖齿同源；",
-  "前足基节脊与 Duplidentitermes 很相似，仅因向内侧微弯延伸而略更明显；",
-  "前足腿节短粗，与 Duplidentitermes 同，而明显不同于 Firmitermes、Hoplognathotermes 与 Acutidentitermes 细长的前足腿节。",
-  "有翅成虫右上颚第二缘齿退化为小丘。"
+  "兵蚁头侧缘较直并略向前收敛（与 A. aburiensis 近似）；",
+  "后颏缢缩部明显比 A. aburiensis 及部分 A. hypogeus 标本更窄；",
+  "左上颚第一缘齿与端切缘所成角度特征与 A. hypogeus 接近。",
+  "与 A. aburiensis 最显著的区别在于前胸背板前缘中央凹刻较窄而尖锐，前缘两峰彼此靠近。"
  ],
  "genus": "allognathotermes",
  "latin": "Allognathotermes ivorensis",
  "source": {
-  "citation": "Emerson A. E. 1959. The African termite genera Firmitermes, Hoplognathotermes, Acutidentitermes, Duplidentitermes, and Heimitermes (Termitidae, Termitinae). American Museum Novitates 1947: 1–43.",
-  "id": "S0034",
-  "locator": "pp. 25–27（Duplidentitermes 属征中的对比段落）"
+  "citation": "Emerson A.E. 1956. Ethospecies, ethotypes, taxonomy, and evolution of Apicotermes and Allognathotermes (Isoptera, Termitidae). American Museum Novitates 1771: 1-31.",
+  "id": "S0707",
+  "locator": "pp. 26-27"
  },
- "status": "ok",
+ "status": "no_source",
  "zh": "象牙海岸异颚白蚁"
 }

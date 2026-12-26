@@ -26,6 +26,7 @@ type_locality: "(country unknown): Africa"
 distribution_zh: "(country unknown)"
 distribution_en: "(country unknown)"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

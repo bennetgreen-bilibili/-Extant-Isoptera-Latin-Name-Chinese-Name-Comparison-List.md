@@ -31,7 +31,32 @@
  },
  "isTypeSpecies": false,
  "latin": "Pseudocapritermes orientalis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "mandibles": [
+     "具伪扭白蚁属典型不对称扭曲弹击式上颚。"
+    ],
+    "measurements": [
+     "马来西亚帕索森林保护区标本量度（mm，3 群 11 头兵蚁）：至上颚侧基部头长 2.72–3.15，头宽 1.72–1.86，右上颚长 2.86–3.10。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "原由 Ahmad & Akhtar (1981) 作为 Coxocapritermes orientalis 发表，后归入伪扭白蚁属（Pseudocapritermes）。",
+   "兵蚁体型在属内较大，头长（至上颚侧基部）2.72–3.15 mm，头宽 1.72–1.86 mm，上颚长 2.86–3.10 mm。"
+  ],
+  "genus": "pseudocapritermes",
+  "latin": "Pseudocapritermes orientalis",
+  "source": {
+   "citation": "Jones, D.T. & Brendell, M.J.D. 1998. The termite (Insecta: Isoptera) fauna of Pasoh Forest Reserve, Malaysia. The Raffles Bulletin of Zoology, 46(1): 79–91.",
+   "id": "S2187",
+   "locator": "pp. 79–91"
+  },
+  "status": "ok",
+  "zh": "东方伪扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-orientalis/",
  "rank": "species",
  "subspecies": [],

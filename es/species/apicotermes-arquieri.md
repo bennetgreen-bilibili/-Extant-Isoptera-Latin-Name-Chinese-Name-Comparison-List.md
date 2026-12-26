@@ -26,6 +26,7 @@ type_locality: "Central African Republic: Bossembélé"
 distribution_zh: "中非、刚果盆地、尼日利亚"
 distribution_en: "Central African Republic, Congo Basin, Nigeria"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

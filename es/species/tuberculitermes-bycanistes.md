@@ -26,6 +26,7 @@ type_locality: "Cameroon: River Mungo"
 distribution_zh: "旧热带界、塞内加尔等西非"
 distribution_en: "Old World tropics, Senegal, etc., West Africa"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: Kasai"
 distribution_zh: "中非、刚果民主共和国、肯尼亚、马拉维、乌干达"
 distribution_en: "Central Africa, Democratic Republic of the Congo, Kenya, Malawi, Uganda"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

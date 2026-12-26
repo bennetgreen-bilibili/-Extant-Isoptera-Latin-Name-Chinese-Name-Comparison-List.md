@@ -1,0 +1,21 @@
+{
+  "note": "Elaborado a partir de Ghesini & Marini (2013).",
+  "sections": [
+    {
+      "label": "Alado",
+      "text": "Cabeça, tórax e escleritos abdominais pardo-escuros, pronoto pardo-escuro a quase negro; fêmures pardos, antenas, clípeo, labro e tíbias pardo-amarelado pálido. Asas sem pigmentação parecendo esbranquiçadas quando dobradas sobre o dorso, venação muito variável e frequentemente assimétrica entre esquerda e direita. Antenas de 14–16 artículos com assimetria bilateral frequente (77.1% dos indivíduos). Olhos compostos formados por 216–249 omatídios (média 237.4 ± 10.43), diâmetro ocular máximo 0.2–0.3 mm. Com pequeno arólio, menor que em K. flavicollis. Medidas: comprimento cefálico 1.1–1.5 mm (média 1.3 mm), largura cefálica 1.2–1.4 mm (média 1.3 mm); comprimento do pronoto 0.7–0.8 mm, largura 1.3–1.6 mm; tíbia posterior 1.0–1.1 mm; comprimento da asa anterior em fêmeas 6.5–7.5 mm, em machos 6.8–7.9 mm, largura em fêmeas 1.9–2.3 mm, em machos 2.0–2.4 mm."
+    },
+    {
+      "label": "Soldado",
+      "text": "Parte posterior da cabeça pardo-clara, escurecendo para a frente até o clípeo; comprimento cefálico cerca de 1.4–1.5 vezes a largura (comprimento 1.9–2.4 mm, média 2.1 mm; largura 1.4–1.6 mm, média 1.5 mm). Mandíbulas pardo-escuras a quase negras de 1.2–1.4 mm com tubérculos basais externos. Com manchas oculares, claramente menores que nos soldados de K. flavicollis. Antenas de 13–14 artículos. Comprimento do pronoto 0.6–0.8 mm, largura 1.2–1.5 mm; tíbia posterior 1.0–1.2 mm."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "O alado distingue-se de K. flavicollis pelo pronoto pardo-escuro a quase negro, asas sem pigmentação e arólio menor; a presença de arólio separa-o de K. sinaicus (sem arólio). O soldado possui pequenas manchas oculares e tubérculos basais mandibulares externos, diferenciando-se de K. sinaicus (sem manchas oculares nem tubérculos basais e cabeça quase duas vezes mais longa que larga) e de K. monticola (sem tubérculos basais); sua largura cefálica maior que o comprimento mandibular e antenas de 13–14 artículos distinguem-no de K. maroccoensis."
+    },
+    {
+      "label": "Biologia e nidificação",
+      "text": "Cupim de madeira seca com colônias geralmente pequenas (normalmente não ultrapassam alguns milhares de indivíduos), restritas em sua maioria a um único pedaço de madeira morta ou tronco caído."
+    }
+  ]
+}

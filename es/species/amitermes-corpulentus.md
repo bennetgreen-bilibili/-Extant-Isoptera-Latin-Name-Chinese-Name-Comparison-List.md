@@ -26,6 +26,7 @@ type_locality: "Iraq: Arbil, Salahdden"
 distribution_zh: "伊拉克、伊朗"
 distribution_en: "Iraq, Iran"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

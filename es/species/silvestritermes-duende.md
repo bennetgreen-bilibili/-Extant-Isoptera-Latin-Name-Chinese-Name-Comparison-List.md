@@ -26,6 +26,7 @@ type_locality: "Brasil: Pará: Serra do Cachimbo [9.2719S 54.9394W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

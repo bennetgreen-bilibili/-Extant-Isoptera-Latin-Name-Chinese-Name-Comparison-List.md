@@ -27,7 +27,26 @@
  },
  "isTypeSpecies": false,
  "latin": "Incisitermes taylori",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "measurements": [
+     "楹白蚁属中体型显著偏小的种类，兵蚁体长小于 5.00 mm，头宽约 1.17 mm。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "incisitermes",
+  "latin": "Incisitermes taylori",
+  "source": {
+   "citation": "Light S.F. 1930. Notes on Philippine termites, IV. Philippine Journal of Science 42(1): 13–58.",
+   "id": "S2181",
+   "locator": "Light (1930) & comparative Incisitermes morphometrics"
+  },
+  "status": "ok",
+  "zh": "泰勒楹白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/incisitermes-taylori/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Scheffrahn et al. (2006) description and diagnostic key.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "A soldierless termite (Apicotermitinae). Most readily separated from the sympatric A. bahamensis by the worker postclypeus, which is conspicuously inflated, bulky, and protruding, with its apex distinctly elevated above the plane of the vertex (height approximately 0.14 mm, about twice that of A. bahamensis)."
+    },
+    {
+      "label": "Alate",
+      "text": "Head capsule dorsally and antennae dark sepia-brown, with a small oval fontanelle (maximum diameter approximately 0.05 mm); postclypeus and pronotum slightly darker than the lighter anterolateral corners of the head capsule."
+    },
+    {
+      "label": "Worker",
+      "text": "Postclypeus conspicuously inflated (~0.14 mm high) and elevated above the vertex plane; first proctodeal segment uniformly tubular along its length, matching the standard diagnosis of Anoplotermes sensu stricto."
+    }
+  ]
+}

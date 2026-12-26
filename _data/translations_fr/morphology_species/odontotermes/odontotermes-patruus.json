@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Sjöstedt (1913).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Tête rouge brunâtre, longuement rectangulaire, angles postérieurs arrondis, non rétrécie vers l'avant, largeur d'environ 2/3 de la longueur, dos faiblement convexe et assez plat ; front légèrement aplati, avec de fines rides transversales, un point fontanellaire surélevé à peine perceptible et 1 fossette de chaque côté ; de la base interne des mandibules vers cette fossette s'étend une crête s'estompant vers le haut ; antennes de 17 articles, article 3 le plus petit, article 2 approximativement égal à la somme des articles 3 et 4, article 5 légèrement plus petit que les articles adjacents, articles médians en barillet, longueur inférieure à 2 fois la largeur, article terminal ovale légèrement rétréci ; labre brièvement linguiforme, portant peu de soies ; mandibules noires à base rougeâtre, légèrement plus courtes que la largeur céphalique, chacune armée d'1 dent vers le milieu du bord interne ; bord interne sous la dent irrégulier à la mandibule gauche, presque lisse à la droite ; postmentum très large et d'égale largeur d'avant en arrière ; pronotum environ 1/3 plus étroit que la tête, lobe antérieur profondément échancré, lobe postérieur plat semi-circulaire à bord postérieur concave ; tête presque lisse, pattes et abdomen à pilosité plus dense. Mensurations (mm) : longueur du corps 7–8, longueur de la tête avec mandibules 4–4.40, longueur de la tête (sans mandibules) 2.50–3.10, largeur de la tête 2–2.35, longueur de la mandibule 1.50–1.60."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Ouvrière majeure : tête rouge brunâtre, brièvement ovale, rétrécie vers l'avant, pilosité plus dense, région frontale derrière le postclypéus plus claire et aplatie, centre de la tête présentant une fossette ponctiforme peu profonde ; postclypéus plus jaunâtre que la tête, ovale, bord antérieur faiblement concave, avec une tache brune de chaque côté ; deux premières dents mandibulaires égales ; antennes de 17 articles, extrémité légèrement sombre, article 3 plus petit que les articles adjacents et égal à l'article 5, article 4 légèrement plus grand que les articles adjacents ; lobe antérieur du pronotum légèrement triangulaire et comprimé latéralement, profondément échancré au milieu. Longueur du corps 5 mm, largeur de la tête 1.60 mm. Ouvrière mineure : corps plus petit et tête nettement plus petite, antennes de 17 articles (article 3 très petit et annulaire, articles 4 et 5 égaux et légèrement plus larges que longs), pronotum haut et légèrement triangulaire, profondément échancré au milieu. Longueur du corps 4.5 mm, largeur de la tête 1.10 mm."
+    },
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Soldat à tête longuement rectangulaire et angles postérieurs arrondis, très proche d'Odontotermes terricola, mais nettement plus petit (longueur de la tête avec mandibules 4–4.40 mm, largeur de la tête 2–2.35 mm, contre longueur de la tête avec mandibules 5–5.20 mm et largeur de la tête 2.50 mm chez O. terricola)."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Les spécimens types ont été récoltés par Bequaert dans des poteaux en bois dans la province du Katanga, République démocratique du Congo (In Holzsäulen)."
+    }
+  ]
+}

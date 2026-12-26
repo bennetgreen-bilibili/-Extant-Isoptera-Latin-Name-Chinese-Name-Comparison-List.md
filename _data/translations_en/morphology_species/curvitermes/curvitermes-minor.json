@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from Silvestri (1903) and Fontes (1985); Curvitermes planioculus Mathews, 1977 is a junior synonym.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Soldier with marginal tooth on inner side of mandibles pointing backward; head length to tip of nose 1.05–1.22 mm (smaller than C. odontognathus at 1.40–1.54 mm); mandibles longer than half the head capsule and extending beyond the tip of the nose, with the marginal tooth in the middle of the mandibular blade (Fontes 1985)."
+    },
+    {
+      "label": "Soldier",
+      "text": "Head pale ferruginous, nose blackish, remainder of body straw-yellow, abdomen mottled by gut contents. Mandibles sickle-shaped with a more attenuated tooth; antennae 14-segmented, segment 3 nearly half as long as 2, segment 4 slightly shorter than 3, segment 5 subequal to 3. Measurements (mm, Silvestri 1903): body length 3.7, mandible length 0.4, head length 1.25, head width 0.85, nose length 0.55."
+    },
+    {
+      "label": "Worker",
+      "text": "Straw-yellow, abdomen greyish from gut contents. Antennae 14-segmented, segment 3 nearly half as long as 2, segment 4 slightly shorter than 3 (Silvestri 1903)."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Type workers and soldiers were collected in galleries excavated along the bank of a ditch (Silvestri 1903)."
+    }
+  ]
+}

@@ -27,6 +27,7 @@ parent_slug: "microcerotermes-labioangulatus"
 author_year: "Das & Choudhury, 2020"
 type_locality: "India: Meghalaya: Wahkdait area, East Khasi Hills [ 25.208N 91.99E ]"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

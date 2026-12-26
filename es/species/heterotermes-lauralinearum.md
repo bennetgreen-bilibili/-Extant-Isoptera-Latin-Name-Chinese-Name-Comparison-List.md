@@ -23,6 +23,7 @@ type_locality: "Paraguay: Presidente Hayes: NW Rio Verde [ 22.8358S 59.5608W ]"
 distribution_zh: "阿根廷、玻利维亚、巴拉圭"
 distribution_en: "Argentina, Bolivia, Paraguay"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

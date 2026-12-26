@@ -27,7 +27,45 @@
  },
  "isTypeSpecies": false,
  "latin": "Cryptotermes hilli",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "体色浅淡，翅透明无色，触角端部色较深；",
+     "前胸背板与头约等宽，其前部三分之一处具一条明显的不规则浅色横带。"
+    ],
+    "pronotum": [
+     "前胸背板与头约等宽，其前部三分之一处具一条明显的不规则浅色横带。"
+    ]
+   },
+   "soldier": {
+    "color": [
+     "头后部锈褐色，前部三分之二黑色，头顶具一浅凹陷。"
+    ],
+    "head": [
+     "头后部锈褐色，前部三分之二黑色，头顶具一浅凹陷。"
+    ],
+    "measurements": [
+     "体长 4.10–6.80 mm。",
+     "头宽大于 1.0 mm，头长略大于头宽，两侧近平行或略向前增宽；"
+    ],
+    "pronotum": [
+     "前胸背板与头约等宽，前缘加厚，呈宽而浅的 V 形，边缘具细密而不规则的锯齿。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "cryptotermes",
+  "latin": "Cryptotermes hilli",
+  "source": {
+   "citation": "Gay F.J., Watson J.A.L. 1982. The genus Cryptotermes in Australia (Isoptera: Kalotermitidae). Australian Journal of Zoology Supplementary Series 88: 1–64.",
+   "id": "S2173",
+   "locator": "Gay & Watson (1982), summarized via PaDIL"
+  },
+  "status": "ok",
+  "zh": "希尔堆砂白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/cryptotermes-hilli/",
  "rank": "species",
  "subspecies": [],

@@ -1,0 +1,21 @@
+{
+  "note": "Adapted from the original description by Sjöstedt (1907) and ecological records by Kemp (1955); alate unknown in the original description.",
+  "sections": [
+    {
+      "label": "Soldier",
+      "text": "Head nearly smooth with only scattered hairs, yellowish-red or reddish-yellow, elongate rectangular with weakly curved posterior margin, rounded posterior corners, and straight sides, very flatly arched dorsally, frons flattened with a punctiform depression on each side at about the level of the antennae; postmentum parallel-sided, slightly broader than the adjacent lateral parts of the head, anteriorly straightly truncated; labrum tongue-shaped with scattered hairs; mandibles short and robust, fairly straight with incurved tips, black with reddish base, both right and left mandibles bearing a distinct tooth on the inner margin, that of the left placed higher; antennae 16-segmented, segment 2 about as long as 3 and 4 combined, segment 4 slightly smaller than 3, outer segments gradually larger and subglobose, apical segment oval and slightly larger than penultimate; pronotum saddle-shaped with deeply incised anterior margin and emarginate posterior margin; body and legs whitish, rather densely and long-haired. Measurements (mm): total length 5–6, head with mandibles 2.7–3, head width 1.2–1.3."
+    },
+    {
+      "label": "Worker",
+      "text": "Head nearly round with slightly compressed sides, pale brownish-yellow, polished, with scattered short hairs; frons with a translucent white triangular spot followed by a distinct punctiform depression and a fine pale line extending posteriorly; postclypeus oval, concolorous with head, bordered by a brown spot on each side; antennae 17-segmented, segment 3 very small, basal segment as long as the next three combined, segment 2 as long as 3 and 4 combined, segments 4 and 5 equal; pronotum saddle-shaped, anterior lobe much narrower than posterior lobe, triangular and deeply incised medially; body and legs rather densely hairy. Measurements (mm): length 4, head width 1–1.3."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Closest to Odontotermes transvaalensis, but considerably smaller and with a more rectangular head; described as the smallest known African representative of the O. badius group."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Builds small earthen mounds and was found abundantly beneath elephant dung in mixed forest on Kilimanjaro. In north-eastern Tanzania, soldiers and workers have also been taken in small tunnels at depths of 20–60 cm in red soils."
+    }
+  ]
+}

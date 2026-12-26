@@ -26,6 +26,7 @@ type_locality: "Tanzania: Tanga: Mkulumusi"
 distribution_zh: "旧热带界东非、非洲南部、肯尼亚、马拉维、坦桑尼亚"
 distribution_en: "Old World tropics, East Africa, southern Africa, Kenya, Malawi, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,6 +26,7 @@ type_locality: "Ethiopia: Dolo; Mahal-Uonz (Scioa); Somalia: Brava"
 distribution_zh: "东非埃塞俄比亚、索马里"
 distribution_en: "East Africa, Ethiopia, Somalia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

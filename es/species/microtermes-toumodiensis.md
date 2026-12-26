@@ -26,6 +26,7 @@ type_locality: "Ivory Coast: Toumodi: Akakro"
 distribution_zh: "西非、科特迪瓦、塞内加尔、多哥"
 distribution_en: "West Africa, Côte d'Ivoire, Senegal, Togo"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

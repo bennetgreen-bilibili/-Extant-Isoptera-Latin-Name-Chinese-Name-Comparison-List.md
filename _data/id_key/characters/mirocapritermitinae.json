@@ -6,7 +6,14 @@
   "title": {
     "zh-CN": "瘤白蚁亚科（Mirocapritermitinae）分属专业性状",
     "en": "Mirocapritermitinae — Generic Diagnostic Characters",
-    "es": "Mirocapritermitinae — Caracteres diagnósticos de géneros"
+    "es": "Mirocapritermitinae — Caracteres diagnósticos de géneros",
+    "vi": "Các đặc điểm định loại chi phân họ Mirocapritermitinae",
+    "fr": "Mirocapritermitinae — Caractères diagnostiques génériques",
+    "pt": "Mirocapritermitinae — Caracteres diagnósticos por gênero",
+    "de": "Mirocapritermitinae — Diagnostische Merkmale zur Gattungsbestimmung",
+    "ja": "Mirocapritermitinae 亜科 属分類用専門形質",
+    "ar": "أسرة Mirocapritermitinae — الصفات التشخيصية للتمييز بين الأجناس",
+    "hi": "Mirocapritermitinae उपकुल के वंश-स्तरीय पहचान लक्षण"
   },
   "groups": [
     {
@@ -14,49 +21,98 @@
       "caste": "soldier",
       "zh-CN": "兵蚁头壳与额区",
       "en": "Soldier head & frons",
-      "es": "Cabeza y frente"
+      "es": "Cabeza y frente",
+      "vi": "Bao đầu và vùng trán mối lính",
+      "fr": "Capsule céphalique et aire frontale du soldat",
+      "pt": "Cápsula cefálica e região frontal do soldado",
+      "de": "Kopfkapsel und Stirnbereich des Soldaten",
+      "ja": "兵蟻の頭殻と額域",
+      "ar": "محفظة رأس الجندي والمنطقة الجبهية",
+      "hi": "सैनिक का सिर आवरण व ललाट क्षेत्र"
     },
     {
       "id": "s_mandibles",
       "caste": "soldier",
       "zh-CN": "兵蚁上颚",
       "en": "Soldier mandibles",
-      "es": "Mandíbulas"
+      "es": "Mandíbulas",
+      "vi": "Hàm trên mối lính",
+      "fr": "Mandibules du soldat",
+      "pt": "Mandíbulas do soldado",
+      "de": "Mandibeln des Soldaten",
+      "ja": "兵蟻の大顎",
+      "ar": "الفكوك العلوية للجندي",
+      "hi": "सैनिक के मैन्डिबल"
     },
     {
       "id": "s_labrum",
       "caste": "soldier",
       "zh-CN": "兵蚁上唇",
       "en": "Soldier labrum",
-      "es": "Labro"
+      "es": "Labro",
+      "vi": "Môi trên mối lính",
+      "fr": "Labre du soldat",
+      "pt": "Labro do soldado",
+      "de": "Labrum des Soldaten",
+      "ja": "兵蟻の上唇",
+      "ar": "الشفة العليا للجندي",
+      "hi": "सैनिक का लेब्रम"
     },
     {
       "id": "s_antennae",
       "caste": "soldier",
       "zh-CN": "兵蚁触角",
       "en": "Soldier antennae",
-      "es": "Antenas"
+      "es": "Antenas",
+      "vi": "Râu mối lính",
+      "fr": "Antennes du soldat",
+      "pt": "Antenas do soldado",
+      "de": "Fühler des Soldaten",
+      "ja": "兵蟻の触角",
+      "ar": "قرون استشعار الجندي",
+      "hi": "सैनिक के ऐन्टेना"
     },
     {
       "id": "w_head",
       "caste": "worker",
       "zh-CN": "工蚁触角",
       "en": "Worker antennae",
-      "es": "Antenas de la obrera"
+      "es": "Antenas de la obrera",
+      "vi": "Râu mối thợ",
+      "fr": "Antennes de l'ouvrier",
+      "pt": "Antenas do operário",
+      "de": "Fühler des Arbeiters",
+      "ja": "職蟻の触角",
+      "ar": "قرون استشعار العامل",
+      "hi": "श्रमिक के ऐन्टेना"
     },
     {
       "id": "w_legs",
       "caste": "worker",
       "zh-CN": "工蚁胫节端距式",
       "en": "Worker tibial spurs",
-      "es": "Espolones tibiales"
+      "es": "Espolones tibiales",
+      "vi": "Công thức cựa đỉnh ống chân mối thợ",
+      "fr": "Formule des éperons tibiaux de l'ouvrier",
+      "pt": "Fórmula de esporões tibiais do operário",
+      "de": "Tibienspornformel des Arbeiters",
+      "ja": "職蟻の脛節端距式",
+      "ar": "صيغة الأشواك الطرفية لساق العامل",
+      "hi": "श्रमिक का टिबिया शीर्ष काँटा सूत्र"
     },
     {
       "id": "a_head",
       "caste": "alate",
       "zh-CN": "有翅成虫触角",
       "en": "Alate antennae",
-      "es": "Antenas del alado"
+      "es": "Antenas del alado",
+      "vi": "Râu mối cánh",
+      "fr": "Antennes de l'ailé",
+      "pt": "Antenas do alado",
+      "de": "Fühler des Geflügelten",
+      "ja": "有翅虫の触角",
+      "ar": "قرون استشعار الفرد المجنّح",
+      "hi": "पंखयुक्त वयस्क के ऐन्टेना"
     }
   ],
   "characters": [
@@ -69,26 +125,54 @@
       "label": {
         "zh-CN": "兵蚁头壳轮廓",
         "en": "Soldier head shape",
-        "es": "Contorno de la cabeza"
+        "es": "Contorno de la cabeza",
+        "vi": "Hình dạng bao đầu mối lính",
+        "fr": "Forme de la capsule céphalique du soldat",
+        "pt": "Contorno da cápsula cefálica do soldado",
+        "de": "Kopfform des Soldaten",
+        "ja": "兵蟻の頭殻の輪郭",
+        "ar": "شكل محفظة رأس الجندي",
+        "hi": "सैनिक के सिर आवरण की रूपरेखा"
       },
       "states": [
         {
           "id": "rectangular",
           "zh-CN": "长方形，两侧近平行",
           "en": "Rectangular, sides subparallel",
-          "es": "Rectangular, lados subparalelos"
+          "es": "Rectangular, lados subparalelos",
+          "vi": "Hình chữ nhật, hai bên gần song song",
+          "fr": "Rectangulaire, bords latéraux subparallèles",
+          "pt": "Retangular, lados quase paralelos",
+          "de": "Rechteckig, Seiten nahezu parallel",
+          "ja": "長方形、両側ほぼ平行",
+          "ar": "مستطيل، الجانبان شبه متوازيين",
+          "hi": "आयताकार, दोनों किनारे लगभग समांतर"
         },
         {
           "id": "subrectangular",
           "zh-CN": "近方形",
           "en": "Subquadrate",
-          "es": "Subcuadrada"
+          "es": "Subcuadrada",
+          "vi": "Gần vuông",
+          "fr": "Subcarrée",
+          "pt": "Subquadrada",
+          "de": "Nahezu quadratisch",
+          "ja": "ほぼ方形",
+          "ar": "شبه مربع",
+          "hi": "लगभग चौकोर"
         },
         {
           "id": "elongate_rectangular",
           "zh-CN": "长矩形",
           "en": "Elongate rectangular",
-          "es": "Rectangular alargada"
+          "es": "Rectangular alargada",
+          "vi": "Hình chữ nhật dài",
+          "fr": "Rectangulaire allongée",
+          "pt": "Retangular alongada",
+          "de": "Länglich rechteckig",
+          "ja": "長い長方形",
+          "ar": "مستطيل متطاول",
+          "hi": "लंबा आयताकार"
         }
       ]
     },
@@ -101,26 +185,54 @@
       "label": {
         "zh-CN": "额突 / 额脊",
         "en": "Frontal projection / ridge",
-        "es": "Proyección / cresta frontal"
+        "es": "Proyección / cresta frontal",
+        "vi": "Mấu trán / gờ trán",
+        "fr": "Saillie / crête frontale",
+        "pt": "Projeção frontal / crista frontal",
+        "de": "Stirnfortsatz / Stirnleiste",
+        "ja": "額突起 / 額隆起",
+        "ar": "البروز الجبهي / العُرف الجبهي",
+        "hi": "ललाट उभार / ललाट धार"
       },
       "states": [
         {
           "id": "projection",
           "zh-CN": "具额突",
           "en": "Frontal projection present",
-          "es": "Con proyección frontal"
+          "es": "Con proyección frontal",
+          "vi": "Có mấu trán",
+          "fr": "Saillie frontale présente",
+          "pt": "Com projeção frontal",
+          "de": "Stirnfortsatz vorhanden",
+          "ja": "額突起をもつ",
+          "ar": "يوجد بروز جبهي",
+          "hi": "ललाट उभार युक्त"
         },
         {
           "id": "ridge",
           "zh-CN": "具高度骨化额脊（phragmotic）",
           "en": "Heavily sclerotized frontal ridge (phragmotic)",
-          "es": "Cresta frontal esclerotizada"
+          "es": "Cresta frontal esclerotizada",
+          "vi": "Có gờ trán kitin hóa cao (phragmotic)",
+          "fr": "Crête frontale fortement sclérifiée (phragmotique)",
+          "pt": "Com crista frontal fortemente esclerotinizada (phragmotic)",
+          "de": "Stark sklerotisierte Stirnleiste (phragmotisch)",
+          "ja": "高度に硬化した額隆起をもつ（phragmotic）",
+          "ar": "يوجد عُرف جبهي شديد التصلّب (سدادي Phragmotic)",
+          "hi": "अत्यधिक दृढ़ीकृत ललाट धार (phragmotic) युक्त"
         },
         {
           "id": "none",
           "zh-CN": "无额突或额脊",
           "en": "Absent",
-          "es": "Ausente"
+          "es": "Ausente",
+          "vi": "Không có mấu trán hay gờ trán",
+          "fr": "Sans saillie ni crête frontale",
+          "pt": "Sem projeção nem crista frontal",
+          "de": "Kein Stirnfortsatz oder Stirnleiste",
+          "ja": "額突起・額隆起なし",
+          "ar": "بلا بروز أو عُرف جبهي",
+          "hi": "ललाट उभार या धार अनुपस्थित"
         }
       ]
     },
@@ -133,26 +245,54 @@
       "label": {
         "zh-CN": "兵蚁上颚形态",
         "en": "Soldier mandible form",
-        "es": "Forma de las mandíbulas"
+        "es": "Forma de las mandíbulas",
+        "vi": "Hình dạng hàm trên mối lính",
+        "fr": "Forme des mandibules du soldat",
+        "pt": "Forma das mandíbulas do soldado",
+        "de": "Mandibelform des Soldaten",
+        "ja": "兵蟻の大顎の形態",
+        "ar": "شكل الفكوك العلوية للجندي",
+        "hi": "सैनिक के मैन्डिबल का आकार"
       },
       "states": [
         {
           "id": "twisted_hook",
           "zh-CN": "左颚扭曲成钩，右颚如刀",
           "en": "Left twisted into a hook, right blade-like",
-          "es": "Izquierda en gancho, derecha en hoja"
+          "es": "Izquierda en gancho, derecha en hoja",
+          "vi": "Hàm trái xoắn thành móc, hàm phải như lưỡi dao",
+          "fr": "Mandibule gauche tordue en crochet, droite en lame",
+          "pt": "Esquerda torcida em gancho, direita em lâmina",
+          "de": "Linke Mandibel hakenförmig verdreht, rechte klingenförmig",
+          "ja": "左顎はねじれて鉤状、右顎は刀状",
+          "ar": "الفك الأيسر ملتوٍ كالخطّاف، والأيمن كالنصل",
+          "hi": "बायाँ मैन्डिबल हुक की तरह मुड़ा, दायाँ चाकू जैसा"
         },
         {
           "id": "slender_rod",
           "zh-CN": "细杆状，弯曲极弱",
           "en": "Slender rod, weakly curved",
-          "es": "Vara delgada, poco curvada"
+          "es": "Vara delgada, poco curvada",
+          "vi": "Dạng que mảnh, cong rất yếu",
+          "fr": "En fine baguette, très faiblement courbée",
+          "pt": "Em bastão delgado, curvatura muito fraca",
+          "de": "Schlank stabförmig, sehr schwach gebogen",
+          "ja": "細い棒状、湾曲は極めて弱い",
+          "ar": "قضيبي نحيل، تقوّسه ضعيف جداً",
+          "hi": "पतली छड़नुमा, वक्रता अत्यंत क्षीण"
         },
         {
           "id": "short_asymmetric",
           "zh-CN": "甚短且左右极不对称",
           "en": "Very short, strongly asymmetric",
-          "es": "Muy corta y asimétrica"
+          "es": "Muy corta y asimétrica",
+          "vi": "Rất ngắn và trái phải rất bất đối xứng",
+          "fr": "Très courtes et fortement asymétriques",
+          "pt": "Muito curtas e fortemente assimétricas",
+          "de": "Sehr kurz und stark asymmetrisch",
+          "ja": "甚だ短く左右が極めて非対称",
+          "ar": "قصير جداً وغير متناظر بشدة بين الجانبين",
+          "hi": "अत्यंत छोटा और बाएं–दाएं में अत्यधिक असममित"
         }
       ]
     },
@@ -165,44 +305,93 @@
       "label": {
         "zh-CN": "上唇前缘与侧角",
         "en": "Labrum apex & side lobes",
-        "es": "Ápice y lóbulos del labro"
+        "es": "Ápice y lóbulos del labro",
+        "vi": "Bờ trước và góc bên môi trên",
+        "fr": "Marge antérieure et lobes latéraux du labre",
+        "pt": "Margem anterior e ângulos laterais do labro",
+        "de": "Vorderrand und Seitenecken des Labrums",
+        "ja": "上唇の前縁と側角",
+        "ar": "الحافة الأمامية والزوايا الجانبية للشفة العليا",
+        "hi": "लेब्रम का अग्र किनारा व पार्श्व कोण"
       },
       "states": [
         {
           "id": "pin_needle",
           "zh-CN": "侧角细长如针，前伸",
           "en": "Side lobes needle-like, projecting",
-          "es": "Lóbulos en aguja"
+          "es": "Lóbulos en aguja",
+          "vi": "Góc bên mảnh dài như kim, hướng về phía trước",
+          "fr": "Lobes latéraux fins en aiguille, dirigés vers l'avant",
+          "pt": "Ângulos laterais delgados como agulhas, projetados para a frente",
+          "de": "Seitenecken nadelförmig schlank, nach vorn gerichtet",
+          "ja": "側角は針のように細長く前方に伸びる",
+          "ar": "الفصوص الجانبية إبرية نحيلة بارزة للأمام",
+          "hi": "पार्श्व कोण सूई की तरह पतले-लंबे व आगे निकले"
         },
         {
           "id": "tiny",
           "zh-CN": "侧角微小细弱",
           "en": "Side lobes minute",
-          "es": "Lóbulos diminutos"
+          "es": "Lóbulos diminutos",
+          "vi": "Góc bên nhỏ mảnh yếu",
+          "fr": "Lobes latéraux minuscules et grêles",
+          "pt": "Ângulos laterais minúsculos e delgados",
+          "de": "Seitenecken winzig und fein",
+          "ja": "側角は微小で細弱い",
+          "ar": "الفصوص الجانبية دقيقة ونحيلة",
+          "hi": "पार्श्व कोण सूक्ष्म व पतले"
         },
         {
           "id": "broad_long",
           "zh-CN": "侧突宽基、粗壮而长",
           "en": "Side lobes broad-based, stout, long",
-          "es": "Lóbulos anchos y robustos"
+          "es": "Lóbulos anchos y robustos",
+          "vi": "Mấu bên gốc rộng, khỏe và dài",
+          "fr": "Lobes latéraux à base large, robustes et longs",
+          "pt": "Processos laterais de base larga, robustos e longos",
+          "de": "Seitenfortsätze breitbasig, kräftig und lang",
+          "ja": "側突起は基部が広く太く長い",
+          "ar": "البروزات الجانبية عريضة القاعدة وغليظة وطويلة",
+          "hi": "पार्श्व उभार चौड़े आधार वाले, मोटे व लंबे"
         },
         {
           "id": "notched_deep",
           "zh-CN": "前缘深凹",
           "en": "Apex deeply notched",
-          "es": "Ápice muy escotado"
+          "es": "Ápice muy escotado",
+          "vi": "Bờ trước lõm sâu",
+          "fr": "Marge antérieure profondément échancrée",
+          "pt": "Margem anterior profundamente côncava",
+          "de": "Vorderrand tief konkav eingeschnitten",
+          "ja": "前縁が深く凹む",
+          "ar": "الحافة الأمامية عميقة التقعّر",
+          "hi": "अग्र किनारा गहरा अवतल"
         },
         {
           "id": "notched_shallow",
           "zh-CN": "前缘浅凹",
           "en": "Apex shallowly notched",
-          "es": "Ápice poco escotado"
+          "es": "Ápice poco escotado",
+          "vi": "Bờ trước lõm nông",
+          "fr": "Marge antérieure faiblement échancrée",
+          "pt": "Margem anterior levemente côncava",
+          "de": "Vorderrand flach konkav eingeschnitten",
+          "ja": "前縁が浅く凹む",
+          "ar": "الحافة الأمامية ضحلة التقعّر",
+          "hi": "अग्र किनारा उथला अवतल"
         },
         {
           "id": "asymmetric_swollen",
           "zh-CN": "不对称且强烈膨大",
           "en": "Asymmetric and strongly swollen",
-          "es": "Asimétrico y muy inflado"
+          "es": "Asimétrico y muy inflado",
+          "vi": "Bất đối xứng và phình rất mạnh",
+          "fr": "Asymétrique et fortement renflé",
+          "pt": "Assimétrico e fortemente dilatado",
+          "de": "Asymmetrisch und stark angeschwollen",
+          "ja": "非対称かつ強く膨大する",
+          "ar": "غير متناظرة ومنتفخة بشدة",
+          "hi": "असममित व अत्यधिक फूला हुआ"
         }
       ]
     },
@@ -215,7 +404,14 @@
       "label": {
         "zh-CN": "兵蚁触角节数",
         "en": "Soldier antennal segments",
-        "es": "Segmentos antenales del soldado"
+        "es": "Segmentos antenales del soldado",
+        "vi": "Số đốt râu mối lính",
+        "fr": "Nombre d'articles antennaires du soldat",
+        "pt": "Número de segmentos antenais do soldado",
+        "de": "Fühlergliederzahl des Soldaten",
+        "ja": "兵蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار الجندي",
+        "hi": "सैनिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -228,26 +424,54 @@
       "label": {
         "zh-CN": "兵蚁囟孔",
         "en": "Soldier fontanelle",
-        "es": "Fontanela del soldado"
+        "es": "Fontanela del soldado",
+        "vi": "Lỗ trán mối lính",
+        "fr": "Fontanelle du soldat",
+        "pt": "Fontanela do soldado",
+        "de": "Fontanelle des Soldaten",
+        "ja": "兵蟻の泉孔",
+        "ar": "يافوخ الجندي",
+        "hi": "सैनिक का फॉन्टेनेल"
       },
       "states": [
         {
           "id": "broad",
           "zh-CN": "横宽",
           "en": "Broad, transverse",
-          "es": "Ancha y transversal"
+          "es": "Ancha y transversal",
+          "vi": "Rộng ngang",
+          "fr": "Large et transversale",
+          "pt": "Transversa e larga",
+          "de": "Quer verbreitert",
+          "ja": "横幅が広い",
+          "ar": "عريض ومستعرض",
+          "hi": "अनुप्रस्थ-चौड़ा"
         },
         {
           "id": "slit",
           "zh-CN": "细长如裂缝或横置",
           "en": "Slit-like or transverse",
-          "es": "En rendija o transversal"
+          "es": "En rendija o transversal",
+          "vi": "Mảnh dài như khe nứt hoặc nằm ngang",
+          "fr": "En fente fine ou transversale",
+          "pt": "Delgada em fenda ou transversal",
+          "de": "Schmal schlitzförmig oder quer gestellt",
+          "ja": "割れ目のように細長いか横向き",
+          "ar": "نحيل مستطيل كالشق أو مستعرض",
+          "hi": "पतली दरार जैसा या अनुप्रस्थ स्थित"
         },
         {
           "id": "small",
           "zh-CN": "小而圆",
           "en": "Small and round",
-          "es": "Pequeña y redonda"
+          "es": "Pequeña y redonda",
+          "vi": "Nhỏ và tròn",
+          "fr": "Petite et ronde",
+          "pt": "Pequena e circular",
+          "de": "Klein und rund",
+          "ja": "小さく円形",
+          "ar": "صغير ودائري",
+          "hi": "छोटा व गोलाकार"
         }
       ]
     },
@@ -260,7 +484,14 @@
       "label": {
         "zh-CN": "工蚁触角节数",
         "en": "Worker antennal segments",
-        "es": "Segmentos antenales de la obrera"
+        "es": "Segmentos antenales de la obrera",
+        "vi": "Số đốt râu mối thợ",
+        "fr": "Nombre d'articles antennaires de l'ouvrier",
+        "pt": "Número de segmentos antenais do operário",
+        "de": "Fühlergliederzahl des Arbeiters",
+        "ja": "職蟻の触角節数",
+        "ar": "عدد عقل قرون استشعار العامل",
+        "hi": "श्रमिक के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     },
@@ -273,20 +504,41 @@
       "label": {
         "zh-CN": "工蚁 / 兵蚁胫节端距式",
         "en": "Tibial spur formula",
-        "es": "Fórmula de espolones"
+        "es": "Fórmula de espolones",
+        "vi": "Công thức cựa đỉnh ống chân mối thợ / mối lính",
+        "fr": "Formule des éperons tibiaux de l'ouvrier / soldat",
+        "pt": "Fórmula de esporões tibiais do operário / soldado",
+        "de": "Tibienspornformel von Arbeiter / Soldat",
+        "ja": "職蟻 / 兵蟻の脛節端距式",
+        "ar": "صيغة الأشواك الطرفية للساق (العامل / الجندي)",
+        "hi": "श्रमिक / सैनिक का टिबिया शीर्ष काँटा सूत्र"
       },
       "states": [
         {
           "id": "3_2_2",
           "zh-CN": "3:2:2",
           "en": "3:2:2",
-          "es": "3:2:2"
+          "es": "3:2:2",
+          "vi": "3:2:2",
+          "fr": "3:2:2",
+          "pt": "3:2:2",
+          "de": "3:2:2",
+          "ja": "3:2:2",
+          "ar": "3:2:2",
+          "hi": "3:2:2"
         },
         {
           "id": "2_2_2",
           "zh-CN": "2:2:2",
           "en": "2:2:2",
-          "es": "2:2:2"
+          "es": "2:2:2",
+          "vi": "2:2:2",
+          "fr": "2:2:2",
+          "pt": "2:2:2",
+          "de": "2:2:2",
+          "ja": "2:2:2",
+          "ar": "2:2:2",
+          "hi": "2:2:2"
         }
       ]
     },
@@ -299,7 +551,14 @@
       "label": {
         "zh-CN": "有翅成虫触角节数",
         "en": "Alate antennal segments",
-        "es": "Segmentos antenales del alado"
+        "es": "Segmentos antenales del alado",
+        "vi": "Số đốt râu mối cánh",
+        "fr": "Nombre d'articles antennaires de l'ailé",
+        "pt": "Número de segmentos antenais do alado",
+        "de": "Fühlergliederzahl des Geflügelten",
+        "ja": "有翅虫の触角節数",
+        "ar": "عدد عقل قرون استشعار الفرد المجنّح",
+        "hi": "पंखयुक्त वयस्क के ऐन्टेना खंडों की संख्या"
       },
       "unit": "segments"
     }

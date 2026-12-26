@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après Josens & Deligne (2019).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Dans le regroupement morphologique des valves entériques de l'ancien genre Cubitermes établi par Josens & Deligne (2019), cette espèce est classée dans le groupe de valve entérique oculatus (appartenant aujourd'hui au genre Nitiditermes). Ce groupe présente une valve entérique de type basique (absence secondaire de palettes), caractérisée par un premier coussinet primaire (PC1) extrêmement long conférant une symétrie bilatérale marquée et un indice de dominance de PC1 élevé, ainsi que des coussinets secondaires élancés chez l'ouvrier ; il regroupe de petites espèces des savanes d'Afrique de l'Ouest."
+    },
+    {
+      "label": "Ailé",
+      "text": "Caractères de l'ailé dans le groupe : petite taille (longueur céphalique IHdL 0.97–1.05 mm, largeur céphalique IHdW 1.30–1.48 mm), yeux composés fortement saillants (IEyW 0.14–0.23 mm, IEyW/IHdW 0.095–0.13), faible indice de distance minimale œil–ocelle (IEyOcD/IOcD 0.24–0.35), et petit indice de distance dent apicale–marginale de la mandibule gauche (IMlAmD/IMlmmD 0.91–1.01)."
+    },
+    {
+      "label": "Soldat",
+      "text": "Caractères du soldat dans le groupe : petite taille et tête courte (longueur céphalique SHdL 1.57–2.05 mm, SHdL/SHdW 1.09–1.28) ; valve entérique de type basique sans palettes, contour net des coussinets primaires sauf à l'extrémité proximale, PC1 beaucoup plus long que les autres coussinets primaires (SVP1-Pre > 1.25, indice de symétrie bilatérale SVP1-Bil 1.33–1.88) et souvent fortement élargi du quart proximal au milieu ; coussinets secondaires non plus larges que les primaires."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Caractères de l'ouvrier dans le groupe : petite taille (largeur céphalique WHdW 0.93–1.17 mm, longueur du métatibia WT3L 0.93–1.16 mm) ; valve entérique de type basique à symétrie bilatérale, coussinets primaires approximativement triangulaires (plus larges près de l'extrémité proximale et se rétrécissant vers l'extrémité distale), PC1 beaucoup plus long et souvent plus large que les autres coussinets primaires (WVP1-Pre > 1.30), composé d'une zone proximale d'épines épaisses (40%–66%), d'une zone médiane d'épines fines (10%–27%, 5–8 soies de soutien latéral de chaque côté) et d'une zone distale de soies (22%–38%, portant 30–50 soies) ; extrémité proximale des coussinets secondaires non plus large que les primaires (indice d'élongation élevé), SC12 et SC61 situés de part et d'autre de PC1 souvent faibles ou totalement absents."
+    }
+  ]
+}

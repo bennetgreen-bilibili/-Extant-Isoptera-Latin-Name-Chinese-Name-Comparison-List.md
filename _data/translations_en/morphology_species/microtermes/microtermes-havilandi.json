@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Holmgren (1913).",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Larger than Microtermes incertus (Hagen); imago head length 1.56 mm, head width 1.33 mm, pronotum width 1.25 mm, pronotum length 0.72 mm (versus 1.29 mm, 1.03 mm, 1.06 mm, and 0.68 mm respectively in M. incertus)."
+    },
+    {
+      "label": "Alate",
+      "text": "Antennae 16-segmented; forewing length 14–15 mm, wings tinged with yellowish, media always arising from the wing scale; pronotum reddish yellow without pale markings, as wide as the head across the eyes. Head length 1.56 mm, head width 1.33 mm, pronotum length 0.72 mm, pronotum width 1.25 mm."
+    },
+    {
+      "label": "Soldier",
+      "text": "Antennae 14-segmented with short 3rd and 4th segments; mandibles weak and untoothed; head oval, distinctly narrowed anteriorly; labrum reaching beyond the middle of the mandibles."
+    }
+  ]
+}

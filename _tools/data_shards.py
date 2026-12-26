@@ -53,6 +53,8 @@ ALL = [
     "morphology_genera", "genus_sources", "taxon_literature",
     "etymology", "taxon_prose",
     "translations_en", "translations_es",
+    "translations_vi", "translations_fr", "translations_pt",
+    "translations_de", "translations_ja", "translations_ar", "translations_hi",
     "papers", "species_photos", "authority_links", "bsf_links",
 ]
 

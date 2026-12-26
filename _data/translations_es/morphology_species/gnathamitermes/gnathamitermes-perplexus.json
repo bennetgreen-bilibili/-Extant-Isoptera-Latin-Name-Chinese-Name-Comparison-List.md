@@ -1,0 +1,17 @@
+{
+  "note": "Compilado a partir de Light (1932) y Scheffrahn et al. (2015).",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza y base mandibular amarillas, resto de las mandíbulas rojo pálido a rojo ahumado. Cabeza ancha, casi rectangular (índice cefálico normalmente ≥0.90), márgenes laterales ligeramente convexos a casi rectos, ángulos posterolaterales redondeados; frente baja, fontanela situada en la parte anterior de la cabeza; labro triangular con ápice agudo; antenas de 15 artejos. Mandíbulas de igual longitud o ligeramente más largas que la cabeza, casi rectas salvo por una leve curvatura interna apical, dientes conspicuos situados casi al mismo nivel. Medidas (mm, Light 1932): longitud cefálica 1.26–1.38, anchura cefálica 1.14–1.26, altura cefálica 0.69–0.84, longitud de la mandíbula derecha 1.26–1.35, izquierda 1.25–1.36, índice cabeza–mandíbula 0.96–1.02."
+    },
+    {
+      "label": "Alado",
+      "text": "Coloración general parda, cabeza pardo rojiza brillante, pronoto más claro de color pardo herrumbre; márgenes laterales cefálicos rectos y paralelos; posclípeo estrecho y alargado, anchura inferior al doble de la longitud."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Se distribuye en desiertos áridos extremadamente cálidos (por ejemplo, en Lake Havasu City, Arizona, la temperatura máxima alcanza 52°C), descendiendo a capas de suelo más profundas y frescas durante los periodos de calor extremo."
+    }
+  ]
+}

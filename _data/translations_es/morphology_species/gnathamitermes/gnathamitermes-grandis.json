@@ -1,0 +1,17 @@
+{
+  "note": "Compilado a partir de la descripción original de Light (1930) (nombre original Amitermes grandis).",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Pertenece al grupo de especies tubiformans; especie grande y robusta. Cabeza ampliamente ovalada, más ancha detrás de la mitad, lados convergiendo marcadamente hacia delante; mandíbulas más cortas que la cabeza, dobladas hacia dentro desde el 1/3 basal, ápices fuertemente curvados hacia dentro, base gruesa, áspera y parda; antenas de 15 artejos relativamente esbeltas; placa gular apenas constreñida. Medidas (mm, n=5): longitud cefálica 1.44–1.55 (media 1.49), anchura máxima cefálica 1.27–1.36 (media 1.33), mínima 1.01–1.07 (media 1.04), longitud mandibular 1.26–1.36 (media 1.32), anchura del pronoto 0.81–0.88 (media 0.84), índice cefálico 0.88–0.90, índice cabeza–mandíbula 0.87–0.93."
+    },
+    {
+      "label": "Obrero",
+      "text": "Tamaño grande, cabeza amarilla cubierta de pardo ahumado claro, ancha con lados anteriores paralelos; antenas largas, artejos distales negro ahumados; clípeo casi igual en longitud y anchura. Medidas (mm, n=5): longitud cefálica 0.94–1.00 (media 0.97), anchura cefálica 1.10–1.16 (media 1.12), anchura del pronoto 0.69–0.76 (media 0.73)."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Recolectada en y bajo estiércol seco de vaca en terrenos arenosos abiertos áridos de México (al norte de Tepic y al oeste de Guadalajara)."
+    }
+  ]
+}

@@ -1,10 +1,32 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "头栗褐色，复眼中等大、周缘具淡黄色环带；"
+   ],
+   "measurements": [
+    "头宽 1.44—1.50 mm，前胸背板宽 1.14—1.25 mm；"
+   ]
+  },
+  "soldier": {
+   "color": [
+    "头浅褐色至褐色，触角后方不缢缩，额部侧缘平直，象鼻粗圆锥形，整体体型中等（检索表中同组头长约 1.71 mm）；"
+   ]
+  },
+  "worker": {}
+ },
+ "diagnosis": [
+  "圣诞岛种群；",
+  "有翅成虫与工蚁形态与指名/主型（matangensiformis）一致，兵蚁与主型的核心差异在于头色较深（浅褐至褐色，而非主型的褐黄色）。"
+ ],
  "genus": "nasutitermes",
  "latin": "Nasutitermes matangensis christmasensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren, N. 1913. Termitenstudien 4. Versuch einer systematischen Monographie der Termiten der orientalischen Region. Kungliga Svenska Vetenskaps-Akademiens Handlingar 50(2): 1–276.",
+  "id": "S0089",
+  "locator": "pp. 158, 162–163 (keys), 186 (E. matangensiformis f. obscurus)"
+ },
+ "status": "ok",
  "zh": "圣诞岛亚种"
 }

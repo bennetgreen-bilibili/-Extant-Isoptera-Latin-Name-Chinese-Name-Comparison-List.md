@@ -1,10 +1,41 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "头浅黄褐色，额具较浅的 V 形纹，复眼内缘旁具圆形浅斑；",
+    "复眼黑色，单眼白色；"
+   ],
+   "eyes": [
+    "复眼黑色，单眼白色；"
+   ],
+   "wings": [
+    "翅脉中脉高度骨化且紧邻平行于径分脉。"
+   ]
+  },
+  "soldier": {
+   "antennae": [
+    "触角 13–17 节。"
+   ],
+   "head": [
+    "头壳长形、额缓斜，上颚粗壮具齿。"
+   ],
+   "mandibles": [
+    "头壳长形、额缓斜，上颚粗壮具齿。"
+   ],
+   "measurements": [
+    "量度：头连上颚长 4.46–5.37 mm，头宽 2.00–2.11 mm，左上颚长 1.83–2.12 mm，前胸背板长 1.00–1.29 mm，前胸背板宽 2.29–2.92 mm。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "neotermes",
  "latin": "Neotermes zuluensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Coaton, W. G. H. 1955. New Isoptera from Belgian Congo. (With redescriptions of some named species). Journal of the Entomological Society of Southern Africa 18(2): 109–136.",
+  "id": "S2153",
+  "locator": "South African Neotermes zuluensis treatment"
+ },
+ "status": "ok",
  "zh": "祖鲁新白蚁"
 }

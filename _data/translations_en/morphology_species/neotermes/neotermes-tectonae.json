@@ -1,0 +1,25 @@
+{
+  "note": "Adapted from Dammerman (1916), originally described as Calotermes tectonae.",
+  "sections": [
+    {
+      "label": "Diagnostic characters",
+      "text": "Morphologically similar to Indian Neotermes assmuthi; notable as a major pest attacking living teak trees (Tectona grandis) in Java, causing characteristic localized trunk swellings and bark cracking 3–6 m above ground."
+    },
+    {
+      "label": "Soldier",
+      "text": "Body length 10–12 mm, head with mandibles 4 mm. Body yellowish-white, head chestnut brown, mandibles black with brown base. Head large, oblong and rectangular, comparatively thick and parallel-sided, front flattened toward mandibles. Mandibles comparatively long; right mandible with two large teeth and one small tooth, left mandible with six small teeth. Eyes small, round, pale spots above antennal bases. Antennae 15-segmented, third segment darker brown and larger than second and fourth. Pronotum slightly broader than head, three times as broad as long, corners rounded, anterior and posterior margins slightly concave. Legs short, hind legs not reaching end of body, tibiae with three apical spines."
+    },
+    {
+      "label": "Alate",
+      "text": "Body length 8–10 mm, upperside chestnut brown, head dark brown, eyes black, underside, antennae, and legs yellow-brown. Ocelli situated very close to eyes; antennae 18–19-segmented. Pronotum as broad as head, more than twice as broad as long, corners rounded. Legs short, tibiae with three strong apical spines, well-developed arolium (onychium). Wing front margin straight; forewing radius connected to costa by many cross-veins, media parallel to radius with many cross-veins between them; hindwing radius and media partially coalesced."
+    },
+    {
+      "label": "Worker",
+      "text": "Pseudergate (termed worker in original text) length 7–9 mm, body yellowish-white, head yellow; pronotum slightly narrower than head, three times as broad as long, anterior margin slightly concave."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Attacks living teak trees (Tectona grandis), excavating galleries inside trunks 3–6 m above ground (initially between bark and wood, later into heartwood), producing stem swellings and burst bark (sometimes three or more swellings per tree). Galleries remain confined to the swollen region, do not extend to the tree base, and communicate with the exterior via narrow openings. All developmental stages occur at the end of the dry monsoon, with alate swarming at the onset of the rainy monsoon in November–December. Infestation rates reach up to 75% in some plantations, causing stem breakage and severe timber degrade."
+    }
+  ]
+}

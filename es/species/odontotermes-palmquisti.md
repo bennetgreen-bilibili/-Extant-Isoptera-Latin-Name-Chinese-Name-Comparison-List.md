@@ -26,6 +26,7 @@ type_locality: "Tanzania: Kilimanjaro: Kibonoto"
 distribution_zh: "东非坦桑尼亚、肯尼亚、马拉维"
 distribution_en: "East Africa, Tanzania, Kenya, Malawi"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

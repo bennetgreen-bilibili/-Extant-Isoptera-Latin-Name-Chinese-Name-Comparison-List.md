@@ -27,7 +27,38 @@
  },
  "isTypeSpecies": false,
  "latin": "Kalotermes cognatus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "eyes": [
+     "复眼较小、呈亚三角形且不突出，前缘近直；",
+     "单眼小、紧凑卵圆形，与复眼相距约等于其直径的一半。"
+    ],
+    "head": [
+     "头后部宽圆；"
+    ]
+   },
+   "soldier": {
+    "head": [
+     "头壳高度骨化而粗壮，前胸背板宽于头壳。"
+    ],
+    "mandibles": [
+     "与近缘的澳大利亚种 K. banksiae 相比，本种兵蚁右上颚端齿收窄更为平缓且弯曲度更大。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "kalotermes",
+  "latin": "Kalotermes cognatus",
+  "source": {
+   "citation": "Gay F.J. 1976. Isoptera of the Kermadec Islands. New Zealand Entomologist 6(2): 149–153.",
+   "id": "S2175",
+   "locator": "pp. 149–153"
+  },
+  "status": "ok",
+  "zh": "共生木白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/kalotermes-cognatus/",
  "rank": "species",
  "subspecies": [],

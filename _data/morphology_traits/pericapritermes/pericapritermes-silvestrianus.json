@@ -1,10 +1,48 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "antennae": [
+    "触角 15 节，第 1 节与第 2、3 节之和等长，第 3 节极细瘦，第 5 节略短于相邻节，末节极长。"
+   ],
+   "color": [
+    "体背面暗褐色，头部色更深，中胸与后胸显著较浅；",
+    "腹部两侧白色，腹板黄褐色、前部腹板中央较浅，足褐黄色。",
+    "头密生毛并杂以零星长刚毛，背面观宽大于长，具细长淡黄色囟斑，上唇基上方具 2 隆脊、其间略凹陷；",
+    "复眼大，酒精标本中呈灰蓝色具淡色边；",
+    "翅缘具毛，褐透明，脉黄褐色，长宽比小于 4（约 19:5）；"
+   ],
+   "eyes": [
+    "单眼卵圆形，距复眼略大于单眼半径。"
+   ],
+   "head": [
+    "前胸背板宽于两复眼间头宽，前缘近直无凹口，向后收窄，后缘与前缘近平行。"
+   ],
+   "measurements": [
+    "量度（mm）：带翅体长 9–11，连眼头宽 1.07，前胸背板宽 0.83，去鳞前翅长 8.5–9.5，翅展 18–21。"
+   ],
+   "pilosity": [
+    "头密生毛并杂以零星长刚毛，背面观宽大于长，具细长淡黄色囟斑，上唇基上方具 2 隆脊、其间略凹陷；"
+   ],
+   "pronotum": [
+    "前胸背板宽于两复眼间头宽，前缘近直无凹口，向后收窄，后缘与前缘近平行。"
+   ],
+   "wings": [
+    "前翅径分脉与肘脉基部数支强几丁化，中脉靠近肘脉、分支数变异较大（2–5 支），肘脉具 7–9 分支。"
+   ]
+  }
+ },
+ "diagnosis": [
+  "本种名系 Emerson (1928) 为 von Rosen (1912) 所描述的利比里亚产 Mirotermes (Cubitermes) schereri 有翅成虫所拟的新替代名（Silvestri 1914 指出该有翅成虫实属 Pericapritermes 属，而其配对兵蚁属 Cubitermes）。",
+  "有翅成虫头部背面观宽大于长、具细长淡黄色囟斑，触角 15 节，带翅体长 9–11 mm，连眼头宽 1.07 mm，前胸背板宽 0.83 mm。"
+ ],
  "genus": "pericapritermes",
  "latin": "Pericapritermes silvestrianus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "von Rosen, K. 1912. Neue Termiten aus der zoologischen Staatssammlung in München sowie einigen anderen Sammlungen. Zoologischer Anzeiger, 39(5–6): 221–232.",
+  "id": "S0521",
+  "locator": "p. 231 (Fig. 9)"
+ },
+ "status": "ok",
  "zh": "西尔韦斯特里近扭白蚁"
 }

@@ -23,6 +23,7 @@ type_locality: "Iran: North of Khorassan province: Sarakhs, Khangiran"
 distribution_zh: "伊朗"
 distribution_en: "Iran"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

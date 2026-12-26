@@ -1,0 +1,13 @@
+{
+  "note": "Adapted from Holmgren (1913).",
+  "sections": [
+    {
+      "label": "Alate",
+      "text": "Antennae 15-segmented; ocelli separated from the eyes by about half their diameter; pronotum brown with pale markings, anterior margin slightly emarginate, as wide as or narrower than the head; wings hyaline, forewing length 9–12.5 mm."
+    },
+    {
+      "label": "Soldier",
+      "text": "Dimorphic, with 12-segmented antennae (segment 3 about as long as segment 2) and a more or less rectangular head about one-third longer than wide. Major soldier: labrum short, not reaching beyond half the mandibles; head length with mandibles 1.65 mm. Minor soldier: labrum long, reaching beyond half the mandibles; head length with mandibles 1.17 mm, head width 0.6 mm."
+    }
+  ]
+}

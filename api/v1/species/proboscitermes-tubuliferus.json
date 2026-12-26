@@ -31,7 +31,36 @@
  },
  "isTypeSpecies": true,
  "latin": "Proboscitermes tubuliferus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "worker": {
+    "antennae": [
+     "触角 14 节。"
+    ],
+    "eyes": [
+     "头卵圆形，后唇基后缘显著弧凸、强膨隆（长大于宽之半），无复眼和单眼；"
+    ],
+    "legs": [
+     "前胸背板鞍形，前足基节前缘具凸缘但无粗棘毛；",
+     "前足胫节端距 3 枚，第 3 枚发育良好。"
+    ],
+    "pronotum": [
+     "前胸背板鞍形，前足基节前缘具凸缘但无粗棘毛；"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "proboscitermes",
+  "latin": "Proboscitermes tubuliferus",
+  "source": {
+   "citation": "Silvestri F. 1914. Boll. Lab. Zool. Gen. Agr. Portici 9: 1–146.",
+   "id": "S0534",
+   "locator": "p. 117"
+  },
+  "status": "ok",
+  "zh": "具管象鼻白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/proboscitermes-tubuliferus/",
  "rank": "species",
  "subspecies": [],

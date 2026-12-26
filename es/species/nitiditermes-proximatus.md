@@ -26,6 +26,7 @@ type_locality: "Guinea: Kindia; Mamou"
 distribution_zh: "西非、塞内加尔、科特迪瓦、布基纳法索、肯尼亚、坦桑尼亚"
 distribution_en: "West Africa, Senegal, Côte d'Ivoire, Burkina Faso, Kenya, Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

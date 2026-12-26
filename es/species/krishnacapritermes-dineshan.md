@@ -26,6 +26,7 @@ type_locality: "India: Kerala: Idukki (Kurunjimala Shola)"
 distribution_zh: "印度、喀拉拉邦西高止山"
 distribution_en: "India, Kerala, Western Ghats"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

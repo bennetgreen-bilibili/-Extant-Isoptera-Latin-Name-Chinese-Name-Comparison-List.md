@@ -1,10 +1,34 @@
 {
- "basis": "none",
- "castes": {},
+ "basis": "species",
+ "castes": {
+  "alate": {
+   "color": [
+    "通体黑色或褐黑色，足略浅，前部腹板中央有时略淡。",
+    "后唇基较小、微隆，几与额同色（部分较幼个体可略带黄色），卵形、前缘截直，中线具沟。",
+    "触角深褐色，19节；",
+    "前胸背板全黑（较幼个体常具淡黄色短尾T形斑），狭半圆形，前叶极小且中部无凹切，后叶后缘略平且微凹。",
+    "翅强烈暗烟熏色，前缘脉深褐粗壮，亚前缘脉外段下方具橙黄色晕带；"
+   ],
+   "eyes": [
+    "复眼小、圆形；",
+    "单眼卵形、极小，距复眼略大于其长径。"
+   ],
+   "measurements": [
+    "翅展58 mm，连翅体长32 mm，前翅长27 mm、宽7 mm，去翅体长12 mm。"
+   ],
+   "wings": [
+    "前翅中脉与亚中脉于翅基部合并，共柄分出2–4脉，中脉于中部之后分枝伸向翅端。"
+   ]
+  }
+ },
  "diagnosis": [],
  "genus": "odontotermes",
  "latin": "Odontotermes ebeni",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Sjöstedt Y. 1912. Neue Termiten aus Tripolis, Ober-Ägypten, Abessinien, Erithrea, dem Galla- und Somalilande. Arkiv för Zoologi 7(27): 1–17.",
+  "id": "S0540",
+  "locator": "pp. 7–9"
+ },
+ "status": "ok",
  "zh": "埃本土白蚁"
 }

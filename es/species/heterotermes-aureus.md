@@ -25,6 +25,7 @@ distribution_en: "southwestern North America, southwestern United States, Mexico
 synonym_count: 2
 synonyms: "Reticulitermes humilis hoferi Banks, 1920: 53; Heterotermes intermedius Light, 1933: 112-113"
 synonym_localities: "United States: Arizona: Santa Catalina Mountains: Sabino Canyon; Mexico: La Venta, near Guadalajara; Madre Maria Island; Nayarit; Presido, near Mazaltan; Tepic"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

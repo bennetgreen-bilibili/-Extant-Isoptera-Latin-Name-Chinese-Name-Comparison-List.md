@@ -28,6 +28,7 @@ distribution_en: "Côte d'Ivoire, Cameroon, Gambia, Ghana, Nigeria"
 synonym_count: 1
 synonyms: "Pericapritermes emersoni Krishna, 1968: 294"
 synonym_localities: "Cameroon: Mungo River; Ghana: Aburi"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

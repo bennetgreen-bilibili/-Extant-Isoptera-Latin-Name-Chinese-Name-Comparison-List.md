@@ -28,50 +28,42 @@
  "isTypeSpecies": false,
  "latin": "Dolichorhinotermes latilabrum",
  "morphology": {
-  "basis": "genus",
+  "basis": "species",
   "castes": {
-   "alate": {
-    "eyes": [
-     "化石种 D. apopnus 的有翅成虫：头大而宽圆，前唇基前伸成宽的喙状突起，额腺小、位于喙基，复眼大而外凸，单眼大而伸长、不与复眼相接。"
-    ],
-    "wings": [
-     "现生种 D. lanciarius 的有翅成虫原文记作「Imago. Unknown.」；"
-    ]
-   },
    "soldier": {
     "antennae": [
-     "触角至少 14 节，第 3 flagellar 节明显短于第 1 节；",
-     "触角 16 节，第 3 flagellar 节明显短于第 1 节；"
+     "触角 16 节，第 3 节与第 2 节近等长、长于第 4 节；",
+     "触角 14 节，第 3 节长于第 2 或第 4 节。"
     ],
-    "head": [
-     "大兵蚁：头后部较宽，侧缘缓圆、向前收窄；",
-     "小兵蚁：头侧缘弱凸、向前收窄，后缘圆；"
+    "color": [
+     "大型兵蚁：头稻草黄色，触角窝缘较深，向前变窄、后缘圆，具零星长毛；"
     ],
     "labrum": [
-     "上唇伸长，端部圆、无凹缺，背面具纵向浅凹；",
-     "上唇窄长，端部分叉，两叉侧突相距较远。"
+     "上唇伸长、基部最宽，端具长毛；",
+     "上唇细长、端部最宽且分叉处密生短毛及 1 根长毛；",
+     "上颚长直尖细，约为上唇长之半；",
+     "量度（mm）：体长 2.90–3.15，头连上唇长 1.25，头不含上唇长 0.55，左上颚长 0.35，前胸背板长 0.32、宽 0.47，上唇基宽 0.13、端叉宽 0.13、中宽 0.07。"
     ],
     "mandibles": [
-     "左上颚具两粗齿，第一齿位于中点稍前、第二齿稍后，第一齿明显长于第二齿；",
-     "右上颚两齿接近中点，第一齿短于第二齿；",
-     "上颚退化为宽肉质叶，仅具微小硬化尖；"
+     "上颚细长、尖锐内弯，缘齿显著；",
+     "上颚长直尖细，约为上唇长之半；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 4.10，头连上颚长 1.75，头不含上颚长 1.05，头最大宽 1.10，上唇基宽 0.22、端宽 0.20，前胸背板长 0.35、宽 0.70，后胫节长 0.85。",
+     "量度（mm）：体长 2.90–3.15，头连上唇长 1.25，头不含上唇长 0.55，左上颚长 0.35，前胸背板长 0.32、宽 0.47，上唇基宽 0.13、端叉宽 0.13、中宽 0.07。"
     ],
     "pronotum": [
-     "前胸背板鞍形。"
+     "前胸背板鞍形、后缘显著凹入、前缘急剧上翘。"
     ]
    }
   },
-  "diagnosis": [
-   "有翅成虫第 3 flagellar 节短于第 1 flagellar 节；",
-   "大兵蚁上唇明显伸长，端部常伸达上颚末端，而鼻白蚁属（Rhinotermes）的上唇近方形且短得多；",
-   "小兵蚁额腺开口位于头前部，但不着生在明显的头突上，上颚退化、边缘圆，头背面观侧缘直或凸。"
-  ],
+  "diagnosis": [],
   "genus": "dolichorhinotermes",
   "latin": "Dolichorhinotermes latilabrum",
   "source": {
-   "citation": "Engel, M. S.; Krishna, K. 2007. New Dolichorhinotermes from Ecuador and in Mexican amber (Isoptera: Rhinotermitidae). American Museum Novitates 3592: 1–8. https://doi.org/10.1206/0003-0082(2007)3592[1:NDFEAI]2.0.CO;2",
-   "id": "S0042",
-   "locator": "p. 2 (genus diagnosis); pp. 2–3 (D. lanciarius, major and minor soldier)"
+   "citation": "Snyder T. E. 1926. Termites collected on the Mulford Biological Exploration to the Amazon Basin, 1921–1922. Proc. U.S. Nat. Mus. 68(14): 1–76.",
+   "id": "S2216",
+   "locator": "pp. 7–9"
   },
   "status": "ok",
   "zh": "宽唇狭鼻白蚁"

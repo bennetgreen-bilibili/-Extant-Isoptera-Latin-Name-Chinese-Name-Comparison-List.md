@@ -52,7 +52,35 @@
  },
  "isTypeSpecies": false,
  "latin": "Pseudocapritermes kunjepu",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "head": [
+     "左上颚强烈扭曲，长度远短于头长，头颚指数 0.73–0.83。"
+    ],
+    "mandibles": [
+     "左上颚强烈扭曲，长度远短于头长，头颚指数 0.73–0.83。"
+    ],
+    "measurements": [
+     "头壳小型，至上颚基部头长 1.11–1.32 mm，头最大宽 0.76–0.84 mm；"
+    ]
+   }
+  },
+  "diagnosis": [
+   "在印度次大陆伪扭白蚁属兵蚁检索表中，本种与弗莱彻伪扭白蚁（Pseudocapritermes fletcheri）同属左上颚强烈扭曲且显著短于头长的一类，但本种头壳明显更小：至上颚基部头长 1.11–1.32 mm、头最大宽 0.76–0.84 mm（P. fletcheri 头长 1.40–1.80 mm、头宽 0.90–1.03 mm），头颚指数（上颚长/头长）为 0.73–0.83。",
+   "线粒体 16S rRNA 系统发育分析表明其与 P. novus 互为姐妹群（K2P 遗传距离 5.3%）。"
+  ],
+  "genus": "pseudocapritermes",
+  "latin": "Pseudocapritermes kunjepu",
+  "source": {
+   "citation": "Sengupta, R., Baraik, B., Rajmohana, K., Debnath, R., Dinesh, K.P. & Chinnu, I. 2026. Description of a new species of soil-dwelling termites (Blattodea: Termitidae: Mirocapritermitinae) from the Indian subcontinent. Journal of Insect Biodiversity and Systematics, 12(03): 537–545.",
+   "id": "S1236",
+   "locator": "pp. 542–543, Key couplet 1–2, Table 3"
+  },
+  "status": "ok",
+  "zh": "昆杰普伪扭白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pseudocapritermes-kunjepu/",
  "rank": "species",
  "subspecies": [],

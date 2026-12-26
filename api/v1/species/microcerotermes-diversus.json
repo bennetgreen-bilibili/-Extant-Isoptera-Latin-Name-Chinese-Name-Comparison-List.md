@@ -31,7 +31,40 @@
  },
  "isTypeSpecies": false,
  "latin": "Microcerotermes diversus",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "color": [
+     "据 Silvestri (1920) 酒精浸制标本，体淡赭白色，头及前胸背板黄赭色，翅透明、粗脉淡黄褐色；"
+    ],
+    "measurements": [
+     "据 Ghayourfar & Akhtar (2005) 引述 Weidner (1955) 的对比量度，去翅体长 4.50–5.20 mm，头至上唇端长 0.91 mm，头最大宽 0.78 mm。"
+    ]
+   },
+   "soldier": {
+    "head": [
+     "头壳近长方形、黄色，头最大宽 0.90 mm，头长（至上颚基）与头最大宽之比（L/W）为 1.55，头长与左上颚长之比（L/M）为 1.42。"
+    ],
+    "measurements": [
+     "头壳近长方形、黄色，头最大宽 0.90 mm，头长（至上颚基）与头最大宽之比（L/W）为 1.55，头长与左上颚长之比（L/M）为 1.42。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与伊朗近缘种 M. sistaniensis 相比，本种兵蚁头壳呈近长方形且色较浅（黄色），头部更窄长（头最大宽 0.90 mm，头长/头宽比 L/W 为 1.55，头长/左上颚长比 L/M 为 1.42）；",
+   "有翅成虫体型与头壳亦显著较小。"
+  ],
+  "genus": "microcerotermes",
+  "latin": "Microcerotermes diversus",
+  "source": {
+   "citation": "Silvestri, F. 1920. A new termite from Mesopotamia. Annals and Magazine of Natural History (9) 6: 477–479.",
+   "id": "S0687",
+   "locator": "p. 477"
+  },
+  "status": "ok",
+  "zh": "不同锯白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/microcerotermes-diversus/",
  "rank": "species",
  "subspecies": [],

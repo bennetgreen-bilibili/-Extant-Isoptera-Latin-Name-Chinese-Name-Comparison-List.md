@@ -31,7 +31,51 @@
  },
  "isTypeSpecies": false,
  "latin": "Odontotermes palmquisti",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角 19 节，基节最大、近等于后 3 节之和，第 3 节仅略小于邻节，末节长卵形。"
+    ],
+    "color": [
+     "背面黑褐色，触角与口器黄褐色；",
+     "腹板黄褐色，前几节中央白色；",
+     "足污黄色至褐色，胫节上部有时略暗。",
+     "前胸背板黑褐色，与头连眼等宽、宽为长的 2 倍，半圆形，前缘微上翘且中央微凹刻，后缘中央微凹，中央具明显狭纵凹痕。"
+    ],
+    "eyes": [
+     "复眼中大、近圆形，高略大于单眼直径的 2 倍（19:8）；",
+     "单眼极短卵形、近圆形、颇大，距复眼等于其直径；",
+     "眼与头下缘间的颊窄于单眼直径；"
+    ],
+    "fontanelle": [
+     "头顶无凹陷，仅微具平脊与极不显的囟点，前部略扁平；"
+    ],
+    "head": [
+     "头顶无凹陷，仅微具平脊与极不显的囟点，前部略扁平；"
+    ],
+    "measurements": [
+     "头颇大，眼尖间宽 3 mm，后部圆形、向前呈三角形收狭；",
+     "量度（mm，乞力马扎罗模式标本）：翅展 59–63.5（亦有个体达 65），连翅长 33–34，前翅长 27–29、宽 7–7.5，体连头长 12–13。"
+    ],
+    "wings": [
+     "翅暗黑褐色、不透明，翅脉极显，前缘脉与亚前缘脉粗暗，前翅中脉与亚中脉在翅基部合并。",
+     "肯尼亚内罗毕附近标本略大：翅展 62–69，连翅长 33–36，前翅长 29–32、宽 7.8–8.2，体连头长 13–14。"
+    ]
+   }
+  },
+  "diagnosis": [],
+  "genus": "odontotermes",
+  "latin": "Odontotermes palmquisti",
+  "source": {
+   "citation": "Sjöstedt Y. 1907. Wissenschaftliche Ergebnisse der Schwedischen Zoologischen Expedition nach dem Kilimandjaro, dem Meru und den umgebenden Massaisteppen Deutsch-Ostafrikas 1905–1906. 15. Corrodentia. 1. Termitidae. Stockholm: P. Palmquists Aktiebolag, pp. 1–28.",
+   "id": "S0921",
+   "locator": "pp. 16–18, Taf. 4 Fig. A"
+  },
+  "status": "ok",
+  "zh": "帕姆奎斯特土白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/odontotermes-palmquisti/",
  "rank": "species",
  "subspecies": [],

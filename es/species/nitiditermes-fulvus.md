@@ -26,6 +26,7 @@ type_locality: "Tanzania: Ugunga, Kakoma"
 distribution_zh: "坦桑尼亚"
 distribution_en: "Tanzania"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -1,0 +1,21 @@
+{
+  "note": "Compilado a partir de la descripción original de Sjöstedt (1907) y registros ecológicos de Kemp (1955); la descripción original solo conocía soldados y obreras, siendo el alado desconocido.",
+  "sections": [
+    {
+      "label": "Soldado",
+      "text": "Cabeza casi lisa, con solo setas dispersas, amarillo rojiza o rojo amarillenta, largamente rectangular, borde posterior ligeramente arqueado, ángulos posteriores redondeados, lados rectos, dorso muy suavemente convexo, frente aplanada con 1 depresión punteada a cada lado aproximadamente a la altura de las antenas; posmentón de igual anchura adelante y atrás, ligeramente más ancho que las porciones laterales adyacentes de la cabeza, borde anterior truncado recto; labro linguiforme, con pocas setas; mandíbulas cortas y robustas, bastante rectas con ápices incurvados, negras con base rojiza, borde interno de ambas mandíbulas con 1 diente conspicuo cada una, situado más anteriormente en la mandíbula izquierda; antenas de 16 artejos, artejo 2 aproximadamente igual a la suma de los artejos 3 y 4, artejo 4 ligeramente más pequeño que el 3, artejos distales aumentando gradualmente y subesféricos, artejo terminal ovalado ligeramente mayor que el penúltimo; pronoto en forma de silla de montar, borde anterior profundamente escotado, borde posterior cóncavo; tórax, abdomen y patas blancos, con pilosidad bastante densa y larga. Medidas (mm): longitud del cuerpo 5–6, longitud de la cabeza con mandíbulas 2.7–3, anchura de la cabeza 1.2–1.3."
+    },
+    {
+      "label": "Obrero",
+      "text": "Cabeza subcircular, lados ligeramente comprimidos, pardo amarillento pálida, brillante, escasamente cubierta de pelos cortos; frente con una mancha triangular blanca translúcida, detrás de la cual hay 1 depresión punteada conspicua y una fina línea superficial que se extiende posteriormente; posclípeo ovalado, del mismo color que la cabeza, con 1 mancha parda a cada lado; antenas de 17 artejos, artejo 3 muy pequeño, artejo basal aproximadamente igual a la suma de los 3 siguientes, artejo 2 igual a la suma de los artejos 3 y 4, artejos 4 y 5 iguales; pronoto en forma de silla de montar, lóbulo anterior mucho más estrecho que el posterior, triangular y profundamente escotado en el centro; cuerpo y patas con pilosidad bastante densa. Medidas (mm): longitud del cuerpo 4, anchura de la cabeza 1–1.3."
+    },
+    {
+      "label": "Caracteres diagnósticos",
+      "text": "Más estrechamente relacionada con Odontotermes transvaalensis, pero mucho más pequeña y con la cabeza más rectangular; fue la especie más pequeña conocida en aquel momento dentro del grupo africano badius."
+    },
+    {
+      "label": "Biología y nidificación",
+      "text": "Construye pequeños montículos de tierra; en los bosques mixtos del Kilimanjaro se encontró abundantemente bajo estiércol de elefante. En prospecciones mediante zanjas en suelos rojos del noreste de Tanzania, también se hallaron ocasionalmente soldados y obreras en pequeñas galerías subterráneas a 20–60 cm de profundidad."
+    }
+  ]
+}

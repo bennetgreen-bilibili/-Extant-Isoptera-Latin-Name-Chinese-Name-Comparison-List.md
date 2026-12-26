@@ -26,6 +26,7 @@ type_locality: "Democratic Republic of the Congo: ?"
 distribution_zh: "安哥拉、刚果民主共和国、埃塞俄比亚、科特迪瓦、肯尼亚、坦桑尼亚、乌干达"
 distribution_en: "Angola, Democratic Republic of the Congo, Ethiopia, Côte d'Ivoire, Kenya, Tanzania, Uganda"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

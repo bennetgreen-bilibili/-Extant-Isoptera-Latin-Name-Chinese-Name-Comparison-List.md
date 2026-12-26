@@ -26,6 +26,7 @@ type_locality: "Singapore: Bukit Timah"
 distribution_zh: "马来西亚、新加坡"
 distribution_en: "Malaysia, Singapore"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

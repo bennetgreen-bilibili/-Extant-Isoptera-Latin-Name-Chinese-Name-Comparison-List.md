@@ -1,0 +1,8 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/protohamitermitinae.jpg\" alt=\"Protohamitermes globiceps プロトハミテルメス・グロビケプス\" loading=\"lazy\">\n  <figcaption><i>Protohamitermes globiceps</i> プロトハミテルメス・グロビケプス · 出典 <a href=\"https://termitesandants.blogspot.com/2012/01/protohamitermes-globiceps.html\">Termites and Ants of Malaysia</a></figcaption>\n</figure>",
+  "paragraphs": [
+    "Protohamitermitinae 亜科は Hellemans、Engel および Bourguignon により 2024 年に設立され(21)、模式属は Protohamitermes Holmgren, 1912、亜科名は模式属名（proto-、「原始的な」+ Hamitermes、後者はラテン語 hamus、「鉤」を含む）に由来する。本目録には 2 属 2 種を収録する。",
+    "本亜科は東洋区固有の寡型群である。両属とも東南アジア（ブルネイ、マレーシア、インドネシア）に分布する。両属とも兵蟻を欠き、職蟻は朽木を摂食する。その長い管状回腸（P1）は直腸腹面でループ状に巻いており、Cylindrotermitinae 亜科および一部の Apicotermitinae 亜科に類似し、後腸マルピーギ管は 2 対の結節で混合部に連なる。職蟻の右大顎第 1・2 縁歯基部に各 1 個の発達した副歯を具え、副歯の前縁は角をなし後縁は弧状を呈する点が本亜科職蟻の最も重要な識別形質であり、これによって兵蟻を具える Cylindrotermitinae 亜科と区別できる。兵蟻階級を欠き形態が特化しているため、本亜科は長らく分類位置が未定であったが、分子解析により両属が単系統群を構成することが示された(21)。無兵蟻高等シロアリの東洋区代表として、本亜科は兵蟻階級喪失の平行進化を理解する上で一定の意義を持つ。",
+    "摂食機能群と生息地上、本亜科は第 II 摂食群の枯死材食性群に属し（Donovan et al., 2001）、スンダランド（ボルネオ、マレー半島およびスマトラ）の湿潤な低地熱帯雨林のみに限定され、コロニーは林床の腐朽倒木内部に隠蔽的に生息する。進化上、食土群が主体で極めて種数が繁栄した Apicotermitinae 亜科とは異なり、Protohamitermitinae 亜科は枯死材食性高等シロアリにおける独立かつ種数の稀少な兵蟻階級喪失イベントを代表している。歴史的には、Protohamitermes 属の職蟻大顎が比較的原始的な歯式輪郭を保持しているため、本属は長らく Termitidae 科で最も原始的な基部メンバーとみなされてきたが、系統発生ゲノミクス解析は本亜科が実際には Termitidae 科内の非基部の派生系統であることを示し（Hellemans et al., 2024）、長らく踏襲されてきた伝統的仮説を覆した。"
+  ]
+}

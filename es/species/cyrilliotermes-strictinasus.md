@@ -28,6 +28,7 @@ distribution_en: "South America, Brazil"
 synonym_count: 1
 synonyms: "Cyrilliotermes cupim Fontes, 1985: 12-14"
 synonym_localities: "Brasil: Minas Gerais: Barbacena [21.23S 43.77W]"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

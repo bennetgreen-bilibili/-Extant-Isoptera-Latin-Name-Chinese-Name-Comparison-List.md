@@ -23,6 +23,7 @@ type_locality: "Costa Rica: Cocos Island"
 distribution_zh: "哥斯达黎加、墨西哥"
 distribution_en: "Costa Rica, Mexico"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

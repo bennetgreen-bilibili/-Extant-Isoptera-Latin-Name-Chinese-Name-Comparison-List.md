@@ -1,0 +1,17 @@
+{
+  "note": "Adapted from Pinzón-Florián et al. (2019) and Torales et al. (2004).",
+  "sections": [
+    {
+      "label": "Worker",
+      "text": "Soldierless species. Worker head capsule coloration ranges from pale yellow to light orange; enteric valve cushions are scaly with variable numbers of thorns."
+    },
+    {
+      "label": "Biology and nesting",
+      "text": "Humivorous (soil-feeding); recorded in northeastern Argentina inhabiting galleries within mounds of Cortaritermes fulviceps and Cornitermes cumulans."
+    },
+    {
+      "label": "Diagnostic characters",
+      "text": "Distinguished from Aparatermes thornatus by its larger size, pale yellow to light orange (not strongly reddish) head capsule, and variable thorn counts on the enteric valve cushions."
+    }
+  ]
+}

@@ -1,10 +1,33 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "color": [
+    "头红褐色、象鼻色较淡，躯体锈黄色至锈褐色；"
+   ],
+   "pronotum": [
+    "前胸背板前缘中央无凹刻。"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "头可能略宽于 N. nigrita，触角结构相似但可能稍短。"
+   ],
+   "color": [
+    "体色整体与兵蚁相近，头红褐色，体锈黄至锈褐色；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与黑象白蚁（N. nigrita）近缘，主要以体色区分：兵蚁头红褐色、象鼻较浅、体锈黄至锈褐色（而非深黑色），头常略大且相对更宽，前胸背板前缘中央无缺刻。"
+ ],
  "genus": "nasutitermes",
  "latin": "Nasutitermes maheensis",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Holmgren, N. 1910. The Percy Sladen Trust Expedition to the Indian Ocean in 1905. No. VIII. — Isoptera. Transactions of the Linnean Society of London (2nd Ser. Zoology) 14(1): 135–148.",
+  "id": "S0822",
+  "locator": "p. 148 (as Eutermes nigrita subsp. maheensis)"
+ },
+ "status": "ok",
  "zh": "马埃象白蚁"
 }

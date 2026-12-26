@@ -1,0 +1,17 @@
+{
+  "note": "Compilé d'après la description originale de Holmgren (1906) (sous Eutermes velox).",
+  "sections": [
+    {
+      "label": "Soldat",
+      "text": "Soldats dimorphes. Grand soldat : tête brun noirâtre, largement en haltère en vue dorsale ; nasus relativement court, portant de fins poils à son apex jaune rouille, bords latéraux du front présentant 2 concavités ; antennes longues de 14 articles ; pattes très longues. Longueur totale 3.82 mm, longueur céphalique 1.44 mm, largeur céphalique maximale 0.67 mm, largeur minimale médiane 0.57 mm, longueur du nasus 0.45 mm. Petit soldat : coloration et pilosité identiques à celles du grand soldat, mais la tête ne s'élargit pas nettement devant la constriction ; nasus, antennes et pattes relativement plus longs. Longueur totale 3 mm, longueur céphalique 1.26 mm, largeur céphalique maximale 0.67 mm, largeur à la constriction 0.49 mm, longueur du nasus 0.45 mm."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Longueur totale 4 mm, longueur céphalique 1.32 mm, largeur céphalique 1.17 mm. Antennes de 15 articles, 2e article un peu plus long que le 3e, 3e et 4e articles égaux."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Déplacements extrêmement rapides. Selon la description originale, la forme typique à soldats dimorphes n'est connue que des zones arides de Bolivie."
+    }
+  ]
+}

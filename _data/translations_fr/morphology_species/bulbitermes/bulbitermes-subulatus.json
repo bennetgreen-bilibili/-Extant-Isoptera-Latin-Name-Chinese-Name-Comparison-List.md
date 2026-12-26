@@ -1,0 +1,21 @@
+{
+  "note": "Compilé d'après la description originale de Holmgren (1914) (nom original Eutermes subulatus) et les observations de nids de John (1925).",
+  "sections": [
+    {
+      "label": "Caractères diagnostiques",
+      "text": "Le membre présentant le plus grand soldat du groupe constrictus. Tête épaisse, contour frontal fortement concave au milieu ; nasus relativement court et épais, conique ; mandibules portant une pointe conique relativement longue."
+    },
+    {
+      "label": "Soldat",
+      "text": "Tête épaisse, contour frontal fortement concave au milieu. Nasus relativement court et épais, conique. Antennes de 14 articles, article 3 légèrement plus long que le 2, article 4 légèrement plus long que le 3. Mandibules présentant une partie apicale conique (pfriemenförmig) relativement longue. Bord antérieur du pronotum presque sans concavité ou seulement très faiblement concave. Mensurations (mm) : longueur du corps 4–4.5 ; longueur de la tête avec nasus 1.82, sans nasus 1.14, largeur de la tête 1.22 ; largeur du pronotum 0.65."
+    },
+    {
+      "label": "Ouvrier",
+      "text": "Ouvrière majeure à antennes de 15 articles, articles 2, 3 et 4 subégaux, bord antérieur du pronotum concave ; longueur du corps 5–5.5 mm, largeur de la tête 1.52 mm, largeur du pronotum 0.95 mm. Ouvrière mineure à antennes de 14 articles, article 3 légèrement plus long que le 2, article 4 légèrement plus court que le 2, bord antérieur du pronotum faiblement concave ; longueur du corps 5 mm, largeur de la tête 1.33 mm, largeur du pronotum 0.72 mm."
+    },
+    {
+      "label": "Biologie et nidification",
+      "text": "Les spécimens types ont été récoltés dans un ravin de forêt primaire très humide à Bandar Baroe (Sumatra central), dans de larges galeries humides recouvertes de mousse sur des troncs d'arbres. John (1925) a observé à Fort de Kock (Sumatra occidental) son nid établi dans des cavités racinaires, partiellement incrusté dans le bois pourri, composé principalement de matière ligneuse lâche et localement de carton dur, avec des galeries ramifiées et localement élargies remontant le long du tronc."
+    }
+  ]
+}

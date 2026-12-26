@@ -1,10 +1,69 @@
 {
- "basis": "none",
- "castes": {},
- "diagnosis": [],
+ "basis": "species",
+ "castes": {
+  "soldier": {
+   "antennae": [
+    "触角 14 节，第 3 节略长于第 4 节。"
+   ],
+   "color": [
+    "体淡赭黄色，头赭黄色、背面中线栗色，上颚黑色。"
+   ],
+   "fontanelle": [
+    "头长为宽的 2 倍，较厚实，两侧近平行，背面微凸，头腺开口（囟）极小；"
+   ],
+   "head": [
+    "头长为宽的 2 倍，较厚实，两侧近平行，背面微凸，头腺开口（囟）极小；"
+   ],
+   "labrum": [
+    "上唇狭，前角短而尖；"
+   ],
+   "legs": [
+    "足疏生刚毛，胫节端刺较粗壮；"
+   ],
+   "measurements": [
+    "量度（mm）：体长 8，连上颚头长 6，头宽 1.70，左上颚长 2.40，触角长 3，后足胫节长 1.56。"
+   ],
+   "pilosity": [
+    "前胸背板前叶近直立，前缘中央微凹，前面具较短锥形刚毛；",
+    "足疏生刚毛，胫节端刺较粗壮；",
+    "腹部具 3–4 列短刚毛及较多极短刚毛，尾须短。"
+   ],
+   "pronotum": [
+    "前胸背板前叶近直立，前缘中央微凹，前面具较短锥形刚毛；"
+   ]
+  },
+  "worker": {
+   "antennae": [
+    "触角 14 节，第 3 节略长于第 4 节。"
+   ],
+   "color": [
+    "体乳白色，腹部因肠内容物呈灰色。"
+   ],
+   "head": [
+    "头宽大于长（宽比长约大 1/7），唇基明显隆起；"
+   ],
+   "legs": [
+    "胫节端刺较长，第 1–3 跗节下端渐细延伸。"
+   ],
+   "measurements": [
+    "头宽大于长（宽比长约大 1/7），唇基明显隆起；",
+    "量度（mm）：体长 4.6，头长 1.04，头宽 1.17，触角长 1.70，后足胫节长 1.17。"
+   ],
+   "pronotum": [
+    "前胸背板前叶前缘无凹口；"
+   ]
+  }
+ },
+ "diagnosis": [
+  "与隐颚近扭白蚁（Pericapritermes chiasognathus）极近缘，但本种体型显著更大（兵蚁体长 8 mm、连上颚头长 6 mm、头宽 1.70 mm）。"
+ ],
  "genus": "pericapritermes",
  "latin": "Pericapritermes magnificus",
- "source": {},
- "status": "no_source",
+ "source": {
+  "citation": "Silvestri, F. 1912. Termiti raccolte da L. Fea alla Guinea Portoghese e alle isole S. Thomé, Annobon, Principe e Fernando Poo. Annali del Museo Civico di Storia Naturale di Genova, 45 (ser. 3, vol. 5): 211–255.",
+  "id": "S0927",
+  "locator": "pp. 254–255 (Fig. XX)"
+ },
+ "status": "ok",
  "zh": "非凡近扭白蚁"
 }

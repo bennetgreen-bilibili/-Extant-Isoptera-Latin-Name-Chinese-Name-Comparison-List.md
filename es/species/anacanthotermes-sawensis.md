@@ -23,6 +23,7 @@ type_locality: "Iraq: Al-Mothana (Smawa), near Sawa Lake"
 distribution_zh: "伊拉克"
 distribution_en: "Iraq"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

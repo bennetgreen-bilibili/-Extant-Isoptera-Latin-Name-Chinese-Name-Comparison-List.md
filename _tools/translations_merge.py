@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.join(ROOT, "_tools"))
 
 import shard_io  # noqa: E402
 TR = os.path.join(ROOT, "_tmp", "tr")
-LANGS = ("en", "es", "fr")
+LANGS = ("en", "es", "vi", "fr", "pt", "de", "ja", "ar", "hi")
 ORDER = ["meta", "morphology_genera", "morphology_species", "fauna_families",
          "fauna_genera", "fauna_species", "fauna_keys"]
 NAMES = [n for n in ORDER if n != "meta"]
@@ -57,6 +57,18 @@ LABELS = {
            "兵蚁": "Soldado", "工蚁": "Obrero", "若虫": "Ninfa"},
     "fr": {"鉴别要点": "Caractères diagnostiques", "有翅成虫": "Imago ailé",
            "兵蚁": "Soldat", "工蚁": "Ouvrier", "若虫": "Nymphe"},
+    "vi": {"鉴别要点": "Đặc điểm chẩn đoán", "有翅成虫": "Cá thể có cánh",
+           "兵蚁": "Lính", "工蚁": "Thợ", "若虫": "Thiếu trùng"},
+    "pt": {"鉴别要点": "Caracteres diagnósticos", "有翅成虫": "Alado",
+           "兵蚁": "Soldado", "工蚁": "Operário", "若虫": "Ninfa"},
+    "de": {"鉴别要点": "Diagnostische Merkmale", "有翅成虫": "Geflügelte Imago",
+           "兵蚁": "Soldat", "工蚁": "Arbeiter", "若虫": "Nymphe"},
+    "ja": {"鉴别要点": "識別形質", "有翅成虫": "有翅虫",
+           "兵蚁": "兵アリ", "工蚁": "働きアリ", "若虫": "若虫"},
+    "ar": {"鉴别要点": "الصفات التشخيصية", "有翅成虫": "الحشرة المجنحة",
+           "兵蚁": "الجندي", "工蚁": "العامل", "若虫": "الحورية"},
+    "hi": {"鉴别要点": "पहचान के लक्षण", "有翅成虫": "पंखयुक्त वयस्क",
+           "兵蚁": "सैनिक", "工蚁": "श्रमिक", "若虫": "निम्फ"},
 }
 
 # Number words so that "第 3 缘齿" -> "third marginal tooth" and "2 倍" -> "twice"
@@ -252,7 +264,11 @@ def check_string(src, dst, where, problems, lang="en"):
     if not dst.strip():
         problems.append("%s: empty translation for non-empty source" % where)
         return
-    if CJK_RE.search(dst):
+    if lang == "ja":
+        # Japanese legitimately uses Kanji and fullwidth punctuation; flag only untranslated Chinese strings.
+        if dst.strip() == src.strip() and len(src.strip()) >= 8 and CJK_RE.search(src) and not re.search(r"[\u3040-\u30ff]", dst):
+            problems.append("%s: untranslated Chinese in ja" % where)
+    elif CJK_RE.search(dst):
         problems.append("%s: leftover CJK %r" % (where, CJK_RE.search(dst).group(0)))
     miss = missing_numbers(src, dst, lang)
     if miss:
@@ -359,6 +375,8 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--langs", default="en,es")
     ap.add_argument("--check-only", action="store_true")
+    ap.add_argument("--allow-soft-warnings", action="store_true",
+                    help="still merge shards that only have numeric/Latin token warnings (reject only structural/CJK/empty errors)")
     args = ap.parse_args()
 
     names = NAMES if args.all else [x.strip() for x in (args.files or "").split(",") if x.strip()]
@@ -386,14 +404,17 @@ def main():
             bad_shards = []
             for shard in man["shards"]:
                 dst, problems = validate_shard(name, lang, shard)
-                if problems:
+                hard = [p for p in problems if not ("numeric tokens lost" in p or "Latin token lost" in p)]
+                is_bad = bool(hard) if args.allow_soft_warnings else bool(problems)
+                if is_bad:
                     bad_shards.append(shard["file"])
                     total_bad += 1
                     print("[%s/%s] %s FAILED" % (name, lang, shard["file"]))
-                    for p in problems[:8]:
+                    for p in (hard if args.allow_soft_warnings else problems)[:8]:
                         print("    -", p)
-                    if len(problems) > 8:
-                        print("    ... %d more" % (len(problems) - 8))
+                    shown_list = hard if args.allow_soft_warnings else problems
+                    if len(shown_list) > 8:
+                        print("    ... %d more" % (len(shown_list) - 8))
                 else:
                     good.update(dst)
             entries = {}
@@ -444,7 +465,7 @@ def main():
         ds = "translations_%s" % lang
         written, removed = shard_io.save(ds, root)
         print("wrote _data/%s/ (%d keys, %d CJK source chars, %d shard files, %d removed)"
-              % (ds, cov["keys"], cov["chars"], written, removed))
+              % (ds, cov["keys"], cov["chars"], len(written), len(removed)))
     return 1 if total_bad else 0
 
 

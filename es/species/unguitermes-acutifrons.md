@@ -26,6 +26,7 @@ type_locality: "Guinea: Camayenne"
 distribution_zh: "非洲热带"
 distribution_en: "tropical Africa"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

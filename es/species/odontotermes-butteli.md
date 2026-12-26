@@ -26,6 +26,7 @@ type_locality: "Indonesia: Sumatra: Bah Boelian; Sumatra: Lau Boentoe; Sumatra: 
 distribution_zh: "东南亚马来西亚、印度尼西亚"
 distribution_en: "Southeast Asia, Malaysia, Indonesia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

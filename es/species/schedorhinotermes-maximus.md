@@ -25,6 +25,7 @@ distribution_en: "distribution to be verified"
 synonym_count: 1
 synonyms: "Macrorhinotermes maximus Holmgren, 1913: 81"
 synonym_localities: "Indonesia: Borneo: Tandjong"
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

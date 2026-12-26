@@ -31,7 +31,62 @@
  },
  "isTypeSpecies": false,
  "latin": "Nasutitermes dobonensis",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "soldier": {
+    "antennae": [
+     "触角 12 节，第 3 节近等于第 2 节，第 4 节与第 2 节近等长；"
+    ],
+    "color": [
+     "头淡黄色，象鼻微褐色，触角微黄色，腹部麦秆色；"
+    ],
+    "head": [
+     "头球形，象鼻圆锥形，头前面与象鼻前面平齐；"
+    ],
+    "measurements": [
+     "量度：体长 3.00 mm，头长连象鼻 1.28 mm，头长不连鼻 0.72 mm，头宽 0.72 mm，前胸背板宽 0.34 mm。"
+    ],
+    "pilosity": [
+     "头疏被刺毛，腹背板中度被毛且后缘具较长刺毛。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前缘凹入、无缺刻。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 13 节，第 2 节与第 3 节等长；"
+    ],
+    "color": [
+     "头淡黄色，腹部近白色，横带前角褐色；"
+    ],
+    "head": [
+     "头长卵形，头缝不明显；"
+    ],
+    "measurements": [
+     "头长卵形，头缝不明显；",
+     "量度：体长 3.00 mm，头宽 0.75 mm，前胸背板宽 0.44 mm。"
+    ],
+    "pronotum": [
+     "前胸背板马鞍形，前缘强烈翘起。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与爪哇象白蚁（N. javanicus）近缘，但兵蚁触角 12 节且第 3 节与第 2 节近等长，头球形、淡黄色、头长连象鼻 1.28 mm、头宽 0.72 mm；",
+   "工蚁头与前胸背板明显较窄（头宽 0.75 mm，前胸背板宽 0.44 mm），触角 13 节。"
+  ],
+  "genus": "nasutitermes",
+  "latin": "Nasutitermes dobonensis",
+  "source": {
+   "citation": "Oshima, M. 1914. Notes on a collection of termites from the East Indian Archipelago. Annotationes Zoologicae Japonenses 8(3): 553–585.",
+   "id": "S0570",
+   "locator": "pp. 576–577, pl. X fig. 12 (as Eutermes (Eutermes) doboensis)"
+  },
+  "status": "ok",
+  "zh": "多波象白蚁"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/nasutitermes-dobonensis/",
  "rank": "species",
  "subspecies": [],

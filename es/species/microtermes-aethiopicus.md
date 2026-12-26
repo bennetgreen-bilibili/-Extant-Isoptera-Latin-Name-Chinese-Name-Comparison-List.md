@@ -26,6 +26,7 @@ type_locality: "Ethiopia: grounds of Sodo police station"
 distribution_zh: "埃塞俄比亚"
 distribution_en: "Ethiopia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

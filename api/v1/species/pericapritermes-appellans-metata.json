@@ -46,7 +46,77 @@
   }
  },
  "latin": "Pericapritermes appellans metata",
- "morphology": {},
+ "morphology": {
+  "basis": "species",
+  "castes": {
+   "alate": {
+    "antennae": [
+     "触角第 2 节略大于第 3 节的 2 倍。"
+    ],
+    "color": [
+     "蚁后体红栗色，头淡栗色，唇基微红，具大型椭圆形乳白色囟窗；"
+    ],
+    "eyes": [
+     "复眼大而突出，单眼距复眼小于单眼纵径；"
+    ],
+    "measurements": [
+     "蚁后量度（mm）：体长 20，腹宽 3，头长 0.85，头宽 0.75，后足胫节长 1.04。",
+     "蚁王触角 14 节，体长 4.5 mm。"
+    ],
+    "pronotum": [
+     "前胸背板后缘微凹；"
+    ]
+   },
+   "soldier": {
+    "antennae": [
+     "触角 14 节，第 2 节长于第 3 节，第 3 节长于第 4 节，第 5 节与第 3 节近等长；"
+    ],
+    "color": [
+     "体乳白色，头淡赭黄色，上颚黑色。"
+    ],
+    "head": [
+     "头长近为宽的 2 倍，呈典型属型；"
+    ],
+    "measurements": [
+     "头长近为宽的 2 倍，呈典型属型；",
+     "量度（mm）：体长 5.0，去上颚头长 1.72，头宽 0.97，左上颚长 1.24，触角长 1.70，后足胫节长 0.84。"
+    ],
+    "pilosity": [
+     "前胸背板前叶中缘微凹并具 4 根长刚毛。"
+    ],
+    "pronotum": [
+     "前胸背板前叶中缘微凹并具 4 根长刚毛。"
+    ]
+   },
+   "worker": {
+    "antennae": [
+     "触角 14 节，第 2 节几为第 3 节的 2 倍，第 3 节长于第 4 节而略短于第 5 节；"
+    ],
+    "color": [
+     "体乳白色，头淡赭黄色，腹部因肠内容物呈灰色；"
+    ],
+    "measurements": [
+     "量度（mm）：体长 3.6，头长 0.80，头宽 0.91，触角长 1.32，后足胫节长 0.70。"
+    ],
+    "pronotum": [
+     "前胸背板前叶中缘不凹。"
+    ]
+   }
+  },
+  "diagnosis": [
+   "与指名亚种定名近扭白蚁（Pericapritermes appellans）相比，本亚种蚁后、兵蚁和工蚁体型均更小，且蚁后中胸与后胸背板后部收窄更甚、后缘呈深而狭的角状凹入、后角更细长；",
+   "与 P. schereri（= P. silvestrianus）相比，成虫体型略小。"
+  ],
+  "genus": "pericapritermes",
+  "latin": "Pericapritermes appellans metata",
+  "source": {
+   "citation": "Silvestri, F. 1914. Contribuzione alla conoscenza dei Termitidi e Termitofili dell'Africa occidentale. I. Termitidi. Bollettino del Laboratorio di Zoologia Generale e Agraria della R. Scuola Superiore d'Agricoltura in Portici, 9: 1–146.",
+   "id": "S0534",
+   "locator": "pp. 141–142 (Fig. LXXXIV)"
+  },
+  "status": "ok",
+  "zh": "丈量亚种"
+ },
  "pageUrl": "https://termite-extant-isoptera.org/species/pericapritermes-appellans-metata/",
  "parent": {
   "latin": "Pericapritermes appellans",

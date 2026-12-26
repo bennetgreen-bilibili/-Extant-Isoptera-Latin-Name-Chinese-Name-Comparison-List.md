@@ -1,0 +1,8 @@
+{
+  "figure": "<figure class=\"taxa-illustration\">\n  <img src=\"{{ site.base_url }}/assets/images/stolotermitidae.jpg\" alt=\"Stolotermes victoriensis ビクトリアカブトシロアリ\" loading=\"lazy\">\n  <figcaption><i>Stolotermes victoriensis</i> ビクトリアカブトシロアリ · 撮影 <a href=\"https://www.inaturalist.org/photos/109922908\">Nick Porch</a> · <a href=\"https://creativecommons.org/licenses/by-nc/4.0/deed.zh\">CC BY-NC 4.0</a>（iNaturalist、リサイズ済み）</figcaption>\n</figure>",
+  "paragraphs": [
+    "Stolotermitidae 科は Holmgren により 1910 年に設立された（Holmgren, 1910a: 285）(14)。模式属は Stolotermes Hagen, 1858。科名は模式属 Stolotermes（ギリシャ語 stolos、隊列/遠征、通俗には隊列行動を指すとされる）に由来する。本科兵蟻は頭殻がキチン化して色素が濃く、大顎は長大、跗節は 4 節。本目録には 2 属 10 種を収録する。",
+    "本科は典型的なゴンドワナ不連続分布を示す「湿材シロアリ」である：Porotermes 属はオーストラリア、南アフリカ、チリおよび南米南部に分布；Stolotermes 属はオーストラリア、ニュージーランドおよび南アフリカに分布する。両属とも湿潤な腐朽倒木や枯死立木の樹皮下に生息し、木片内部にコロニーを築いて単木塊巣を営む。本科の歴史的生物地理パターンは初期の陸地接続と後続の海を越えた拡散などの過程から同時に影響を受けたとみられ、ゴンドワナ大陸分裂のみで現生属の分布を説明することはできない。経済的には、Porotermes quadricollis がチリで湿った木造部材を時に加害する(15)。Evans et al. (2013)(4) によれば、Porotermes adamsoni は 1941 年にニュージーランドへ輸入された鉄道木製枕木に伴って侵入し、現在は北島 5 か所・南島 1 か所に分布し、輸入製材や樹木に発生する。",
+    "摂食機能群上、本科は Donovan ら（2001）が区分した第 I 摂食群に属し、後腸に共生するセルロース分解鞭毛虫および原核微生物に依存して湿潤腐朽木を分解する（Brune, 2014）。営巣生活型上、本科は単木塊巣型（one-piece nester）で真の職蟻階級を欠き、発育可塑性を持つ擬職蟻が巣務を担う。Archotermopsidae 科と同様に、本科の基部群にも生殖能力を持つ生殖兵蟻が記録されている（Masuoka et al., 2021）。化石記録は、約 1 億年前の中白亜紀ミャンマー琥珀から産出した最古の Stolotermitidae 科メンバー Cosmotermes がすでに多世代同巣の湿材真社会性コロニーを形成していたことを示している（Zhao et al., 2020）。現生種 Porotermes adamsoni はオーストラリア南東部森林における重要な腐朽木分解者である。"
+  ]
+}

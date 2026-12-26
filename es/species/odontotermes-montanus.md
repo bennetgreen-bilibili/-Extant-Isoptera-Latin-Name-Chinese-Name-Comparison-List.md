@@ -26,6 +26,7 @@ type_locality: "Kenya: on the Kikuyu Escarpment, Nairobi-Naivasha road"
 distribution_zh: "东非肯尼亚、埃塞俄比亚"
 distribution_en: "East Africa, Kenya, Ethiopia"
 synonym_count: 0
+translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->
