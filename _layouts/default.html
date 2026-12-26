@@ -187,7 +187,6 @@
           </summary>
           <ul class="lang-dropdown-menu" role="list">
             {%- for _l in site.langs -%}
-              {%- unless _l.full or _l.code == cur_lang_code -%}{%- continue -%}{%- endunless -%}
               {%- assign _label = site.data.i18n[_l.code].lang_label | default: _l.code -%}
               {%- if page.layout == 'post' -%}
                 {%- if _l.code == 'zh-CN' -%}
