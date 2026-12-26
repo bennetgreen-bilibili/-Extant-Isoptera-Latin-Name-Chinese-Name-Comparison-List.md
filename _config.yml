@@ -10,7 +10,7 @@ title_de: Termiten-Checkliste — rezente Isoptera
 title_ja: シロアリ目録 — 現生 Isoptera
 title_ar: قائمة النمل الأبيض — Isoptera الحية
 title_hi: दीमक सूची — विद्यमान Isoptera
-# 已启用语言（顺序即下拉菜单顺序；full: true 表示全站含物种页，false 表示仅启用 L0/L1 核心页）
+# 已启用语言（顺序即下拉菜单顺序；full: true 表示全站含分类/物种页，false 表示仅启用 L0/L1 核心页）
 langs:
   - code: zh-CN
     prefix: ""
@@ -27,32 +27,32 @@ langs:
   - code: vi
     prefix: /vi
     title_key: title_vi
-    full: false
+    full: true
   - code: fr
     prefix: /fr
     title_key: title_fr
-    full: false
+    full: true
   - code: pt
     prefix: /pt
     title_key: title_pt
-    full: false
+    full: true
   - code: de
     prefix: /de
     title_key: title_de
-    full: false
+    full: true
   - code: ja
     prefix: /ja
     title_key: title_ja
-    full: false
+    full: true
   - code: ar
     prefix: /ar
     title_key: title_ar
-    full: false
+    full: true
     dir: rtl
   - code: hi
     prefix: /hi
     title_key: title_hi
-    full: false
+    full: true
 # 轻量语言（full: false）已提供的核心页面路径；仅在这些路径输出 hreflang 并直跳对应页
 core_lang_paths:
   - /

@@ -32,13 +32,13 @@ MIN_SLICE_PAGES: dict[str, int] = {
     "zh": 2000,
     "en": 2000,
     "es": 2000,
-    "vi": 8,
-    "fr": 8,
-    "pt": 8,
-    "de": 8,
-    "ja": 8,
-    "ar": 8,
-    "hi": 8,
+    "vi": 2000,
+    "fr": 2000,
+    "pt": 2000,
+    "de": 2000,
+    "ja": 2000,
+    "ar": 2000,
+    "hi": 2000,
 }
 
 # `make_lang_sources.py --check` 的源 .md 文件数量下限
@@ -46,13 +46,13 @@ MIN_SOURCE_PAGES: dict[str, int] = {
     "zh": 1000,  # zh 按 _species/*.md 计数
     "en": 3000,  # 非根语言按 <lang>/**/*.md 计数
     "es": 3000,
-    "vi": 8,
-    "fr": 8,
-    "pt": 8,
-    "de": 8,
-    "ja": 8,
-    "ar": 8,
-    "hi": 8,
+    "vi": 3000,
+    "fr": 3000,
+    "pt": 3000,
+    "de": 3000,
+    "ja": 3000,
+    "ar": 3000,
+    "hi": 3000,
 }
 
 
