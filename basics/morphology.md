@@ -275,7 +275,7 @@ permalink: /basics/morphology/
 | P4（结肠） | colon / proctodeal segment 4 | 后肠中段，管径较细 |
 | P5（直肠） | rectum / proctodeal segment 5 | 后肠末段，具直肠垫 |
 | 直肠垫 | rectal pads | 6 条平行纵褶，参与水分与离子回收 |
-| 共生鞭毛虫 | hindgut flagellates | 低等白蚁后肠内的原生动物，帮助分解纤维素 |
+| 共生鞭毛虫 | hindgut flagellates | 低等白蚁后肠内的原生生物（共生鞭毛虫），帮助分解纤维素 |
 | 唾腺（下唇腺） | salivary gland (labial gland) | 咽喉两侧，导管开口于口腔；分泌物含消化酶与黏结物质 |
 | 上颚腺 | mandibular gland | 位于上颚基部，分泌物参与消化与信息传递 |
 | 卵巢 | ovary | 一对；由卵巢管组成，管数随品级与种类变化极大 |
