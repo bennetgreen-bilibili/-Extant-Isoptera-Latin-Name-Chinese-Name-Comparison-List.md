@@ -26,7 +26,6 @@ type_locality: "Bolivia: La Paz: Espía [16.4667S 67.3333W]"
 distribution_zh: "玻利维亚"
 distribution_en: "Bolivia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

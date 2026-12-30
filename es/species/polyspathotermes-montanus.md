@@ -26,7 +26,6 @@ type_locality: "Malawi: Nyika plateau, 22 m along access road from Rumpi-Chiseng
 distribution_zh: "马拉维、坦桑尼亚、赞比亚"
 distribution_en: "Malawi, Tanzania, Zambia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

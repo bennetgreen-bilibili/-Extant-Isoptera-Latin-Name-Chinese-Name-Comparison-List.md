@@ -26,7 +26,6 @@ type_locality: "Democratic Republic of the Congo: Butembo"
 distribution_zh: "中非、喀麦隆"
 distribution_en: "Central African Republic, Cameroon"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

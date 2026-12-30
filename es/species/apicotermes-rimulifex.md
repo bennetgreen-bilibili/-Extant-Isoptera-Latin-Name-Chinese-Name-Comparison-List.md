@@ -26,7 +26,6 @@ type_locality: "Democratic Republic of the Congo: Katanga: Kamina"
 distribution_zh: "安哥拉、刚果民主共和国"
 distribution_en: "Angola, Democratic Republic of the Congo"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

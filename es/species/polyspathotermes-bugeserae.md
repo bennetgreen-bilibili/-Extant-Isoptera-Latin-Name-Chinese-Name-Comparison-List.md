@@ -26,7 +26,6 @@ type_locality: "Rwanda: Bugesera"
 distribution_zh: "卢旺达"
 distribution_en: "Rwanda"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

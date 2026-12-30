@@ -26,7 +26,6 @@ type_locality: "Malaysia: Sabah: Kunak-Mostyn District: Kalumpang"
 distribution_zh: "尼泊尔、马来西亚"
 distribution_en: "Nepal, Malaysia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

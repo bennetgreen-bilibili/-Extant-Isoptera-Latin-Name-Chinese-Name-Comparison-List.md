@@ -26,7 +26,6 @@ type_locality: "Namibia: Okahandja"
 distribution_zh: "纳米比亚"
 distribution_en: "Namibia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

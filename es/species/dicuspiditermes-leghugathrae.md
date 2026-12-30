@@ -26,7 +26,6 @@ type_locality: "India: Kerala: Palakkad, Chulliyar Dam [ 10.5906N 76.769E ]"
 distribution_zh: "印度"
 distribution_en: "India"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

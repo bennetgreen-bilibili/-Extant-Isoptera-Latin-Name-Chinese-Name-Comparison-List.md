@@ -26,7 +26,6 @@ type_locality: "Ivory Coast: Ferkessédougou"
 distribution_zh: "西非"
 distribution_en: "West Africa"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

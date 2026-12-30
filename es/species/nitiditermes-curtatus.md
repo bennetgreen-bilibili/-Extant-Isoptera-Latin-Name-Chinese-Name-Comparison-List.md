@@ -26,7 +26,6 @@ type_locality: "Guinea: Kindia; Mamou"
 distribution_zh: "加纳、几内亚、塞内加尔"
 distribution_en: "Ghana, Guinea, Senegal"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

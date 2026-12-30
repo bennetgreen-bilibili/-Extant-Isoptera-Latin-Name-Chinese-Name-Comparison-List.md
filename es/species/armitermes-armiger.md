@@ -26,7 +26,6 @@ type_locality: "Panama: Obispo"
 distribution_zh: "巴拿马、哥斯达黎加"
 distribution_en: "Panama, Costa Rica"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

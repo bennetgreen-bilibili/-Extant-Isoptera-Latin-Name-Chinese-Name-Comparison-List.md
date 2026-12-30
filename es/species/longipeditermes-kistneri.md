@@ -26,7 +26,6 @@ type_locality: "Indonesia: Java: Lengkong Forest Reserve"
 distribution_zh: "马来西亚、印度尼西亚"
 distribution_en: "Malaysia, Indonesia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

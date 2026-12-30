@@ -26,7 +26,6 @@ type_locality: "Mexico: Guadalajara"
 distribution_zh: "中美洲墨西哥"
 distribution_en: "Central America (Mexico)"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

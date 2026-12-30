@@ -27,7 +27,6 @@ parent_slug: "nasutitermes-matangensis"
 author_year: "Krishna, 2013"
 type_locality: "Australia: Christmas Island"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

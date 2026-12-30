@@ -23,7 +23,6 @@ type_locality: "Japan: Gogasan, Okinawa, Shuri, Yona"
 distribution_zh: "日本"
 distribution_en: "Japan"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

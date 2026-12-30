@@ -23,7 +23,6 @@ type_locality: "South Africa: Zululand: Lake Sibayi"
 distribution_zh: "南非"
 distribution_en: "South Africa"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

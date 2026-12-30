@@ -23,7 +23,6 @@ type_locality: "Japan: Hateruma-mori; Iriomote; Ishigaki; Omotodake; Shirihama; 
 distribution_zh: "日本、中国"
 distribution_en: "Japan, China"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

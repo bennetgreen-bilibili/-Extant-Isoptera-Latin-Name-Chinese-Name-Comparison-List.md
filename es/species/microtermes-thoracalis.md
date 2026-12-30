@@ -26,7 +26,6 @@ type_locality: "Sudan: Wad Medani"
 distribution_zh: "西非、科特迪瓦、苏丹"
 distribution_en: "West Africa, Côte d'Ivoire, Sudan"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

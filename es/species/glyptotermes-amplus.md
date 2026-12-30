@@ -23,7 +23,6 @@ type_locality: "Saint Lucia: Edmond Forest Reserve"
 distribution_zh: "圣卢西亚、马提尼克"
 distribution_en: "Saint Lucia, Martinique"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

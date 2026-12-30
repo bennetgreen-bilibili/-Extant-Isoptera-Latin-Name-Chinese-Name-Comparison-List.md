@@ -26,7 +26,6 @@ type_locality: "Mozambique: Villa Fontes"
 distribution_zh: "东非肯尼亚、马拉维、莫桑比克、坦桑尼亚"
 distribution_en: "East Africa, Kenya, Malawi, Mozambique, Tanzania"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -28,7 +28,6 @@ distribution_en: "Angola, Cameroon, Democratic Republic of the Congo"
 synonym_count: 1
 synonyms: "Pericapritermes amplignathus Harris, 1956: 932-933"
 synonym_localities: "Cameroon: River Nyong, 16 km south of Makak"
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,7 +26,6 @@ type_locality: "Colombia: Tolima: Mariquita [ 5.2N 74.89W ]"
 distribution_zh: "新热带界、巴西、哥伦比亚、墨西哥"
 distribution_en: "Neotropics, Brazil, Colombia, Mexico"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

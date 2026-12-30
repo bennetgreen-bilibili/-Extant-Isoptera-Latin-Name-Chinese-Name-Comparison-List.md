@@ -26,7 +26,6 @@ type_locality: "Ethiopia: Badditu"
 distribution_zh: "东非埃塞俄比亚"
 distribution_en: "East Africa, Ethiopia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

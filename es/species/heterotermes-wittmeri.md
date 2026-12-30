@@ -23,7 +23,6 @@ type_locality: "Saudi Arabia: Hakimah"
 distribution_zh: "沙特阿拉伯"
 distribution_en: "Saudi Arabia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,7 +26,6 @@ type_locality: "Uganda: Kawanda"
 distribution_zh: "肯尼亚、卢旺达、南非、乌干达"
 distribution_en: "Kenya, Rwanda, South Africa, Uganda"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

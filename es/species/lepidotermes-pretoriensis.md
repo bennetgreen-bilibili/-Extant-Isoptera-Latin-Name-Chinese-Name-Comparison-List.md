@@ -26,7 +26,6 @@ type_locality: "South Africa: Cape Province: Kimberley"
 distribution_zh: "非洲南部、南非比勒陀利亚"
 distribution_en: "southern Africa, Pretoria, South Africa"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

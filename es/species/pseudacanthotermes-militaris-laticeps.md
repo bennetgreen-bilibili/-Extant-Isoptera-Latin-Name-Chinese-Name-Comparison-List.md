@@ -27,7 +27,6 @@ parent_slug: "pseudacanthotermes-militaris"
 author_year: "Sjöstedt, 1905"
 type_locality: "Sierra Leone: ?"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

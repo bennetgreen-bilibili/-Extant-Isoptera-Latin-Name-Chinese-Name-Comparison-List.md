@@ -26,7 +26,6 @@ type_locality: "Seychelles: Longue Island; Mahé"
 distribution_zh: "塞舌尔"
 distribution_en: "Seychelles"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -23,7 +23,6 @@ type_locality: "Australia: Queensland: Springfield"
 distribution_zh: "澳大利亚昆士兰东南部"
 distribution_en: "southeastern Queensland, Australia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

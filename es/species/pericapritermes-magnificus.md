@@ -26,7 +26,6 @@ type_locality: "Congo: Brazzaville"
 distribution_zh: "加蓬、喀麦隆、刚果"
 distribution_en: "Gabon, Cameroon, Congo"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

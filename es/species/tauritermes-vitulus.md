@@ -23,7 +23,6 @@ type_locality: "Brasil: Santa Catarina: Blumenau [ 26.91S 49.044W ]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

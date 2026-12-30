@@ -26,7 +26,6 @@ type_locality: "Brasil: Pará: Benevides, Fazenda Morelândia [1.22S 48.28W]"
 distribution_zh: "巴西、哥伦比亚、法属圭亚那、委内瑞拉"
 distribution_en: "Brazil, Colombia, French Guiana, Venezuela"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

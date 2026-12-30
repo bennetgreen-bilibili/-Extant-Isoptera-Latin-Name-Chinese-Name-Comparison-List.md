@@ -26,7 +26,6 @@ type_locality: "Congo: Ebana, near Etoumbi"
 distribution_zh: "中非、喀麦隆、尼日利亚"
 distribution_en: "Central Africa, Cameroon, Nigeria"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

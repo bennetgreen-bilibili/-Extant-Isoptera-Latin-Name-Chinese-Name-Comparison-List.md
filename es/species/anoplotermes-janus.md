@@ -26,7 +26,6 @@ type_locality: "French Guiana: Nouragues Inselberg station [ 4.0884N 52.6814W ]"
 distribution_zh: "巴西、圭亚那地盾、亚马孙地区、中美洲及加勒比"
 distribution_en: "Brazil, Guiana Shield, Amazon region, Central America and Caribbean"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

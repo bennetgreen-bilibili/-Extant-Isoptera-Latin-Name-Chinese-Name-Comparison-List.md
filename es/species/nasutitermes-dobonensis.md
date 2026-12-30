@@ -26,7 +26,6 @@ type_locality: "Indonesia: Maluku: Aru Island: Dobo"
 distribution_zh: "印度尼西亚"
 distribution_en: "Indonesia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

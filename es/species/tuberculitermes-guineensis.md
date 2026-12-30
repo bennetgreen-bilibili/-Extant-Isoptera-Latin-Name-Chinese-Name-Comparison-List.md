@@ -26,7 +26,6 @@ type_locality: "Guinea: Kindia; Mamou"
 distribution_zh: "喀麦隆、加纳、几内亚、尼日利亚、苏丹"
 distribution_en: "Cameroon, Ghana, Guinea, Nigeria, Sudan"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

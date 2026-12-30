@@ -23,7 +23,6 @@ type_locality: "Eritrea: Nefasit"
 distribution_zh: "厄立特里亚、埃塞俄比亚"
 distribution_en: "Eritrea, Ethiopia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

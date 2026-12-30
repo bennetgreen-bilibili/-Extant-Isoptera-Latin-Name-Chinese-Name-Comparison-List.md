@@ -23,7 +23,6 @@ type_locality: "Palau: Palao Island"
 distribution_zh: "台湾、帕劳"
 distribution_en: "Taiwan, Palau"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->
