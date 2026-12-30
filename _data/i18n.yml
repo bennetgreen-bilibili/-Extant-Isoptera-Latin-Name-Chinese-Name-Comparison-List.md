@@ -96,6 +96,7 @@ zh-CN:
   search_overlay_all: 查看全部结果
   search_overlay_empty: 没有匹配的结果
   search_overlay_loading: 搜索中…
+  search_overlay_error: 搜索暂时不可用，请重试。
   search_overlay_close: 关闭
   ai_chat_placeholder: 用中文提问，如「乳白蚁属有哪些种」
   ai_chat_heading: AI 问答（自带 API Key）
@@ -244,6 +245,7 @@ en:
   search_overlay_all: See all results
   search_overlay_empty: No matching results
   search_overlay_loading: Searching…
+  search_overlay_error: Search unavailable. Please try again.
   search_overlay_close: Close
   ai_chat_placeholder: "Ask a question, e.g. “which Coptotermes species are recorded here”"
   ai_chat_heading: "AI chat (bring your own API key)"
@@ -392,6 +394,7 @@ es:
   search_overlay_all: Ver todos los resultados
   search_overlay_empty: Sin resultados
   search_overlay_loading: Buscando…
+  search_overlay_error: Búsqueda no disponible. Inténtalo de nuevo.
   search_overlay_close: Cerrar
   ai_chat_placeholder: "Pregunte, p. ej. «qué especies de Coptotermes hay aquí»"
   ai_chat_heading: "Chat con IA (con su propia clave de API)"
@@ -540,6 +543,7 @@ vi:
   search_overlay_all: Xem tất cả kết quả
   search_overlay_empty: Không có kết quả phù hợp
   search_overlay_loading: Đang tìm kiếm…
+  search_overlay_error: Tạm thời không thể tìm kiếm. Vui lòng thử lại.
   search_overlay_close: Đóng
   ai_chat_placeholder: "Đặt câu hỏi, vd. “những loài Coptotermes nào được ghi nhận ở đây”"
   ai_chat_heading: "Hỏi đáp AI (tự dùng API Key)"
@@ -688,6 +692,7 @@ fr:
   search_overlay_all: Voir tous les résultats
   search_overlay_empty: Aucun résultat correspondant
   search_overlay_loading: Recherche…
+  search_overlay_error: Recherche indisponible. Veuillez réessayer.
   search_overlay_close: Fermer
   ai_chat_placeholder: "Posez une question, ex. « quelles espèces de Coptotermes figurent ici »"
   ai_chat_heading: "Chat IA (avec votre propre clé API)"
@@ -836,6 +841,7 @@ pt:
   search_overlay_all: Ver todos os resultados
   search_overlay_empty: Nenhum resultado encontrado
   search_overlay_loading: Buscando…
+  search_overlay_error: Pesquisa indisponível. Tente novamente.
   search_overlay_close: Fechar
   ai_chat_placeholder: "Faça uma pergunta, ex.: “quais espécies de Coptotermes constam aqui”"
   ai_chat_heading: "Chat com IA (traga sua própria chave de API)"
@@ -984,6 +990,7 @@ de:
   search_overlay_all: Alle Ergebnisse anzeigen
   search_overlay_empty: Keine passenden Ergebnisse
   search_overlay_loading: Suche läuft…
+  search_overlay_error: Suche nicht verfügbar. Bitte erneut versuchen.
   search_overlay_close: Schließen
   ai_chat_placeholder: "Frage stellen, z. B. „welche Coptotermes-Arten sind hier verzeichnet“"
   ai_chat_heading: "KI-Chat (eigener API-Key)"
@@ -1132,6 +1139,7 @@ ja:
   search_overlay_all: すべての結果を見る
   search_overlay_empty: 一致する結果はありません
   search_overlay_loading: 検索中…
+  search_overlay_error: 現在検索できません。もう一度お試しください。
   search_overlay_close: 閉じる
   ai_chat_placeholder: "質問を入力（例：「ここに収録されている Coptotermes の種は？」）"
   ai_chat_heading: "AI チャット（各自の API Key を使用）"
@@ -1280,6 +1288,7 @@ ar:
   search_overlay_all: عرض جميع النتائج
   search_overlay_empty: لا توجد نتائج مطابقة
   search_overlay_loading: جارٍ البحث…
+  search_overlay_error: البحث غير متاح حاليًا. يُرجى المحاولة مرة أخرى.
   search_overlay_close: إغلاق
   ai_chat_placeholder: "اطرح سؤالاً، مثلاً: «ما أنواع Coptotermes المسجلة هنا»"
   ai_chat_heading: "محادثة الذكاء الاصطناعي (باستخدام مفتاح API الخاص بك)"
@@ -1428,6 +1437,7 @@ hi:
   search_overlay_all: सभी परिणाम देखें
   search_overlay_empty: कोई मिलता-जुलता परिणाम नहीं
   search_overlay_loading: खोज जारी है…
+  search_overlay_error: खोज अभी उपलब्ध नहीं है। कृपया फिर से प्रयास करें।
   search_overlay_close: बंद करें
   ai_chat_placeholder: "प्रश्न पूछें, उदा. “यहाँ कौन-सी Coptotermes प्रजातियाँ दर्ज हैं”"
   ai_chat_heading: "AI चैट (अपनी API Key उपयोग करें)"

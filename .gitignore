@@ -61,7 +61,7 @@ undefined/
 
 # Office 锁文件
 ~$*
-nul.baiduyun.uploading.cfg
+*.baiduyun.uploading.cfg
 
 # Python 包构建产物（packages/termite-names）
 packages/termite-names/build/

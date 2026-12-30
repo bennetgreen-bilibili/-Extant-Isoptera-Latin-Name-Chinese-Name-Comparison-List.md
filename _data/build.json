@@ -2,7 +2,7 @@
   "_comment": "由 _tools/stamp_assets.py 生成，请勿手改；内容指纹随 assets/*.css|js 变化。",
   "assets": {
     "ai-byok.js": "4ba70ffac8",
-    "custom.css": "7831241117",
+    "custom.css": "91527e14bc",
     "gallery.css": "6f608219f6",
     "gallery.js": "31d57e8234",
     "identify.css": "2e75f773aa",
@@ -19,7 +19,7 @@
     "references.css": "bcc4d61dce",
     "references.js": "1b320fe2c5",
     "search-page.js": "3715b063e7",
-    "search-widget.js": "a623e06381",
+    "search-widget.js": "389776416a",
     "search.js": "71aac7afa6",
     "site.js": "087efe5414",
     "taxon-search.js": "1d7d4f33c0"

@@ -12,6 +12,7 @@
   var SEARCH_PAGE = attr('data-search-page', BASE + '/search/');
   var T = {
     empty: attr('data-text-empty', 'No matching results'),
+    error: attr('data-text-error', 'Search unavailable. Please try again.'),
     loading: attr('data-text-loading', 'Searching…')
   };
 
@@ -31,6 +32,8 @@
   }
 
   var pagefindPromise = null;
+  var retries = 0;
+  var renderedQuery = '';
   var timer = null;
   var requestSeq = 0;
   var logged = {};
@@ -53,20 +56,21 @@
   function loadPagefind() {
     if (!dynamicImport) return Promise.resolve(null);
     if (!pagefindPromise) {
-      pagefindPromise = dynamicImport(BUNDLE + 'pagefind.js').then(function (pf) {
-        if (!pf) return null;
-        var setup;
-        try {
-          setup = (typeof pf.options === 'function' && BASE)
-            ? Promise.resolve(pf.options({ basePath: BUNDLE, baseUrl: BASE + '/' }))
-            : Promise.resolve();
-        } catch (e) {
-          setup = Promise.resolve();
-        }
-        return setup.then(function () {
-          return pf.init ? pf.init() : null;
-        }).then(function () { return pf; });
-      }).catch(function () { return null; });
+      // Browsers may cache a failed module import for the same URL.
+      var url = BUNDLE + 'pagefind.js' + (retries ? '?retry=' + retries : '');
+      pagefindPromise = dynamicImport(url).then(function (pf) {
+        if (!pf || typeof pf.search !== 'function') throw new Error('Invalid Pagefind module');
+        if (pf.options && BASE) return Promise.resolve(pf.options({
+          basePath: BUNDLE, baseUrl: BASE + '/'
+        })).then(function () { return pf; });
+        return pf;
+      }).then(function (pf) {
+        return Promise.resolve(pf.init && pf.init()).then(function () { return pf; });
+      }).catch(function () {
+        retries++;
+        pagefindPromise = null;
+        return null;
+      });
     }
     return pagefindPromise;
   }
@@ -107,19 +111,29 @@
     resultsEl.innerHTML = html;
   }
 
-  function run(term) {
-    var q = String(term || '').trim();
-    if (!q) {
-      resultsEl.innerHTML = '';
-      setAllLink('');
-      return;
-    }
-    var seq = ++requestSeq;
+  function cancelSearch() {
+    clearTimeout(timer);
+    requestSeq++;
+    renderedQuery = '';
+    resultsEl.innerHTML = '';
+  }
+
+  function updateSearch(immediate) {
+    cancelSearch();
+    var q = input.value.trim();
+    setAllLink(q);
+    if (!q) return;
+    var seq = requestSeq;
     showState(T.loading);
+    if (immediate) run(q, seq);
+    else timer = setTimeout(function () { run(q, seq); }, 180);
+  }
+
+  function run(q, seq) {
     loadPagefind().then(function (pf) {
       if (seq !== requestSeq) return;
       if (!pf) {
-        showState(T.empty);
+        showState(T.error);
         return;
       }
       return pf.search(q).then(function (res) {
@@ -128,11 +142,12 @@
         return Promise.all(slice.map(function (r) { return r.data(); })).then(function (items) {
           if (seq !== requestSeq) return;
           render(items);
+          renderedQuery = q;
           track(q);
         });
       });
     }).catch(function () {
-      if (seq === requestSeq) showState(T.empty);
+      if (seq === requestSeq) showState(T.error);
     });
   }
 
@@ -143,13 +158,13 @@
     lastFocused = document.activeElement;
     overlay.hidden = false;
     document.body.classList.add('search-overlay-open');
-    setAllLink(input.value);
     input.focus();
-    if (input.value) run(input.value);
+    updateSearch(true);
   }
 
   function close() {
     if (overlay.hidden) return;
+    cancelSearch();
     overlay.hidden = true;
     document.body.classList.remove('search-overlay-open');
     if (lastFocused && lastFocused.focus) lastFocused.focus();
@@ -161,15 +176,13 @@
   }
 
   input.addEventListener('input', function () {
-    clearTimeout(timer);
-    var v = input.value;
-    setAllLink(v.trim());
-    timer = setTimeout(function () { run(v); }, 180);
+    updateSearch(false);
   });
 
   input.addEventListener('keydown', function (ev) {
+    if (ev.isComposing || ev.keyCode === 229) return;
     if (ev.key === 'Enter') {
-      var first = resultsEl.querySelector('a');
+      var first = renderedQuery && renderedQuery === input.value.trim() && resultsEl.querySelector('a');
       if (first) {
         ev.preventDefault();
         window.location.href = first.getAttribute('href');
