@@ -81,6 +81,14 @@ zh-CN:
     noJs: 图形需要启用 JavaScript；如需查看分类层级，请前往名录索引页。
   nav_stats: 统计
   nav_data: 数据
+  nav_center: 数据中心
+  home_query: 学名、中文名或拼音
+  nav_issues: 命名差异
+  nav_changes: 版本记录
+  record_morph: 形态描述
+  record_measures: 测量数据
+  record_photos: 图片
+  record_absent: 本页未列
   nav_api: API
   nav_download: 下载
   nav_blog: 博客
@@ -230,6 +238,14 @@ en:
     noJs: The chart requires JavaScript; use the checklist page to browse the classification.
   nav_stats: Statistics
   nav_data: Data
+  nav_center: Data center
+  home_query: Scientific name, Chinese name or pinyin
+  nav_issues: Name discrepancies
+  nav_changes: Changelog
+  record_morph: Morphology
+  record_measures: Measurements
+  record_photos: Photos
+  record_absent: Not listed here
   nav_api: API
   nav_download: Download
   nav_blog: Blog
@@ -379,6 +395,14 @@ es:
     noJs: El gráfico requiere JavaScript; use la página de la lista para explorar la clasificación.
   nav_stats: Estadísticas
   nav_data: Datos
+  nav_center: Centro de datos
+  home_query: Nombre científico, nombre chino o pinyin
+  nav_issues: Discrepancias de nombres
+  nav_changes: Historial de cambios
+  record_morph: Morfología
+  record_measures: Medidas
+  record_photos: Fotos
+  record_absent: Sin datos en esta página
   nav_api: API
   nav_download: Descargas
   nav_blog: Blog
@@ -528,6 +552,14 @@ vi:
     noJs: Biểu đồ cần bật JavaScript; hãy dùng trang danh lục để duyệt hệ thống phân loại.
   nav_stats: Thống kê
   nav_data: Dữ liệu
+  nav_center: Trung tâm dữ liệu
+  home_query: Tên khoa học, tên tiếng Trung hoặc bính âm
+  nav_issues: Khác biệt tên gọi
+  nav_changes: Lịch sử thay đổi
+  record_morph: Hình thái
+  record_measures: Số đo
+  record_photos: Ảnh
+  record_absent: Chưa có trên trang này
   nav_api: API
   nav_download: Tải xuống
   nav_blog: Blog
@@ -677,6 +709,14 @@ fr:
     noJs: Le graphique nécessite JavaScript ; utilisez la page d'index pour parcourir la classification.
   nav_stats: Statistiques
   nav_data: Données
+  nav_center: Centre de données
+  home_query: Nom scientifique, nom chinois ou pinyin
+  nav_issues: Divergences de noms
+  nav_changes: Historique
+  record_morph: Morphologie
+  record_measures: Mesures
+  record_photos: Photos
+  record_absent: Absent de cette page
   nav_api: API
   nav_download: Téléchargement
   nav_blog: Blog
@@ -826,6 +866,14 @@ pt:
     noJs: O gráfico requer JavaScript; use a página da lista para explorar a classificação.
   nav_stats: Estatísticas
   nav_data: Dados
+  nav_center: Central de dados
+  home_query: Nome científico, nome chinês ou pinyin
+  nav_issues: Divergências de nomes
+  nav_changes: Histórico de alterações
+  record_morph: Morfologia
+  record_measures: Medidas
+  record_photos: Fotos
+  record_absent: Ausente nesta página
   nav_api: API
   nav_download: Downloads
   nav_blog: Blog
@@ -975,6 +1023,14 @@ de:
     noJs: Für das Diagramm ist JavaScript erforderlich; nutzen Sie die Checklisten-Seite zum Durchsuchen der Klassifikation.
   nav_stats: Statistik
   nav_data: Daten
+  nav_center: Datenzentrum
+  home_query: Wissenschaftlicher Name, chinesischer Name oder Pinyin
+  nav_issues: Namensabweichungen
+  nav_changes: Änderungsverlauf
+  record_morph: Morphologie
+  record_measures: Messwerte
+  record_photos: Fotos
+  record_absent: Auf dieser Seite nicht angegeben
   nav_api: API
   nav_download: Download
   nav_blog: Blog
@@ -1124,6 +1180,14 @@ ja:
     noJs: 図の表示には JavaScript が必要です。分類体系を閲覧するには目録索引ページをご利用ください。
   nav_stats: 統計
   nav_data: データ
+  nav_center: データセンター
+  home_query: 学名・中国語名・ピンイン
+  nav_issues: 名称の相違
+  nav_changes: 変更履歴
+  record_morph: 形態記載
+  record_measures: 測定値
+  record_photos: 写真
+  record_absent: このページに記載なし
   nav_api: API
   nav_download: ダウンロード
   nav_blog: ブログ
@@ -1273,6 +1337,14 @@ ar:
     noJs: يتطلب المخطط تفعيل JavaScript؛ استخدم صفحة فهرس القائمة لتصفح التصنيف.
   nav_stats: إحصاءات
   nav_data: البيانات
+  nav_center: مركز البيانات
+  home_query: الاسم العلمي أو الاسم الصيني أو البينيين
+  nav_issues: اختلافات الأسماء
+  nav_changes: سجل التغييرات
+  record_morph: الوصف الشكلي
+  record_measures: القياسات
+  record_photos: الصور
+  record_absent: غير مدرج في هذه الصفحة
   nav_api: API
   nav_download: تنزيل
   nav_blog: المدونة
@@ -1422,6 +1494,14 @@ hi:
     noJs: चार्ट के लिए JavaScript आवश्यक है; वर्गीकरण देखने के लिए सूची पृष्ठ का उपयोग करें।
   nav_stats: आँकड़े
   nav_data: डेटा
+  nav_center: डेटा केंद्र
+  home_query: वैज्ञानिक नाम, चीनी नाम या पिनयिन
+  nav_issues: नामों में अंतर
+  nav_changes: बदलावों का इतिहास
+  record_morph: आकारिकी
+  record_measures: माप
+  record_photos: तस्वीरें
+  record_absent: इस पृष्ठ पर उपलब्ध नहीं
   nav_api: API
   nav_download: डाउनलोड
   nav_blog: ब्लॉग

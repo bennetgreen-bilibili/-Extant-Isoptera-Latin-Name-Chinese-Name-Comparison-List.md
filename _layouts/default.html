@@ -193,7 +193,7 @@
 <header class="hero{% unless path_no_lang == '/' %} hero-compact{% endunless %}" data-pagefind-ignore>
   <div class="container hero-inner">
     <div class="hero-top">
-      <a class="hero-brand" href="{{ site.base_url }}{{ LANGP }}/">{{ T.brand }} <span class="hero-brand-sub">{{ T.brand_sub }}</span></a>
+      <a class="hero-brand" href="{{ site.base_url }}{{ LANGP }}/">{{ T.brand }} {% unless path_no_lang == "/" %}<span class="hero-brand-sub">{{ T.brand_sub }}</span>{% endunless %}</a>
       <div class="hero-actions">
         <span class="hero-version">v{{ site.dataset.version }}</span>
         {% unless page.lang_only %}<details class="lang-dropdown" aria-label="Language">
@@ -242,23 +242,26 @@
         <span class="hero-title-main" lang="{{ hero_title_main_lang }}">{{ hero_title_main }}</span>
         <span class="hero-title-alt" lang="{{ hero_title_alt_lang }}">{{ hero_title_alt }}</span>
       </h1>
-      <p class="hero-sub">{{ T.hero_sub }}</p>
+      <form class="home-query" role="search" action="{{ site.base_url }}{{ LANGP }}/search/" method="get">
+        <input type="search" name="q" aria-label="{{ T.home_query | escape }}" placeholder="{{ T.home_query | escape }}" required>
+        <button type="submit">{{ T.nav_search }}</button>
+      </form>
     </div>
     {% endif %}
   </div>
 </header>
 
+{% assign data_paths = '/data/|/stats/|/api/|/download/|/list/name-issues/|/changelog/' | split: '|' %}
+{% assign data_area = false %}
+{% if data_paths contains path_no_lang %}{% assign data_area = true %}{% endif %}
 <nav class="site-nav" aria-label="{{ T.nav_label }}" data-pagefind-ignore>
   <div class="container nav-inner">
     <div class="nav-links">
     <a href="{{ site.base_url }}{{ LANGP }}/" class="nav-link{% if path_no_lang == '/' %} active{% endif %}">{{ T.nav_home }}</a>
-    <a href="{{ site.base_url }}{{ LANGP }}/list/" class="nav-link{% if page.url contains '/list' %} active{% endif %}">{{ T.nav_list }}</a>
+    <a href="{{ site.base_url }}{{ LANGP }}/list/" class="nav-link{% if page.url contains '/list' and data_area == false %} active{% endif %}">{{ T.nav_list }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/basics/" class="nav-link{% if page.url contains '/basics' %} active{% endif %}">{{ T.nav_basics }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/identify/" class="nav-link{% if page.url contains '/identify' %} active{% endif %}">{{ T.nav_identify }}</a>
-    <a href="{{ site.base_url }}{{ LANGP }}/stats/" class="nav-link{% if page.url contains '/stats' %} active{% endif %}">{{ T.nav_stats }}</a>
-    <a href="{{ site.base_url }}{{ LANGP }}/data/" class="nav-link{% if page.url contains '/data' %} active{% endif %}">{{ T.nav_data }}</a>
-    <a href="{{ site.base_url }}{{ LANGP }}/api/" class="nav-link{% if page.url contains '/api' %} active{% endif %}">{{ T.nav_api }}</a>
-    <a href="{{ site.base_url }}{{ LANGP }}/download/" class="nav-link{% if page.url contains '/download' %} active{% endif %}">{{ T.nav_download }}</a>
+    <a href="{{ site.base_url }}{{ LANGP }}/data/" class="nav-link{% if data_area %} active{% endif %}">{{ T.nav_center }}</a>
     <a href="{{ site.base_url }}{{ LANGP }}/guestbook/" class="nav-link{% if page.url contains '/guestbook' %} active{% endif %}">{{ T.nav_guestbook }}</a>
     </div>
     <button type="button" class="nav-search-btn" id="nav-search-btn" aria-label="{{ T.search_shortcut }}" title="{{ T.search_shortcut }}"><span aria-hidden="true">⌕</span> {{ T.nav_search }}</button>
@@ -272,6 +275,15 @@
   <div class="container content">
     {% include translation-missing.html %}
     {% if page.family_id and page.collection != 'species' and page.species_page != true and page.photo_kind == nil %}{% include id-key-link.html %}{% endif %}
+    {% if data_area %}
+    {% assign data_labels = 'nav_data|nav_stats|nav_api|nav_download|nav_issues|nav_changes' | split: '|' %}
+    <nav class="data-links" aria-label="{{ T.nav_center }}" data-pagefind-ignore>
+      {% for target in data_paths %}
+        {% assign label = data_labels[forloop.index0] %}
+        <a href="{{ site.base_url }}{{ LANGP }}{{ target }}"{% if path_no_lang == target %} aria-current="page"{% endif %}>{{ T[label] }}</a>
+      {% endfor %}
+    </nav>
+    {% endif %}
     {{ content }}
   </div>
 </main>

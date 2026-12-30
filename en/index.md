@@ -184,29 +184,20 @@ permalink: /en/
   <div class="count-item"><span class="count-num">326</span><span class="count-label">Genera</span></div>
   <div class="count-item"><span class="count-num">3,021</span><span class="count-label">Species</span></div>
   <div class="count-item"><span class="count-num">68</span><span class="count-label">Subspecies</span></div>
-  <div class="count-actions">
-    <a class="action-primary" href="{{ site.base_url }}/en/list/">Browse Checklist</a>
-    <a href="{{ site.base_url }}/en/search/">Search</a>
-  </div>
 </section>
-
-{% include morphology-coverage.html %}
 
 ## Pages
 
-<ul class="directory-list">
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/list/"><div class="dir-head"><span class="dir-name">List</span><span class="dir-meta">/en/list/</span></div><p class="dir-desc">The complete checklist index (clade–family–subfamily–genus–species), with inline GBIF distribution maps on the family and genus pages and cited references listed on the pages that use them.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/search/"><div class="dir-head"><span class="dir-name">Search</span><span class="dir-meta">/en/search/</span></div><p class="dir-desc">Full-site search across the checklist, all 3089 species pages, statistics and data (pinyin and traditional Chinese supported).</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/papers/"><div class="dir-head"><span class="dir-name">Papers</span><span class="dir-meta">/en/papers/</span></div><p class="dir-desc">Literature search via OpenAlex and Crossref by scientific name, Chinese name or keyword, merging synonyms with GB/T 7714 / BibTeX / RIS export.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/basics/"><div class="dir-head"><span class="dir-name">Basics</span><span class="dir-meta">/en/basics/</span></div><p class="dir-desc">Morphology index: head capsule, fontanelle, mandibles, wings, tarsi, abdominal plates and internal organs, with Latin/English names, caste notes and competing names.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/stats/"><div class="dir-head"><span class="dir-name">Statistics</span><span class="dir-meta">/en/stats/</span></div><p class="dir-desc">Species counts by taxonomic rank (family, subfamily, genus).</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/data/"><div class="dir-head"><span class="dir-name">Data</span><span class="dir-meta">/en/data/</span></div><p class="dir-desc">Machine-readable structured data (JSON, split by taxon) and the versioned DOI archive.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/api/"><div class="dir-head"><span class="dir-name">API v1</span><span class="dir-meta">/en/api/</span></div><p class="dir-desc">Read-only static JSON endpoints (name lookup, taxonomy index, 3089 species records; CORS-enabled, no key required).</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/download/"><div class="dir-head"><span class="dir-name">Download</span><span class="dir-meta">/en/download/</span></div><p class="dir-desc">Direct downloads for checklist CSV, versioned ZIP archives, Darwin Core Archive and authority cross-reference tables.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/list/name-issues/"><div class="dir-head"><span class="dir-name">Name discrepancies</span><span class="dir-meta">/en/list/name-issues/</span></div><p class="dir-desc">Rows needing human review after cross-checking against GBIF / Catalogue of Life / Blattodea Species File, filterable by type, source and keyword.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/changelog/"><div class="dir-head"><span class="dir-name">Changelog</span><span class="dir-meta">/en/changelog/</span></div><p class="dir-desc">What changed in each version (publication date), with archives and Atom feed.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/en/guestbook/"><div class="dir-head"><span class="dir-name">Guestbook</span><span class="dir-meta">/en/guestbook/</span></div><p class="dir-desc">Leave a message (sign in with GitHub).</p></a></li>
+<ul class="home-tools">
+  <li><a href="{{ site.base_url }}/en/list/">Checklist</a></li>
+  <li><a href="{{ site.base_url }}/en/identify/">Identification</a></li>
+  <li><a href="{{ site.base_url }}/en/basics/">Basics</a></li>
+  <li><a href="{{ site.base_url }}/en/papers/">Literature search</a></li>
+  <li><a href="{{ site.base_url }}/en/data/">Data center</a></li>
+  <li><a href="{{ site.base_url }}/en/download/">Downloads</a></li>
 </ul>
+
+{% include morphology-coverage.html %}
 
 <section class="colophon-grid" aria-label="About and contact">
   <div class="colophon-col">

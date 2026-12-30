@@ -1213,3 +1213,28 @@ body.ai-byok-open{overflow:hidden}
   .morph-ticker-track{animation:none}
   .morph-ticker [data-morph-track-b]{display:none}
 }
+
+/* Checklist search and section shortcuts */
+.home-query{display:flex;max-width:42rem;margin-top:1.25rem;padding:5px;background:var(--card);border-radius:10px}
+.home-query input{flex:1;min-width:0;background:transparent;border:0;padding:0 .8rem;font:inherit;font-size:16px;color:var(--ink)}
+.home-query input::placeholder{color:var(--muted)}
+.home-query button{font:inherit;font-weight:600;padding:.65rem 1rem;background:var(--accent-fill);color:var(--accent-on-fill);border:0;border-radius:7px;cursor:pointer}
+.home-query :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.content .home-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;padding:0;margin:1rem 0 2.5rem;list-style:none}
+.content .home-tools li{display:flex;margin:0;padding:0}
+.content .home-tools a{display:flex;align-items:center;justify-content:space-between;gap:.4rem;width:100%;padding:1.1rem;border:1px solid var(--line);border-radius:10px;background:var(--card);font-weight:600;color:var(--accent);text-decoration:none;overflow-wrap:anywhere}
+.home-tools a::after{content:"\2192"}
+[dir=rtl] .home-tools a::after{content:"\2190"}
+.content .home-tools a:hover,.content .home-tools a:focus-visible{border-color:var(--accent);background:var(--accent-softer)}
+.data-links,.record-links{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:1rem 0;font-size:.9rem}
+.data-links a,.record-links a,.record-links span{padding:.38rem .75rem;border-radius:6px;text-decoration:none}
+.data-links a,.record-links a{background:var(--accent-soft);color:var(--accent-strong)}
+.data-links a:hover,.record-links a:hover{text-decoration:underline}
+.data-links [aria-current]{background:var(--accent-fill);color:var(--accent-on-fill)}
+.record-links span{background:var(--paper-alt);color:var(--ink-soft)}
+#species-morphology-title,#species-fauna,#species-measurements,#species-gallery-title{scroll-margin-top:calc(var(--nav-h,60px) + 1rem)}
+@media(max-width:640px){
+  .content .home-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .content .home-tools a{padding:.8rem;font-size:.95rem}
+  .home-query button{padding:.65rem}
+}

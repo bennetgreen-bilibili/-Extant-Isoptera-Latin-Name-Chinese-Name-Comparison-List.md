@@ -185,29 +185,20 @@ permalink: /
   <div class="count-item"><span class="count-num">326</span><span class="count-label">属</span></div>
   <div class="count-item"><span class="count-num">3,021</span><span class="count-label">种</span></div>
   <div class="count-item"><span class="count-num">68</span><span class="count-label">亚种</span></div>
-  <div class="count-actions">
-    <a class="action-primary" href="{{ site.base_url }}/list/">进入名录</a>
-    <a href="{{ site.base_url }}/search/">全文搜索</a>
-  </div>
 </section>
-
-{% include morphology-coverage.html %}
 
 ## 页面导航
 
-<ul class="directory-list">
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/list/"><div class="dir-head"><span class="dir-name">名录</span><span class="dir-meta">/list/</span></div><p class="dir-desc">全部类群对照名录索引（支系—科—亚科—属—种），各级科/属页内嵌 GBIF 分布图，所用文献随各科/亚科介绍就地列出。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/search/"><div class="dir-head"><span class="dir-name">全文搜索</span><span class="dir-meta">/search/</span></div><p class="dir-desc">全站检索：名录、3089 个物种页、统计与数据（支持繁体与拼音）。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/papers/"><div class="dir-head"><span class="dir-name">文献检索</span><span class="dir-meta">/papers/</span></div><p class="dir-desc">按拉丁学名、中文名或关键词检索 OpenAlex 与 Crossref 文献，自动合并次异名并支持导出 GB/T 7714 / BibTeX / RIS。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/basics/"><div class="dir-head"><span class="dir-name">基础知识</span><span class="dir-meta">/basics/</span></div><p class="dir-desc">形态篇（头壳、囟、上颚、翅、跗节、腹板、尾须与内部器官的术语与识别要点，附命名与异名对照），术语口径与全站一致。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/stats/"><div class="dir-head"><span class="dir-name">统计</span><span class="dir-meta">/stats/</span></div><p class="dir-desc">各阶元（科 / 亚科 / 属 / 种）物种数统计表。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/data/"><div class="dir-head"><span class="dir-name">数据</span><span class="dir-meta">/data/</span></div><p class="dir-desc">机器可读结构化数据（JSON，按类群拆分，逐文件可访问）与带 DOI 的归档数据集。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/api/"><div class="dir-head"><span class="dir-name">API v1</span><span class="dir-meta">/api/</span></div><p class="dir-desc">只读静态 JSON 接口（名称查找、分类索引、3089 条物种记录，支持跨域、无需密钥）。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/download/"><div class="dir-head"><span class="dir-name">下载</span><span class="dir-meta">/download/</span></div><p class="dir-desc">名录 CSV、归档包 ZIP、Darwin Core Archive 与外部权威库对照表直接下载。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/list/name-issues/"><div class="dir-head"><span class="dir-name">命名差异</span><span class="dir-meta">/list/name-issues/</span></div><p class="dir-desc">本站名与 GBIF / Catalogue of Life / Blattodea Species File 的对照中需要人工核对的条目，可按类型、来源、关键词筛选。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/changelog/"><div class="dir-head"><span class="dir-name">版本记录</span><span class="dir-meta">/changelog/</span></div><p class="dir-desc">每个版本（发布日期）的变更清单，附归档包与 Atom 订阅。</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/guestbook/"><div class="dir-head"><span class="dir-name">留言</span><span class="dir-meta">/guestbook/</span></div><p class="dir-desc">留言板（需 GitHub 账号登录）。</p></a></li>
+<ul class="home-tools">
+  <li><a href="{{ site.base_url }}/list/">分类名录</a></li>
+  <li><a href="{{ site.base_url }}/identify/">鉴定检索</a></li>
+  <li><a href="{{ site.base_url }}/basics/">基础知识</a></li>
+  <li><a href="{{ site.base_url }}/papers/">文献检索</a></li>
+  <li><a href="{{ site.base_url }}/data/">数据中心</a></li>
+  <li><a href="{{ site.base_url }}/download/">下载</a></li>
 </ul>
+
+{% include morphology-coverage.html %}
 
 <section class="colophon-grid" aria-label="简介与联系">
   <div class="colophon-col">

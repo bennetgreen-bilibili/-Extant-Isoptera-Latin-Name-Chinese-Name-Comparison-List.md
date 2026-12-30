@@ -4,7 +4,7 @@
 {%- assign fmeas = site.data.fauna_measurements[_gid][_slug] -%}
 {%- assign mterms = site.data.fauna_measure_terms -%}
 {%- if fmeas and fmeas.tables.size > 0 -%}
-<section class="species-measurements" lang="{% if page.lang == 'en' %}en{% elsif page.lang == 'es' %}es{% else %}zh-CN{% endif %}">
+<section id="species-measurements" class="species-measurements" lang="{% if page.lang == 'en' %}en{% elsif page.lang == 'es' %}es{% else %}zh-CN{% endif %}">
   <h2>{% if page.lang == 'en' %}Measurements{% elsif page.lang == 'es' %}Medidas{% else %}量度{% endif %}</h2>
   {%- for t in fmeas.tables %}
   {%- assign any_mean = false -%}

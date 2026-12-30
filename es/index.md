@@ -184,29 +184,20 @@ permalink: /es/
   <div class="count-item"><span class="count-num">326</span><span class="count-label">Géneros</span></div>
   <div class="count-item"><span class="count-num">3,021</span><span class="count-label">Especies</span></div>
   <div class="count-item"><span class="count-num">68</span><span class="count-label">Subespecies</span></div>
-  <div class="count-actions">
-    <a class="action-primary" href="{{ site.base_url }}/es/list/">Ver listado</a>
-    <a href="{{ site.base_url }}/es/search/">Buscar</a>
-  </div>
 </section>
-
-{% include morphology-coverage.html %}
 
 ## Páginas
 
-<ul class="directory-list">
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/list/"><div class="dir-head"><span class="dir-name">Listado</span><span class="dir-meta">/es/list/</span></div><p class="dir-desc">El índice completo del listado (clado–familia–subfamilia–género–especie), con mapas de distribución de GBIF en las páginas de familia y género y las referencias citadas en cada página donde se utilizan.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/search/"><div class="dir-head"><span class="dir-name">Búsqueda</span><span class="dir-meta">/es/search/</span></div><p class="dir-desc">Búsqueda en todo el sitio: listado, las 3089 páginas de especies, estadísticas y datos.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/papers/"><div class="dir-head"><span class="dir-name">Bibliografía</span><span class="dir-meta">/es/papers/</span></div><p class="dir-desc">Búsqueda bibliográfica en OpenAlex y Crossref por nombre científico, nombre chino o palabra clave, integrando sinónimos y exportación a GB/T 7714 / BibTeX / RIS.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/basics/"><div class="dir-head"><span class="dir-name">Fundamentos</span><span class="dir-meta">/es/basics/</span></div><p class="dir-desc">Índice de morfología: cápsula cefálica, fontanela, mandíbulas, alas, tarsos, placas abdominales y órganos internos, con nombres latinos y una nota sobre nombres alternativos.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/stats/"><div class="dir-head"><span class="dir-name">Estadísticas</span><span class="dir-meta">/es/stats/</span></div><p class="dir-desc">Número de especies por rango taxonómico (familia, subfamilia, género).</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/data/"><div class="dir-head"><span class="dir-name">Datos</span><span class="dir-meta">/es/data/</span></div><p class="dir-desc">Datos estructurados legibles por máquina (JSON, divididos por taxón) y conjunto de datos archivado con DOI.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/api/"><div class="dir-head"><span class="dir-name">API v1</span><span class="dir-meta">/es/api/</span></div><p class="dir-desc">Puntos finales JSON estáticos de solo lectura (búsqueda de nombres, índice taxonómico, 3089 registros de especies; CORS habilitado, sin clave).</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/download/"><div class="dir-head"><span class="dir-name">Descargas</span><span class="dir-meta">/es/download/</span></div><p class="dir-desc">Descarga directa de tablas CSV, paquetes archivados ZIP, Darwin Core Archive y cotejos externos.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/list/name-issues/"><div class="dir-head"><span class="dir-name">Discrepancias de nombres</span><span class="dir-meta">/es/list/name-issues/</span></div><p class="dir-desc">Filas que requieren revisión tras el cotejo con GBIF / Catalogue of Life / Blattodea Species File, filtrables por tipo, fuente y palabra clave.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/changelog/"><div class="dir-head"><span class="dir-name">Historial de versiones</span><span class="dir-meta">/es/changelog/</span></div><p class="dir-desc">Cambios de cada versión (fecha de publicación), archivos y suscripción Atom.</p></a></li>
-  <li class="directory-item"><a class="directory-link" href="{{ site.base_url }}/es/guestbook/"><div class="dir-head"><span class="dir-name">Libro de visitas</span><span class="dir-meta">/es/guestbook/</span></div><p class="dir-desc">Deja un mensaje (con tu cuenta de GitHub).</p></a></li>
+<ul class="home-tools">
+  <li><a href="{{ site.base_url }}/es/list/">Lista taxonómica</a></li>
+  <li><a href="{{ site.base_url }}/es/identify/">Identificación</a></li>
+  <li><a href="{{ site.base_url }}/es/basics/">Conceptos básicos</a></li>
+  <li><a href="{{ site.base_url }}/es/papers/">Búsqueda bibliográfica</a></li>
+  <li><a href="{{ site.base_url }}/es/data/">Centro de datos</a></li>
+  <li><a href="{{ site.base_url }}/es/download/">Descargas</a></li>
 </ul>
+
+{% include morphology-coverage.html %}
 
 <section class="colophon-grid" aria-label="Acerca de y contacto">
   <div class="colophon-col">

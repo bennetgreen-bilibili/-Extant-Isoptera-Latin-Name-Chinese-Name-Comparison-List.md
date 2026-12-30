@@ -12,7 +12,7 @@
 {%- assign fauna_en_abstract = '' -%}
 {%- if page.lang == 'en' and fauna_zh.en.size > 0 -%}{%- assign fauna_en_abstract = fauna_zh.en -%}{%- endif -%}
 {%- if _fz != '' or fauna_en_abstract != '' -%}
-<section class="species-fauna" lang="{% if page.lang == 'en' %}en{% elsif page.lang == 'es' %}es{% else %}zh-CN{% endif %}">
+<section id="species-fauna" class="species-fauna" lang="{% if page.lang == 'en' %}en{% elsif page.lang == 'es' %}es{% else %}zh-CN{% endif %}">
   <h2>{% if page.lang == 'en' %}Recorded in <i>Fauna Sinica</i>{% elsif page.lang == 'es' %}Registrado en <i>Fauna Sinica</i>{% else %}《中国动物志》记载{% endif %}</h2>
   {%- if _fz != '' %}
   <h3>{% if page.lang == 'en' %}Morphology{% elsif page.lang == 'es' %}Morfología{% else %}形态描述{% endif %}</h3>

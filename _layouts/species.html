@@ -51,7 +51,33 @@ layout: default
         {% endif %}
       </dl>
 
-      {% include id-key-link.html %}
+      {%- capture record_fauna -%}{% include fauna-species.html %}{%- endcapture -%}
+{%- assign record_fauna = record_fauna | strip -%}
+{%- capture record_morph -%}{% include species-morphology.html %}{%- endcapture -%}
+{%- assign record_morph = record_morph | strip -%}
+{%- capture record_measures -%}{% include species-measurements.html %}{%- endcapture -%}
+{%- assign record_measures = record_measures | strip -%}
+{%- capture record_photos -%}{% include species-gallery.html %}{%- endcapture -%}
+{%- assign record_photos = record_photos | strip -%}
+{%- assign labels = site.data.i18n[cur_sp_lang] | default: site.data.i18n['zh-CN'] -%}
+<div class="record-links" data-pagefind-ignore>
+  {% if record_morph != '' or record_fauna != '' %}
+    <a href="{% if record_morph != '' %}#species-morphology-title{% else %}#species-fauna{% endif %}">{{ labels.record_morph }}</a>
+  {% else %}
+    <span>{{ labels.record_morph }} &middot; {{ labels.record_absent }}</span>
+  {% endif %}
+  {% if record_measures != '' %}
+    <a href="#species-measurements">{{ labels.record_measures }}</a>
+  {% else %}
+    <span>{{ labels.record_measures }} &middot; {{ labels.record_absent }}</span>
+  {% endif %}
+  {% if record_photos != '' %}
+    <a href="#species-gallery-title">{{ labels.record_photos }}</a>
+  {% else %}
+    <span>{{ labels.record_photos }} &middot; {{ labels.record_absent }}</span>
+  {% endif %}
+</div>
+{% include id-key-link.html %}
 
       <p class="species-lang-nav">
         <span class="species-lang-nav-label">{% if is_zh %}名录{% elsif page.lang == 'es' %}Listado{% else %}List{% endif %}：</span>
@@ -79,13 +105,13 @@ layout: default
     <div class="monograph-body">
   {{ content }}
 
-  {% include fauna-species.html %}
+  {{ record_fauna }}
 
-  {% include species-morphology.html %}
+  {{ record_morph }}
 
-  {% include species-measurements.html %}
+  {{ record_measures }}
 
-  {% include species-gallery.html %}
+  {{ record_photos }}
   {% include distribution-map.html mode="species" %}
   {% include species-authority.html %}
   {% include related-papers.html %}
