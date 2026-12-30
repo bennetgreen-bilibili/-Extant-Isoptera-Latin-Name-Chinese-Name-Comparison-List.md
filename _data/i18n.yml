@@ -89,6 +89,9 @@ zh-CN:
   record_measures: 测量数据
   record_photos: 图片
   record_absent: 本页未列
+  seo_taxonomy: 分类
+  seo_distribution: 分布
+  seo_type_locality: 模式产地
   nav_api: API
   nav_download: 下载
   nav_blog: 博客
@@ -246,6 +249,9 @@ en:
   record_measures: Measurements
   record_photos: Photos
   record_absent: Not listed here
+  seo_taxonomy: Taxonomy
+  seo_distribution: Distribution
+  seo_type_locality: Type locality
   nav_api: API
   nav_download: Download
   nav_blog: Blog
@@ -403,6 +409,9 @@ es:
   record_measures: Medidas
   record_photos: Fotos
   record_absent: Sin datos en esta página
+  seo_taxonomy: Taxonomía
+  seo_distribution: Distribución
+  seo_type_locality: Localidad tipo
   nav_api: API
   nav_download: Descargas
   nav_blog: Blog
@@ -560,6 +569,9 @@ vi:
   record_measures: Số đo
   record_photos: Ảnh
   record_absent: Chưa có trên trang này
+  seo_taxonomy: Phân loại
+  seo_distribution: Phân bố
+  seo_type_locality: Địa điểm chuẩn
   nav_api: API
   nav_download: Tải xuống
   nav_blog: Blog
@@ -717,6 +729,9 @@ fr:
   record_measures: Mesures
   record_photos: Photos
   record_absent: Absent de cette page
+  seo_taxonomy: Taxonomie
+  seo_distribution: Répartition
+  seo_type_locality: Localité type
   nav_api: API
   nav_download: Téléchargement
   nav_blog: Blog
@@ -874,6 +889,9 @@ pt:
   record_measures: Medidas
   record_photos: Fotos
   record_absent: Ausente nesta página
+  seo_taxonomy: Taxonomia
+  seo_distribution: Distribuição
+  seo_type_locality: Localidade-tipo
   nav_api: API
   nav_download: Downloads
   nav_blog: Blog
@@ -1031,6 +1049,9 @@ de:
   record_measures: Messwerte
   record_photos: Fotos
   record_absent: Auf dieser Seite nicht angegeben
+  seo_taxonomy: Taxonomie
+  seo_distribution: Verbreitung
+  seo_type_locality: Typusfundort
   nav_api: API
   nav_download: Download
   nav_blog: Blog
@@ -1188,6 +1209,9 @@ ja:
   record_measures: 測定値
   record_photos: 写真
   record_absent: このページに記載なし
+  seo_taxonomy: 分類
+  seo_distribution: 分布
+  seo_type_locality: タイプ産地
   nav_api: API
   nav_download: ダウンロード
   nav_blog: ブログ
@@ -1345,6 +1369,9 @@ ar:
   record_measures: القياسات
   record_photos: الصور
   record_absent: غير مدرج في هذه الصفحة
+  seo_taxonomy: التصنيف
+  seo_distribution: التوزيع
+  seo_type_locality: الموقع النمطي
   nav_api: API
   nav_download: تنزيل
   nav_blog: المدونة
@@ -1502,6 +1529,9 @@ hi:
   record_measures: माप
   record_photos: तस्वीरें
   record_absent: इस पृष्ठ पर उपलब्ध नहीं
+  seo_taxonomy: वर्गीकरण
+  seo_distribution: वितरण
+  seo_type_locality: प्ररूप स्थान
   nav_api: API
   nav_download: डाउनलोड
   nav_blog: ब्लॉग

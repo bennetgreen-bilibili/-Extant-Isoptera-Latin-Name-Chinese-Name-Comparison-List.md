@@ -37,20 +37,16 @@
 {%- endif -%}
 {%- assign seo_title = page.title -%}
 {%- if page.collection == 'species' or page.species_page -%}
-  {%- if page.lang == 'en' -%}
-  {%- assign seo_title = page.latin | append: ' (' | append: page.zh | append: ') — Taxonomy, distribution and identification | Termite Checklist' -%}
-  {%- elsif page.lang == 'es' -%}
-  {%- assign seo_title = page.latin | append: ' (' | append: page.zh | append: ') — Taxonomía, distribución e identificación | Lista de termitas' -%}
-  {%- else -%}
-  {%- assign seo_title = page.latin | append: '（' | append: page.zh | append: '）— 分类地位、分布与识别特征 | 白蚁名录' -%}
-  {%- endif -%}
-{%- elsif page.url == '/' or page.url == '/en/' or page.url == '/es/' -%}
-{%- elsif seo_title contains site.title_zh or seo_title contains site.title_en or seo_title contains site.title_es -%}
+  {%- include species-seo.html -%}
 {%- else -%}
-  {%- assign seo_title = seo_title | append: ' — ' | append: lang_brand -%}
+  {%- if page.url == '/' or page.url == '/en/' or page.url == '/es/' -%}
+  {%- elsif seo_title contains site.title_zh or seo_title contains site.title_en or seo_title contains site.title_es -%}
+  {%- else -%}
+    {%- assign seo_title = seo_title | append: ' — ' | append: lang_brand -%}
+  {%- endif -%}
+  {%- capture meta_desc -%}{%- include meta-description-value.html -%}{%- endcapture -%}
 {%- endif -%}
-<title>{{ seo_title }}</title>
-{%- capture meta_desc -%}{%- include meta-description-value.html -%}{%- endcapture -%}
+<title>{{ seo_title | escape_once }}</title>
 {%- assign meta_desc = meta_desc | strip -%}
 {%- assign canonical_url = site.base_url | append: page.url -%}
 {%- assign og_image = page.image -%}

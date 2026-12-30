@@ -141,19 +141,12 @@ def build_for_lang(
             g = genera.setdefault(gen_id, {"id": gen_id, "latin": gen_lat, "zh": gen_zh, "fam_id": fam_id, "fam_lat": fam_lat, "sub_id": sub_id, "sub_lat": sub_lat, "items": []})
             g["items"].append((slug, latin, author_year, rank))
 
-        desc_parts = [f"{latin} ({author_year})" if author_year else latin]
-        if fam_lat:
-            desc_parts.append(fam_lat)
-        if dist_loc:
-            desc_parts.append(dist_loc)
-        desc = " — ".join(desc_parts)
-
+        # The shared species SEO template also sees the rendered gallery and morphology.
         fm_lines = [
             "---",
             "layout: species",
             f"lang: {lang}",
             f"title: {_yaml_str(latin)}",
-            f"description: {_yaml_str(desc)}",
             f"permalink: /{lang}/species/{slug}/",
             f"slug: {_yaml_str(slug)}",
             f"latin: {_yaml_str(latin)}",

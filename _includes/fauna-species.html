@@ -15,7 +15,7 @@
 <section id="species-fauna" class="species-fauna" lang="{% if page.lang == 'en' %}en{% elsif page.lang == 'es' %}es{% else %}zh-CN{% endif %}">
   <h2>{% if page.lang == 'en' %}Recorded in <i>Fauna Sinica</i>{% elsif page.lang == 'es' %}Registrado en <i>Fauna Sinica</i>{% else %}《中国动物志》记载{% endif %}</h2>
   {%- if _fz != '' %}
-  <h3>{% if page.lang == 'en' %}Morphology{% elsif page.lang == 'es' %}Morfología{% else %}形态描述{% endif %}</h3>
+  <h3 id="species-fauna-morphology">{% if page.lang == 'en' %}Morphology{% elsif page.lang == 'es' %}Morfología{% else %}形态描述{% endif %}</h3>
   {%- if fz.soldier.size > 0 %}
   <h4>{% if page.lang == 'en' %}Soldier{% elsif page.lang == 'es' %}Soldado{% else %}兵蚁{% endif %}</h4>
   <p>{{ fz.soldier }}</p>

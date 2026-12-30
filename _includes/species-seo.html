@@ -1,0 +1,134 @@
+{%- comment -%}
+  The parent layout receives rendered species HTML. Check the actual sections:
+  a Fauna Sinica abstract alone is not a morphological description.
+{%- endcomment -%}
+{%- assign seo_lang = page.lang | default: 'zh-CN' -%}
+{%- assign seo_labels = site.data.i18n[seo_lang] | default: site.data.i18n.en -%}
+{%- assign seo_features = '' | split: ',' -%}
+{%- assign seo_count = 0 -%}
+{%- if content contains 'id="species-gallery-title"' -%}
+  {%- assign seo_genus = page.genus_id | default: page.latin | split: ' ' | first | downcase -%}
+  {%- assign seo_count = site.data.species_photos.species[seo_genus][page.latin] | size -%}
+  {%- if seo_count > 0 -%}
+    {%- assign seo_features = seo_features | push: seo_labels.record_photos -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if content contains 'class="morphology-caste"' or content contains 'id="species-fauna-morphology"' -%}
+  {%- assign seo_features = seo_features | push: seo_labels.record_morph -%}
+{%- endif -%}
+{%- assign seo_topics = seo_features -%}
+{%- if content contains 'id="species-measurements"' -%}
+  {%- assign seo_features = seo_features | push: seo_labels.record_measures -%}
+  {%- unless seo_topics contains seo_labels.record_morph -%}
+    {%- assign seo_topics = seo_features -%}
+  {%- endunless -%}
+{%- endif -%}
+{%- if seo_topics.size == 0 -%}
+  {%- assign seo_topics = seo_topics | push: seo_labels.seo_taxonomy -%}
+{%- endif -%}
+
+{%- assign seo_dist = page.distribution_en -%}
+{%- if seo_lang == 'zh-CN' -%}
+  {%- assign seo_dist = page.distribution_zh -%}
+{%- elsif seo_lang != 'en' -%}
+  {%- assign seo_dist_key = 'distribution_' | append: seo_lang -%}
+  {%- assign seo_dist = site.data[seo_dist_key][page.slug] | default: seo_dist -%}
+{%- endif -%}
+{%- assign seo_dist = seo_dist | strip_html | normalize_whitespace | strip -%}
+{%- if seo_dist == '?' or seo_dist == '？' or seo_dist == '—' -%}{%- assign seo_dist = '' -%}{%- endif -%}
+{%- assign tlv = page.type_locality | default: '' -%}
+{%- capture seo_locality -%}{%- include type-locality-clean.html -%}{%- endcapture -%}
+{%- if seo_dist != '' -%}
+  {%- assign seo_topics = seo_topics | push: seo_labels.seo_distribution -%}
+{%- elsif seo_locality != '' -%}
+  {%- assign seo_topics = seo_topics | push: seo_labels.seo_type_locality -%}
+{%- endif -%}
+
+{%- if seo_lang == 'zh-CN' and page.zh and page.zh != '' -%}
+  {%- assign seo_list = seo_topics | join: '、' -%}
+  {%- if seo_topics.size > 1 -%}
+    {%- assign seo_list = seo_topics | pop | join: '、' | append: '与' | append: seo_topics.last -%}
+  {%- endif -%}
+  {%- capture seo_title -%}{{ page.zh }}{{ seo_list }}｜{{ page.latin }}{%- endcapture -%}
+{%- else -%}
+  {%- capture seo_title -%}{{ page.latin }} — {{ seo_topics | join: ' · ' }}{%- endcapture -%}
+{%- endif -%}
+
+{%- if page.description and page.description != '' -%}
+  {%- assign meta_desc = page.description -%}
+{%- else -%}
+  {%- assign seo_sci = page.latin | append: ' ' | append: page.author_year | strip -%}
+  {%- assign seo_stop = '.' -%}
+  {%- assign seo_space = ' ' -%}
+  {%- assign seo_colon = ': ' -%}
+  {%- if seo_lang == 'zh-CN' -%}
+    {%- assign seo_stop = '。' -%}
+    {%- assign seo_space = '' -%}
+    {%- assign seo_colon = '：' -%}
+    {%- capture seo_intro -%}{% if page.zh and page.zh != '' %}{{ page.zh }}（{{ seo_sci }}）{% else %}{{ seo_sci }}{% endif %}，{{ page.family_zh }}（{{ page.family_latin }}）{%- endcapture -%}
+    {%- assign seo_detail = seo_features | join: '、' -%}
+    {%- if seo_count > 0 -%}
+      {%- assign seo_detail = seo_count | append: ' 张' | append: seo_detail -%}
+    {%- endif -%}
+  {%- else -%}
+    {%- capture seo_intro -%}{{ seo_sci }} ({{ page.family_latin }}){%- endcapture -%}
+    {%- if seo_lang == 'en' or seo_lang == 'es' -%}
+      {%- assign seo_and = ' and ' -%}
+      {%- if seo_lang == 'es' -%}{%- assign seo_and = ' y ' -%}{%- endif -%}
+      {%- if seo_count > 0 -%}
+        {%- assign seo_noun = seo_labels.record_photos | downcase -%}
+        {%- if seo_count == 1 -%}
+          {%- assign seo_singular_size = seo_noun.size | minus: 1 -%}
+          {%- assign seo_noun = seo_noun | slice: 0, seo_singular_size -%}
+        {%- endif -%}
+        {%- assign seo_photos = seo_count | append: ' ' | append: seo_noun -%}
+        {%- assign seo_features = seo_features | shift | unshift: seo_photos -%}
+      {%- endif -%}
+      {%- assign seo_detail = seo_features | first -%}
+      {%- if seo_features.size > 1 -%}
+        {%- assign seo_detail = seo_features | pop | join: ', ' | append: seo_and | append: seo_features.last | downcase | capitalize -%}
+      {%- endif -%}
+    {%- else -%}
+      {%- if seo_count > 0 -%}
+        {%- capture seo_photos -%}{{ seo_labels.record_photos }} ({{ seo_count }}){%- endcapture -%}
+        {%- assign seo_features = seo_features | shift | unshift: seo_photos -%}
+      {%- endif -%}
+      {%- assign seo_detail = seo_features | join: ' · ' -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- assign meta_desc = seo_intro | append: seo_stop -%}
+  {%- if seo_detail and seo_detail != '' -%}
+    {%- assign meta_desc = meta_desc | append: seo_space | append: seo_detail | append: seo_stop -%}
+  {%- endif -%}
+  {%- if seo_dist != '' -%}
+    {%- assign meta_desc = meta_desc | append: seo_space | append: seo_labels.seo_distribution | append: seo_colon -%}
+    {%- assign seo_room = 158 | minus: meta_desc.size -%}
+    {%- if seo_dist.size > seo_room -%}
+      {%- comment -%}Prefer a complete initial region to a clipped qualifier.{%- endcomment -%}
+      {%- assign seo_region = seo_dist | split: ', ' | first | split: '; ' | first -%}
+      {%- if seo_region.size >= 12 and seo_region.size < seo_room -%}
+        {%- assign seo_dist = seo_region | append: '…' -%}
+      {%- endif -%}
+    {%- endif -%}
+    {%- assign meta_desc = meta_desc | append: seo_dist -%}
+    {%- assign seo_last = seo_dist | slice: -1 -%}
+    {%- unless '.。?!？！…' contains seo_last -%}{%- assign meta_desc = meta_desc | append: seo_stop -%}{%- endunless -%}
+  {%- elsif page.parent_latin and page.parent_latin != '' -%}
+    {%- if seo_lang == 'zh-CN' -%}
+      {%- capture meta_desc -%}{{ meta_desc }}隶属{{ page.parent_zh }}（{{ page.parent_latin }}）。{%- endcapture -%}
+    {%- elsif seo_lang == 'en' -%}
+      {%- capture meta_desc -%}{{ meta_desc }} Parent species: {{ page.parent_latin }}.{%- endcapture -%}
+    {%- elsif seo_lang == 'es' -%}
+      {%- capture meta_desc -%}{{ meta_desc }} Especie parental: {{ page.parent_latin }}.{%- endcapture -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if seo_locality != '' -%}
+    {%- capture seo_full -%}{{ meta_desc }}{{ seo_space }}{{ seo_labels.seo_type_locality }}{{ seo_colon }}{{ seo_locality }}{{ seo_stop }}{%- endcapture -%}
+    {%- if seo_full.size <= 158 or seo_dist == '' -%}{%- assign meta_desc = seo_full -%}{%- endif -%}
+  {%- endif -%}
+  {%- if meta_desc.size > 158 -%}
+    {%- assign dt_text = meta_desc -%}
+    {%- assign dt_limit = 157 -%}
+    {%- capture meta_desc -%}{%- include desc-truncate.html -%}{%- endcapture -%}
+  {%- endif -%}
+{%- endif -%}
