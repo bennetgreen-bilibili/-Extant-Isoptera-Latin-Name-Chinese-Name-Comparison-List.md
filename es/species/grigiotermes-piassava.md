@@ -26,7 +26,6 @@ type_locality: "Brasil: Pernambuco, Biological Reserve of Saltinho [ 8.727S 35.1
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,7 +26,6 @@ type_locality: "Botswana: Kalahari: Kooa"
 distribution_zh: "博茨瓦纳、南非"
 distribution_en: "Botswana, South Africa"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -24,7 +24,6 @@ parent_slug: "reticulitermes-lucifugus"
 author_year: "Clément, 1977"
 type_locality: "France: Corsica"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

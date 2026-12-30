@@ -26,7 +26,6 @@ type_locality: "Indonesia: Maluku: Ambon"
 distribution_zh: "东南亚、印度尼西亚"
 distribution_en: "Southeast Asia, Indonesia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -27,7 +27,6 @@ parent_slug: "microtermes-congoensis"
 author_year: "Sjöstedt, 1911"
 type_locality: "Democratic Republic of the Congo: Mukimbungu"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

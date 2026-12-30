@@ -23,7 +23,6 @@ type_locality: "Polynesia (French): Marquesas: Hivaoa: Atuona Valley; Marquesas:
 distribution_zh: "法属波利尼西亚"
 distribution_en: "French Polynesia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

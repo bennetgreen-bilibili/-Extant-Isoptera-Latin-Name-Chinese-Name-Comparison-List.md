@@ -16,6 +16,36 @@
     <loc>https://termite-extant-isoptera.org/ar/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/genetics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/basics/symbionts-guests/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/changelog/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/ar/data/</loc>
   </url>
   <url>
@@ -26,6 +56,12 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/ar/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/list/name-issues/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ar/papers/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/ar/stats/</loc>
@@ -43,19 +79,10 @@
     <loc>https://termite-extant-isoptera.org/basics/evolution/</loc>
   </url>
   <url>
-    <loc>https://termite-extant-isoptera.org/basics/faq/</loc>
-  </url>
-  <url>
     <loc>https://termite-extant-isoptera.org/basics/feeding/</loc>
   </url>
   <url>
-    <loc>https://termite-extant-isoptera.org/basics/fossils/</loc>
-  </url>
-  <url>
     <loc>https://termite-extant-isoptera.org/basics/genetics/</loc>
-  </url>
-  <url>
-    <loc>https://termite-extant-isoptera.org/basics/history/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/basics/morphology/</loc>
@@ -85,6 +112,36 @@
     <loc>https://termite-extant-isoptera.org/de/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/genetics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/basics/symbionts-guests/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/changelog/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/de/data/</loc>
   </url>
   <url>
@@ -95,6 +152,12 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/de/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/list/name-issues/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/de/papers/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/de/stats/</loc>
@@ -121,19 +184,10 @@
     <loc>https://termite-extant-isoptera.org/en/basics/evolution/</loc>
   </url>
   <url>
-    <loc>https://termite-extant-isoptera.org/en/basics/faq/</loc>
-  </url>
-  <url>
     <loc>https://termite-extant-isoptera.org/en/basics/feeding/</loc>
   </url>
   <url>
-    <loc>https://termite-extant-isoptera.org/en/basics/fossils/</loc>
-  </url>
-  <url>
     <loc>https://termite-extant-isoptera.org/en/basics/genetics/</loc>
-  </url>
-  <url>
-    <loc>https://termite-extant-isoptera.org/en/basics/history/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/en/basics/morphology/</loc>
@@ -184,7 +238,31 @@
     <loc>https://termite-extant-isoptera.org/es/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/genetics/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/es/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/es/basics/symbionts-guests/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/es/changelog/</loc>
@@ -223,6 +301,36 @@
     <loc>https://termite-extant-isoptera.org/fr/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/genetics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/basics/symbionts-guests/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/changelog/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/fr/data/</loc>
   </url>
   <url>
@@ -233,6 +341,12 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/fr/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/list/name-issues/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/fr/papers/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/fr/stats/</loc>
@@ -247,6 +361,36 @@
     <loc>https://termite-extant-isoptera.org/hi/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/genetics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/basics/symbionts-guests/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/changelog/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/hi/data/</loc>
   </url>
   <url>
@@ -257,6 +401,12 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/hi/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/list/name-issues/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/hi/papers/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/hi/stats/</loc>
@@ -274,6 +424,36 @@
     <loc>https://termite-extant-isoptera.org/ja/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/genetics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/basics/symbionts-guests/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/changelog/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/ja/data/</loc>
   </url>
   <url>
@@ -284,6 +464,12 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/ja/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/list/name-issues/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/ja/papers/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/ja/stats/</loc>
@@ -307,6 +493,36 @@
     <loc>https://termite-extant-isoptera.org/pt/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/genetics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/basics/symbionts-guests/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/changelog/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/pt/data/</loc>
   </url>
   <url>
@@ -317,6 +533,12 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/pt/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/list/name-issues/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/pt/papers/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/pt/stats/</loc>
@@ -334,6 +556,36 @@
     <loc>https://termite-extant-isoptera.org/vi/basics/</loc>
   </url>
   <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/colony/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/ecology-humans/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/evolution/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/feeding/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/genetics/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/morphology/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/nests-defense/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/pests-control/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/basics/symbionts-guests/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/changelog/</loc>
+  </url>
+  <url>
     <loc>https://termite-extant-isoptera.org/vi/data/</loc>
   </url>
   <url>
@@ -344,6 +596,12 @@
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/vi/list/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/list/name-issues/</loc>
+  </url>
+  <url>
+    <loc>https://termite-extant-isoptera.org/vi/papers/</loc>
   </url>
   <url>
     <loc>https://termite-extant-isoptera.org/vi/stats/</loc>

@@ -26,7 +26,6 @@ type_locality: "Namibia: 16 km ex Rundu-Gootfontein"
 distribution_zh: "纳米比亚、赞比亚"
 distribution_en: "Namibia, Zambia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

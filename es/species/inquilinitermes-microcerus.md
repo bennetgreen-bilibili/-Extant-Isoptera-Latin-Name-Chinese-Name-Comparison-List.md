@@ -26,7 +26,6 @@ type_locality: "Brasil: Mato Grosso: Cuiabá [15.5961S 56.0967W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

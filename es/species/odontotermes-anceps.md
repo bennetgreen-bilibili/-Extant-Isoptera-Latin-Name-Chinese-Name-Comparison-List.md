@@ -26,7 +26,6 @@ type_locality: "Ethiopia: (\"Abyssinia\")"
 distribution_zh: "东非肯尼亚、埃塞俄比亚、坦桑尼亚"
 distribution_en: "East Africa (Kenya, Ethiopia, Tanzania)"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

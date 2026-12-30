@@ -26,7 +26,6 @@ type_locality: "India: Kerala: Idukki (Amar shola-Munnar)"
 distribution_zh: "印度、喀拉拉邦"
 distribution_en: "India, Kerala"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

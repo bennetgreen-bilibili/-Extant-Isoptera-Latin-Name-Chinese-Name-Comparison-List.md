@@ -28,7 +28,6 @@ distribution_en: "Middle East / Arabian Peninsula, Afghanistan, Turkmenistan"
 synonym_count: 2
 synonyms: "Amitermes wahrmani Spaeth, 1964: 27-29; Amitermes rhizophagus Belyaeva, 1974: 63-73"
 synonym_localities: "Israel: Alonim; Turkmenistan: Kazanogukski Region, 37 km road Nebut-Dag, Yashkan"
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

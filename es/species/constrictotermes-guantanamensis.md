@@ -26,7 +26,6 @@ type_locality: "Cuba: Guantanamo: Loma de Macambo"
 distribution_zh: "加勒比古巴"
 distribution_en: "Caribbean, Cuba"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

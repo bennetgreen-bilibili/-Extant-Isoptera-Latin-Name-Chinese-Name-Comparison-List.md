@@ -25,7 +25,6 @@ distribution_en: "Panama"
 synonym_count: 1
 synonyms: "Kalotermes ( Rugitermes ) isthmi Snyder, 1925: 198-200"
 synonym_localities: "Panama: Barro Colorado Island"
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

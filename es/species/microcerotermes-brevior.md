@@ -26,7 +26,6 @@ type_locality: "Papua New Guinea: Astrolabe Bay: Stephansort"
 distribution_zh: "巴布亚新几内亚"
 distribution_en: "Papua New Guinea"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,7 +26,6 @@ type_locality: "Namibia: 20 mi ex Sakambo-Gewe"
 distribution_zh: "安哥拉、纳米比亚"
 distribution_en: "Angola, Namibia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

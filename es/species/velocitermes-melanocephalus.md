@@ -26,7 +26,6 @@ type_locality: "Bolivia: Pando: Rosario (near Lake Rogagua) [13.9667S 66.8667W]"
 distribution_zh: "阿根廷、玻利维亚、巴西、法属圭亚那"
 distribution_en: "Argentina, Bolivia, Brazil, French Guiana"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

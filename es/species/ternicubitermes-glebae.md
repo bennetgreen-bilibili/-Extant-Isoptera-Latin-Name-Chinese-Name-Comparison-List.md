@@ -26,7 +26,6 @@ type_locality: "Tanzania: Kilimanjaro"
 distribution_zh: "肯尼亚、坦桑尼亚、乌干达"
 distribution_en: "Kenya, Tanzania, Uganda"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

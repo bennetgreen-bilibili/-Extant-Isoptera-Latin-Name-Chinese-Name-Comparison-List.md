@@ -26,7 +26,6 @@ type_locality: "Brasil: Goiás: Goiânia [16.67S 49.27W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

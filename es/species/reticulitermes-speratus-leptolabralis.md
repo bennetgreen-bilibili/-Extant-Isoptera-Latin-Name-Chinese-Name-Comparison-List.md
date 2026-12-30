@@ -24,7 +24,6 @@ parent_slug: "reticulitermes-speratus"
 author_year: "Morimoto, 1968"
 type_locality: "Japan: Aichi, Kasugai, Tokushima, Yami"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

@@ -26,7 +26,6 @@ type_locality: "Brasil: Minas Gerais: Belo Horizonte [19.92S 43.93W]"
 distribution_zh: "巴西"
 distribution_en: "Brazil"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

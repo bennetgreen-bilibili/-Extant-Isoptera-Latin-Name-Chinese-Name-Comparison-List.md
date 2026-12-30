@@ -23,7 +23,6 @@ type_locality: "Puerto Rico: Boqueron-Salinas"
 distribution_zh: "加勒比"
 distribution_en: "Caribbean"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

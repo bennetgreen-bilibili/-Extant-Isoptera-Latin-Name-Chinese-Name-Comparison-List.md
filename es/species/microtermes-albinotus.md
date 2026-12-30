@@ -26,7 +26,6 @@ type_locality: "(country unknown): \"Africa\""
 distribution_zh: "分布待核"
 distribution_en: "distribution to be verified"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

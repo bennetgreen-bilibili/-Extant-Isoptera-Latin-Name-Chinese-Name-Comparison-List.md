@@ -26,7 +26,6 @@ type_locality: "Congo: Mvouti district: Mayombe, near Koulila"
 distribution_zh: "喀麦隆、刚果"
 distribution_en: "Cameroon, Congo"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->

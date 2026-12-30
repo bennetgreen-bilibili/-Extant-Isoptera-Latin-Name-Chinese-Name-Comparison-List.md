@@ -26,7 +26,6 @@ type_locality: "Tunisia: Kairouan"
 distribution_zh: "埃及、西奈、突尼斯"
 distribution_en: "Egypt, Sinai, Tunisia"
 synonym_count: 0
-translation_pending: true
 ---
 
 <!-- AUTO:BEGIN -->
