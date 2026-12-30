@@ -1,16 +1,31 @@
 ---
 layout: default
-title: "基礎知識"
-description: "シロアリの生態と分類の解説"
+title: シロアリ基礎知識 — テーマ別百科
+description: "シロアリ基礎知識のテーマ別ポータル：分類・進化・研究史、社会構造と生活史、食性・消化と腸内共生、巣の建築と防御機構、生態機能と人間との関係、被害識別と総合防除（IPM）、形態学用語、ゲノムとエピジェネティクス、好白蟻性生物・共生者・天敵の9分野を網羅。"
 lang: ja
 author: 班奈特格林 (Bennet Green)
+date: 2026-12-30
+version: 2026.12.30
+keywords: [シロアリ, 基礎知識, 分類, 進化, 社会構造, 消化共生, 巣と防御, 生態, 総合防除, 形態学, ゲノム, 好白蟻性生物]
 permalink: /ja/basics/
 ---
 
-# 基礎知識
+# シロアリ基礎知識
 
-基礎解説は以下の言語で全文公開しています：
+<p class="lead">現生シロアリ（ゴキブリ目シロアリ下目）の進化、社会生物学、消化共生、巣の建築、生態機能、総合防除、形態用語、ゲノムおよび共生生物をテーマ別に体系紹介します。すべての種名および分類体系は本サイトの<a href="{{ site.base_url }}/ja/list/">チェックリスト</a>に準拠しています。</p>
 
-- [Basics (English)](/en/basics/)
-- [基础知识 (中文)](/basics/)
-- [Fundamentos (Español)](/es/basics/)
+## テーマ別目次
+
+<ul>
+  <li><a href="{{ site.base_url }}/ja/basics/evolution/"><strong>01 分類・起源・化石記録・進化・研究史</strong></a> — シロアリとアリの違い、起源・放散および下等・高等シロアリの分化、中生代から新生代の化石記録、分類体系の変遷と現生13科の枠組み、中国シロアリ学略史と現代の学術リソース。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/colony/"><strong>02 社会構造・カースト・生活史</strong></a> — 二倍体真社会性の起源、群飛と営巣開始、女王・王の腹部肥大（physogastry）と抗老化機構、単為生殖による女王継承（AQS）、直線型・分岐型カースト発生経路およびコロニー内コミュニケーション。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/feeding/"><strong>03 食性・消化・腸内共生</strong></a> — 4つの食性群と安定同位体勾配、腸管解剖と強アルカリ性微小環境、宿主内因性酵素と後腸微生物による二重消化、下等シロアリの鞭毛虫共生、高等シロアリの微生物叢およびキノコシロアリ亜科の菌類栽培。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/nests-defense/"><strong>04 巣の建築と防御機構</strong></a> — 3つの営巣生活型、スティグマジーによる自己組織化建築と建材、巣型の全スペクトルと多巣ネットワーク、蟻塚の「肺式」換気と微気候恒常性、兵蟻の機械的・化学的防御、自爆防御および集団警報連携。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/ecology-humans/"><strong>05 生態機能・地理分布・人間との関係</strong></a> — 6大動物地理区と渡洋漂流分散、熱帯の枯死木分解と乾燥地の生態系エンジニア機能、地球規模のバイオマスとメタン収支の変遷、食用・薬用の民族昆虫学、オオシロアリタケ（<em>Termitomyces</em>）栽培化のボトルネックおよびバイオミメティクス。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/pests-control/"><strong>06 被害・加害識別・総合防除（IPM）</strong></a> — 世界のシロアリ害虫概況と侵入動向、6大被害分野、4生活型ごとの現場被害識別、現行分類体系に基づく世界の主要加害群スペクトルおよび場面別総合的病害虫管理（IPM）。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/morphology/"><strong>07 形態編</strong></a> — 6つの構造群：カーストと2つの体型、頭部、胸部・翅・脚、腹部、兵蟻固有構造、内部器官に加え、命名・異名対照および文献出典を付記。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/genetics/"><strong>08 ゲノム・染色体・エピジェネティクス</strong></a> — ゲノム解読の節目と比較ゲノム全体像、化学受容・免疫遺伝子群の進化、核型と雄の減数分裂における性染色体転座鎖、DNAメチル化とRNAiによるカースト制御、転移因子と水平遺伝子移動の検証。</li>
+  <li><a href="{{ site.base_url }}/ja/basics/symbionts-guests/"><strong>09 好白蟻性生物・共生者・天敵</strong></a> — 好白蟻性生物（termitophiles）と蟻塚の脊椎動物同居者、居候性シロアリの共存機構、アリおよび脊椎動物の捕食者、病原体と寄生生物、巣内拮抗菌類および社会免疫防御線。</li>
+</ul>
+
+<p class="muted">事実や用語の誤りにお気づきの際は、<a href="{{ site.base_url }}/ja/guestbook/">ゲストブック</a>にてご指摘ください。</p>
