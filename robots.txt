@@ -1,3 +1,8 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
 # robots.txt — 允许主流搜索引擎与 AI 爬虫抓取正文（跳过非页面资源与参数检索页）
 User-agent: *
 Allow: /
@@ -26,11 +31,13 @@ Disallow: /feed.xml
 Disallow: /changelog.atom
 
 # 核心 sitemap + 按语言/类型分片 + 完整 sitemap
-Sitemap: https://termite-extant-isoptera.org/sitemap-core.xml
-Sitemap: https://termite-extant-isoptera.org/sitemap-species-zh.xml
-Sitemap: https://termite-extant-isoptera.org/sitemap-species-en.xml
-Sitemap: https://termite-extant-isoptera.org/sitemap-species-es.xml
-Sitemap: https://termite-extant-isoptera.org/sitemap-taxonomy.xml
-Sitemap: https://termite-extant-isoptera.org/sitemap-pages.xml
-Sitemap: https://termite-extant-isoptera.org/sitemap.xml
-Sitemap: https://termite-extant-isoptera.org/sitemap.txt
+Sitemap: {{ site.base_url }}/sitemap-core.xml
+{% for lang in site.langs -%}
+{% if lang.taxon_translated -%}
+Sitemap: {{ site.base_url }}/sitemap-species-{{ lang.prefix | remove_first: '/' | default: 'zh' }}.xml
+{% endif -%}
+{% endfor -%}
+Sitemap: {{ site.base_url }}/sitemap-taxonomy.xml
+Sitemap: {{ site.base_url }}/sitemap-pages.xml
+Sitemap: {{ site.base_url }}/sitemap.xml
+Sitemap: {{ site.base_url }}/sitemap.txt

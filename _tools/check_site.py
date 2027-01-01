@@ -17,7 +17,7 @@
   8. 批次计数一致：_species 页数 = 检索索引种/亚种条数 = sitemap 物种 URL 数；
      检索索引的属条目数 = taxonomy.json 的属数
   8b. /en/list/sections/、/es/list/sections/ 覆盖全部 13 科 + 18 亚科的锚点
-  9. sitemap.txt 无重复、URL 以 base_url 开头、收录 /list/name-issues/ 三语页面
+9. sitemap.txt 无重复，逐个核对已翻译的分类与物种 URL，以及各语言的主要栏目
  10. _data/i18n.yml 三语 key 集合一致
  11. 命名差异看板产物自洽（条数、CSV 列数、公开副本与 _data 副本一致、
      「名称差异逐对归并」的关系/方向/接收名/补录计数与物种页索引一致、外链 URL 不含空白/引号/锚点残渣）
@@ -60,6 +60,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_geo as geo_artifacts  # noqa: E402  （必须先插入 sys.path 才能导入同级脚本）
 import data_shards  # noqa: E402  （_data 分片布局的唯一定义：ALL / NESTED / merge）
 from repo_io import parse_front_matter  # noqa: E402
+from langs import LANGUAGES  # noqa: E402
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -485,31 +486,6 @@ def check_counts(fields_by_slug: dict, taxonomy: dict) -> None:
     index = json.loads(read(SEARCH_INDEX))
     index_species = sum(1 for e in index if e.get("r") in ("种", "亚种"))
     index_genera = sum(1 for e in index if e.get("r") == "属")
-    sitemap_urls = read(SITEMAP).splitlines()
-    # /species/<slug>/photos/ 是「全部图片」页（.github/workflows/build_photo_pages.py），
-    # 属于物种的附属页，不计入「每个 _species 页面恰好一条物种 URL」这个等式。
-    #
-    # 2026-11-12 起物种页按语言拆成三个独立页面：/species/<slug>/（中文，源文件 _species/）、
-    # /en/species/<slug>/、/es/species/<slug>/。所以每个语言各得一条 URL，三份都要齐。
-    sitemap_species = [u for u in sitemap_urls if "/species/" in u and not u.endswith("/photos/")]
-    # 按 URL 里 /species/ 之前的前缀判断语言，不依赖 base_url：
-    # 「站点根」= 中文，「…/en」= 英文，「…/es」= 西班牙文。
-    buckets = {"zh": 0, "en": 0, "es": 0}
-    for url in sitemap_species:
-        head = url.rsplit("/species/", 1)[0]
-        if head.endswith("/en"):
-            buckets["en"] += 1
-        elif head.endswith("/es"):
-            buckets["es"] += 1
-        else:
-            buckets["zh"] += 1
-    for key, label in (("zh", "中文"), ("en", "英文"), ("es", "西班牙文")):
-        if buckets[key] != page_count:
-            err("sitemap.txt", "%s物种 URL 数 %d 与 _species 页面数 %d 不一致"
-                % (label, buckets[key], page_count))
-    if len(sitemap_species) != page_count * 3:
-        err("sitemap.txt", "物种 URL 数 %d 与三语物种页数 %d 不一致"
-            % (len(sitemap_species), page_count * 3))
     if index_species != page_count:
         err("search-index.json", "种/亚种条数 %d 与 _species 页面数 %d 不一致" % (index_species, page_count))
     if index_genera != len(taxonomy["genera"]):
@@ -530,7 +506,7 @@ def check_counts(fields_by_slug: dict, taxonomy: dict) -> None:
             % (len(no_dist), "、".join(no_dist[:3])))
 
 
-def check_sitemap(base_url: str) -> None:
+def check_sitemap(base_url: str, fields_by_slug: dict, taxonomy: dict) -> None:
     if not SITEMAP.is_file():
         err("sitemap.txt", "文件不存在")
         return
@@ -540,12 +516,28 @@ def check_sitemap(base_url: str) -> None:
     bad = [u for u in urls if not u.startswith(base_url + "/")]
     if bad:
         err("sitemap.txt", "%d 个 URL 不以 base_url 开头，例如 %s" % (len(bad), bad[:3]))
-    for rel in ("/list/name-issues/", "/en/list/name-issues/", "/es/list/name-issues/"):
-        if base_url + rel not in urls:
-            err("sitemap.txt", "未收录新页面 " + rel)
-    for page in ("name-issues.md", "en/name-issues.md", "es/name-issues.md"):
-        if not (ROOT / page).is_file():
-            err(page, "命名差异看板页面缺失")
+    paths = {u.removeprefix(base_url) for u in urls}
+    taxa = {f"/species/{slug}/" for slug in fields_by_slug}
+    for kind, key in (("family", "families"), ("subfamily", "subfamilies"), ("genus", "genera")):
+        taxa.update(f"/{kind}/{entry['id']}/" for entry in taxonomy[key])
+    expected = set()
+    for lang in LANGUAGES.values():
+        prefix = lang["prefix"]
+        if lang["taxon_translated"]:
+            expected.update(prefix + path for path in taxa)
+        required = ["/", "/list/"]
+        if lang["full"]:
+            required.extend(["/list/name-issues/", "/papers/", "/changelog/"])
+            page = ROOT / prefix.lstrip("/") / "name-issues.md"
+            if not page.is_file():
+                err(page.relative_to(ROOT).as_posix(), "命名差异看板页面缺失")
+        for rel in required:
+            if prefix + rel not in paths:
+                err("sitemap.txt", "未收录页面 " + prefix + rel)
+    actual = {path for path in paths if re.match(r"^/(?:[^/]+/)?(?:species|family|subfamily|genus)/", path)}
+    for label, diff in (("缺少", expected - actual), ("多出", actual - expected)):
+        if diff:
+            err("sitemap.txt", f"{label} {len(diff)} 个分类或物种网址，例如 " + "、".join(sorted(diff)[:5]))
 
 
 GLOSSARY = ROOT / "_data" / "translation_glossary.yml"
@@ -1271,8 +1263,8 @@ def check_favicon() -> None:
 
 
 FRONT_MATTER_SKIP_DIRS = {
-    "_langsrc", "_site", "_tmp", "_unpublished", "_pending_pages_backup",
-    ".git", ".sources", ".library-vault", "node_modules", "vendor",
+    "_langsrc", "_tmp", "_unpublished", "_pending_pages_backup", "未发布内容",
+    ".git", ".sources", ".library-vault", ".jekyll-cache", "_data", "node_modules", "vendor",
 }
 
 
@@ -1318,17 +1310,21 @@ def front_matter_problem(block: str):
 
 def check_front_matter_yaml() -> None:
     """扫描全部 .md / .html 的 front matter，挡住会被 Jekyll 静默吞掉的 YAML 错误。"""
-    try:
-        import yaml  # noqa: F401
-        mode = "PyYAML"
-    except ImportError:
-        mode = "启发式"
     checked = 0
-    for path in sorted(ROOT.rglob("*")):
-        if path.suffix not in (".md", ".html") or not path.is_file():
+    # 在进入目录前剪枝，避免从语言切片、草稿或构建产物中重复读取页面。
+    for top in sorted(ROOT.iterdir()):
+        if top.name in FRONT_MATTER_SKIP_DIRS or top.name.startswith("_site"):
             continue
-        parts = path.relative_to(ROOT).parts
-        if parts[0] in FRONT_MATTER_SKIP_DIRS:
+        paths = sorted(top.rglob("*")) if top.is_dir() else [top]
+        checked += check_page_headers(paths)
+    if not checked:
+        warn("front matter", "没有扫描到任何带 front matter 的文件，闸门等于没跑")
+
+
+def check_page_headers(paths: list[Path]) -> int:
+    checked = 0
+    for path in paths:
+        if path.suffix not in (".md", ".html") or not path.is_file():
             continue
         text = read(path)
         if not text.startswith("---"):
@@ -1346,8 +1342,7 @@ def check_front_matter_yaml() -> None:
             err(where, "front matter 不是合法 YAML（%s）：%s。Jekyll 会静默丢掉整块 "
                        "front matter，页面退化成「H1 — 站点名」标题、丢 permalink；"
                        "含「冒号」「#」的纯量请加双引号" % (mode, msg))
-    if not checked:
-        warn("front matter", "没有扫描到任何带 front matter 的文件，闸门等于没跑")
+    return checked
 
 
 def main() -> int:
@@ -1369,7 +1364,7 @@ def main() -> int:
     check_lists(taxonomy, fields_by_slug)
     check_section_pages(taxonomy)
     check_counts(fields_by_slug, taxonomy)
-    check_sitemap(base_url)
+    check_sitemap(base_url, fields_by_slug, taxonomy)
     check_papers(base_url)
     check_feeds_and_changelog(base_url)
     check_i18n()

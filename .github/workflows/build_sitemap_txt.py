@@ -23,152 +23,153 @@ sitemap.txt 是同一批页面（页面 + 文章 + 物种页）的纯文本版�
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
+from fnmatch import fnmatchcase
 from pathlib import Path
+
+import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "_config.yml"
 DEFAULT_OUT = ROOT / "sitemap.txt"
 
-# 中文核心页面在前，英文页、西语页随后；其余页面按路径排序追加
+# 首批常用页面置顶；只有实际可收录的页面才会进入结果。
 CORE_ORDER = ["/", "/list/", "/search/", "/papers/", "/stats/", "/data/", "/download/", "/blog/", "/guestbook/"]
+TAXONOMY_DIRS = ("family", "subfamily", "genus")
 
-# 这些目录里不会有「页面」（下划线前缀由 Jekyll 自身排除，其余为静态资源/数据目录）
-SKIP_DIRS = {".git", ".github", "_site", "assets", "data", "downloads", "_inbox", "_tmp", "_tools", "_unpublished"}
+# 只遍历页面目录。隐藏目录和以下划线开头的目录在进入前剪枝，集合另行处理。
+SKIP_DIRS = {"assets", "data", "downloads"}
 
 
-def read_site_urls() -> tuple[str, str]:
-    """从 _config.yml 读取 url 与 baseurl（不依赖 PyYAML，CI 无需额外安装）。"""
-    text = CONFIG.read_text(encoding="utf-8")
+def read_config() -> dict:
+    return yaml.safe_load(CONFIG.read_text(encoding="utf-8"))
 
-    def grab(key: str) -> str:
-        m = re.search(rf"^\s*{key}:\s*(.+?)\s*$", text, re.MULTILINE)
-        if not m:
-            sys.exit(f"error: 无法从 {CONFIG.name} 读取 {key}")
-        return m.group(1).strip().strip("'\"")
 
-    return grab("url").rstrip("/"), grab("baseurl").rstrip("/")
+def site_base(config: dict) -> str:
+    return config["url"].rstrip("/") + (config.get("baseurl") or "").rstrip("/")
 
 
 def front_matter(path: Path) -> str | None:
     """返回 front matter 文本；没有 front matter 的文件不是 Jekyll 页面（返回 None）。"""
-    try:
-        text = path.read_text(encoding="utf-8")
-    except UnicodeDecodeError:
-        return None
-    text = text.lstrip("\ufeff")
-    lines = text.splitlines()
-    if not lines or lines[0].strip() != "---":
-        return None
-    for i in range(1, len(lines)):
-        if lines[i].strip() == "---":
-            return "\n".join(lines[1:i])
+    with path.open(encoding="utf-8-sig") as stream:
+        if stream.readline().strip() != "---":
+            return None
+        lines = []
+        for line in stream:
+            if line.strip() == "---":
+                return "".join(lines)
+            lines.append(line)
     return None
 
 
-def get_permalink(path: Path) -> str | None:
-    fm = front_matter(path)
-    if fm is None:
-        return None
-    m = re.search(r"^permalink:\s*(.+?)\s*$", fm, re.MULTILINE)
-    if not m:
-        return None
-    return m.group(1).strip().strip("'\"")
+def page_sources(config: dict):
+    """先按 Jekyll 排除规则剪枝，再处理普通页面和两种单独发布的集合。"""
+    excluded = {name.strip("/") for name in config.get("exclude", [])}
+    excluded.update(SKIP_DIRS)
+    for default in config.get("defaults", []):
+        if default.get("values", {}).get("sitemap") is False:
+            path = default.get("scope", {}).get("path")
+            if path:
+                excluded.add(path.strip("/"))
+    for lang in config["langs"]:
+        if not lang["taxon_translated"]:
+            for kind in (*TAXONOMY_DIRS, "species"):
+                excluded.add(f"{lang['prefix']}/{kind}".lstrip("/"))
+    patterns = [p for p in excluded if any(c in p for c in "*?[")]
+
+    def keep(path: Path) -> bool:
+        rel = path.relative_to(ROOT).as_posix()
+        return not (path.name.startswith((".", "_")) or rel in excluded
+                    or any(fnmatchcase(rel, pattern) for pattern in patterns))
+
+    for directory, children, files in os.walk(ROOT):
+        parent = Path(directory)
+        children[:] = sorted(name for name in children if keep(parent / name))
+        for name in sorted(files):
+            if name.endswith(".md") and keep(parent / name):
+                yield parent / name
+    for collection in ("_posts", "_species"):
+        if collection not in excluded:
+            yield from (p for p in sorted((ROOT / collection).glob("*.md")) if keep(p))
 
 
-def page_url(path: Path) -> str:
+def page_url(path: Path, permalink: str | None) -> str:
     """页面 URL：优先 front matter 的 permalink，否则按 Jekyll 页面规则推导。"""
-    permalink = get_permalink(path)
     if permalink:
         return permalink if permalink.startswith("/") else "/" + permalink
-    rel = path.relative_to(ROOT).as_posix()
-    if rel.endswith("/index.md"):
-        return "/" + rel[: -len("index.md")]
-    return "/" + rel[: -len(".md")] + ".html"
-
-
-def discover_pages() -> list[str]:
-    urls = []
-    for path in sorted(ROOT.rglob("*.md")):
-        rel = path.relative_to(ROOT)
-        if any(part.startswith(".") or part.startswith("_") for part in rel.parts[:-1]):
-            continue
-        if rel.parts[0] in SKIP_DIRS:
-            continue
-        if path.name.startswith("_"):
-            continue
-        fm = front_matter(path)
-        if fm is None:
-            continue
-        if re.search(r"^sitemap:\s*false\s*$", fm, re.MULTILINE):
-            continue
-        urls.append(page_url(path))
-    return urls
-
-
-def discover_posts() -> list[str]:
-    posts = ROOT / "_posts"
-    if not posts.is_dir():
-        return []
-    found = []
-    for path in sorted(posts.glob("*.md")):
-        permalink = get_permalink(path)
-        if permalink:
-            found.append(permalink if permalink.startswith("/") else "/" + permalink)
-            continue
+    if path.parent == ROOT / "_posts":
         m = re.match(r"^(\d{4})-(\d{2})-(\d{2})-(.+)$", path.stem)
         if not m:
             sys.exit(f"error: 文章文件名不符合 Jekyll 约定，无法推导 URL: {path.name}")
         year, month, day, slug = m.groups()
-        found.append(f"/blog/{year}/{month}/{day}/{slug}/")
-    return found
-
-
-def discover_species() -> list[str]:
-    species = ROOT / "_species"
-    if not species.is_dir():
-        return []
-    urls = []
-    for path in species.glob("*.md"):
+        return f"/blog/{year}/{month}/{day}/{slug}/"
+    if path.parent == ROOT / "_species":
         name = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", path.stem)
-        urls.append(f"/species/{name}/")
-    return urls
+        return f"/species/{name}/"
+    rel = path.relative_to(ROOT).as_posix()
+    if path.name == "index.md":
+        return "/" + rel[: -len("index.md")]
+    return "/" + rel[: -len(".md")] + ".html"
+
+
+def source_urls() -> dict[str, Path]:
+    """按 sitemap.txt 顺序返回绝对 URL → 源文件，供 lastmod 生成器复用。"""
+    config = read_config()
+    root = site_base(config)
+    pages: dict[str, Path] = {}
+    for path in page_sources(config):
+        fm = front_matter(path)
+        if fm is None:
+            continue
+        try:
+            meta = yaml.load(fm, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
+        except yaml.YAMLError as exc:
+            sys.exit(f"error: {path.relative_to(ROOT)} 的 front matter 不合法：{exc}")
+        if (meta.get("sitemap") is False or meta.get("published") is False
+                or meta.get("noindex") or meta.get("translation_pending")):
+            continue
+        url = page_url(path, meta.get("permalink"))
+        if not url.startswith("/") or any(ch.isspace() for ch in url):
+            sys.exit(f"error: 生成的 URL 非法: {url!r}")
+        if url in pages:
+            sys.exit(f"error: 重复 URL {url!r}：{pages[url]} 与 {path}")
+        pages[url] = path
+
+    # 保持原有输出顺序，便于与仓库中的文件逐行比较。
+    translated = [lang["prefix"] + "/" for lang in config["langs"]
+                  if lang["prefix"] and lang["taxon_translated"]]
+
+    def order(url: str) -> tuple[int, str]:
+        if url in CORE_ORDER:
+            return CORE_ORDER.index(url) - len(CORE_ORDER), ""
+        if pages[url].parent == ROOT / "_species":
+            return len(translated) + 2, url.casefold()
+        if pages[url].parent == ROOT / "_posts":
+            return len(translated) + 1, pages[url].name
+        for rank, prefix in enumerate(translated, 1):
+            if url.startswith(prefix):
+                return rank, url
+        return 0, url
+
+    return {root + url: pages[url] for url in sorted(pages, key=order)}
 
 
 def build_sitemap() -> list[str]:
-    site_url, baseurl = read_site_urls()
-    root = site_url + baseurl  # 与 _config.yml 的 base_url 一致（无尾斜杠）
+    return list(source_urls())
 
-    pages = discover_pages()
-    page_set = set(pages)
-    ordered: list[str] = []
-    for core in CORE_ORDER:
-        if core in page_set:
-            ordered.append(core)
-            page_set.discard(core)
-    ordered += sorted(page_set)
-    # 英文页、西语页与中文页同构：先中文核心页，再英文页，最后西语页
 
-    en_pages = [u for u in ordered if u.startswith("/en/")]
-    es_pages = [u for u in ordered if u.startswith("/es/")]
-    zh_pages = [u for u in ordered if u not in en_pages and u not in es_pages]
-
-    paths = zh_pages + en_pages + es_pages
-    posts = discover_posts()
-    species = sorted(discover_species(), key=str.casefold)
-    paths += posts + species
-
-    urls = [root + p for p in paths]
-
-    # 防御性校验：格式、重复、前缀
-    seen: set[str] = set()
+def read_urls(base: str) -> list[str]:
+    """核心地图与各分片使用同一份已生成的 URL 清单。"""
+    if not DEFAULT_OUT.is_file():
+        sys.exit("error: 缺少 sitemap.txt，请先生成站点地图")
+    urls = DEFAULT_OUT.read_text(encoding="utf-8").splitlines()
+    if not urls or len(set(urls)) != len(urls):
+        sys.exit("error: sitemap.txt 为空或存在重复 URL")
     for url in urls:
-        if not url.startswith(root + "/") or any(ch.isspace() for ch in url):
-            sys.exit(f"error: 生成的 URL 非法: {url!r}")
-        if url in seen:
-            sys.exit(f"error: 生成的 URL 重复: {url!r}")
-        seen.add(url)
+        if not url.startswith(base + "/") or any(ch.isspace() for ch in url):
+            sys.exit(f"error: sitemap.txt 中的 URL 非法: {url!r}")
     return urls
 
 
@@ -191,7 +192,7 @@ def main() -> int:
         return 0
 
     out.write_text(content, encoding="utf-8", newline="\n")
-    print(f"已写入 {out.relative_to(ROOT).as_posix()}：{len(urls)} 个 URL（页面 {len(discover_pages())}，文章 {len(discover_posts())}，物种页 {len(discover_species())}）")
+    print(f"已写入 {out}：{len(urls)} 个 URL")
     return 0
 
 

@@ -21,22 +21,28 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       langs: ${{ steps.langs.outputs.json }}
+      pending_taxa: ${{ steps.langs.outputs.pending_taxa }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+        with:
+          # Per-page dates use commit history. Skip historic blobs such as archived datasets.
+          fetch-depth: 0
+          filter: blob:none
 
       - name: Setup Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
-      - name: Resolve language slice matrix
-        id: langs
-        run: echo "json=$(python _tools/langs.py --json)" >> "$GITHUB_OUTPUT"
-
-      # Needed for YAML front-matter parsing in check_site.py.
       - name: Install python-docx and pyyaml
         run: pip install python-docx pyyaml
+
+      - name: Resolve language slice matrix
+        id: langs
+        run: |
+          echo "json=$(python _tools/langs.py --json)" >> "$GITHUB_OUTPUT"
+          echo "pending_taxa=$(python _tools/langs.py --pending-taxa --json)" >> "$GITHUB_OUTPUT"
 
       - name: Structural checks before build
         run: python _tools/check_site.py
@@ -74,7 +80,9 @@ jobs:
         run: python .github/workflows/build_sitemap_txt.py
 
       - name: Build sitemap-core.xml (taxonomy hubs first)
-        run: python .github/workflows/build_sitemap_core.py
+        run: |
+          python _tools/sitemap_dates.py --output _tmp/prep/lastmod.json
+          python .github/workflows/build_sitemap_core.py --lastmod-json _tmp/prep/lastmod.json
 
       - name: Build per-language sitemap shards
         run: python .github/workflows/build_sitemap_shards.py
@@ -187,12 +195,16 @@ jobs:
             done < _tmp/prep/deleted.txt
           fi
 
+      - name: Install language configuration parser
+        run: pip install pyyaml
+
       - name: Build localized distribution & taxon pages for ${{ matrix.lang }} (if glossary exists)
+        if: contains(fromJSON(needs.prepare.outputs.pending_taxa), matrix.lang)
         shell: bash
         env:
           LANG_SLICE: ${{ matrix.lang }}
         run: |
-          if [ "$LANG_SLICE" != "zh" ] && [ "$LANG_SLICE" != "en" ] && [ "$LANG_SLICE" != "es" ] && [ -f "_data/place_names_${LANG_SLICE}.yml" ]; then
+          if [ -f "_data/place_names_${LANG_SLICE}.yml" ]; then
             python _tools/build_distribution.py --lang "$LANG_SLICE"
             python _tools/build_lang_taxon_pages.py --lang "$LANG_SLICE" --workers 4
           fi
@@ -284,8 +296,9 @@ jobs:
       - name: Merge per-language builds into _site
         shell: bash
         run: |
+          pip install pyyaml
           sites=$(python _tools/langs.py --sites | sed 's/_site-/site-/g')
-          python _tools/merge_lang_sites.py --sites $sites --dest _site
+          python _tools/merge_lang_sites.py --sites $sites --dest _site --lastmod-json _tmp/prep/lastmod.json
 
       - name: Guard published surface (no draft/manuscript/log files)
         run: python _tools/check_publish_surface.py _site

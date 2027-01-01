@@ -10,7 +10,7 @@
 | 5 | `build_species_body.py --write` | `_species` FM → sp body+`en/species/`+`es/species/` |
 | 6 | `build_photo_pages.py` | `species_photos/` → `photos/` 3-lang+`photo_taxa.json` |
 | 7 | `build_taxonomy_pages.py` | `taxonomy.json`+`taxon_prose/`+`_species` → `family/`,`subfamily/`,`genus/` 3-lang |
-| 8 | `build_sitemap_txt.py`+`build_sitemap_core.py`+`build_sitemap_shards.py` | → `sitemap.txt`; `sitemap-core.xml` (GSC priority: home+list+fam/subfam/genus); `sitemap-species-{zh,en,es}.xml`,`sitemap-taxonomy.xml`,`sitemap-pages.xml` |
+| 8 | `build_sitemap_txt.py`+`build_sitemap_core.py`+`build_sitemap_shards.py` | `sitemap.txt`, `sitemap-core.xml` (all home and list pages plus translated taxonomy), `sitemap-species-<lang>.xml`, `sitemap-taxonomy.xml`, `sitemap-pages.xml` |
 | 9 | `build_search_index.py --write --no-enrich` | → `search-index.json` (basic; CI enriches) |
 | 10 | `build_dataset.py --write` | → `dataset/`,`downloads/*.zip`,`CITATION.cff`,`.zenodo.json` |
 | 11 | `_tools/build_dwca.py --write` | `dataset/data/*` → `dataset/dwca/`+DwC-A zip |
@@ -59,6 +59,11 @@ Extra checks: `python _tools/build_distribution_es.py --check`; `python _tools/m
 | `python _tools/build_ai_index.py --check` | `SITE-INDEX.md`+`_meta/*.md` counts & registry |
 
 ## 4. Local Build (Windows Jekyll 3.10: `cd` first)
+
+Python tools read `_config.yml` with PyYAML. The `langs` list sets the build matrix. Set `taxon_translated` only for languages with their own published taxonomy and species pages. Other full languages use generated fallback pages, excluded from sitemaps and alternate links. The language menu still links to available pages.
+
+The Pages workflow runs `python _tools/sitemap_dates.py --output _tmp/prep/lastmod.json` with Git history and passes `--lastmod-json _tmp/prep/lastmod.json` to both the core generator and the final merge. Dates use the last commit for each clean page source. A shallow clone, missing history or local edits leave affected dates unset. The offline regeneration omits dates to keep output reproducible. The final XML must match the exact URL set in `sitemap.txt`.
+
 ```bash
 python _tools/make_lang_sources.py
 cd _langsrc/zh && jekyll build --destination ../../_site-zh   # en / es same

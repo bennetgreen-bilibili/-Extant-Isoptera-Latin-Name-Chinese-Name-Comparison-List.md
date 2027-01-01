@@ -10,49 +10,60 @@ title_de: Termiten-Checkliste — rezente Isoptera
 title_ja: シロアリ目録 — 現生 Isoptera
 title_ar: قائمة النمل الأبيض — Isoptera الحية
 title_hi: दीमक सूची — विद्यमान Isoptera
-# 已启用语言（顺序即下拉菜单顺序；full: true 表示全站含分类/物种页，false 表示仅启用 L0/L1 核心页）
+# full 控制页面可用性。taxon_translated 控制分类与物种页是否参与站点地图和语言互指。
+# 待译页面仍可从语言菜单访问，构建时按需生成。
 langs:
   - code: zh-CN
     prefix: ""
     title_key: title_zh
     full: true
+    taxon_translated: true
   - code: en
     prefix: /en
     title_key: title_en
     full: true
+    taxon_translated: true
   - code: es
     prefix: /es
     title_key: title_es
     full: true
+    taxon_translated: true
   - code: vi
     prefix: /vi
     title_key: title_vi
     full: true
+    taxon_translated: false
   - code: fr
     prefix: /fr
     title_key: title_fr
     full: true
+    taxon_translated: false
   - code: pt
     prefix: /pt
     title_key: title_pt
     full: true
+    taxon_translated: false
   - code: de
     prefix: /de
     title_key: title_de
     full: true
+    taxon_translated: false
   - code: ja
     prefix: /ja
     title_key: title_ja
     full: true
+    taxon_translated: false
   - code: ar
     prefix: /ar
     title_key: title_ar
     full: true
+    taxon_translated: false
     dir: rtl
   - code: hi
     prefix: /hi
     title_key: title_hi
     full: true
+    taxon_translated: false
 # 轻量语言（full: false）已提供的核心页面路径；仅在这些路径输出 hreflang 并直跳对应页
 core_lang_paths:
   - /
@@ -109,11 +120,6 @@ defaults:
       layout: species
       lang: zh-CN
       author: 班奈特格林
-  -
-    scope:
-      path: ""
-    values:
-      last_modified_at: 2026-12-11
   # 非内容文件移出 sitemap.xml（勿改用 exclude 排除 dataset/，站内仍有链接）
   -
     scope:

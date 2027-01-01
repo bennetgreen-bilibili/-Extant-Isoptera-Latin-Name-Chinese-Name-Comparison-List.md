@@ -1,33 +1,28 @@
 #!/usr/bin/env python3
-"""把三份语言构建产物（`_site-zh` / `_site-en` / `_site-es`）合并成一份 `_site`。
+"""将各语言切片按 langs.py 的顺序合并到 `_site`。
 
-配合 `_tools/make_lang_sources.py` 使用：三份切片互不重叠地渲染各自的页面，
-这里只做三件事：
+校验每份切片的页面数量和目录归属。相同路径的文件必须内容一致。
+每份 sitemap.xml 都应有效，按网址去重后的并集必须与 sitemap.txt 完全一致。
+若提供 --lastmod-json，仅写入该字典中明确记录的页面日期。
 
-1. **并集**：按 zh → en → es 顺序把文件并进 `_site`；同名文件先比对内容，
-   完全一致就只留一份，不一致说明切片漏了东西（同一页面被两份切片各渲染了一遍），
-   直接判失败并列出差异，避免「两份内容悄悄互相覆盖」。
-2. **合并 sitemap.xml**：每份切片只生成本语言那一部分 URL，这里取三份的并集
-   （按 `<loc>` 去重、按 URL 排序，输出确定），其余 XML 原样不动。
-3. **体检**：每份切片的页面数量级、语言目录归属（zh 里不许出现 `en/`、`es/`），
-   合并后总页数是否与预期相符 —— 任何一条不满足都当失败处理，
-   而不是把半套站点发上线。`sitemap.xml` 的 URL 数与 `sitemap.txt` 比对（容差 50）：
-   `/photos/` 的图集页自 2026-12-11 起带 `sitemap: false`，已从两边一并移出，不再用固定下限。
-
-`_posts`、`downloads/` 与 `assets/` 是三份切片共用的源（`blog.md` 用 `site.posts`、
+`_posts`、`downloads/` 与 `assets/` 是各切片共用的源（`blog.md` 用 `site.posts`、
 `download.md` 用 `site.static_files`、模板用 `assets/` 下的样式与图标），所以每份产物里
 都会出现它们的输出（外加 `robots.txt`）；这些路径按「共享产物」放行，内容不同才算冲突。
 
-用法：python _tools/merge_lang_sites.py [--sites _site-zh _site-en _site-es] [--dest _site]
+用法：python _tools/merge_lang_sites.py [--sites ...] [--dest _site] [--lastmod-json FILE]
 """
 
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import shutil
 import sys
+import xml.etree.ElementTree as ET
+from datetime import date
 from pathlib import Path
+from urllib.parse import urlsplit
 
 REPO = Path(__file__).resolve().parent.parent
 
@@ -40,19 +35,21 @@ from langs import MIN_SLICE_PAGES, NON_ROOT_LANGS, ROOT_LANG, SLICES  # noqa: E4
 # 这两条一旦破了，说明切片没把别的语言挡住（白渲染几千页）或整份语言漏构建，
 # 而合并这一步是唯一能在发布前发现它的地方。
 # jekyll-sitemap 在没有 robots.txt 时会自己生成一份（内容只取决于 site.url），
-# 于是三份切片都会各产一份同名文件；内容一致就只留一份，不算切片泄漏。
+# 各切片都会各产一份同名文件；内容一致就只留一份，不算切片泄漏。
 SHARED_ROOT = {"robots.txt"}
 
-# `_posts` 与 `downloads/` 是三份切片共用的源（见 make_lang_sources.py 的 SHARED），
+# `_posts` 与 `downloads/` 是各切片共用的源（见 make_lang_sources.py 的 SHARED），
 # 于是每份产物里都会出现它们的输出：`downloads/**` 静态复制、每篇 post 的 permalink。
 # 这些路径出现在任何一份切片里都正常，不属于「泄漏」，内容不同才是问题（交给冲突检查）。
 SHARED_PREFIXES = ("downloads/", "assets/")
 POST_PERMALINK = re.compile(r"^permalink:\s*['\"]?([^'\"\s#]+)", re.M)
 POST_FILE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})-(.+)\.(?:md|markdown|html)$")
+SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+NS = f"{{{SITEMAP_NS}}}"
 
 
 def _is_shared_output(rel: str, shared_posts: frozenset[str]) -> bool:
-    """该产物路径是「三份切片都会产出」的共享源输出吗？
+    """该产物路径是各切片都会产出的共享源输出吗？
 
     比对用全小写：Windows 上 Jekyll 会把顶层 `downloads/` 输出成 `Downloads/`
     （大小写由文件系统/Host 决定，Linux 上仍是 `downloads/`），两种写法都不该判成泄漏。
@@ -67,7 +64,7 @@ def _is_shared_output(rel: str, shared_posts: frozenset[str]) -> bool:
 
 
 def _shared_outputs() -> frozenset[str]:
-    """共享源在三份切片里各自产出的路径（`_posts` 的输出路径）。
+    """共享源在各切片里产生的路径（`_posts` 的输出路径）。
 
     `downloads/` 按前缀放行，这里只算 post。permalink 是站内既有写法
     （`_posts/*.md` 都显式写了），没有时按 Jekyll 默认 `/:year/:month/:day/:title.html` 兜底。
@@ -92,43 +89,89 @@ def _shared_outputs() -> frozenset[str]:
             exact.add(f"{year}/{month}/{day}/{slug}.html")
     return frozenset(p.lower() for p in exact)
 
-URL_BLOCK = re.compile(r"<url>.*?</url>", re.DOTALL)
-LOC = re.compile(r"<loc>(.*?)</loc>", re.DOTALL)
-SITEMAP_HEAD = re.compile(r"<urlset[^>]*>", re.DOTALL)
-
 
 def _walk(root: Path) -> list[Path]:
     return sorted(p for p in root.rglob("*") if p.is_file())
 
 
-def _merge_sitemaps(slices: list[tuple[str, Path]], dest: Path) -> tuple[int, str]:
-    """取三份 sitemap.xml 的并集，写回 dest。返回 (URL 数, 说明)。"""
-    head = None
-    seen: dict[str, str] = {}
-    sources = 0
+def _check_url(url: str, where: str) -> None:
+    parsed = urlsplit(url)
+    if (parsed.scheme not in ("https", "http") or not parsed.hostname
+            or parsed.fragment or any(ch.isspace() for ch in url)):
+        raise ValueError(f"{where} 网址无效：{url!r}")
+
+
+def _slice_urls(lang: str, path: Path) -> dict[str, ET.Element]:
+    if not path.is_file():
+        raise ValueError(f"{lang} 切片缺少 {path}")
+    try:
+        root = ET.parse(path).getroot()
+    except (ET.ParseError, LookupError) as exc:
+        raise ValueError(f"{path} XML 解析失败：{exc}") from exc
+    if root.tag != NS + "urlset" or len(root) == 0:
+        raise ValueError(f"{path} 缺少有效的 sitemap urlset 或没有网址")
+
+    entries = {}
+    for idx, entry in enumerate(root, 1):
+        locs = entry.findall(NS + "loc")
+        if entry.tag != NS + "url" or len(locs) != 1 or len(locs[0]):
+            raise ValueError(f"{path} 第 {idx} 项应为包含一个 loc 的 url")
+        loc = locs[0].text or ""
+        _check_url(loc, f"{path} 第 {idx} 项")
+        if loc in entries:
+            raise ValueError(f"{path} 网址重复：{loc}")
+        entries[loc] = entry
+    return entries
+
+
+def _check_reference(actual: set[str], path: Path) -> None:
+    expected = set()
+    for idx, url in enumerate(path.read_text(encoding="utf-8-sig").splitlines(), 1):
+        _check_url(url, f"{path} 第 {idx} 行")
+        if url in expected:
+            raise ValueError(f"{path} 网址重复：{url}")
+        expected.add(url)
+    if not expected:
+        raise ValueError(f"{path} 没有网址")
+    if actual != expected:
+        diff = []
+        for label, urls in (("缺少", expected - actual), ("多出", actual - expected)):
+            if urls:
+                diff.append(f"{label} {len(urls)} 条，例如 " + "、".join(sorted(urls)[:5]))
+        raise ValueError(f"sitemap.xml 与 {path} 不一致：" + "；".join(diff))
+
+
+def _merge_sitemaps(
+    slices: list[tuple[str, Path]], dest: Path,
+    lastmods: dict[str, str] | None = None, *, sitemap_txt: Path | None = None,
+) -> tuple[int, str]:
+    """跨切片共享页只保留第一次出现的记录，按 URL 排序后输出。"""
+    seen: dict[str, ET.Element] = {}
     for lang, site in slices:
-        path = site / "sitemap.xml"
-        if not path.exists():
-            continue
-        sources += 1
-        text = path.read_text(encoding="utf-8")
-        if head is None:
-            m = SITEMAP_HEAD.search(text)
-            head = m.group(0) if m else '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        for block in URL_BLOCK.findall(text):
-            m = LOC.search(block)
-            if not m:
-                continue
-            loc = m.group(1).strip()
-            seen.setdefault(loc, block.strip())
-    if head is None:
-        return 0, "三份切片都没有 sitemap.xml（jekyll-sitemap 插件没跑起来？）"
-    lines = ['<?xml version="1.0" encoding="UTF-8"?>', head]
-    for loc in sorted(seen):
-        lines.append(seen[loc])
-    lines.append("</urlset>")
-    (dest / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    return len(seen), f"合并 {sources} 份 sitemap.xml → {len(seen)} 条 URL"
+        for loc, entry in _slice_urls(lang, site / "sitemap.xml").items():
+            seen.setdefault(loc, entry)
+    _check_reference(set(seen), sitemap_txt or REPO / "sitemap.txt")
+
+    ET.register_namespace("", SITEMAP_NS)
+    root = ET.Element(NS + "urlset")
+    for loc, entry in sorted(seen.items()):
+        # Jekyll 可回填构建时间或默认日期，无法据此判断页面的实际更新时间。
+        for child in entry.findall(NS + "lastmod"):
+            entry.remove(child)
+        if lastmods and loc in lastmods:
+            stamp = lastmods[loc]
+            try:
+                if date.fromisoformat(stamp).isoformat() != stamp:
+                    raise ValueError
+            except (TypeError, ValueError) as exc:
+                raise ValueError(f"{loc} 的 lastmod 应为 YYYY-MM-DD，收到 {stamp!r}") from exc
+            modified = ET.Element(NS + "lastmod")
+            modified.text = stamp
+            entry.insert(1, modified)
+        root.append(entry)
+    ET.indent(root)
+    ET.ElementTree(root).write(dest / "sitemap.xml", encoding="utf-8", xml_declaration=True)
+    return len(seen), f"合并 {len(slices)} 份 sitemap.xml → {len(seen)} 条 URL，与 TXT 完全一致"
 
 
 def main() -> int:
@@ -138,9 +181,11 @@ def main() -> int:
     ap.add_argument("--dest", default="_site", help="合并后的站点目录")
     ap.add_argument("--min-pages", type=int, default=10500,
                     help="合并后 index.html 总数的合格下限（本机小样本调试时可调小）")
-    ap.add_argument("--min-urls", type=int, default=10500,
-                    help="sitemap.txt 不存在时 sitemap.xml URL 数的合格下限"
-                         "（存在时与 sitemap.txt 自动比对，不用这个值）")
+    ap.add_argument("--sitemap-txt", type=Path, default=Path("sitemap.txt"),
+                    help="合并结果必须与此文件的网址集合完全一致")
+    ap.add_argument("--lastmod-json", type=Path,
+                    help="完整网址到 YYYY-MM-DD 的 JSON 对象，未提供日期的页面省略 lastmod")
+    ap.add_argument("--min-urls", type=int, default=0, help="额外指定 sitemap.xml URL 数的下限")
     ap.add_argument("--min-lang-pages", type=int, default=None,
                     help="覆盖所有切片的 index.html 下限（未指定时按 langs.py MIN_SLICE_PAGES 分语校验）")
     args = ap.parse_args()
@@ -151,7 +196,9 @@ def main() -> int:
         if not path.is_dir():
             print(f"::error::切片产物不存在：{path}", file=sys.stderr)
             return 1
-        lang = name.rsplit("-", 1)[-1]
+        # Matrix artifacts use site-<lang> and local builds use _site-<lang>.
+        # Keep the entire locale suffix, including any region subtag.
+        lang = path.name.removeprefix("_site-").removeprefix("site-")
         slices.append((lang, path))
 
     active_non_root = tuple(dict.fromkeys([*NON_ROOT_LANGS, *(l for l, _ in slices if l != ROOT_LANG)]))
@@ -215,7 +262,18 @@ def main() -> int:
             if rel.endswith("index.html"):
                 html_total += 1
 
-    n_urls, note = _merge_sitemaps(slices, dest)
+    try:
+        lastmods = None
+        if args.lastmod_json:
+            lastmods = json.loads((REPO / args.lastmod_json).read_text(encoding="utf-8"))
+            if not isinstance(lastmods, dict):
+                raise ValueError(f"{args.lastmod_json} 必须为完整网址到日期的 JSON 对象")
+        n_urls, note = _merge_sitemaps(
+            slices, dest, lastmods, sitemap_txt=REPO / args.sitemap_txt,
+        )
+    except (OSError, ValueError) as exc:
+        print(f"::error::站点地图合并失败：{exc}", file=sys.stderr)
+        return 1
     print(f"  {note}")
     for lang, _ in slices:
         print(f"  {lang}: {counts.get(lang, 0)} 个文件，其中 {slice_html.get(lang, 0)} 个 index.html")
@@ -223,18 +281,9 @@ def main() -> int:
 
     if html_total < args.min_pages:
         problems.append(
-            f"合并后只有 {html_total} 个 index.html（下限 {args.min_pages}，预期 11,300 上下）——有语言整份缺失？"
+            f"合并后只有 {html_total} 个 index.html（下限 {args.min_pages}）——有语言整份缺失？"
         )
-    # sitemap.txt 是生成链的源头（build_sitemap_txt.py），sitemap.xml 应当与它一致。
-    # /photos/ 图集页 2026-12-11 起 sitemap: false，两边一起减了 921 条，所以不再用固定下限。
-    sitemap_txt = REPO / "sitemap.txt"
-    if sitemap_txt.exists():
-        expected_urls = sum(1 for line in sitemap_txt.read_text(encoding="utf-8").splitlines() if line.strip())
-        if abs(n_urls - expected_urls) > 50:
-            problems.append(
-                f"sitemap.xml 有 {n_urls} 条 URL，与 sitemap.txt 的 {expected_urls} 条不一致（容差 50）"
-            )
-    elif n_urls < args.min_urls:
+    if n_urls < args.min_urls:
         problems.append(f"sitemap.xml 只有 {n_urls} 条 URL（下限 {args.min_urls}）")
     if conflicts:
         problems.append(

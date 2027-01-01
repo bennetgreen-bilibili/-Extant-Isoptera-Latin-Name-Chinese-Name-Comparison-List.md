@@ -35,6 +35,16 @@ jobs:
       - name: Structural checks
         run: python _tools/check_site.py --ci
 
+      - name: Test sitemap generation, dates and merge checks
+        run: |
+          python -m unittest discover -s _tools -p 'test_sitemap*.py'
+          python _tools/test_merge_lang_sites.py
+
+      - name: Test rendered language links
+        run: |
+          gem install --user-install liquid -v 4.0.4 --no-document
+          ruby _tools/test_hreflang.rb
+
       - name: Validate source archive
         run: python _tools/sources.py check --ci
 

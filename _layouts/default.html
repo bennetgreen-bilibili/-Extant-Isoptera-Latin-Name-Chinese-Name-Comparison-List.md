@@ -116,21 +116,21 @@
 {%- assign is_identify_page = false -%}{%- if path_no_lang == '/identify/' -%}{%- assign is_identify_page = true -%}{%- endif -%}
 {%- assign is_core_lang_path = false -%}
 {%- if site.core_lang_paths contains path_no_lang -%}{%- assign is_core_lang_path = true -%}{%- endif -%}
-{%- assign is_tri_only_path = false -%}
-{%- assign _p_head = path_no_lang | slice: 0, 8 -%}
-{%- if _p_head == '/photos/' or path_no_lang == '/list/sections/' or path_no_lang == '/papers/' or path_no_lang == '/changelog/' or path_no_lang == '/name-issues/' -%}
-  {%- assign is_tri_only_path = true -%}
+{%- assign _path_parts = path_no_lang | split: '/' -%}
+{%- assign is_taxon_path = false -%}
+{%- if _path_parts[1] == 'species' or _path_parts[1] == 'genus' or _path_parts[1] == 'subfamily' or _path_parts[1] == 'family' -%}
+  {%- assign is_taxon_path = true -%}
 {%- endif -%}
 {% unless page.lang_only or page.hreflang_skip %}{% if page.layout == 'post' %}
 <link rel="alternate" hreflang="zh-CN" href="{{ site.base_url }}{{ page.url }}">
 <link rel="alternate" hreflang="x-default" href="{{ site.base_url }}{{ page.url }}">
 {% else %}
+{%- comment -%}待译条目允许读者切换，但不参与 hreflang 互链。{%- endcomment -%}
 {%- for _l in site.langs -%}
-{%- if is_tri_only_path -%}
-  {%- if _l.code == 'zh-CN' or _l.code == 'en' or _l.code == 'es' %}
-<link rel="alternate" hreflang="{{ _l.code }}" href="{{ site.base_url }}{{ _l.prefix }}{{ path_no_lang }}">
-  {%- endif -%}
-{%- elsif _l.full or is_core_lang_path %}
+{%- if is_taxon_path and _l.taxon_translated != true -%}
+  {%- unless _l.code == 'zh-CN' and _l.taxon_translated == nil -%}{%- continue -%}{%- endunless -%}
+{%- endif -%}
+{%- if _l.full or is_core_lang_path %}
 <link rel="alternate" hreflang="{{ _l.code }}" href="{{ site.base_url }}{{ _l.prefix }}{{ path_no_lang }}">
 {%- endif -%}
 {%- endfor %}
@@ -211,12 +211,11 @@
                 {%- endif -%}
               {%- elsif _l.code == 'zh-CN' and page.lang_fallback_zh -%}
                 {%- assign _lurl = page.lang_fallback_zh -%}
-              {%- elsif is_tri_only_path -%}
-                {%- if _l.code == 'zh-CN' or _l.code == 'en' or _l.code == 'es' -%}
-                  {%- assign _lurl = _l.prefix | append: path_no_lang -%}
-                {%- else -%}
-                  {%- assign _lurl = _l.prefix | append: '/' -%}
-                {%- endif -%}
+              {%- elsif path_no_lang == '/list/sections/' and _l.code != 'en' and _l.code != 'es' -%}
+                {%- assign _lurl = _l.prefix | append: '/list/' -%}
+              {%- elsif page.photo_kind and _l.full and _l.taxon_translated != true and _l.code != 'zh-CN' -%}
+                {%- assign _back = page.back_url | default: '/' -%}
+                {%- assign _lurl = _l.prefix | append: _back -%}
               {%- elsif _l.full or is_core_lang_path -%}
                 {%- assign _lurl = _l.prefix | append: path_no_lang -%}
               {%- else -%}
