@@ -1,9 +1,9 @@
-<div class="photo-search" role="search" data-pagefind-ignore data-search-page="{{ site.base_url }}/search/">
+<div class="photo-search" role="search" data-pagefind-ignore data-search-page="{{ site.base_url }}{{ LP }}/search/">
   <label class="photo-search-label" for="photo-search-input">{% if page.lang == 'en' %}Search the photos on this page by scientific name, Chinese name or photographer{% elsif page.lang == 'es' %}Busque entre las fotos de esta página por nombre científico, nombre chino o fotógrafo{% else %}在本页照片中检索：拉丁学名、中文名或摄影师{% endif %}</label>
   <div class="photo-search-row">
     <input type="search" class="photo-search-input" id="photo-search-input" placeholder="{% if page.lang == 'en' %}e.g. Amitermes / termite / Lindqvist{% elsif page.lang == 'es' %}p. ej. Amitermes / termita / Lindqvist{% else %}如 Amitermes / 白蚁 / Lindqvist{% endif %}" autocomplete="off" spellcheck="false" enterkeyhint="search">
     <button type="button" class="photo-search-clear" id="photo-search-clear" hidden>{% if page.lang == 'en' %}Clear{% elsif page.lang == 'es' %}Limpiar{% else %}清空{% endif %}</button>
   </div>
   <p class="photo-search-status" id="photo-search-status" role="status" aria-live="polite" hidden></p>
-  <p class="photo-search-empty" id="photo-search-empty" hidden>{% if page.lang == 'en' %}No matching photos.{% elsif page.lang == 'es' %}No hay fotos coincidentes.{% else %}没有匹配的照片 · <a href="{{ site.base_url }}/search/">在全站全文搜索里试试</a>{% endif %}</p>
+  <p class="photo-search-empty" id="photo-search-empty" hidden>{% if page.lang == 'en' %}No matching photos.{% elsif page.lang == 'es' %}No hay fotos coincidentes.{% else %}没有匹配的照片{% endif %} · <a href="{{ site.base_url }}{{ LP }}/search/">{{ site.data.i18n[page.lang].nav_search | escape }}</a></p>
 </div>

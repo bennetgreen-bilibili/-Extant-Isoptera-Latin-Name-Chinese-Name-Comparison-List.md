@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tìm kiếm toàn văn
-description: "Tìm kiếm toàn văn trong danh lục, 3089 trang loài, thống kê và dữ liệu. Truy vấn cục bộ chạy trên trình duyệt qua Pagefind."
+description: "Tìm kiếm toàn văn trong danh lục, các trang loài và phân loài, thống kê và dữ liệu. Pagefind thực hiện truy vấn ngay trong trình duyệt."
 lang: vi
 author: 班奈特格林 (Bennet Green)
 date: 2026-12-24
@@ -20,7 +20,7 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>Chỉ mục tìm kiếm được tạo sẵn bằng công cụ mã nguồn mở <a href="https://pagefind.app/">Pagefind</a> và chạy trực tiếp trên trình duyệt của bạn; từ khóa tìm kiếm không được gửi lên máy chủ nào.</p>
+<p><a href="https://pagefind.app/">Pagefind</a> tra cứu chỉ mục ngay trong trình duyệt của bạn. Trang web không gửi từ khóa tìm kiếm đến dịch vụ thống kê lượt truy cập. Đường dẫn đến kết quả mà bạn chia sẻ có thể chứa từ khóa tìm kiếm.</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="vi" data-base="{{ site.base_url }}"></div>
 

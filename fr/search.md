@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Recherche plein texte
-description: "Recherche plein texte dans l'inventaire, 3089 fiches espèces, statistiques et données. Exécution locale via Pagefind."
+description: "Recherche en plein texte dans l’inventaire, les fiches des espèces et sous-espèces, les statistiques et les données. Pagefind exécute la recherche dans votre navigateur."
 lang: fr
 author: 班奈特格林 (Bennet Green)
 date: 2026-12-24
@@ -20,7 +20,7 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>L'index est généré à la compilation avec l'outil open source <a href="https://pagefind.app/">Pagefind</a> ; les requêtes sont exécutées localement dans votre navigateur sans être envoyées à un serveur.</p>
+<p><a href="https://pagefind.app/">Pagefind</a> interroge l’index dans votre navigateur. Le site ne transmet pas vos termes de recherche au service de mesure d’audience. Les liens vers les résultats que vous partagez peuvent contenir ces termes.</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="fr" data-base="{{ site.base_url }}"></div>
 

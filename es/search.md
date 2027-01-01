@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Búsqueda en todo el sitio
-description: "Búsqueda de texto completo en el listado, las 3089 páginas de especies, estadísticas y datos: chino (también tradicional), nombres latinos y pinyin. Las consultas locales no salen del navegador; el chat con IA, opcional, usa su propia clave de API, busca primero en el sitio y envía los fragmentos, los registros del sitio y la pregunta directamente al proveedor que elija (este sitio no los retransmite)."
+description: "Busque en el listado, las páginas de especies y subespecies, las estadísticas y los datos desde su navegador en chino, con nombres latinos o en pinyin. El chat con IA opcional usa su propia clave de API y envía los fragmentos y registros pertinentes y su pregunta directamente al proveedor que elija."
 lang: es
 author: 班奈特格林
 date: 2026-10-17
@@ -21,7 +21,7 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>Busca en todo el sitio: el texto del listado, las 3089 páginas de especies, las tablas estadísticas, y las páginas de datos. El índice se genera al compilar el sitio con la herramienta libre <a href="https://pagefind.app/">Pagefind</a>; las consultas se resuelven contra ese índice local en su navegador y los términos no se envían a ningún servidor, tampoco al de este sitio.</p>
+<p>La búsqueda abarca el listado, las páginas de especies y subespecies, las estadísticas y los datos. <a href="https://pagefind.app/">Pagefind</a> consulta el índice en su navegador. Este sitio no envía los términos de búsqueda al servicio de estadísticas de visitas. Los enlaces a resultados que comparta pueden incluir esos términos.</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="es" data-base="{{ site.base_url }}"></div>
 

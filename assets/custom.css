@@ -247,6 +247,12 @@ html.theme-js .theme-toggle{display:inline-flex}
 .species-latin{font-family:var(--font-serif);font-style:italic;font-weight:600;color:var(--accent-strong)}
 .species-zh{font-weight:700;margin-left:.35em;display:inline-block}
 .species-author{font-family:var(--font-serif);font-style:normal;font-weight:400;font-size:.66em;color:var(--muted);margin-left:.22em}
+.species-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .85rem;margin-top:.85rem;font-size:.9rem}
+.species-actions .cite-copy,.species-actions a{font:inherit;line-height:1.5;padding:.5rem .8rem;border:1px solid var(--line);border-radius:var(--radius-sm);color:var(--accent-strong);cursor:pointer}
+.species-actions .cite-copy{background:var(--accent-soft);border-color:var(--accent)}
+.species-actions .cite-copy:hover,.species-actions .cite-copy.is-copied{background:var(--accent-fill);color:var(--accent-on-fill)}
+.species-actions .cite-manual{flex-basis:100%;min-width:0}
+.species-actions textarea{display:block;box-sizing:border-box;width:100%;margin-top:.3rem;padding:.6rem;resize:vertical;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--card);font:inherit;color:var(--ink)}
 .species-placeholder{color:var(--muted);font-style:italic;border-top:1px dashed var(--line);padding-top:.9em;margin-top:1.4em}
 .monograph-grid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px 48px;align-items:start}
 .monograph-aside{position:sticky;top:calc(var(--nav-h) + 20px);font-size:.9em;border-top:2px solid var(--rule-strong);padding-top:10px}
@@ -610,6 +616,7 @@ body.ai-byok-open{overflow:hidden}
 
 @page{margin:14mm}
 @media print{
+  .species-actions{display:none!important}
   :root,:root[data-theme]{--paper:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#9a9a9a;--line-soft:#c8c8c8;--accent:#000;--accent-strong:#000;--accent-soft:#efefef;--accent-softer:#f6f6f6;--earth:#000;--earth-soft:#f0f0f0;--shadow-sm:none;--shadow-md:none}
   html{scroll-behavior:auto}
   body{background:#fff!important;color:#000!important;font-size:11pt;line-height:1.5}

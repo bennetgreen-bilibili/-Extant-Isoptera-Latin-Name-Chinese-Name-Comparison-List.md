@@ -3,7 +3,9 @@
   var input = document.getElementById('search-input');
   var results = document.getElementById('search-results');
   if (!input || !results) return;
-  var data = null;
+  var data = null, loading = false, waiting = false, timer;
+  var script = document.currentScript;
+  function attr(name, fallback){ return (script && script.getAttribute(name)) || fallback; }
   var LIST = input.getAttribute('data-list-url') || (BASE + '/list/');
   var LANG = input.getAttribute('data-lang') || 'zh';
   var RANK = { '支系':'Clade','科':'Family','亚科':'Subfamily','属':'Genus','种':'Species','亚种':'Subspecies' };
@@ -15,14 +17,42 @@
   };
   var T = TEXT[LANG] || TEXT.zh;
   var LANG_PREFIX = (LANG === 'en' ? '/en' : LANG === 'es' ? '/es' : '');
-  var SEARCH_PAGE = BASE + LANG_PREFIX + '/search/';
+  var SEARCH_PAGE = attr('data-search-page', BASE + LANG_PREFIX + '/search/');
+  var loadingText = attr('data-text-loading', '…');
+  var errorText = attr('data-text-error', 'Search unavailable. Please try again.');
+  var fullSearch = attr('data-text-all', T.hint);
 
   function rank(r){ return (LANG==='en') ? (RANK[r]||r) : (LANG==='es' ? (RANK_ES[r]||r) : r); }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function norm(s){ return String(s==null?'':s).toLowerCase(); }
   function compact(s){ return String(s||'').replace(/[^a-z0-9]/g, ''); }
 
-  fetch(BASE + '/search-index.json').then(function(r){ return r.json(); }).then(function(arr){ data = arr; }).catch(function(){});
+  // Only the current, still-open query should be resumed after a slow request.
+  function indexReady(rows){
+    loading = false;
+    data = rows;
+    if (!waiting) return;
+    waiting = false;
+    clearTimeout(timer);
+    if (data) search();
+    else status(errorText, input.value.trim());
+  }
+
+  function loadIndex(){
+    if (loading || data) return;
+    loading = true;
+    fetch(BASE + '/search-index.json').then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function(arr){
+      if (!Array.isArray(arr) || !arr.length || arr.some(function(e){ return !e || typeof e !== 'object'; })){
+        throw new Error('Invalid search index');
+      }
+      return arr;
+    }).then(indexReady, function(){
+      indexReady(null); // Allow another attempt on input or focus.
+    });
+  }
 
   function hint(via){
     if (!via) return '';
@@ -30,12 +60,16 @@
     return label ? ' <span class="syn-hint">· ' + esc(label) + '</span>' : '';
   }
 
+  function status(message, query){
+    var link = query ? ' · <a href="' + esc(SEARCH_PAGE + '#q=' + encodeURIComponent(query)) +
+      '">' + esc(fullSearch) + '</a>' : '';
+    results.innerHTML = '<li class="search-empty">' + esc(message) + link + '</li>';
+    results.style.display = 'block';
+  }
+
   function render(list, query){
     if (!list.length){
-      results.innerHTML = '<li class="search-empty">' + esc(T.empty) +
-        ' · <a href="' + esc(SEARCH_PAGE + (query ? '?q=' + encodeURIComponent(query) : '')) + '">' +
-        esc(T.hint) + '</a></li>';
-      results.style.display = 'block';
+      status(T.empty, query);
       return;
     }
     var html = '';
@@ -49,10 +83,16 @@
     results.style.display = 'block';
   }
 
-  function search(q){
-    var raw = String(q == null ? '' : q).trim();
-    if (!raw){ results.style.display='none'; results.innerHTML=''; return; }
-    if (!data){ return; }
+  function search(){
+    clearTimeout(timer);
+    var raw = input.value.trim();
+    if (!raw){ dismiss(); return; }
+    if (!data){
+      waiting = true;
+      status(loadingText);
+      loadIndex();
+      return;
+    }
     var qn = norm(raw);
     var qc = compact(qn);
     var asciiQuery = /^[a-z0-9][a-z0-9\s.\-'’]*$/.test(qn);
@@ -81,26 +121,21 @@
     render(scored.slice(0, 60), raw);
   }
 
-  var logged = {};
-  function trackTerm(raw){
-    var q = String(raw || '').trim();
-    if (q.length < 2 || logged[q]) return;
-    logged[q] = 1;
-    try {
-      if (window.goatcounter && window.goatcounter.count) {
-        window.goatcounter.count({ path: '/list?q=' + encodeURIComponent(q), title: 'list-search', event: true });
-      }
-    } catch (e) {  }
+  function dismiss(){
+    clearTimeout(timer);
+    waiting = false;
+    results.style.display = 'none';
+    results.innerHTML = '';
   }
-  var timer, trackTimer;
+
   input.addEventListener('input', function(){
     clearTimeout(timer);
-    clearTimeout(trackTimer);
-    var v = input.value;
-    timer = setTimeout(function(){ search(v); }, 140);
-    trackTimer = setTimeout(function(){ trackTerm(v); }, 1500);
+    if (!input.value.trim()) dismiss();
+    else if (loading) search();
+    else timer = setTimeout(search, 140);
   });
-  input.addEventListener('focus', function(){ if (input.value) search(input.value); });
-  document.addEventListener('click', function(ev){ if (results.style.display !== 'none' && !ev.target.closest('.search-wrap')) results.style.display = 'none'; });
-  input.addEventListener('keydown', function(ev){ if (ev.key === 'Escape'){ results.style.display='none'; } });
+  input.addEventListener('focus', search);
+  document.addEventListener('click', function(ev){ if (!ev.target.closest('.search-wrap')) dismiss(); });
+  input.addEventListener('keydown', function(ev){ if (ev.key === 'Escape') dismiss(); });
+  loadIndex();
 })();

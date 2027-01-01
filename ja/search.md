@@ -20,6 +20,6 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>検索インデックスは Pagefind によりブラウザ内でローカル実行され、検索語はサーバーへ送信されません。</p>
+<p><a href="https://pagefind.app/">Pagefind</a> がブラウザ内で索引を検索します。当サイトは検索語をアクセス解析サービスに送信しません。検索結果へのリンクを共有する際は、URL に検索語が含まれることがあります。</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="ja" data-base="{{ site.base_url }}"></div>

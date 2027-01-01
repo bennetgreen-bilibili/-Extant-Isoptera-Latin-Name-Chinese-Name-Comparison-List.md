@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 全文搜索
-description: "全站检索：名录、3089 个物种页、统计页与数据页可一次搜完，支持中文（含繁体）、拉丁学名与拼音；本地全文索引的查询在浏览器内完成、不上传搜索词，另附「自带 API Key」的 AI 问答（先在站内检索，再把站内片段／记录与问题直接发往你选择的服务商，本站不中转）。结果按栏目归类，可直达物种页、属页与文献条目。｜白蚁名录：现生等翅下目 13 科、326 属、3021 种、68 亚种。"
+description: "全文检索涵盖名录、种及亚种页面、统计页与数据页，支持简繁中文、拉丁学名与拼音。查询在浏览器内完成。可选的 AI 问答使用你自己的 API Key，先在站内检索，再把相关片段、记录与问题直接发往你选择的服务商。"
 lang: zh-CN
 author: 班奈特格林
 date: 2026-10-17
@@ -21,7 +21,7 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>检索全站内容：名录正文、3089 个物种页、统计表与结构化数据页。索引由开源工具 <a href="https://pagefind.app/">Pagefind</a> 在构建时生成，查询在浏览器内匹配本地索引，搜索词不会发往任何服务器（包括本站）。</p>
+<p>全文检索涵盖名录正文、种及亚种页面、统计表与结构化数据页。<a href="https://pagefind.app/">Pagefind</a> 在浏览器中检索本站索引。本站不会将搜索词发送给访问统计服务。分享搜索结果链接时，请留意网址中可能包含搜索词。</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="zh-CN" data-base="{{ site.base_url }}"></div>
 

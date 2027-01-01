@@ -13,9 +13,9 @@
   var labelPlay = root.getAttribute("data-label-play") || "继续";
   var labelShowList = root.getAttribute("data-label-show-list") || "展开清单";
   var labelHideList = root.getAttribute("data-label-hide-list") || "收起清单";
-  var labelEmpty = root.getAttribute("data-label-empty") || "无匹配物种。";
+  var labelEmpty = root.getAttribute("data-label-empty") || "没有匹配的记录。";
   var labelError = root.getAttribute("data-label-error") || "清单加载失败。";
-  var countFmt = root.getAttribute("data-label-count-fmt") || "{n}";
+  var countFmt = root.getAttribute("data-label-count-fmt") || "{n} 条记录";
 
   var ticker = root.querySelector("[data-morph-ticker]");
   var trackA = root.querySelector("[data-morph-track-a]");

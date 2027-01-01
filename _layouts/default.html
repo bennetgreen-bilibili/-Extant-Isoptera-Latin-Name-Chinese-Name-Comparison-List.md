@@ -3,6 +3,7 @@
 <html lang="{{ page.lang | default: 'zh-CN' }}"{% if _html_dir == 'rtl' %} dir="rtl"{% endif %}>
 <head>
 <meta charset="utf-8">
+{% if page.pagefind %}<meta name="referrer" content="no-referrer">{% endif %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" id="theme-color-meta" content="#1f4d38">
 <meta name="google-site-verification" content="UgTDesQYwnBYDDIKYr9N0H_3YSh8tM3mSk5cgCieZkw">
@@ -238,7 +239,7 @@
         <span class="hero-title-alt" lang="{{ hero_title_alt_lang }}">{{ hero_title_alt }}</span>
       </h1>
       <form class="home-query" role="search" action="{{ site.base_url }}{{ LANGP }}/search/" method="get">
-        <input type="search" name="q" aria-label="{{ T.home_query | escape }}" placeholder="{{ T.home_query | escape }}" required>
+        <input type="search" aria-label="{{ T.home_query | escape }}" placeholder="{{ T.home_query | escape }}" autocomplete="off" spellcheck="false" required>
         <button type="submit">{{ T.nav_search }}</button>
       </form>
     </div>
@@ -353,9 +354,12 @@
 
 {% if page.pagefind %}
 <script src="{{ site.base_url }}/pagefind/pagefind-ui.js" defer></script>
-<script src="{{ site.base_url }}/assets/search-page.js?v={{ AV['search-page.js'] | default: AV_FALLBACK }}" defer></script>
+<script src="{{ site.base_url }}/assets/search-page.js?v={{ AV['search-page.js'] | default: AV_FALLBACK }}" defer
+  data-placeholder="{{ T.search_page_placeholder | escape }}" data-label="{{ T.nav_search | escape }}"
+  data-empty="{{ T.search_overlay_empty | escape }}" data-more="{{ T.search_page_more | escape }}" data-clear="{{ T.search_page_clear | escape }}"
+  data-error="{{ T.search_overlay_error | escape }}" data-list-label="{{ T.nav_list | escape }}" data-list-url="{{ site.base_url }}{{ LANGP }}/list/"></script>
 {% endif %}
-{% if page.taxon_search %}<script src="{{ site.base_url }}/assets/taxon-search.js?v={{ AV['taxon-search.js'] | default: AV_FALLBACK }}" defer></script>
+{% if page.taxon_search %}<script src="{{ site.base_url }}/assets/taxon-search.js?v={{ AV['taxon-search.js'] | default: AV_FALLBACK }}" defer data-text-error="{{ T.search_overlay_error | escape }}"></script>
 {% endif %}
 {% if load_gallery %}<script src="{{ site.base_url }}/assets/vendor/photoswipe/photoswipe.umd.min.js" defer></script>
 <script src="{{ site.base_url }}/assets/vendor/photoswipe/photoswipe-lightbox.umd.min.js" defer></script>
@@ -369,10 +373,12 @@
 {% endif %}{% if is_papers_page %}<script src="{{ site.base_url }}/assets/papers.js?v={{ AV['papers.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}{% if is_identify_page %}<script src="{{ site.base_url }}/assets/identify.js?v={{ AV['identify.js'] | default: AV_FALLBACK }}" defer></script>
 {% endif %}
-{% if is_list_page %}<script src="{{ site.base_url }}/assets/search.js?v={{ AV['search.js'] | default: AV_FALLBACK }}" defer></script>
+{% if is_list_page %}<script src="{{ site.base_url }}/assets/search.js?v={{ AV['search.js'] | default: AV_FALLBACK }}" defer
+  data-text-loading="{{ T.search_overlay_loading | escape }}" data-text-error="{{ T.search_overlay_error | escape }}"
+  data-text-all="{{ T.nav_search | escape }}" data-search-page="{{ site.base_url }}{{ LANGP }}/search/"></script>
 {% endif %}<script src="{{ site.base_url }}/assets/site.js?v={{ AV['site.js'] | default: AV_FALLBACK }}" defer></script>
 {%- assign gc = site.data.analytics.goatcounter -%}
-{%- if gc.count_url.size > 0 %}
+{%- if gc.count_url.size > 0 and page.pagefind != true %}
 {%- if gc.count_local %}
 <script>window.goatcounter = window.goatcounter || {}; window.goatcounter.allow_local = true;</script>
 {%- endif %}

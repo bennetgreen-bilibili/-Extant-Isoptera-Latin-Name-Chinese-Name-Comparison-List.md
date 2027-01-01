@@ -20,6 +20,6 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>Pagefind अनुक्रमणिका आपके ब्राउज़र में स्थानीय रूप से चलती है और खोज शब्द किसी सर्वर पर नहीं भेजे जाते।</p>
+<p><a href="https://pagefind.app/">Pagefind</a> आपके ब्राउज़र में ही अनुक्रमणिका खोजता है। यह साइट खोज के शब्द विज़िट के आँकड़े जुटाने वाली सेवा को नहीं भेजती। खोज के नतीजों का लिंक साझा करने पर उसमें आपके खोज शब्द शामिल हो सकते हैं।</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="hi" data-base="{{ site.base_url }}"></div>

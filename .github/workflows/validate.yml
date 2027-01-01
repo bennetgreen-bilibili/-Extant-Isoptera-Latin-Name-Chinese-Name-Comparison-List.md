@@ -2,26 +2,39 @@ name: Validate data and templates
 
 on:
   pull_request:
-  push:
-    branches: ["main"]
   workflow_dispatch:
+  # The Pages workflow calls this once on main. Its jobs all check out the
+  # exact validated commit, including any generated fixes made here.
+  workflow_call:
+    inputs:
+      regeneration:
+        type: string
+        default: full
+    outputs:
+      validated_sha:
+        description: Source revision including validated derived files
+        value: ${{ jobs.validate.outputs.validated_sha }}
 
 permissions:
   contents: read
 
 concurrency:
-  group: validate-${{ github.ref }}
+  group: validate-${{ github.event_name }}-${{ github.event_name == 'push' && github.run_id || github.ref }}
   cancel-in-progress: true
 
 jobs:
   validate:
     runs-on: ubuntu-latest
+    outputs:
+      validated_sha: ${{ steps.revision.outputs.sha }}
     # Write needed for main auto-repair push (fork PRs still get read-only token).
     permissions:
       contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+        with:
+          persist-credentials: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
 
       - name: Setup Python
         uses: actions/setup-python@v6
@@ -32,8 +45,31 @@ jobs:
       - name: Install pyyaml
         run: pip install pyyaml
 
+      # Validate exactly what Pages will use. Only stage generator output,
+      # before running tests, and wait for all checks before committing.
+      - name: Prepare deterministic outputs once for Pages
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          REGENERATION: ${{ inputs.regeneration }}
+        run: |
+          case "$REGENERATION" in
+            full) bash _tools/regen_all.sh ;;
+            assets) bash _tools/regen_all.sh --assets-only ;;
+            skip) python _tools/check_lang_pages.py --ci ;;
+            *) echo "::error::Unknown regeneration mode"; exit 1 ;;
+          esac
+          python _tools/stamp_assets.py --check
+          git add -A
+
       - name: Structural checks
         run: python _tools/check_site.py --ci
+
+      - name: Test build selection and language slices
+        run: |
+          python -m unittest discover -s _tools -p 'test_build*.py'
+          python -m unittest discover -s _tools -p 'test_lang_slices.py'
+          python -m unittest discover -s _tools -p 'test_slice_render.py'
+          python -m unittest discover -s _tools -p 'test_patch_slice_assets.py'
 
       - name: Test sitemap generation, dates and merge checks
         run: |
@@ -82,40 +118,17 @@ jobs:
           python .github/workflows/build_species_photos.py --check
           python .github/workflows/build_references.py --verify
 
-      - name: Auto-repair generated artifacts (main push only)
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: |
-          bash _tools/regen_all.sh
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "OK: 生成产物已是最新，无需提交"
-            exit 0
-          fi
-          echo "检测到过期产物，自动提交："
-          git status --porcelain
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -m "chore(data): 自动重建过期产物 [skip ci]"
-          for attempt in 1 2 3; do
-            if git push; then
-              echo "自动修复提交已推送（attempt ${attempt}）"
-              exit 0
-            fi
-            echo "push rejected (attempt ${attempt}) - rebasing on origin"
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-          done
-          echo "::error::自动修复提交推送失败（已重试 3 次）"
-          exit 1
-
-      # Check committed zip contents before regen (deflate varies across platforms).
+      # PR/manual runs check the original archive before regenerating it.
       - name: Verify dataset archive content
         run: python .github/workflows/build_dataset.py --check
 
       - name: Regenerate derived artifacts
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
         run: bash _tools/regen_all.sh
 
       # Excludes downloads/*.zip (checked by content above; deflate bytes vary by platform).
       - name: Fail if generated artifacts are stale
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
         run: |
           status="$(git status --porcelain -- . ':(exclude)downloads/*.zip')"
           if [ -n "$status" ]; then
@@ -125,3 +138,22 @@ jobs:
             exit 1
           fi
           echo "OK: 所有生成产物与脚本输出一致（zip 由 --check 逐成员校验，不做字节比对）"
+
+      - name: Publish validated generated fixes (main push only)
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        id: revision
+        run: |
+          if ! git diff --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
+            echo "::error::Validation changed the prepared tree"
+            git status --short
+            exit 1
+          fi
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(data): 自动重建过期产物 [skip ci]"
+            # A new push must run its own generators. Never rebase stale
+            # generated files onto a newer main or publish them by force.
+            git push origin HEAD:refs/heads/main
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

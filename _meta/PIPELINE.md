@@ -21,6 +21,7 @@
 | 14c | `_tools/build_lang_taxon_pages.py` | CI-only multithreaded: `_species`+`distribution_<lang>.json` → `<lang>/{species,genus,subfamily,family}/*.md` (gitignored, 3,446 pages/lang) |
 | 15 | `_tools/morphology/build_traits.py --write` | morph DB → `_data/morphology_traits/` (3089 slugs, verbatim) |
 | 15b | `_tools/build_morphology_coverage.py --write` | morph DB → `_data/morphology_coverage.json`,`data/morphology-coverage.json` |
+| 15c | `_tools/build_id_index.py --write` | keys, morphology, measurements, distribution → `data/id-core.json`, `data/id-modules/`, `data/id-species/` |
 | 16 | `_tools/build_api.py --write` | `dataset/data/*`+`_data/name_issues.json`+`_data/morphology_traits/` → `api/v1/` (names,tax,3089 sp,13 traits) |
 | 17 | `_tools/sync_termite_names_pkg.py` | `api/v1/names.json` → `packages/termite-names/` (`--check` for drift; `data/*.json` DO NOT EDIT) |
 | 18 | `_tools/stamp_assets.py` | `assets/*.{css,js}` hash → `_data/build.json` |
@@ -39,7 +40,6 @@ Extra checks: `python _tools/build_distribution_es.py --check`; `python _tools/m
 | `build_occurrence_geojson.py` | GBIF 1° grid maps (skips `_data/occurrence_exclusions.json`) |
 | `_tools/apply_geo_exclusions.py` | `--check`/`--write`: apply exclusions to 4 map layers+`occurrence_summary.json` (idempotent) |
 | `_tools/build_taxonomy_crosswalk.py` | taxonomy crosswalk |
-| `_tools/build_id_index.py` | `--write`/`--check`: `_data/id_key/`+`fauna_keys.json`+`fauna_measurements/` → `data/id-core.json`,`data/id-modules/*.json`,`data/id-species/*.json` |
 | `_tools/fetch_fulltext.py` | fetch legal OA fulltext |
 | `_tools/library_scan.py`/`_tools/library_vault.py` | library scan / encrypted backup |
 
@@ -57,10 +57,15 @@ Extra checks: `python _tools/build_distribution_es.py --check`; `python _tools/m
 | `python .github/workflows/build_dataset.py --check` | archive matches source |
 | `python _tools/build_api.py --check` | `api/v1/` matches data |
 | `python _tools/build_ai_index.py --check` | `SITE-INDEX.md`+`_meta/*.md` counts & registry |
+| `python -m unittest discover -s _tools -p 'test_build*.py'` | Pages change detection, regeneration, archives, recovery and authority refresh |
+| `python _tools/test_lang_slices.py`, `python _tools/test_patch_slice_assets.py` | language isolation and static asset revisions |
+| `python _tools/test_slice_render.py` | local Jekyll fixture comparing full, filtered and selected pages across every configured language |
 
 ## 4. Local Build (Windows Jekyll 3.10: `cd` first)
 
 Python tools read `_config.yml` with PyYAML. The `langs` list sets the build matrix. Set `taxon_translated` only for languages with their own published taxonomy and species pages. Other full languages use generated fallback pages, excluded from sitemaps and alternate links. The language menu still links to available pages.
+
+Each language receives its own translation and distribution files plus the shared source data. The root slice publishes static assets. All slices retain downloads, posts and robots.txt because their presence affects rendering. Use `--full-inputs` on both `make_lang_sources.py` and its `--check` invocation to compare with unfiltered inputs.
 
 The Pages workflow runs `python _tools/sitemap_dates.py --output _tmp/prep/lastmod.json` with Git history and passes `--lastmod-json _tmp/prep/lastmod.json` to both the core generator and the final merge. Dates use the last commit for each clean page source. A shallow clone, missing history or local edits leave affected dates unset. The offline regeneration omits dates to keep output reproducible. The final XML must match the exact URL set in `sitemap.txt`.
 
@@ -74,3 +79,24 @@ Pre-commit gate: `check_site.py --ci` + `check_liquid.py` + `sources.py check --
 ## 5. Build Artifacts (gitignored, regenerable, DO NOT read/search)
 `_langsrc/`, `_site-zh|en|es/`, `_site/`, `.jekyll-cache/`, `_tmp/` (rebuild via `make_lang_sources.py`).
 Keep inside `_tmp/`: `_tmp/vault.key` (vault key), `_tmp/shard_orig/` (pre-shard JSON for `data_shards.py --verify-all`).
+
+## 6. GitHub Pages releases
+
+On a push to main, `pages.yml` calls `validate.yml` once. Validation checks generated files before a non-force repair commit. Every language builds the same validated revision. PRs still check for drift. Manual runs and the Sunday 03:23 UTC schedule always build every language from source. The weekly run repeats offline generation to check reproducibility. Manual `full_inputs` also disables language input filtering and cache promotion.
+
+`_tools/pages_plan.py` compares the validated commit with the revision recorded after a successful deployment. The first run builds all slices. Later runs use the following rules, with a complete build for unknown or structural changes.
+
+| Change | Work |
+| --- | --- |
+| Internal files under `_meta/`, `_reports/` and `SITE-INDEX.md` only | Run validation. Skip deployment when the published base is confirmed. |
+| Existing stamped CSS or JS only | Update the asset and exact HTML references. Reuse Pagefind only if the archive and language manifest pass verification. Timestamped scripts such as `name-issues.js` require fresh renders. |
+| Homepage or supported localized content page with stable routing | Render the changed page and rebuild Pagefind. |
+| Translation shards | Rebuild the affected language. Keep the other languages in the release. |
+| Locality, distribution, morphology or measurement changes for up to 64 existing records | Regenerate derived data. Render the affected species and parent hubs across languages, update coverage and download pages when their inputs change, refresh public files and rebuild Pagefind. |
+| Layouts, shared configuration, classification changes or uncertain dependencies | Build all languages. |
+
+`_tools/pages_slice.py` validates the archive checksum, language, source revision, asset versions and required pages. Failed checks or missing outputs trigger a fresh build for that language. The merge still requires all configured slices and exact sitemap agreement. Missing search languages block publication. Cached tar files, logs and release metadata stay outside the published directory. Bump `CACHE_NS` in `pages.yml` if the cache format changes.
+
+The Actions job summaries list each planned render, offline generator timings, slice stages, packaging and merge times. Check the slowest parallel language alongside the sequential preparation, merge and deployment steps when comparing runs.
+
+`authority_refresh.yml` refreshes stale authority records on Wednesdays at 01:37 UTC or on manual dispatch. It retains cached responses on lookup failure, regenerates dependent files, checks them and requests a Pages build after a successful update. Normal deployments use the checked-in cache.

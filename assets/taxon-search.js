@@ -19,6 +19,8 @@
   var LANG = box.getAttribute('data-lang') || document.documentElement.lang || 'zh-CN';
   var LP = box.getAttribute('data-lang-prefix') || '';
   var SEARCH_PAGE = box.getAttribute('data-search-page') || (LP + '/search/');
+  var errorText = (document.currentScript && document.currentScript.getAttribute('data-text-error')) || 'Search unavailable. Please try again.';
+  function searchUrl(term){ return SEARCH_PAGE + '#q=' + encodeURIComponent(term); }
   var BASE = INDEX.replace(/\/search-index\.json$/, '');
   var BUNDLE = BASE + '/pagefind/';
   var LIMIT = 40;
@@ -78,10 +80,10 @@
     if (status) status.hidden = !open;
     input.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
-  function showEmpty(raw){
-    results.innerHTML = '<li class="taxon-search-empty">' + esc(S.empty)
-      + '<a href="' + esc(SEARCH_PAGE + '?q=' + encodeURIComponent(raw)) + '">' + esc(S.allSearch) + '</a></li>';
-    if (status) status.textContent = S.zero;
+  function showEmpty(raw, message, summary){
+    results.innerHTML = '<li class="taxon-search-empty">' + esc(message == null ? S.empty : message)
+      + '<a href="' + esc(searchUrl(raw)) + '">' + esc(S.allSearch) + '</a></li>';
+    if (status) status.textContent = summary || S.zero;
     show(true);
   }
 
@@ -185,11 +187,19 @@
   function loadJson(){
     if (data || loading) return;
     loading = true;
-    fetch(INDEX).then(function(r){ return r.json(); }).then(function(arr){
+    fetch(INDEX).then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function(arr){
+      if (!Array.isArray(arr) || !arr.length) throw new Error('Invalid search index');
       data = arr; loading = false;
       if (pending != null){ var v = pending; pending = null; run(v); }
     }).catch(function(err){
       loading = false;
+      if (pending != null) {
+        showEmpty(pending, status ? '' : errorText + ' ', errorText);
+        pending = null;
+      }
       console.warn('[taxon-search] search-index.json 加载失败：', err);
     });
   }
@@ -277,10 +287,7 @@
 
   function renderJson(list, raw, tokens){
     if (!list.length){
-      results.innerHTML = '<li class="taxon-search-empty">' + esc(S.jEmpty)
-        + '<a href="' + esc(SEARCH_PAGE + '?q=' + encodeURIComponent(raw)) + '">' + esc(S.allSearch) + '</a></li>';
-      if (status) status.textContent = S.jZero;
-      show(true);
+      showEmpty(raw, S.jEmpty, S.jZero);
       return;
     }
     var html = '';
@@ -356,17 +363,24 @@
   }
 
   var timer;
-  input.addEventListener('input', function(){
+  function cancel(){
     clearTimeout(timer);
-    var v = input.value;
-    timer = setTimeout(function(){ run(v); }, 150);
+    seq++;
+    pending = null;
+    results.innerHTML = '';
+    show(false);
+  }
+  input.addEventListener('input', function(){
+    cancel();
+    if (input.value.trim()) timer = setTimeout(function(){ run(input.value); }, 150);
   });
   input.addEventListener('focus', function(){
     loadPagefind();
     if (input.value) run(input.value);
   });
   input.addEventListener('keydown', function(ev){
-    if (ev.key === 'Escape'){ show(false); input.blur(); return; }
+    if (ev.isComposing || ev.keyCode === 229) return;
+    if (ev.key === 'Escape'){ cancel(); input.blur(); return; }
     if (ev.key === 'Enter'){
       var first = results.querySelector('a');
       if (first){
@@ -374,13 +388,12 @@
         window.location.href = first.getAttribute('href');
       } else if (input.value.trim()){
         ev.preventDefault();
-        window.location.href = SEARCH_PAGE + '?q=' + encodeURIComponent(input.value.trim());
+        window.location.href = searchUrl(input.value.trim());
       }
     }
   });
   document.addEventListener('click', function(ev){
-    if (results.hidden) return;
     if (ev.target.closest && ev.target.closest('.taxon-search')) return;
-    show(false);
+    cancel();
   });
 })();

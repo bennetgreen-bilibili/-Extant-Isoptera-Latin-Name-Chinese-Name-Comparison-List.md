@@ -20,6 +20,6 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>يعمل فهرس Pagefind محليًا داخل المتصفح دون إرسال عبارات البحث إلى أي خادم.</p>
+<p>يبحث <a href="https://pagefind.app/">Pagefind</a> في الفهرس داخل متصفحك. لا يرسل الموقع عبارات البحث إلى خدمة تحليل الزيارات. قد تتضمن روابط النتائج التي تشاركها عبارات البحث.</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="ar" data-base="{{ site.base_url }}"></div>

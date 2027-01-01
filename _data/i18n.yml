@@ -89,6 +89,8 @@ zh-CN:
   record_measures: 测量数据
   record_photos: 图片
   record_absent: 本页未列
+  record_correction: 邮件纠错
+  record_copy_manual: 请手动复制引用
   seo_taxonomy: 分类
   seo_distribution: 分布
   seo_type_locality: 模式产地
@@ -115,7 +117,29 @@ zh-CN:
   ai_chat_cta: 打开 AI 问答
   ai_chat_loading: 正在加载 AI 问答…
   ai_chat_error: AI 问答未能启动。站内全文检索不受影响。
-  search_local_heading: 全文检索（本地索引，不上传查询）
+  search_local_heading: 全文检索（在浏览器中运行）
+  search_page_placeholder: "搜索全站：名录、物种页、统计…"
+  search_page_more: 加载更多结果
+  search_page_clear: 清空
+  morph_heading: "形态描述覆盖率（种及亚种）"
+  morph_missing: "尚有 {n} 个种及亚种缺少种级形态描述"
+  morph_none: "无描述"
+  morph_genus: "仅属级"
+  morph_all: "全部"
+  morph_shuffle: "换一批"
+  morph_pause: "暂停"
+  morph_resume: "继续"
+  morph_expand: "展开清单"
+  morph_collapse: "收起清单"
+  morph_empty: "没有匹配的记录。"
+  morph_error: "清单加载失败，可下载下方的 JSON 文件。"
+  morph_count: "{n} 条记录"
+  morph_filter: "筛选待补形态描述的种及亚种"
+  morph_ticker: "待补形态描述的种及亚种"
+  morph_placeholder: "按学名、中文名或属名筛选…"
+  morph_note: "欢迎补充原始描述或修订文献（作者、年份、DOI 或页码）。"
+  morph_email: "邮件"
+  morph_json: "JSON 清单"
 
   papers_heading: 文献检索
   papers_placeholder: 输入拉丁学名、中文名或多个关键词，如 Coptotermes / 分子 系统发育
@@ -249,6 +273,8 @@ en:
   record_measures: Measurements
   record_photos: Photos
   record_absent: Not listed here
+  record_correction: Report an error by email
+  record_copy_manual: Copy the citation manually
   seo_taxonomy: Taxonomy
   seo_distribution: Distribution
   seo_type_locality: Type locality
@@ -275,7 +301,29 @@ en:
   ai_chat_cta: "Open the AI chat"
   ai_chat_loading: "Loading the AI chat…"
   ai_chat_error: "The AI chat could not start. The site's full-text search still works."
-  search_local_heading: Full-text search (local index, queries never uploaded)
+  search_local_heading: Full-text search in your browser
+  search_page_placeholder: "Search the whole site: checklist, species pages…"
+  search_page_more: Load more results
+  search_page_clear: Clear
+  morph_heading: "Morphology coverage for species and subspecies"
+  morph_missing: "Species and subspecies records without a species-level description · {n}"
+  morph_none: "No description"
+  morph_genus: "Genus only"
+  morph_all: "All"
+  morph_shuffle: "Shuffle"
+  morph_pause: "Pause"
+  morph_resume: "Resume"
+  morph_expand: "Full list"
+  morph_collapse: "Hide list"
+  morph_empty: "No matching records."
+  morph_error: "The list could not be loaded. Download the JSON file below."
+  morph_count: "Records found · {n}"
+  morph_filter: "Filter species and subspecies missing descriptions"
+  morph_ticker: "Species and subspecies missing descriptions"
+  morph_placeholder: "Filter by scientific name, Chinese name or genus…"
+  morph_note: "Contributions of original descriptions or revisions are welcome. Include authors, year and DOI or page numbers."
+  morph_email: "Email"
+  morph_json: "JSON list"
 
   papers_heading: Literature search
   papers_placeholder: "Latin name, Chinese name or keywords, e.g. Coptotermes / molecular phylogeny"
@@ -409,6 +457,8 @@ es:
   record_measures: Medidas
   record_photos: Fotos
   record_absent: Sin datos en esta página
+  record_correction: Comunicar un error por correo
+  record_copy_manual: Copia la cita manualmente
   seo_taxonomy: Taxonomía
   seo_distribution: Distribución
   seo_type_locality: Localidad tipo
@@ -435,7 +485,29 @@ es:
   ai_chat_cta: "Abrir el chat de IA"
   ai_chat_loading: "Cargando el chat de IA…"
   ai_chat_error: "No se pudo iniciar el chat de IA. La búsqueda de texto completo sigue funcionando."
-  search_local_heading: Búsqueda de texto completo (índice local, sin enviar consultas)
+  search_local_heading: Búsqueda de texto completo en el navegador
+  search_page_placeholder: "Buscar en todo el sitio: listado, especies…"
+  search_page_more: Cargar más resultados
+  search_page_clear: Limpiar
+  morph_heading: "Cobertura morfológica de especies y subespecies"
+  morph_missing: "Fichas de especies y subespecies sin descripción a nivel de especie · {n}"
+  morph_none: "Sin descripción"
+  morph_genus: "Solo género"
+  morph_all: "Todas"
+  morph_shuffle: "Mezclar"
+  morph_pause: "Pausar"
+  morph_resume: "Reanudar"
+  morph_expand: "Lista completa"
+  morph_collapse: "Ocultar lista"
+  morph_empty: "No hay fichas que coincidan."
+  morph_error: "No se pudo cargar la lista. Puede descargar el archivo JSON a continuación."
+  morph_count: "Fichas encontradas · {n}"
+  morph_filter: "Filtrar especies y subespecies sin descripción"
+  morph_ticker: "Especies y subespecies sin descripción"
+  morph_placeholder: "Filtrar por nombre científico, nombre chino o género…"
+  morph_note: "Se agradecen las descripciones originales o revisiones con autores, año y DOI o páginas."
+  morph_email: "Correo"
+  morph_json: "Lista JSON"
 
   papers_heading: Búsqueda bibliográfica
   papers_placeholder: "Nombre latino, nombre chino o palabras clave, p. ej. Coptotermes / molecular phylogeny"
@@ -569,6 +641,8 @@ vi:
   record_measures: Số đo
   record_photos: Ảnh
   record_absent: Chưa có trên trang này
+  record_correction: Báo lỗi qua email
+  record_copy_manual: Vui lòng sao chép trích dẫn thủ công
   seo_taxonomy: Phân loại
   seo_distribution: Phân bố
   seo_type_locality: Địa điểm chuẩn
@@ -595,7 +669,29 @@ vi:
   ai_chat_cta: "Mở hỏi đáp AI"
   ai_chat_loading: "Đang tải hỏi đáp AI…"
   ai_chat_error: "Không thể khởi chạy hỏi đáp AI. Tính năng tìm kiếm toàn văn của trang vẫn hoạt động bình thường."
-  search_local_heading: Tìm kiếm toàn văn (chỉ mục cục bộ, không tải truy vấn lên máy chủ)
+  search_local_heading: Tìm kiếm toàn văn trong trình duyệt
+  search_page_placeholder: "Tìm kiếm danh lục, trang loài, thống kê…"
+  search_page_more: Tải thêm kết quả
+  search_page_clear: Xóa
+  morph_heading: "Tỷ lệ mô tả hình thái của loài và phân loài"
+  morph_missing: "Số mục loài và phân loài còn thiếu mô tả ở cấp loài · {n}"
+  morph_none: "Chưa có mô tả"
+  morph_genus: "Chỉ cấp chi"
+  morph_all: "Tất cả"
+  morph_shuffle: "Đổi nhóm"
+  morph_pause: "Tạm dừng"
+  morph_resume: "Tiếp tục"
+  morph_expand: "Xem danh sách"
+  morph_collapse: "Ẩn danh sách"
+  morph_empty: "Không có mục phù hợp."
+  morph_error: "Không tải được danh sách. Bạn có thể tải tệp JSON bên dưới."
+  morph_count: "Số mục tìm thấy · {n}"
+  morph_filter: "Lọc loài và phân loài còn thiếu mô tả"
+  morph_ticker: "Loài và phân loài còn thiếu mô tả"
+  morph_placeholder: "Lọc theo tên khoa học, tên tiếng Trung hoặc tên chi…"
+  morph_note: "Mời bạn bổ sung mô tả gốc hoặc tài liệu tu chỉnh kèm tác giả, năm và DOI hoặc số trang."
+  morph_email: "Email"
+  morph_json: "Danh sách JSON"
 
   papers_heading: Tra cứu tài liệu
   papers_placeholder: "Tên Latinh, tên tiếng Trung hoặc từ khóa, vd. Coptotermes / molecular phylogeny"
@@ -729,6 +825,8 @@ fr:
   record_measures: Mesures
   record_photos: Photos
   record_absent: Absent de cette page
+  record_correction: Signaler une erreur par courriel
+  record_copy_manual: Copiez la référence manuellement
   seo_taxonomy: Taxonomie
   seo_distribution: Répartition
   seo_type_locality: Localité type
@@ -755,7 +853,29 @@ fr:
   ai_chat_cta: "Ouvrir le chat IA"
   ai_chat_loading: "Chargement du chat IA…"
   ai_chat_error: "Impossible de démarrer le chat IA. La recherche plein texte du site reste fonctionnelle."
-  search_local_heading: Recherche plein texte (index local, requêtes jamais envoyées)
+  search_local_heading: Recherche en texte intégral dans le navigateur
+  search_page_placeholder: "Rechercher dans la liste, les fiches espèces, les statistiques…"
+  search_page_more: Afficher plus de résultats
+  search_page_clear: Effacer
+  morph_heading: "Couverture morphologique des espèces et sous-espèces"
+  morph_missing: "Fiches d’espèces et de sous-espèces sans description au niveau de l’espèce · {n}"
+  morph_none: "Sans description"
+  morph_genus: "Genre seulement"
+  morph_all: "Toutes"
+  morph_shuffle: "Mélanger"
+  morph_pause: "Pause"
+  morph_resume: "Reprendre"
+  morph_expand: "Liste complète"
+  morph_collapse: "Masquer la liste"
+  morph_empty: "Aucune fiche correspondante."
+  morph_error: "Impossible de charger la liste. Vous pouvez télécharger le fichier JSON ci-dessous."
+  morph_count: "Fiches trouvées · {n}"
+  morph_filter: "Filtrer les espèces et sous-espèces sans description"
+  morph_ticker: "Espèces et sous-espèces sans description"
+  morph_placeholder: "Filtrer par nom scientifique, nom chinois ou genre…"
+  morph_note: "Les descriptions originales et les révisions sont les bienvenues, avec les auteurs, l’année et le DOI ou les pages."
+  morph_email: "Courriel"
+  morph_json: "Liste JSON"
 
   papers_heading: Recherche bibliographique
   papers_placeholder: "Nom latin, nom chinois ou mots-clés, ex. Coptotermes / molecular phylogeny"
@@ -889,6 +1009,8 @@ pt:
   record_measures: Medidas
   record_photos: Fotos
   record_absent: Ausente nesta página
+  record_correction: Informar um erro por e-mail
+  record_copy_manual: Copie a citação manualmente
   seo_taxonomy: Taxonomia
   seo_distribution: Distribuição
   seo_type_locality: Localidade-tipo
@@ -915,7 +1037,29 @@ pt:
   ai_chat_cta: "Abrir o chat com IA"
   ai_chat_loading: "Carregando o chat com IA…"
   ai_chat_error: "Não foi possível iniciar o chat com IA. A busca de texto completo do site continua funcionando."
-  search_local_heading: Busca de texto completo (índice local, consultas nunca enviadas)
+  search_local_heading: Busca de texto completo no navegador
+  search_page_placeholder: "Pesquisar na lista, nas páginas de espécies, nas estatísticas…"
+  search_page_more: Carregar mais resultados
+  search_page_clear: Limpar
+  morph_heading: "Cobertura morfológica de espécies e subespécies"
+  morph_missing: "Registros de espécies e subespécies sem descrição no nível de espécie · {n}"
+  morph_none: "Sem descrição"
+  morph_genus: "Apenas gênero"
+  morph_all: "Todos"
+  morph_shuffle: "Embaralhar"
+  morph_pause: "Pausar"
+  morph_resume: "Retomar"
+  morph_expand: "Lista completa"
+  morph_collapse: "Ocultar lista"
+  morph_empty: "Nenhum registro encontrado."
+  morph_error: "Não foi possível carregar a lista. Baixe o arquivo JSON abaixo."
+  morph_count: "Registros encontrados · {n}"
+  morph_filter: "Filtrar espécies e subespécies sem descrição"
+  morph_ticker: "Espécies e subespécies sem descrição"
+  morph_placeholder: "Filtrar por nome científico, nome chinês ou gênero…"
+  morph_note: "Agradecemos o envio de descrições originais ou revisões com autores, ano e DOI ou páginas."
+  morph_email: "E-mail"
+  morph_json: "Lista JSON"
 
   papers_heading: Busca bibliográfica
   papers_placeholder: "Nome latino, nome chinês ou palavras-chave, ex.: Coptotermes / molecular phylogeny"
@@ -1049,6 +1193,8 @@ de:
   record_measures: Messwerte
   record_photos: Fotos
   record_absent: Auf dieser Seite nicht angegeben
+  record_correction: Fehler per E-Mail melden
+  record_copy_manual: Bitte die Quellenangabe manuell kopieren
   seo_taxonomy: Taxonomie
   seo_distribution: Verbreitung
   seo_type_locality: Typusfundort
@@ -1075,7 +1221,29 @@ de:
   ai_chat_cta: "KI-Chat öffnen"
   ai_chat_loading: "KI-Chat wird geladen…"
   ai_chat_error: "Der KI-Chat konnte nicht gestartet werden. Die Volltextsuche der Website funktioniert weiterhin."
-  search_local_heading: Volltextsuche (lokaler Index, Anfragen werden nicht übertragen)
+  search_local_heading: Volltextsuche im Browser
+  search_page_placeholder: "Artenliste, Artseiten, Statistiken durchsuchen…"
+  search_page_more: Weitere Ergebnisse laden
+  search_page_clear: Löschen
+  morph_heading: "Abdeckung der morphologischen Beschreibungen für Arten und Unterarten"
+  morph_missing: "Einträge zu Arten und Unterarten ohne Beschreibung auf Artebene · {n}"
+  morph_none: "Ohne Beschreibung"
+  morph_genus: "Nur Gattung"
+  morph_all: "Alle"
+  morph_shuffle: "Mischen"
+  morph_pause: "Pause"
+  morph_resume: "Fortsetzen"
+  morph_expand: "Vollständige Liste"
+  morph_collapse: "Liste ausblenden"
+  morph_empty: "Keine passenden Einträge."
+  morph_error: "Die Liste konnte nicht geladen werden. Die JSON-Datei steht unten zum Download bereit."
+  morph_count: "Gefundene Einträge · {n}"
+  morph_filter: "Arten und Unterarten ohne Beschreibung filtern"
+  morph_ticker: "Arten und Unterarten ohne Beschreibung"
+  morph_placeholder: "Nach wissenschaftlichem Namen, chinesischem Namen oder Gattung filtern…"
+  morph_note: "Wir freuen uns über Erstbeschreibungen oder Revisionen mit Autoren, Jahr und DOI oder Seitenangaben."
+  morph_email: "E-Mail"
+  morph_json: "JSON-Liste"
 
   papers_heading: Literatursuche
   papers_placeholder: "Lateinischer Name, chinesischer Name oder Stichwörter, z. B. Coptotermes / molecular phylogeny"
@@ -1209,6 +1377,8 @@ ja:
   record_measures: 測定値
   record_photos: 写真
   record_absent: このページに記載なし
+  record_correction: メールで誤りを報告
+  record_copy_manual: 引用を手動でコピーしてください
   seo_taxonomy: 分類
   seo_distribution: 分布
   seo_type_locality: タイプ産地
@@ -1235,7 +1405,29 @@ ja:
   ai_chat_cta: "AI チャットを開く"
   ai_chat_loading: "AI チャットを読み込み中…"
   ai_chat_error: "AI チャットを起動できませんでした。サイト内の全文検索は引き続き利用できます。"
-  search_local_heading: 全文検索（ローカル索引・検索語は外部送信されません）
+  search_local_heading: 全文検索（ブラウザ内で実行）
+  search_page_placeholder: "目録・種のページ・統計などを検索…"
+  search_page_more: さらに結果を表示
+  search_page_clear: クリア
+  morph_heading: "種・亜種の形態記載の収録率"
+  morph_missing: "種レベルの形態記載がない種・亜種は {n} 件です"
+  morph_none: "記載なし"
+  morph_genus: "属レベルのみ"
+  morph_all: "すべて"
+  morph_shuffle: "入れ替え"
+  morph_pause: "一時停止"
+  morph_resume: "再開"
+  morph_expand: "一覧を表示"
+  morph_collapse: "一覧を閉じる"
+  morph_empty: "該当する記録がありません。"
+  morph_error: "一覧を読み込めませんでした。下の JSON ファイルをダウンロードできます。"
+  morph_count: "{n} 件"
+  morph_filter: "形態記載がない種・亜種を絞り込む"
+  morph_ticker: "形態記載がない種・亜種"
+  morph_placeholder: "学名、中国語名、属名で絞り込み…"
+  morph_note: "原記載や再検討論文の情報（著者、発表年、DOI またはページ番号）をお寄せください。"
+  morph_email: "メール"
+  morph_json: "JSON 一覧"
 
   papers_heading: 文献検索
   papers_placeholder: "学名・中国語名・キーワードを入力（例：Coptotermes / molecular phylogeny）"
@@ -1369,6 +1561,8 @@ ar:
   record_measures: القياسات
   record_photos: الصور
   record_absent: غير مدرج في هذه الصفحة
+  record_correction: الإبلاغ عن خطأ بالبريد الإلكتروني
+  record_copy_manual: يرجى نسخ الاستشهاد يدويًا
   seo_taxonomy: التصنيف
   seo_distribution: التوزيع
   seo_type_locality: الموقع النمطي
@@ -1395,7 +1589,29 @@ ar:
   ai_chat_cta: "فتح محادثة الذكاء الاصطناعي"
   ai_chat_loading: "جارٍ تحميل محادثة الذكاء الاصطناعي…"
   ai_chat_error: "تعذّر تشغيل محادثة الذكاء الاصطناعي. لا يزال البحث النصي الكامل في الموقع يعمل."
-  search_local_heading: البحث النصي الكامل (فهرس محلي، لا تُرفع الاستعلامات)
+  search_local_heading: البحث في النص الكامل داخل المتصفح
+  search_page_placeholder: "البحث في القائمة وصفحات الأنواع والإحصاءات…"
+  search_page_more: عرض المزيد من النتائج
+  search_page_clear: مسح
+  morph_heading: "تغطية الأوصاف الشكلية للأنواع وتحت الأنواع"
+  morph_missing: "سجلات الأنواع وتحت الأنواع التي تفتقر إلى وصف على مستوى النوع · {n}"
+  morph_none: "بلا وصف"
+  morph_genus: "على مستوى الجنس فقط"
+  morph_all: "الكل"
+  morph_shuffle: "خلط"
+  morph_pause: "إيقاف مؤقت"
+  morph_resume: "متابعة"
+  morph_expand: "القائمة الكاملة"
+  morph_collapse: "إخفاء القائمة"
+  morph_empty: "لا توجد سجلات مطابقة."
+  morph_error: "تعذّر تحميل القائمة. يمكنك تنزيل ملف JSON أدناه."
+  morph_count: "عدد السجلات المطابقة · {n}"
+  morph_filter: "تصفية الأنواع وتحت الأنواع التي ينقصها وصف"
+  morph_ticker: "الأنواع وتحت الأنواع التي ينقصها وصف"
+  morph_placeholder: "تصفية حسب الاسم العلمي أو الاسم الصيني أو الجنس…"
+  morph_note: "نرحب بالأوصاف الأصلية والمراجعات مع أسماء المؤلفين والسنة ومعرّف DOI أو أرقام الصفحات."
+  morph_email: "بريد إلكتروني"
+  morph_json: "قائمة JSON"
 
   papers_heading: البحث في الأبحاث
   papers_placeholder: "اسم لاتيني أو صيني أو كلمات مفتاحية، مثل Coptotermes / molecular phylogeny"
@@ -1529,6 +1745,8 @@ hi:
   record_measures: माप
   record_photos: तस्वीरें
   record_absent: इस पृष्ठ पर उपलब्ध नहीं
+  record_correction: ईमेल से त्रुटि बताएँ
+  record_copy_manual: कृपया उद्धरण स्वयं कॉपी करें
   seo_taxonomy: वर्गीकरण
   seo_distribution: वितरण
   seo_type_locality: प्ररूप स्थान
@@ -1555,7 +1773,29 @@ hi:
   ai_chat_cta: "AI चैट खोलें"
   ai_chat_loading: "AI चैट लोड हो रहा है…"
   ai_chat_error: "AI चैट शुरू नहीं हो सका। साइट की पूर्ण-पाठ खोज अभी भी कार्य कर रही है।"
-  search_local_heading: पूर्ण-पाठ खोज (स्थानीय इंडेक्स, प्रश्न कभी अपलोड नहीं होते)
+  search_local_heading: ब्राउज़र में पूर्ण-पाठ खोज
+  search_page_placeholder: "सूची, प्रजातियों के पृष्ठों और आँकड़ों में खोजें…"
+  search_page_more: और परिणाम दिखाएँ
+  search_page_clear: साफ़ करें
+  morph_heading: "प्रजातियों और उपप्रजातियों के आकारिकी विवरण का कवरेज"
+  morph_missing: "प्रजातियों और उपप्रजातियों के ऐसे रिकॉर्ड जिनमें प्रजाति स्तर का विवरण नहीं है · {n}"
+  morph_none: "विवरण नहीं है"
+  morph_genus: "केवल वंश स्तर"
+  morph_all: "सभी"
+  morph_shuffle: "समूह बदलें"
+  morph_pause: "रोकें"
+  morph_resume: "जारी रखें"
+  morph_expand: "पूरी सूची"
+  morph_collapse: "सूची छिपाएँ"
+  morph_empty: "कोई मेल खाता रिकॉर्ड नहीं मिला।"
+  morph_error: "सूची लोड नहीं हुई। नीचे दी गई JSON फ़ाइल डाउनलोड कर सकते हैं।"
+  morph_count: "मिले हुए रिकॉर्ड · {n}"
+  morph_filter: "बिना विवरण वाली प्रजातियाँ और उपप्रजातियाँ छाँटें"
+  morph_ticker: "बिना विवरण वाली प्रजातियाँ और उपप्रजातियाँ"
+  morph_placeholder: "वैज्ञानिक नाम, चीनी नाम या वंश के अनुसार छाँटें…"
+  morph_note: "मूल विवरण या संशोधन संबंधी साहित्य भेजते समय लेखक, वर्ष और DOI या पृष्ठ संख्या दें।"
+  morph_email: "ईमेल"
+  morph_json: "JSON सूची"
 
   papers_heading: साहित्य खोज
   papers_placeholder: "लैटिन नाम, चीनी नाम या मुख्य शब्द, उदा. Coptotermes / molecular phylogeny"

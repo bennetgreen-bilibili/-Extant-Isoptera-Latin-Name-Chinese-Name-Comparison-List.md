@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Full-site search
-description: "Full-text search across the checklist, 3089 species pages, statistics and data: Chinese (traditional too), Latin names and pinyin. Local queries stay in the browser; the optional AI chat takes your own API key, searches this site first and sends the passages, the site records and your question straight to the provider you choose (this site does not relay them)."
+description: "Search the checklist, species and subspecies pages, statistics and data in your browser using Chinese, Latin names or pinyin. Optional AI chat uses your own API key and sends relevant passages, records and your question directly to the provider you choose."
 lang: en
 author: 班奈特格林
 date: 2026-10-17
@@ -21,7 +21,7 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>Search everything on the site: the checklist text, all 3089 species pages, the statistics and data pages. The index is generated at build time by the open-source <a href="https://pagefind.app/">Pagefind</a> tool; queries are matched against that local index in your browser and the search terms are not sent to any server, this site's included.</p>
+<p>Search the checklist, species and subspecies pages, statistics and data. <a href="https://pagefind.app/">Pagefind</a> searches the index in your browser. This site does not send search terms to its analytics service. Links you share to search results may include your search terms.</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="en" data-base="{{ site.base_url }}"></div>
 

@@ -4,12 +4,20 @@ layout: default
 {%- assign LP = '' -%}
 {%- assign cur_sp_lang = page.lang | default: 'zh-CN' -%}
 {%- for _sl in site.langs -%}
-  {%- if _sl.code == cur_sp_lang -%}{%- assign LP = _sl.prefix -%}{%- break -%}{%- endif -%}
+  {%- if _sl.code == cur_sp_lang -%}
+    {%- assign LP = _sl.prefix -%}
+    {%- assign sp_cite_title = site[_sl.title_key] | default: site.title -%}
+    {%- break -%}
+  {%- endif -%}
 {%- endfor -%}
 {%- assign _dist_key = 'distribution_' | append: cur_sp_lang -%}
 {%- include lang-path.html -%}
 {%- assign zh_url = path_no_lang -%}
 {%- assign is_zh = false -%}{%- if LP == '' -%}{%- assign is_zh = true -%}{%- endif -%}
+{%- assign labels = site.data.i18n[cur_sp_lang] | default: site.data.i18n['zh-CN'] -%}
+{%- assign species_url = site.base_url | append: page.url -%}
+{%- assign correction_subject = labels.record_correction | append: ' — ' | append: page.latin | url_encode | replace: '+', '%20' -%}
+{%- assign correction_taxon = page.latin | append: ' · ' | append: page.zh | append: ' · v' | append: site.dataset.version | url_encode | replace: '+', '%20' -%}
 <article class="species-page">
   <nav class="species-crumbs" aria-label="{% if is_zh %}分类位置{% elsif page.lang == 'es' %}Posición taxonómica{% else %}Taxonomic position{% endif %}">
     <a href="{{ site.base_url }}{{ LP }}/list/">{% if is_zh %}名录{% elsif page.lang == 'es' %}Listado{% else %}List{% endif %}</a>
@@ -19,6 +27,11 @@ layout: default
   <header class="taxon-head">
     <p class="species-meta">{% if page.rank == 'subspecies' %}{% if is_zh %}亚种{% elsif page.lang == 'es' %}Subespecie{% else %}Subspecies{% endif %}{% else %}{% if is_zh %}种{% elsif page.lang == 'es' %}Especie{% else %}Species{% endif %}{% endif %}{% if page.type %} · <span class="species-type-mark">* {% if is_zh %}模式种{% elsif page.lang == 'es' %}Especie tipo{% else %}Type species{% endif %}</span>{% endif %}{% if page.synonym_count and page.synonym_count > 0 %} · <span class="species-syn-count">{% if is_zh %}{{ page.synonym_count }} 个次异名{% elsif page.lang == 'es' %}{{ page.synonym_count }} sinónimos junior{% else %}{{ page.synonym_count }} junior synonyms{% endif %}</span>{% endif %}</p>
     <h1 class="species-title" data-pagefind-filter="rank:{{ page.rank }}" data-pagefind-meta="zh:{{ page.zh }}"><i class="species-latin">{{ page.latin }}</i>{% if page.author_year %} <span class="species-author">{{ page.author_year }}</span>{% endif %} <span class="species-zh"{% unless is_zh %} lang="zh-CN"{% endunless %}>{{ page.zh }}</span></h1>
+    <div class="species-actions" data-pagefind-ignore>
+      <button type="button" class="cite-copy" data-cite-target="species-gbt" data-copied-label="{{ labels.papers_copied | escape }}" aria-live="polite" hidden>{{ labels.papers_copy }}</button>
+      <a href="mailto:Termite-Extant-Isoptera@protonmail.com?subject={{ correction_subject }}&amp;body={{ correction_taxon }}%0D%0A{{ species_url | url_encode }}%0D%0A%0D%0A">{{ labels.record_correction }}</a>
+      <label class="cite-manual" hidden>{{ labels.record_copy_manual }}<textarea readonly rows="4" dir="auto"></textarea></label>
+    </div>
   </header>
 
   <div class="monograph-grid">
@@ -59,7 +72,6 @@ layout: default
 {%- assign record_measures = record_measures | strip -%}
 {%- capture record_photos -%}{% include species-gallery.html %}{%- endcapture -%}
 {%- assign record_photos = record_photos | strip -%}
-{%- assign labels = site.data.i18n[cur_sp_lang] | default: site.data.i18n['zh-CN'] -%}
 <div class="record-links" data-pagefind-ignore>
   {% if record_morph != '' or record_fauna != '' %}
     <a href="{% if record_morph != '' %}#species-morphology-title{% else %}#species-fauna{% endif %}">{{ labels.record_morph }}</a>
@@ -139,6 +151,7 @@ layout: default
   {%- endif -%}
 
   {%- assign cite_slug = page.slug | replace: '-', '_' -%}
+  {%- assign cite_year = site.dataset.version | slice: 0, 4 -%}
   {%- assign cite_zh_rank = '' -%}
   {%- if is_zh and page.rank == 'subspecies' -%}{%- assign cite_zh_rank = '（亚种 subspecies）' -%}{%- endif -%}
   {%- assign cite_rank_suffix = '' -%}
@@ -150,18 +163,18 @@ layout: default
 
       <h3 class="species-cite-h">GB/T 7714</h3>
       <div class="cite-block">
-        <pre class="cite-text">{% if is_zh %}班奈特格林. 现存等翅下目（白蚁）拉丁学名—中文正名对照名录：<i>{{ page.latin }}</i> {{ page.zh }}{{ cite_zh_rank }}[EB/OL]. {{ site.dataset.version }} 版. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% elsif page.lang == 'es' %}班奈特格林. Lista de nombres latinos y chinos de los Isoptera (termitas) actuales: <i>{{ page.latin }}</i> {{ page.zh }}{{ cite_rank_suffix }}[EB/OL]. Versión {{ site.dataset.version }}. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% else %}班奈特格林. Extant Isoptera (termites): a checklist of Latin and Chinese names: <i>{{ page.latin }}</i> {{ page.zh }}{{ cite_rank_suffix }}[EB/OL]. Version {{ site.dataset.version }}. {{ site.base_url }}{{ page.url }}. DOI: {{ site.dataset.doi }}.{% endif %}</pre>
+        <pre class="cite-text" id="species-gbt">{{ site.author }}. {% if is_zh %}现存等翅下目（白蚁）拉丁学名—中文正名对照名录：{% elsif page.lang == 'es' %}Lista de nombres latinos y chinos de los Isoptera (termitas) actuales: {% elsif page.lang == 'en' %}Extant Isoptera (termites): a checklist of Latin and Chinese names: {% else %}{{ sp_cite_title }} · {% endif %}<i>{{ page.latin }}</i> {{ page.zh }}{% if is_zh %}{{ cite_zh_rank }}{% else %}{{ cite_rank_suffix }}{% endif %}[EB/OL]. {% if is_zh %}{{ site.dataset.version }} 版{% elsif page.lang == 'es' %}Versión {{ site.dataset.version }}{% elsif page.lang == 'en' %}Version {{ site.dataset.version }}{% else %}v{{ site.dataset.version }}{% endif %}<span data-cite-date="gbt"></span>. {{ species_url }}. DOI: {{ site.dataset.doi }}.</pre>
         <button class="cite-copy" type="button" data-label="{% if is_zh %}复制 GB/T 7714{% elsif page.lang == 'es' %}Copiar GB/T 7714{% else %}Copy GB/T 7714{% endif %}" data-copied-label="{% if is_zh %}已复制{% elsif page.lang == 'es' %}Copiado{% else %}Copied{% endif %}">{% if is_zh %}复制 GB/T 7714{% elsif page.lang == 'es' %}Copiar GB/T 7714{% else %}Copy GB/T 7714{% endif %}</button>
       </div>
 
       <h3 class="species-cite-h">BibTeX</h3>
       <div class="cite-block">
-        <pre class="cite-text">@misc{isoptera_{{ cite_slug }}_2026,
-  author       = {班奈特格林},
+        <pre class="cite-text" dir="ltr">@misc{isoptera_{{ cite_slug }}_{{ cite_year }},
+  author       = &#123;{{ site.author }}&#125;,
   title        = &#123;{{ page.latin }}{% if is_zh %}{{ cite_zh_rank }}：{{ page.zh }} · 现存等翅下目（白蚁）拉丁学名—中文正名对照名录{% elsif page.lang == 'es' %}{{ cite_rank_suffix }}: lista de Isoptera (termitas) actuales{% else %}{{ cite_rank_suffix }}: a checklist of extant Isoptera (termites){% endif %}&#125;,
-  year         = {2026},
+  year         = &#123;{{ cite_year }}&#125;,
   version      = &#123;{{ site.dataset.version }}&#125;,
-  howpublished = &#123;{{ site.base_url }}{{ page.url }}&#125;,
+  howpublished = &#123;{{ species_url }}&#125;,<span data-cite-date="bibtex"></span>
   note         = &#123;{% if is_zh %}{{ page.family_latin }} {{ page.family_zh }}；{{ site.dataset.version }} 版；DOI: {{ site.dataset.doi }}{% elsif page.lang == 'es' %}{{ page.family_latin }}; versión {{ site.dataset.version }}; DOI: {{ site.dataset.doi }}{% else %}{{ page.family_latin }}; version {{ site.dataset.version }}; DOI: {{ site.dataset.doi }}{% endif %}&#125;,
   doi          = &#123;{{ site.dataset.doi }}&#125;
 }</pre>
@@ -170,11 +183,11 @@ layout: default
 
       <h3 class="species-cite-h">RIS</h3>
       <div class="cite-block">
-        <pre class="cite-text">TY  - ELEC
+        <pre class="cite-text" dir="ltr">TY  - ELEC
 TI  - {% if is_zh %}{{ page.latin }}{{ cite_zh_rank }}：{{ page.zh }} · 现存等翅下目（白蚁）拉丁学名—中文正名对照名录{% elsif page.lang == 'es' %}{{ page.latin }}{{ cite_rank_suffix }}: lista de Isoptera (termitas) actuales{% else %}{{ page.latin }}{{ cite_rank_suffix }}: a checklist of extant Isoptera (termites){% endif %}
-AU  - 班奈特格林
-PY  - 2026
-UR  - {{ site.base_url }}{{ page.url }}
+AU  - {{ site.author }}
+PY  - {{ cite_year }}
+UR  - {{ species_url }}<span data-cite-date="ris"></span>
 DO  - {{ site.dataset.doi }}
 ER  - </pre>
         <button class="cite-copy" type="button" data-label="{% if is_zh %}复制 RIS{% elsif page.lang == 'es' %}Copiar RIS{% else %}Copy RIS{% endif %}" data-copied-label="{% if is_zh %}已复制{% elsif page.lang == 'es' %}Copiado{% else %}Copied{% endif %}">{% if is_zh %}复制 RIS{% elsif page.lang == 'es' %}Copiar RIS{% else %}Copy RIS{% endif %}</button>

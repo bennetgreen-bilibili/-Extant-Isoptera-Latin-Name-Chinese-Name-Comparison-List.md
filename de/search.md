@@ -20,6 +20,6 @@ pagefind: true
 
 <h2 id="local-fulltext">{{ site.data.i18n[page.lang].search_local_heading }}</h2>
 
-<p>Der Index wird mit Pagefind erstellt und lokal im Browser ausgeführt; Suchbegriffe werden nicht an einen Server gesendet.</p>
+<p><a href="https://pagefind.app/">Pagefind</a> durchsucht den Index in Ihrem Browser. Die Website übermittelt keine Suchbegriffe an den Dienst für die Besuchsstatistik. Wenn Sie einen Link zu den Suchergebnissen teilen, kann er Ihre Suchbegriffe enthalten.</p>
 
 <div id="pagefind-search" data-pagefind-ignore data-lang="de" data-base="{{ site.base_url }}"></div>

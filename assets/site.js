@@ -267,43 +267,79 @@
   }
 
   function copyText(text, done) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, function () { legacyCopy(text, done); });
-      return;
-    }
-    legacyCopy(text, done);
-  }
-
-  function legacyCopy(text, done) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+        return;
+      }
+    } catch (e) { done(false); return; }
+    var previous = document.activeElement;
     var ta = document.createElement('textarea');
     ta.value = text;
     ta.setAttribute('readonly', '');
     ta.style.position = 'fixed';
     ta.style.top = '-1000px';
     document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand('copy'); done(); } catch (e) {  }
+    var copied = false;
+    try { ta.select(); copied = document.execCommand('copy'); } catch (e) {}
     document.body.removeChild(ta);
+    if (previous && previous.focus) previous.focus();
+    done(copied);
+  }
+
+  function setCitationDates() {
+    var fields = document.querySelectorAll('[data-cite-date]');
+    if (!fields.length) return;
+    // Access dates follow the reader's calendar, not the build date or UTC.
+    var now = new Date();
+    var date = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+    var formats = {
+      gbt: ' [' + date + ']',
+      bibtex: '\n  urldate      = {' + date + '},',
+      ris: '\nY2  - ' + date.replace(/-/g, '/')
+    };
+    for (var i = 0; i < fields.length; i++) {
+      fields[i].textContent = formats[fields[i].getAttribute('data-cite-date')];
+    }
+  }
+
+  function bindCitation(btn, pre) {
+    if (!btn || !pre) return;
+    var label = btn.getAttribute('data-label') || btn.textContent;
+    var copied = btn.getAttribute('data-copied-label') || label;
+    var manual = btn.parentNode.querySelector('.cite-manual');
+    var timer;
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      copyText(pre.textContent, function (ok) {
+        clearTimeout(timer);
+        btn.classList.toggle('is-copied', ok);
+        btn.textContent = ok ? copied : label;
+        if (manual) manual.hidden = ok;
+        if (!ok) {
+          if (manual) {
+            var input = manual.querySelector('textarea');
+            input.value = pre.textContent;
+            input.focus();
+            input.select();
+          } else {
+            window.getSelection().selectAllChildren(pre);
+          }
+          return;
+        }
+        timer = setTimeout(function () { btn.textContent = label; btn.classList.remove('is-copied'); }, 1600);
+      });
+    });
   }
 
   function setupCitations() {
+    setCitationDates();
     var blocks = document.querySelectorAll('.cite-block');
     for (var i = 0; i < blocks.length; i++) {
-      (function (block) {
-        var pre = block.querySelector('.cite-text');
-        var btn = block.querySelector('.cite-copy');
-        if (!pre || !btn) return;
-        var label = btn.getAttribute('data-label') || btn.textContent;
-        var copied = btn.getAttribute('data-copied-label') || label;
-        btn.addEventListener('click', function () {
-          copyText(pre.textContent, function () {
-            btn.textContent = copied;
-            btn.classList.add('is-copied');
-            setTimeout(function () { btn.textContent = label; btn.classList.remove('is-copied'); }, 1600);
-          });
-        });
-      })(blocks[i]);
+      bindCitation(blocks[i].querySelector('.cite-copy'), blocks[i].querySelector('.cite-text'));
     }
+    var shortcut = document.querySelector('[data-cite-target]');
+    if (shortcut) bindCitation(shortcut, document.getElementById(shortcut.getAttribute('data-cite-target')));
   }
 
   var THEME_KEY = 'theme';

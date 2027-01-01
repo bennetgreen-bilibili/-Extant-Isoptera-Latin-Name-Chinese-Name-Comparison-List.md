@@ -68,7 +68,7 @@ window.PHYLO_UI = Object.assign({}, {{ TH | jsonify }}, {
   listBase: '{{ site.base_url }}{{ LANGP }}/list/'
 });
 </script>
-<script src="{{ site.base_url }}/assets/phylogeny.js"></script>
+<script src="{{ site.base_url }}/assets/phylogeny.js?v={{ site.data.build.assets['phylogeny.js'] | default: site.dataset.version }}"></script>
 <script>
 (function () {
   if (!window.Phylo || !window.PHYLOGENY) return;

@@ -9,7 +9,8 @@ const hit = { results: [{ data: () => ({ url: '/old', meta: { title: 'Old' } }) 
 
 function widget(load) {
   const nodes = {};
-  const window = { location: {} };
+  const events = [];
+  const window = { location: {}, goatcounter: { count: e => events.push(e) } };
   let pending;
   function element(id) {
     return nodes[id] ??= {
@@ -22,9 +23,12 @@ function widget(load) {
       }
     };
   }
+  const form = element('form');
+  form.querySelector = () => element('home-input');
   vm.runInNewContext(source, {
     document: {
       currentScript: { getAttribute: key => key === 'data-text-error' ? 'Unavailable' : null },
+      querySelector: key => key === '.home-query' ? form : null,
       getElementById: element, addEventListener() {},
       body: { classList: { remove() {} } }
     },
@@ -35,7 +39,16 @@ function widget(load) {
   });
   const input = element('search-overlay-input');
   return {
+    events,
     results: element('search-overlay-results'),
+    all: element('search-overlay-all'),
+    home(value) {
+      element('home-input').value = value;
+      let prevented = false;
+      form.submit({ preventDefault() { prevented = true; } });
+      assert.ok(prevented);
+      return window.location.href;
+    },
     type(value) { input.value = value; input.input(); },
     async tick() { const callback = pending; pending = null; callback?.(); await flush(); },
     close() { element('search-overlay-close').click(); },
@@ -71,7 +84,17 @@ await active.tick();
 assert.equal(active.enter(true), undefined);
 assert.equal(active.enter(), '/old');
 active.type('new');
-assert.equal(active.enter(), '/search/?q=new');
+assert.equal(active.enter(), '/search/#q=new');
+assert.deepEqual(active.events, []);
+
+const term = '乳白蚁 + a&b/#?';
+const fragment = '/search/#q=' + encodeURIComponent(term);
+assert.equal(active.home(' ' + term + ' '), fragment);
+active.type(term);
+assert.equal(active.all.href, fragment);
+assert.equal(active.enter(), fragment);
+active.type('');
+assert.equal(active.all.href, '/search/');
 
 for (const failure of ['import', 'init']) {
   const urls = [];

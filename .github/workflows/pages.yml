@@ -4,324 +4,233 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+    inputs:
+      full_inputs:
+        description: "完整构建并保留所有共享输入（对照模式，不更新增量缓存）"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "23 3 * * 0"
 
 permissions:
   contents: read
   pages: write
   id-token: write
-  # Needed to dump deployment statuses on failure (explicit permissions default rest to none).
   deployments: read
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
+env:
+  CACHE_NS: pages-v1
+  FULL_INPUTS: ${{ inputs.full_inputs || false }}
+
 jobs:
-  prepare:
+  plan:
     runs-on: ubuntu-latest
     outputs:
-      langs: ${{ steps.langs.outputs.json }}
-      pending_taxa: ${{ steps.langs.outputs.pending_taxa }}
+      base: ${{ steps.scope.outputs.base }}
+      previous: ${{ steps.scope.outputs.previous }}
+      batch: ${{ steps.scope.outputs.batch }}
+      publish: ${{ steps.scope.outputs.publish }}
+      regeneration: ${{ steps.scope.outputs.regeneration }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with:
-          # Per-page dates use commit history. Skip historic blobs such as archived datasets.
+          fetch-depth: 2
+          sparse-checkout: _tools
+          persist-credentials: false
+      - uses: actions/cache/restore@v4
+        if: github.event_name == 'push'
+        continue-on-error: true
+        with:
+          path: _tmp/published.json
+          key: ${{ env.CACHE_NS }}-published-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ${{ env.CACHE_NS }}-published-
+      - id: scope
+        run: python3 _tools/pages_plan.py preflight
+
+  validate:
+    if: github.event_name == 'push'
+    needs: plan
+    permissions:
+      contents: write
+    uses: ./.github/workflows/validate.yml
+    with:
+      regeneration: ${{ needs.plan.outputs.regeneration }}
+
+  prepare:
+    needs: [plan, validate]
+    if: >-
+      !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.publish == 'true' &&
+      (github.event_name != 'push' || (needs.validate.result == 'success' && needs.validate.outputs.validated_sha != ''))
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.inputs.outputs.sha }}
+      langs: ${{ steps.inputs.outputs.langs }}
+      reuse: ${{ steps.inputs.outputs.reuse }}
+      cacheable: ${{ steps.inputs.outputs.cacheable }}
+      index: ${{ steps.inputs.outputs.index }}
+      batch: ${{ needs.plan.outputs.batch }}
+      previous: ${{ needs.plan.outputs.previous }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ needs.validate.outputs.validated_sha || github.sha }}
+          # Per-page dates require full history. Avoid downloading historical blobs.
           fetch-depth: 0
           filter: blob:none
-
-      - name: Setup Python
-        uses: actions/setup-python@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Install preparation dependencies
+        run: pip install python-docx pyyaml pypinyin opencc-python-reimplemented
 
-      - name: Install python-docx and pyyaml
-        run: pip install python-docx pyyaml
-
-      - name: Resolve language slice matrix
-        id: langs
+      - name: Full offline generation for scheduled and manual rebuilds
+        if: github.event_name != 'push'
         run: |
-          echo "json=$(python _tools/langs.py --json)" >> "$GITHUB_OUTPUT"
-          echo "pending_taxa=$(python _tools/langs.py --pending-taxa --json)" >> "$GITHUB_OUTPUT"
-
-      - name: Structural checks before build
-        run: python _tools/check_site.py
-
-      - name: Convert _inbox to posts
-        run: python .github/workflows/convert_inbox.py
-
-      - name: Verify taxonomy data files
-        run: python _tools/extract_taxon_data.py --check
-
-      - name: Build list index pages
-        run: python _tools/build_list_index.py
-
-      # Order: must run before build_species_body and build_dataset.
-      - name: Build taxonomy data and statistics pages
-        run: python _tools/build_taxonomy_data.py --write
-
-      - name: Build genus index for species pages
-        run: python .github/workflows/build_genus_index.py
-
-      - name: Build species page bodies
-        run: python .github/workflows/build_species_body.py --write
-
-      # Order: must run before build_taxonomy_pages (reads _data/photo_taxa.json).
-      - name: Build /photos/ pages for taxa with photos
-        run: python .github/workflows/build_photo_pages.py
-
-      - name: Build family / subfamily / genus hub pages
-        run: python .github/workflows/build_taxonomy_pages.py
-
-      - name: Check three-language pages (zh / en / es)
-        run: python _tools/check_lang_pages.py --ci
-
-      - name: Build sitemap.txt
-        run: python .github/workflows/build_sitemap_txt.py
-
-      - name: Build sitemap-core.xml (taxonomy hubs first)
-        run: |
-          python _tools/sitemap_dates.py --output _tmp/prep/lastmod.json
-          python .github/workflows/build_sitemap_core.py --lastmod-json _tmp/prep/lastmod.json
-
-      - name: Build per-language sitemap shards
-        run: python .github/workflows/build_sitemap_shards.py
-
-      - name: Build name-issues dashboard data
-        run: python .github/workflows/build_name_issues.py --write
-
-      - name: Build changelog data and Atom feed
-        run: python _tools/build_changelog.py --write
-
-      - name: Install search index libraries (pinyin / traditional Chinese)
-        continue-on-error: true
-        run: pip install pypinyin opencc-python-reimplemented
-
-      - name: Build search index (adds pinyin and traditional Chinese fields)
-        run: python .github/workflows/build_search_index.py --write
-
-      - name: Build dataset package (DOI export)
-        run: python .github/workflows/build_dataset.py --write
-
-      - name: Build Spanish distribution names
-        run: python _tools/build_distribution_es.py
-
-      - name: Build structured morphology traits
-        run: python _tools/morphology/build_traits.py --write
-
-      # Order: must run after build_dataset and build_name_issues.
-      - name: Build API v1 JSON
-        run: python _tools/build_api.py --write
-
-      - name: Verify external data caches (offline)
-        run: |
+          bash _tools/regen_all.sh
+          python _tools/check_site.py --ci
+          python _tools/check_liquid.py
           python .github/workflows/build_authority_links.py --check
           python .github/workflows/build_bsf_links.py --check
           python .github/workflows/build_species_photos.py --check
-          python .github/workflows/build_photo_pages.py --check
           python .github/workflows/build_references.py --verify
-          python .github/workflows/build_papers.py --check
-          # Checks GeoJSON vs occurrence_summary + subfamily_maps (keep in _tools/check_geo.py).
-          python _tools/check_geo.py
 
-      - name: Refresh authority links (budgeted, non-blocking)
-        continue-on-error: true
-        run: python .github/workflows/build_authority_links.py --write --refresh --stale-days 30 --budget 120
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v6
-
-      - name: Lint Liquid templates before build
-        run: python _tools/check_liquid.py
-
-      # Order: must run before Jekyll so ?v= fingerprints update.
-      - name: Stamp static asset versions from file content
-        run: python _tools/stamp_assets.py
-
-      - name: Check Darwin Core Archive is current
-        run: python _tools/build_dwca.py --check
-
-      - name: Pack pre-build overlay for matrix runners
-        shell: bash
+      - name: Weekly reproducibility check
+        if: github.event_name == 'schedule'
         run: |
-          mkdir -p _tmp/prep
-          git diff --name-only --diff-filter=D > _tmp/prep/deleted.txt
-          git ls-files -z -m -o --exclude-standard > _tmp/prep/changed.list
-          if [ -s _tmp/prep/changed.list ]; then
-            tar -czf _tmp/prep/overlay.tar.gz --exclude='_tmp/*' --null -T _tmp/prep/changed.list
-          fi
-          rm -f _tmp/prep/changed.list
+          # Compare repeat generation with the first pass, not with the checked-out
+          # revision. Reset only this runner's temporary index by discarding it.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/regen-index"
+          git read-tree HEAD
+          git add -A
+          bash _tools/regen_all.sh
+          git diff --exit-code --stat
+          test -z "$(git ls-files --others --exclude-standard)"
 
-      - name: Upload pre-build overlay
-        uses: actions/upload-artifact@v4
+      - name: Convert inbox posts
+        run: python .github/workflows/convert_inbox.py
+
+      - name: Verify deployment data and archives
+        run: |
+          python .github/workflows/build_photo_pages.py --check
+          python .github/workflows/build_papers.py --check
+          python _tools/check_geo.py
+          python _tools/build_dwca.py --check
+
+      - name: Build dated sitemap
+        run: |
+          python _tools/sitemap_dates.py --output _tmp/prep/lastmod.json
+          python .github/workflows/build_sitemap_core.py --lastmod-json _tmp/prep/lastmod.json
+      - name: Enrich search index with pinyin and traditional Chinese
+        run: python .github/workflows/build_search_index.py --write
+      - uses: actions/configure-pages@v6
+      - name: Plan language renders and collect deployment-only inputs
+        id: inputs
+        env:
+          BASE_SHA: ${{ needs.plan.outputs.base }}
+        run: python _tools/pages_plan.py prepare
+      - uses: actions/upload-artifact@v4
         with:
           name: prep-overlay
           path: _tmp/prep
-          if-no-files-found: ignore
+          if-no-files-found: error
           retention-days: 1
 
-  # Each language builds on its own runner via hardlinked slices (preserves Pages plugins).
   build-lang:
     needs: prepare
+    if: "!cancelled() && needs.prepare.result == 'success'"
     runs-on: ubuntu-latest
     strategy:
       fail-fast: true
       matrix:
         lang: ${{ fromJSON(needs.prepare.outputs.langs) }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v5
-
-      - name: Setup Python
-        uses: actions/setup-python@v6
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ needs.prepare.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-
-      - name: Download pre-build overlay
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           name: prep-overlay
           path: _tmp/prep
-
-      - name: Apply pre-build overlay
-        shell: bash
-        run: |
-          if [ -f _tmp/prep/overlay.tar.gz ]; then
-            tar -xzf _tmp/prep/overlay.tar.gz
-          fi
-          if [ -s _tmp/prep/deleted.txt ]; then
-            while IFS= read -r p; do
-              [ -n "$p" ] && rm -f "$p"
-            done < _tmp/prep/deleted.txt
-          fi
-
-      - name: Install language configuration parser
-        run: pip install pyyaml
-
-      - name: Build localized distribution & taxon pages for ${{ matrix.lang }} (if glossary exists)
-        if: contains(fromJSON(needs.prepare.outputs.pending_taxa), matrix.lang)
-        shell: bash
-        env:
-          LANG_SLICE: ${{ matrix.lang }}
-        run: |
-          if [ -f "_data/place_names_${LANG_SLICE}.yml" ]; then
-            python _tools/build_distribution.py --lang "$LANG_SLICE"
-            python _tools/build_lang_taxon_pages.py --lang "$LANG_SLICE" --workers 4
-          fi
-
-      - name: Prepare Jekyll slice for ${{ matrix.lang }}
-        run: |
-          python _tools/make_lang_sources.py --lang "${{ matrix.lang }}"
-          python _tools/make_lang_sources.py --check --lang "${{ matrix.lang }}"
-
-      - name: Build Jekyll [${{ matrix.lang }}]
+      - run: pip install pyyaml
+      - name: Restore this language from the last successful release
+        if: contains(fromJSON(needs.prepare.outputs.reuse), matrix.lang)
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: _tmp/slice
+          key: ${{ env.CACHE_NS }}-${{ matrix.lang }}-${{ needs.prepare.outputs.previous }}
+      - name: Render and verify ${{ matrix.lang }}
         env:
           PAGES_IMAGE: ghcr.io/actions/jekyll-build-pages:v1.0.13
           INPUT_TOKEN: ${{ github.token }}
-          INPUT_BUILD_REVISION: ${{ github.sha }}
-          LANG_SLICE: ${{ matrix.lang }}
-        run: |
-          set -u
-          docker pull "$PAGES_IMAGE" || { echo "::error::拉取 $PAGES_IMAGE 失败（网络或 ghcr 限流？）"; exit 1; }
-          mkdir -p _tmp/jekyll-logs
-          set +e
-          docker run --rm --name "pages-jekyll-$LANG_SLICE" \
-            -e GITHUB_WORKSPACE=/src \
-            -e INPUT_SOURCE="_langsrc/$LANG_SLICE" \
-            -e INPUT_DESTINATION="_site-$LANG_SLICE" \
-            -e INPUT_TOKEN="$INPUT_TOKEN" \
-            -e INPUT_BUILD_REVISION="$INPUT_BUILD_REVISION" \
-            -e INPUT_VERBOSE=true \
-            -e INPUT_FUTURE=false \
-            -e GITHUB_REPOSITORY \
-            -e GITHUB_API_URL \
-            -v "$PWD:/src" \
-            "$PAGES_IMAGE" > "_tmp/jekyll-logs/$LANG_SLICE.log" 2>&1
-          rc=$?
-          set -e
-          echo "===== Jekyll [$LANG_SLICE]（末 40 行）====="
-          tail -n 40 "_tmp/jekyll-logs/$LANG_SLICE.log" || true
-          if [ "$rc" -ne 0 ]; then
-            echo "::error::Jekyll [$LANG_SLICE] 构建失败，完整日志见 _tmp/jekyll-logs/$LANG_SLICE.log"
-          fi
-          exit "$rc"
-
-      # Docker outputs are owned by root; chown before artifact upload.
-      - name: Fix build ownership [${{ matrix.lang }}]
-        run: sudo chown -R "$(id -u):$(id -g)" "_site-${{ matrix.lang }}"
-
-      - name: Upload built slice [${{ matrix.lang }}]
-        uses: actions/upload-artifact@v4
+          INPUT_BUILD_REVISION: ${{ needs.prepare.outputs.sha }}
+          LANGUAGE: ${{ matrix.lang }}
+        run: python _tools/pages_slice.py "$LANGUAGE"
+      - uses: actions/upload-artifact@v4
         with:
           name: site-${{ matrix.lang }}
-          path: _site-${{ matrix.lang }}
+          path: _tmp/slice
+          compression-level: 1
+          if-no-files-found: error
           retention-days: 1
+      - uses: actions/cache/save@v4
+        if: needs.prepare.outputs.cacheable == 'true'
+        continue-on-error: true
+        with:
+          path: _tmp/slice
+          key: ${{ env.CACHE_NS }}-${{ matrix.lang }}-${{ needs.prepare.outputs.batch }}
 
   merge-and-upload:
     needs: [prepare, build-lang]
+    if: "!cancelled() && needs.prepare.result == 'success' && needs.build-lang.result == 'success'"
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v5
-
-      - name: Setup Python
-        uses: actions/setup-python@v6
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ needs.prepare.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-
-      - name: Download pre-build overlay
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           name: prep-overlay
           path: _tmp/prep
-
-      - name: Apply pre-build overlay
-        shell: bash
-        run: |
-          if [ -f _tmp/prep/overlay.tar.gz ]; then
-            tar -xzf _tmp/prep/overlay.tar.gz
-          fi
-          if [ -s _tmp/prep/deleted.txt ]; then
-            while IFS= read -r p; do
-              [ -n "$p" ] && rm -f "$p"
-            done < _tmp/prep/deleted.txt
-          fi
-
-      - name: Download built language slices
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           pattern: site-*
-          path: .
-
-      - name: Merge per-language builds into _site
-        shell: bash
+          path: _tmp/artifacts
+      - name: Verify and merge all language slices
         run: |
           pip install pyyaml
-          sites=$(python _tools/langs.py --sites | sed 's/_site-/site-/g')
-          python _tools/merge_lang_sites.py --sites $sites --dest _site --lastmod-json _tmp/prep/lastmod.json
-
-      - name: Guard published surface (no draft/manuscript/log files)
+          python _tools/pages_slice.py merge
+      - uses: actions/cache/restore@v4
+        if: needs.prepare.outputs.index == 'true'
+        continue-on-error: true
+        with:
+          path: _tmp/index
+          key: ${{ env.CACHE_NS }}-index-${{ needs.prepare.outputs.previous }}
+      - name: Build or verify Pagefind
+        env:
+          REUSE_INDEX: ${{ needs.prepare.outputs.index }}
+        run: python _tools/pages_slice.py index
+      - name: Guard published surface
         run: python _tools/check_publish_surface.py _site
-
-      # [extended] is required for CJK tokenization.
-      - name: "Install Pagefind (extended: Chinese tokenizer)"
+      - uses: actions/cache/save@v4
+        if: needs.prepare.outputs.cacheable == 'true'
         continue-on-error: true
-        run: pip install "pagefind[extended]==1.5.2"
-
-      - name: Index site with Pagefind
-        continue-on-error: true
-        run: python -m pagefind --site _site
-
-      - name: Verify Pagefind bundle
-        run: |
-          if test -f _site/pagefind/pagefind.js && test -f _site/pagefind/pagefind-ui.js; then
-            echo "Pagefind bundle OK: $(du -sh _site/pagefind | cut -f1)"
-          else
-            echo "::warning::Pagefind bundle missing — full-text search page will show its fallback"
-          fi
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _tmp/index
+          key: ${{ env.CACHE_NS }}-index-${{ needs.prepare.outputs.batch }}
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ./_site
 
@@ -330,14 +239,30 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    needs: merge-and-upload
-    # 30m window to avoid premature abort when Pages backend stalls in updating_pages.
+    needs: [prepare, merge-and-upload]
+    if: "!cancelled() && needs.merge-and-upload.result == 'success'"
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
         with:
           timeout: 1800000
+
+      # Only a successfully deployed, reproducible tree can become the baseline.
+      - name: Record published revision
+        if: needs.prepare.outputs.cacheable == 'true'
+        env:
+          SHA: ${{ needs.prepare.outputs.sha }}
+          BATCH: ${{ needs.prepare.outputs.batch }}
+        run: |
+          mkdir -p _tmp
+          printf '{"sha":"%s","batch":"%s"}\n' "$SHA" "$BATCH" > _tmp/published.json
+      - uses: actions/cache/save@v4
+        if: needs.prepare.outputs.cacheable == 'true'
+        continue-on-error: true
+        with:
+          path: _tmp/published.json
+          key: ${{ env.CACHE_NS }}-published-${{ needs.prepare.outputs.batch }}
 
       - name: Dump Pages deployment statuses (diagnostics)
         if: failure()
@@ -355,8 +280,8 @@ jobs:
           done
 
   verify:
-    needs: deploy
-    if: needs.deploy.result == 'success'
+    needs: [prepare, deploy]
+    if: "!cancelled() && needs.deploy.result == 'success'"
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -364,6 +289,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
         with:
+          ref: ${{ needs.prepare.outputs.sha }}
           fetch-depth: 1
 
       - name: Setup Python
@@ -376,7 +302,7 @@ jobs:
 
   indexnow:
     needs: deploy
-    if: needs.deploy.result == 'success'
+    if: "!cancelled() && needs.deploy.result == 'success'"
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

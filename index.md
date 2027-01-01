@@ -231,7 +231,7 @@ permalink: /
  "publisher": { "@type": "Person", "name": "班奈特格林" },
  "potentialAction": {
   "@type": "SearchAction",
-  "target": { "@type": "EntryPoint", "urlTemplate": "{{ site.base_url }}/search/?q={search_term_string}" },
+  "target": { "@type": "EntryPoint", "urlTemplate": "{{ site.base_url }}/search/#q={search_term_string}" },
   "query-input": "required name=search_term_string"
  }
 }

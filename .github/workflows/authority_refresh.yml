@@ -1,0 +1,63 @@
+name: Refresh authority links
+
+on:
+  schedule:
+    - cron: "37 1 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: authority-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Refresh the committed cache outside the deployment path
+        id: refresh
+        run: |
+          pip install pyyaml
+          python .github/workflows/build_authority_links.py --write --refresh --preserve-cache --stale-days 30 --budget 600
+          python .github/workflows/build_authority_links.py --check
+          if [ -n "$(git status --porcelain -- _data/authority_links downloads/isoptera-authority-crossref.csv)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild and check dependent outputs
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          python .github/workflows/build_name_issues.py --write
+          python _tools/build_api.py --write
+          python _tools/sync_termite_names_pkg.py
+          python .github/workflows/build_name_issues.py --check
+          python _tools/build_api.py --check
+          python _tools/sync_termite_names_pkg.py --check
+          python _tools/check_site.py --ci
+          python _tools/build_ai_index.py --check
+
+      - name: Save one consistent revision and request a Pages build
+        if: steps.refresh.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- _data/authority_links downloads/isoptera-authority-crossref.csv \
+            _data/name_issues.json data/name-issues.json downloads/isoptera-name-issues.csv \
+            downloads/isoptera-synonym-pairs.csv api/v1 packages/termite-names/src/termite_names/data
+          git commit -m "data: 刷新权威库缓存及其关联产物"
+          # Fail on a concurrent main change, never rebase stale generated data.
+          git push origin HEAD:refs/heads/main
+          # Commits made with GITHUB_TOKEN don't start a push workflow.
+          gh workflow run pages.yml --ref main

@@ -61,13 +61,13 @@
 
   function syncUrl(q) {
     if (!window.history || !window.history.replaceState) return;
-    var params = null;
-    try { params = new URLSearchParams(window.location.search); } catch (e) { params = null; }
-    if (!params) return;
-    if (q) params.set('q', q); else params.delete('q');
-    var query = params.toString();
-    window.history.replaceState(null, '',
-      window.location.pathname + (query ? '?' + query : '') + window.location.hash);
+    try {
+      var url = new URL(window.location.href);
+      url.searchParams.delete('q');
+      if (q) url.hash = 'q=' + encodeURIComponent(q);
+      else if (url.hash.indexOf('#q=') === 0) url.hash = '';
+      window.history.replaceState(window.history.state, '', url.href);
+    } catch (e) {}
   }
 
   function apply(raw) {
@@ -111,7 +111,7 @@
     if (empty) {
       empty.hidden = !(active && shown === 0);
       var link = empty.querySelector('a');
-      if (link) link.href = searchPage + (q ? '?q=' + encodeURIComponent(q) : '');
+      if (link) link.href = searchPage + (q ? '#q=' + encodeURIComponent(q) : '');
     }
     if (clearBtn) clearBtn.hidden = !active;
     box.classList.toggle('is-filtering', active);
@@ -121,8 +121,7 @@
   var timer = null;
   function schedule() {
     clearTimeout(timer);
-    var value = input.value;
-    timer = setTimeout(function () { apply(value); }, 140);
+    timer = setTimeout(function () { apply(input.value); }, 140);
   }
 
   input.addEventListener('input', schedule);
@@ -144,7 +143,10 @@
   }
 
   var initial = '';
-  try { initial = new URLSearchParams(window.location.search).get('q') || ''; } catch (e) { initial = ''; }
+  try {
+    initial = new URLSearchParams(window.location.hash.slice(1)).get('q') ||
+      new URLSearchParams(window.location.search).get('q') || '';
+  } catch (e) {}
   if (initial) {
     input.value = initial;
     apply(initial);

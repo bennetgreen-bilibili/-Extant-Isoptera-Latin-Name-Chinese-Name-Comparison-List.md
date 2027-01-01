@@ -204,8 +204,10 @@ def gbif_lookup(name: str) -> dict:
              "rank": None, "name": None, "accepted": None,
              "accepted_key": None, "higherrank": False}
     match = fetch_json(GBIF_MATCH, {"name": name, "kingdom": "Animalia"})
-    if not isinstance(match, dict) or not match.get("usageKey"):
-        return empty
+    if not isinstance(match, dict):
+        return {**empty, "_unavailable": True}
+    if not match.get("usageKey"):
+        return empty if match.get("matchType") == "NONE" else {**empty, "_unavailable": True}
     match_type = match.get("matchType") or "NONE"
     status = match.get("status")
     rank = match.get("rank")
@@ -229,6 +231,8 @@ def gbif_lookup(name: str) -> dict:
         "higherrank": match_type == "HIGHERRANK",
         "raw_key": int(key),
     }
+    if not match.get("matchType") or not rank:
+        item["_unavailable"] = True
     return item
 
 
@@ -250,11 +254,12 @@ def col_lookup(name: str, dataset: str) -> dict:
     empty = {"id": None, "status": None, "label": None, "name": None, "type": "none", "accepted": None}
     data = fetch_json(COL_MATCH.format(ds=dataset), {"q": name})
     if not isinstance(data, dict):
-        return empty
+        return {**empty, "_unavailable": True}
     usage = data.get("usage")
     if not isinstance(usage, dict) or not usage.get("id"):
         return {"id": None, "status": None, "label": None, "name": None,
-                "type": data.get("type") or "none", "accepted": None}
+                "type": data.get("type") or "none", "accepted": None,
+                "_unavailable": (data.get("type") or "").lower() != "none"}
     status = usage.get("status")
     accepted = None
     classification = usage.get("classification") or []
@@ -425,12 +430,16 @@ def consistency_zh(flags: list[str]) -> str:
 
 # ------------------------------------------------------------------ 主流程
 
-def load_existing() -> dict:
+def load_existing(*, strict: bool = False) -> dict:
     if not shard_io.exists(DATA_NAME):
+        if strict:
+            raise FileNotFoundError(f"_data/{DATA_NAME}/")
         return {}
     try:
         data = shard_io.load(DATA_NAME)
     except (json.JSONDecodeError, OSError) as exc:
+        if strict:
+            raise
         print(f"warn: _data/{DATA_NAME}/ 无法解析，按空缓存处理：{exc}", file=sys.stderr)
         return {}
     return data.get("taxa") or {}
@@ -468,20 +477,27 @@ def build_entries(taxa: list[dict], existing: dict, args: argparse.Namespace) ->
     started = time.monotonic()
     stopped = False
 
-    def work(taxon: dict) -> tuple[str, dict]:
+    def work(taxon: dict) -> tuple[str, dict | None]:
         if args.budget and time.monotonic() - started > args.budget:
             return taxon["latin"], {}
         gbif = gbif_lookup(taxon["latin"])
         col = col_lookup(taxon["latin"], args.col_dataset)
+        if args.preserve_cache and (gbif.get("_unavailable") or col.get("_unavailable")):
+            # A failed request must not become a negative match with today's date.
+            return taxon["latin"], None
         return taxon["latin"], {"gbif": gbif, "col": col, "_d": today}
 
     done = 0
+    unavailable = 0
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(work, t): t for t in todo}
         for future in as_completed(futures):
             if future.cancelled():
                 continue
             name, entry = future.result()
+            if entry is None:
+                unavailable += 1
+                continue
             if not entry:
                 stopped = True
                 continue
@@ -515,8 +531,22 @@ def build_entries(taxa: list[dict], existing: dict, args: argparse.Namespace) ->
                 futures = {pool.submit(accepted_work, p): p for p in pending}
                 for future in as_completed(futures):
                     name, detail = future.result()
-                    if detail and name in new_entries:
+                    if detail and name in new_entries and (not args.preserve_cache or detail.get("name")):
                         new_entries[name]["gbif"]["accepted"] = detail
+                    elif args.preserve_cache:
+                        new_entries.pop(name, None)
+                        unavailable += 1
+
+    if args.preserve_cache:
+        for name, entry in list(new_entries.items()):
+            gbif = entry["gbif"]
+            if (gbif.get("status") or "").upper() == "SYNONYM" and not gbif.get("accepted"):
+                del new_entries[name]
+                unavailable += 1
+            elif existing.get(name, {}).get("wd"):
+                entry["wd"] = existing[name]["wd"]
+        if unavailable:
+            print(f"warn: {unavailable} 条数据不完整，保留原缓存和上次成功日期", file=sys.stderr)
 
     merged = dict(existing)
     merged.update(new_entries)
@@ -532,7 +562,7 @@ def build_entries(taxa: list[dict], existing: dict, args: argparse.Namespace) ->
             found = wikidata_lookup(need_wd)
             for name, qid in found.items():
                 if name in merged:
-                    merged[name]["wd"] = qid
+                    merged[name] = {**merged[name], "wd": qid}
             print(f"  Wikidata 命中 {len(found)} / {len(need_wd)}", file=sys.stderr)
 
     # 整理字段与标记
@@ -541,6 +571,9 @@ def build_entries(taxa: list[dict], existing: dict, args: argparse.Namespace) ->
     for name, entry in merged.items():
         taxon = by_name.get(name)
         if not taxon:
+            continue
+        if args.preserve_cache and name not in new_entries:
+            cleaned[name] = entry
             continue
         want_rank = "SUBSPECIES" if taxon["rank"] == "subspecies" else "SPECIES"
         gbif = dict(entry.get("gbif") or {})
@@ -671,6 +704,8 @@ def build_meta(taxa: list[dict], entries: dict, args: argparse.Namespace) -> dic
 
 def write_outputs(taxa: list[dict], entries: dict, args: argparse.Namespace) -> None:
     payload = {"meta": build_meta(taxa, entries, args), "taxa": dict(sorted(entries.items()))}
+    if args.preserve_cache and not payload["meta"]["sources"]["col"].get("key"):
+        raise RuntimeError("Catalogue of Life 元数据不完整，保留原缓存")
     written, removed = shard_io.save(DATA_NAME, payload)
     print(f"写入 _data/{DATA_NAME}/  ({written} 个分片文件, {removed} 个删除, {len(entries)} 条)",
           file=sys.stderr)
@@ -775,6 +810,8 @@ def main() -> int:
     parser.add_argument("--budget", type=float, default=0, help="本次抓取时间上限（秒）")
     parser.add_argument("--workers", type=int, default=WORKERS)
     parser.add_argument("--refresh", action="store_true", help="重抓过期条目（--stale-days）")
+    parser.add_argument("--preserve-cache", action="store_true",
+                        help="定时刷新时保留获取失败的记录和已有 Wikidata 标识，内容未变时跳过写入")
     parser.add_argument("--refresh-all", action="store_true", help="全部重抓")
     parser.add_argument("--stale-days", type=int, default=180, help="--refresh 的过期天数")
     parser.add_argument("--col-dataset", default=COL_DATASET, help="ChecklistBank 数据集别名")
@@ -788,9 +825,12 @@ def main() -> int:
         return run_check(taxa)
     if args.report:
         return run_report(taxa)
-    existing = load_existing()
+    existing = load_existing(strict=args.preserve_cache)
     entries = build_entries(taxa, existing, args)
     if args.write:
+        if args.preserve_cache and entries == existing:
+            print("缓存无变化")
+            return 0
         write_outputs(taxa, entries, args)
     else:
         missing = [t["latin"] for t in taxa if t["latin"] not in entries]

@@ -2,51 +2,27 @@
   var target = document.getElementById('pagefind-search');
   if (!target) return;
 
-  var lang = target.getAttribute('data-lang') || 'zh-CN';
+  var labels = document.currentScript.dataset;
   var base = (target.getAttribute('data-base') || '').replace(/\/$/, '');
   var bundle = base + '/pagefind/';
-
-  var TEXT = {
-    'zh-CN': {
-      placeholder: '搜索全站：名录、物种页、统计…',
-      zero_results: '未找到「[SEARCH_TERM]」相关结果',
-      load_more: '加载更多结果',
-      clear_search: '清空',
-      search_label: '搜索本站',
-      fallback: '全文索引尚未生成（本地预览时属正常——GitHub Pages 构建时会自动生成）。请改用',
-      fallback_link: '名录检索',
-      fallback_end: '。',
-      fallback_url: base + '/list/'
-    },
-    en: {
-      placeholder: 'Search the whole site: checklist, species pages…',
-      zero_results: 'No results for “[SEARCH_TERM]”',
-      load_more: 'Load more results',
-      clear_search: 'Clear',
-      search_label: 'Search this site',
-      fallback: 'The full-text index has not been generated yet (expected in local preview — it is built automatically on GitHub Pages). Meanwhile use the',
-      fallback_link: 'checklist search',
-      fallback_end: '.',
-      fallback_url: base + '/en/list/'
-    },
-    es: {
-      placeholder: 'Buscar en todo el sitio: listado, especies…',
-      zero_results: 'Sin resultados para «[SEARCH_TERM]»',
-      load_more: 'Cargar más resultados',
-      clear_search: 'Limpiar',
-      search_label: 'Buscar en este sitio',
-      fallback: 'El índice de texto completo aún no se ha generado (es normal en la vista local: se genera automáticamente en GitHub Pages). Mientras tanto, use el',
-      fallback_link: 'buscador del listado',
-      fallback_end: '.',
-      fallback_url: base + '/es/list/'
-    }
-  };
-
-  var i18n = TEXT[lang] || TEXT['zh-CN'];
+  var fallback;
 
   function showFallback() {
-    target.innerHTML = '<p class="search-fallback">' + i18n.fallback +
-      ' <a href="' + i18n.fallback_url + '">' + i18n.fallback_link + '</a>' + (i18n.fallback_end || '.') + '</p>';
+    if (fallback) return;
+    fallback = document.createElement('p');
+    fallback.className = 'search-fallback';
+    fallback.setAttribute('role', 'status');
+    fallback.textContent = labels.error + ' ';
+    var link = document.createElement('a');
+    link.href = labels.listUrl;
+    link.textContent = labels.listLabel;
+    fallback.appendChild(link);
+    target.insertAdjacentElement('afterend', fallback);
+  }
+
+  function clearFallback() {
+    if (fallback) fallback.remove();
+    fallback = null;
   }
 
   var relBase = base ? base.replace(/^https?:\/\/[^/]+/, '') : '';
@@ -69,32 +45,22 @@
     return result;
   }
 
-  var loggedTerms = {};
-  function trackTerm(raw) {
-    var q = String(raw || '').trim();
-    if (q.length < 2 || loggedTerms[q]) return;
-    loggedTerms[q] = 1;
-    try {
-      if (window.goatcounter && window.goatcounter.count) {
-        window.goatcounter.count({ path: '/search?q=' + encodeURIComponent(q), title: 'search', event: true });
-      }
-    } catch (err) {  }
-  }
-  function setupTracking(initial) {
-    var box = document.getElementById('pagefind-search');
-    if (!box) return;
-    var timer = null;
-    box.addEventListener('input', function (ev) {
-      var target = ev.target;
-      if (!target || !target.value) return;
-      var value = target.value;
-      clearTimeout(timer);
-      timer = setTimeout(function () { trackTerm(value); }, 1500);
-    });
-    if (initial) trackTerm(initial);
+  function readQuery() {
+    var url = new URL(window.location.href);
+    var q = new URLSearchParams(url.hash.slice(1)).get('q');
+    // Old bookmarks may already have sent ?q= to the host. Strip it from
+    // subsequent navigations without losing unrelated parameters.
+    if (url.searchParams.has('q')) {
+      if (q === null) q = url.searchParams.get('q');
+      url.searchParams.delete('q');
+      url.hash = q ? 'q=' + encodeURIComponent(q) : '';
+      try { window.history.replaceState(window.history.state, '', url.href); } catch (e) {}
+    }
+    return q;
   }
 
   function init() {
+    var query = readQuery();
     if (typeof PagefindUI === 'undefined') { showFallback(); return; }
     var ui;
     try {
@@ -108,35 +74,56 @@
         autofocus: true,
         processResult: processResult,
         translations: {
-          placeholder: i18n.placeholder,
-          zero_results: i18n.zero_results,
-          load_more: i18n.load_more,
-          clear_search: i18n.clear_search,
-          search_label: i18n.search_label
+          placeholder: labels.placeholder,
+          zero_results: labels.empty,
+          load_more: labels.more,
+          clear_search: labels.clear,
+          search_label: labels.label
         }
       });
     } catch (err) {
       showFallback();
       return;
     }
-    var q = '';
-    try { q = new URLSearchParams(window.location.search).get('q') || ''; } catch (err) { q = ''; }
-    if (q && typeof ui.triggerSearch === 'function') {
+
+    var timer;
+    function run(q) {
+      clearTimeout(timer);
+      clearFallback();
       try {
         ui.triggerSearch(q);
       } catch (err) {
         showFallback();
         return;
       }
-      setTimeout(function () {
-        if (document.querySelector('.search-fallback')) return;
-        if (document.querySelectorAll('.pagefind-ui__result').length) return;
-        var note = document.querySelector('.pagefind-ui__message');
-        if (note && note.textContent.indexOf(q) < 0) return;
-        showFallback();
+      if (!q) return;
+      timer = setTimeout(function () {
+        // Zero results is a valid response. Keep the input usable even if
+        // the index is taking unusually long to load.
+        if (target.querySelector('.pagefind-ui__result')) return;
+        var note = target.querySelector('.pagefind-ui__message');
+        if (!note || !note.textContent.trim()) showFallback();
       }, 8000);
     }
-    setupTracking(q);
+
+    target.addEventListener('input', function (ev) {
+      clearTimeout(timer);
+      clearFallback();
+      if (query !== null && ev.target.value !== query) {
+        // An edited or cleared search must not keep sharing the old term.
+        query = null;
+        try {
+          window.history.replaceState(window.history.state, '', window.location.href.split('#')[0]);
+        } catch (e) {}
+      }
+    });
+    window.addEventListener('hashchange', function () {
+      var next = readQuery();
+      if (next === null && query === null) return;
+      query = next;
+      run(query || '');
+    });
+    if (query) run(query);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

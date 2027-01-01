@@ -1,50 +1,15 @@
 #!/usr/bin/env python3
-"""把仓库切成三份「语言切片」（`_langsrc/zh`、`_langsrc/en`、`_langsrc/es`）。
+"""按 _config.yml 语言矩阵为 Jekyll 准备独立的硬链接切片。
 
-## 为什么要有这一步
+根切片负责静态资源、_species 和各语言目录之外的公共页面，合并后所有语言共享。
+每份切片保留原始资料和本语言的翻译，硬链接无法使用时退回普通复制。各容器内的
+文件都是普通文件，不依赖 Jekyll 安全模式禁止的符号链接。
 
-Jekyll 是单线程渲染，本站一次要出 **11,301 页**（3,089 物种 × 中/英/西三语），
-CI 里 `Build with Jekyll` 一步实测 1165s（19.4 分钟），占整个部署时长的 90%+。
-页数就是乘数，靠改模板只能省几个百分点，真正有效的是把三语摊到三个进程上并行。
+    python _tools/make_lang_sources.py --lang en          # 省略 --lang 生成所有切片
+    python _tools/make_lang_sources.py --lang en --check  # 检查切片
+    python _tools/make_lang_sources.py --full-inputs      # 对照模式，保留所有翻译和静态资源
 
-## 为什么是镜像（硬链接）而不是复制三份真文件
-
-切片里**只放硬链接**：页面、`_layouts`、`_includes`、`_data` 仍然只有仓库里那一份真文件，
-三份切片指向同一份数据（改一处即三处生效，不会出现会各自漂移的副本）。硬链接在同一文件系统内
-只是目录项，不占额外空间，13,000 个链接在 CI 上不到一秒。
-
-不用符号链接是因为这站点是在 **Docker 容器**里构建的：容器只挂载仓库根目录到 `/src`，
-切片里的绝对链接会指到容器里的不存在路径；相对链接又取决于 Jekyll 是否愿意穿过链接目录
-（`safe` 模式下不穿）。硬链接在容器内外都是普通文件，行为与真文件完全一致。
-
-局部裁剪过的样站（只有几百页）同样跑得动，`--check` 的下限可用 `--min-zh/--min-lang` 调低。
-
-## 切片内容
-
-* `zh`：`_config.yml`、共享模板/数据目录、`_posts`、`_species` 与根目录下所有
-  非 `_`/`.` 开头的条目（`photos/`、`genus/`、`family/`、`subfamily/`、
-  `basics/`、`data/`、`dataset/`、根页面与根静态文件）——即**除 `en/`、`es/` 之外的一切**。
-* `en`：`_config.yml`、共享模板/数据目录、`en/`。
-* `es`：`_config.yml`、共享模板/数据目录、`es/`。
-
-`en`/`es` 切片刻意不带 `dataset/` 与根页面：那些是 zh 切片出的，合并时由
-`_tools/merge_lang_sites.py` 统一并进去，三份输出因此**基本互不重叠**；
-重叠的部分都来自共享条目，合并脚本按「共享产物」处理：
-
-1. 各自生成的 `sitemap.xml`（取并集）；
-2. `_posts` 的渲染结果（`blog.md` 用 `site.posts` 列文章，三份切片都要有 `_posts` 才能列出文章）；
-3. `downloads/` 的静态复制（`download.md` 用 `site.static_files` 列下载文件，同理）；
-4. `assets/` 的静态复制与 `robots.txt`（三份都带，保证三份产物形状一致）。
-
-同路径内容一致就只留一份；内容不一致说明切片泄漏，合并直接判失败。
-
-`_config.yml` 的 `exclude` 列表对切片同样生效（`未发布内容/`、`nul` 等仍被挡掉），
-所以这里不需要重复一份排除表 —— 切片靠「不在切片里」来排除，不靠改配置。
-
-## 用法
-
-    python _tools/make_lang_sources.py            # 生成/刷新 _langsrc/
-    python _tools/make_lang_sources.py --check    # 只体检：切片存在、互不重叠、覆盖完整
+--min-zh/--min-lang 可调低样站的页面数下限。
 """
 
 from __future__ import annotations
@@ -53,7 +18,7 @@ import argparse
 import os
 import shutil
 import sys
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "_langsrc"
@@ -62,36 +27,23 @@ if str(Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 from langs import MIN_SOURCE_PAGES, NON_ROOT_LANGS, ROOT_LANG, SLICES  # noqa: E402
 
-# 三种语言切片共用：站点配置 + 模板/数据/样式/插件目录 + 两处「页面会全站枚举」的东西。
-# `_posts` 与 `downloads/` 必须三份都带：`blog.md`/`en/blog.md`/`es/blog.md` 用 `site.posts`、
-# `download.md`/`en/download.md`/`es/download.md` 用 `site.static_files | where contains '/downloads/'`，
-# 少了哪一份，这几页就会在本语言的切片里被渲染成空列表。三份各渲染一遍的结果相同，
-# 合并阶段按字节比对后只留一份（`_posts` 只有两篇、`downloads/` 约 2MB，代价可以忽略）。
+# 下载页用 site.static_files 枚举 downloads，博客使用 site.posts。
+# 缺 robots.txt 会触发 jekyll-sitemap 自动生成另一份内容不同的文件。
 SHARED = (
     "_config.yml", "_layouts", "_includes", "_data", "_sass", "_plugins",
-    "_posts", "downloads",
-    # `assets/` 是纯静态资源（没有 front matter，不会被渲染）：三份切片都带，
-    # 各容器各自原样复制一遍，合并时按字节去重。看起来多复制了两次 15MB，
-    # 但换来「三份产物形状一致」——某份切片缺了它，发布面上就会少掉样式/图标/geo 数据，
-    # 而且 Pages 镜像里的 github-pages 工具链有时会自己补一个 assets/css/style.css，
-    # 补齐后三份内容一致，合并脚本不必为这种差异开特例。
-    "assets",
-    # `robots.txt` 仓库里有一份真文件；只给 zh 的话，en/es 切片会被 jekyll-sitemap
-    # 自动生成一份内容不同的 robots.txt（追加了 Sitemap 行），合并时就撞「重复渲染」。
-    "robots.txt",
+    "_posts", "downloads", "robots.txt",
 )
+# assets 由根切片发布。其他切片的主题仍可生成 assets/css/style.css，
+# merge_lang_sites.py 会检查同路径的文件内容是否完全一致。
+_SHARED_TOP = {*SHARED, "assets"}
 
-# 每种语言切片额外挂的目录（根语言另外还要挂根目录下所有非 _/. 开头的条目，见 main()）
-LANG_DIRS: dict[str, tuple[str, ...]] = {
-    ROOT_LANG: (),
-    **{lang: (lang,) for lang in NON_ROOT_LANGS},
+# 只筛选已知的本地化数据。原始中文分片、术语表、共用图文与未知数据一律保留。
+# 物种页分布回退到 page.distribution_en，形态和动物志模板还会引用共用的中文数据。
+_LOCALIZED_DATA = {
+    name: lang
+    for lang in NON_ROOT_LANGS
+    for name in (f"translations_{lang}", f"distribution_{lang}.json", f"place_names_{lang}.yml")
 }
-
-# 只有中文切片需要的集合/根目录（en/es 页面不引用它们：模板里 site.species 出现 0 次）
-ZH_ONLY = ("_species",)
-
-# 三份切片共用的顶层条目：比对「有没有互相重叠」时要跳过它们（共用不等于重叠）
-_SHARED_TOP = set(SHARED)
 
 
 def _hardlink_or_copy(src: str, dst: str) -> str:
@@ -103,18 +55,32 @@ def _hardlink_or_copy(src: str, dst: str) -> str:
         return shutil.copy2(src, dst)
 
 
-def _mirror(src: Path, dst: Path) -> str:
-    """把 src 镜像到 dst：目录建真目录，文件用硬链接（失败则复制）。"""
+def _mirror(src: Path, dst: Path) -> None:
+    """切片必须是新建的，避免覆盖硬链接或跟随旧的符号链接。"""
     if dst.is_symlink() or dst.exists():
-        if dst.is_dir():
-            shutil.rmtree(dst)
-        else:
-            dst.unlink()
+        raise FileExistsError(dst)
     if src.is_dir():
         shutil.copytree(src, dst, copy_function=_hardlink_or_copy)
-        return "dir"
-    _hardlink_or_copy(str(src), str(dst))
-    return "file"
+    else:
+        _hardlink_or_copy(str(src), str(dst))
+
+
+def _shared_inputs(lang: str, full_inputs: bool) -> list[str]:
+    names = list(SHARED)
+    if lang == ROOT_LANG or full_inputs:
+        names.append("assets")
+    return names
+
+
+def _copy_input(name: str, lang: str, full_inputs: bool) -> None:
+    src, dst = REPO / name, OUT / lang / name
+    if name == "_data" and not full_inputs:
+        dst.mkdir()
+        for entry in src.iterdir():
+            if _LOCALIZED_DATA.get(entry.name, lang) == lang:
+                _mirror(entry, dst / entry.name)
+    else:
+        _mirror(src, dst)
 
 
 def _config_excludes() -> set[str]:
@@ -151,13 +117,52 @@ def _root_entries_for_zh() -> list[str]:
             continue
         if entry in excluded:  # _config.yml 已排除的发布面卫生条目，无需链入
             continue
-        if entry in SHARED:  # 共用条目已经单独链过，不要重复
+        if entry in _SHARED_TOP:
             continue
         names.append(entry)
     return names
 
 
-def build(target_lang: str = "all") -> int:
+def build_selected(lang: str, paths: list[str]) -> None:
+    """在空切片内只准备选中的页面和构建依赖，供增量渲染使用。"""
+    if lang not in SLICES or not paths:
+        raise ValueError("增量构建必须指定有效语言和非空页面列表")
+    dest = OUT / lang
+    if OUT.is_symlink() or dest.is_symlink() or dest.resolve() != OUT.resolve() / lang:
+        raise ValueError(f"切片目录不可为链接：{dest}")
+    if dest.exists() and (not dest.is_dir() or any(dest.iterdir())):
+        raise FileExistsError(f"拒绝覆盖已有切片：{dest}")
+
+    allowed = {"_species", *_root_entries_for_zh()} if lang == ROOT_LANG else {lang}
+    root = REPO.resolve()
+    sources: set[Path] = set()
+    for raw in paths:
+        if not isinstance(raw, str):
+            raise ValueError(f"无效的增量路径：{raw!r}")
+        rel = PurePosixPath(raw)
+        if (rel.as_posix() != raw or rel.suffix != ".md" or rel.is_absolute()
+                or "\\" in raw or ":" in raw or "\x00" in raw or rel.parts[0] not in allowed
+                or any(part.startswith("_") for part in rel.parts[1:])
+                or any(part.startswith(".") or part.endswith((" ", ".")) for part in rel.parts)):
+            raise ValueError(f"{lang} 切片不允许页面 {raw!r}")
+        src = REPO / rel
+        if src in sources or src.resolve() != root / rel:
+            raise ValueError(f"重复或间接路径：{raw!r}")
+        if not src.is_file():
+            raise FileNotFoundError(src)
+        sources.add(src)
+
+    dest.mkdir(parents=True, exist_ok=True)
+    for name in _shared_inputs(lang, False):
+        if (REPO / name).exists():
+            _copy_input(name, lang, False)
+    for src in sorted(sources):
+        target = dest / src.relative_to(REPO)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        _mirror(src, target)
+
+
+def build(target_lang: str = "all", *, full_inputs: bool = False) -> int:
     langs = SLICES if target_lang == "all" else (target_lang,)
     if target_lang == "all":
         if OUT.exists():
@@ -173,16 +178,18 @@ def build(target_lang: str = "all") -> int:
     for lang in langs:
         slice_dir = OUT / lang
         slice_dir.mkdir(parents=True, exist_ok=True)
-        wanted = list(SHARED) + list(LANG_DIRS[lang])
+        wanted = _shared_inputs(lang, full_inputs)
         if lang == ROOT_LANG:
-            wanted += list(ZH_ONLY) + _root_entries_for_zh()
+            wanted += ["_species", *_root_entries_for_zh()]
+        else:
+            wanted.append(lang)
         missing = []
         for name in wanted:
             src = REPO / name
             if not src.exists():
                 missing.append(name)  # _sass/_plugins 之类本仓库没有的目录，跳过即可
                 continue
-            _mirror(src, slice_dir / name)
+            _copy_input(name, lang, full_inputs)
             total += 1
         print(f"  {lang:2s}: {len(wanted) - len(missing):3d} 个条目"
               f"{'（缺: ' + ', '.join(missing) + '）' if missing else ''}")
@@ -194,6 +201,8 @@ def check(
     min_zh: int | None = None,
     min_lang: int | None = None,
     target_lang: str = "all",
+    *,
+    full_inputs: bool = False,
 ) -> int:
     problems: list[str] = []
     if not OUT.exists():
@@ -211,23 +220,24 @@ def check(
         if not slice_dir.is_dir():
             problems.append(f"缺切片目录 {slice_dir}")
             continue
-        if not (slice_dir / "_config.yml").exists():
-            problems.append(f"{lang} 切片缺 _config.yml")
-        if not (slice_dir / "_layouts").exists():
-            problems.append(f"{lang} 切片缺 _layouts")
-        if not (slice_dir / "_includes").exists():
-            problems.append(f"{lang} 切片缺 _includes")
-        if not (slice_dir / "_data").exists():
-            problems.append(f"{lang} 切片缺 _data")
+        for name in _shared_inputs(lang, full_inputs):
+            if name in ("_config.yml", "_layouts", "_includes", "_data") or (REPO / name).exists():
+                if not (slice_dir / name).exists():
+                    problems.append(f"{lang} 切片缺 {name}")
+        for key, owner in _LOCALIZED_DATA.items():
+            if (full_inputs or owner == lang) and (REPO / "_data" / key).exists():
+                if not (slice_dir / "_data" / key).exists():
+                    problems.append(f"{lang} 切片缺 _data/{key}")
         found = set()
-        for path in slice_dir.rglob("*"):
-            if not path.is_file():
+        # 在进入目录前过滤，不递归枚举共享数据和静态资源。
+        for entry in slice_dir.iterdir():
+            if entry.name in _SHARED_TOP:
                 continue
-            rel = path.relative_to(slice_dir).as_posix()
-            top = rel.split("/", 1)[0]
-            if top in _SHARED_TOP:  # 各切片共用的配置/模板/数据/帖子/下载区，不算页面重叠
-                continue
-            found.add(rel)
+            if entry.is_file():
+                found.add(entry.name)
+            else:
+                found.update(path.relative_to(slice_dir).as_posix()
+                             for path in entry.rglob("*") if path.is_file())
         pages[lang] = found
 
     # 互不重叠：同一个页面不能出现在两份切片里（仅全量校验时比对跨切片）
@@ -292,6 +302,7 @@ def main() -> int:
             pass
     ap = argparse.ArgumentParser(description="生成/校验多语言构建切片（_langsrc/）")
     ap.add_argument("--check", action="store_true", help="只校验切片，不重建")
+    ap.add_argument("--full-inputs", action="store_true", help="保留所有语言数据和静态资源用于对照构建")
     ap.add_argument("--lang", default="all",
                     help=f"只构建/校验单个语言切片（默认 all；可选：{', '.join(SLICES)}）")
     ap.add_argument("--min-zh", type=int, default=None,
@@ -300,9 +311,10 @@ def main() -> int:
                     help="非根语言切片各语言页面数的下限（默认读 langs.py）")
     args = ap.parse_args()
     if args.check:
-        return check(min_zh=args.min_zh, min_lang=args.min_lang, target_lang=args.lang)
+        return check(min_zh=args.min_zh, min_lang=args.min_lang, target_lang=args.lang,
+                     full_inputs=args.full_inputs)
     print("生成语言切片：")
-    return build(target_lang=args.lang)
+    return build(target_lang=args.lang, full_inputs=args.full_inputs)
 
 
 if __name__ == "__main__":

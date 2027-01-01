@@ -36,7 +36,6 @@
   var renderedQuery = '';
   var timer = null;
   var requestSeq = 0;
-  var logged = {};
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
@@ -75,23 +74,23 @@
     return pagefindPromise;
   }
 
-  function track(term) {
-    if (!term || logged[term]) return;
-    logged[term] = 1;
-    try {
-      if (window.goatcounter && window.goatcounter.count) {
-        window.goatcounter.count({ path: '/search?q=' + encodeURIComponent(term), title: 'search', event: true });
-      }
-    } catch (e) {  }
-  }
-
   function showState(text) {
     resultsEl.innerHTML = '<li class="so-state">' + esc(text) + '</li>';
   }
 
-  function setAllLink(term) {
-    if (!allLink) return;
-    allLink.href = SEARCH_PAGE + (term ? '?q=' + encodeURIComponent(term) : '');
+  // Keep terms out of HTTP requests, including the native form fallback
+  // (the home input intentionally has no name).
+  function searchUrl(term) {
+    return SEARCH_PAGE + (term ? '#q=' + encodeURIComponent(term) : '');
+  }
+
+  var homeForm = document.querySelector('.home-query');
+  if (homeForm) {
+    homeForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var term = homeForm.querySelector('input').value.trim();
+      if (term) window.location.href = searchUrl(term);
+    });
   }
 
   function render(items) {
@@ -121,7 +120,7 @@
   function updateSearch(immediate) {
     cancelSearch();
     var q = input.value.trim();
-    setAllLink(q);
+    if (allLink) allLink.href = searchUrl(q);
     if (!q) return;
     var seq = requestSeq;
     showState(T.loading);
@@ -143,7 +142,6 @@
           if (seq !== requestSeq) return;
           render(items);
           renderedQuery = q;
-          track(q);
         });
       });
     }).catch(function () {
@@ -187,7 +185,9 @@
         ev.preventDefault();
         window.location.href = first.getAttribute('href');
       } else if (input.value.trim()) {
-        window.location.href = SEARCH_PAGE + '?q=' + encodeURIComponent(input.value.trim());
+        ev.preventDefault();
+        close();
+        window.location.href = searchUrl(input.value.trim());
       }
     } else if (ev.key === 'ArrowDown') {
       var link = resultsEl.querySelector('a');
@@ -224,6 +224,10 @@
   });
 
   if (trigger) trigger.addEventListener('click', toggle);
+  if (allLink) allLink.addEventListener('click', function (ev) {
+    // From the search page this can be a same-document fragment change.
+    if (!ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.altKey) close();
+  });
   if (closeBtn) closeBtn.addEventListener('click', close);
   if (backdrop) backdrop.addEventListener('click', close);
 })();
